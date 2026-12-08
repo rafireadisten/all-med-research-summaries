@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="All Medicine: open, clinician-oriented reviews of consequential medical publications.">
+  <meta property="og:title" content="All Medicine: Open Medicine Publication Reviews">
+  <meta property="og:description" content="Searchable clinical evidence briefs with PICO-T summaries, limitations, and original sources.">
+  <meta name="theme-color" content="#102a2d">
+  <title>All Medicine: Open Medicine Publication Reviews</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#evidence">Skip to evidence</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="All Medicine home">
+      <span class="brand-mark">AM</span>
+      <span class="brand-copy"><strong>All Medicine</strong><small>Open Medicine Publication Reviews</small></span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#daily-audio">Daily audio</a>
+      <a href="#briefs">Brief archive</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#method">Method</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">DECEMBER 2026 REVIEW · 177 PUBLICATIONS · 40 ARCHIVED BRIEFS</p>
+        <h1>Evidence for the next clinical decision.</h1>
+        <p class="hero-lede">A clear, searchable review of consequential research for family physicians—translated into practical action without hiding the limitations.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#evidence">Explore the evidence</a>
+          <a class="button secondary" href="#method">How studies are graded</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="pulse pulse-a"></div><div class="pulse pulse-b"></div>
+        <div class="metric-card"><span>Practice-changing</span><strong>Clinical action first</strong></div>
+        <div class="metric-card lower"><span>Standardized review</span><strong>PICO-T + limitations</strong></div>
+      </div>
+    </section>
+
+    <section class="signal-strip" aria-label="Review principles">
+      <div><strong>Primary care lens</strong><span>Outpatient, inpatient, and transitions</span></div>
+      <div><strong>Original sources</strong><span>Direct links to articles and guidance</span></div>
+      <div><strong>Transparent certainty</strong><span>Trial design and limitations visible</span></div>
+    </section>
+
+    <section class="daily-audio" id="daily-audio" aria-labelledby="daily-audio-title">
+      <div class="daily-audio-copy">
+        <p class="eyebrow">DAILY AUDIO BRIEF</p>
+        <h2 id="daily-audio-title">December 7 evidence briefing</h2>
+        <p>The complete written briefing remains available for ChatGPT Read Aloud. Natural MP3 generation was retried for today’s one research article and the combined brief, but the connected account had no generation credits; no robotic fallback was published.</p>
+      </div>
+      <div class="daily-audio-player">
+        <strong>Audio status</strong>
+        <span>Natural-voice generation quota unavailable · December 7, 2026</span>
+        <a class="button secondary download-button" href="#evidence">Read today’s evidence entries</a>
+      </div>
+    </section>
+
+    <section class="brief-archive" id="briefs" aria-labelledby="brief-archive-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">RESEARCH BRIEF ARCHIVE</p><h2 id="brief-archive-title">Every recovered brief, in one place</h2></div>
+        <p id="brief-count" class="result-count" aria-live="polite"></p>
+      </div>
+      <p class="archive-intro">Search the complete editions recovered from the publication history, including daily briefs, the October five-edition recap, and the extended monthly review.</p>
+      <div class="search-row">
+        <label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Search research briefs</span><input id="brief-search" type="search" placeholder="Search briefs by date, topic, or specialty…"></label>
+        <button id="brief-clear" class="text-button" type="button">Clear filters</button>
+      </div>
+      <div class="filter-group brief-filter"><span>Edition</span><div id="brief-type-filters" class="chips"></div></div>
+      <div id="brief-grid" class="brief-grid"></div>
+      <div id="brief-empty" class="empty" hidden><h3>No briefs match that search.</h3><p>Try a broader topic or clear the edition filter.</p></div>
+    </section>
+
+    <section class="evidence-section" id="evidence">
+      <div class="section-heading">
+        <div><p class="eyebrow">EVIDENCE LIBRARY</p><h2>Find what changes practice</h2></div>
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+      </div>
+      <div class="search-row">
+        <label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Search studies</span><input id="search" type="search" placeholder="Search topic, journal, intervention…"></label>
+        <button id="clear" class="text-button" type="button">Clear filters</button>
+      </div>
+      <div class="filters" aria-label="Evidence filters">
+        <div class="filter-group"><span>Specialty</span><div id="category-filters" class="chips"></div></div>
+        <div class="filter-group"><span>Setting</span><div id="setting-filters" class="chips"></div></div>
+        <div class="filter-group"><span>Evidence</span><div id="type-filters" class="chips"></div></div>
+      </div>
+      <div id="study-grid" class="study-grid"></div>
+      <div id="empty" class="empty" hidden><h3>No studies match those filters.</h3><p>Try removing a filter or using a broader search term.</p></div>
+    </section>
+
+    <section class="method" id="method">
+      <div><p class="eyebrow">THE REVIEW STANDARD</p><h2>Fast to scan. Hard to misread.</h2></div>
+      <div class="method-grid">
+        <article><span class="step">01</span><h3>Clinical consequence</h3><p>Findings are selected for their ability to change diagnosis, treatment, monitoring, referral, admission, discharge, or follow-up.</p></article>
+        <article><span class="step">02</span><h3>PICO-T in one line</h3><p>Each research article names the population, intervention or exposure, control, outcomes, and trial type in a consistent order.</p></article>
+        <article><span class="step">03</span><h3>Read or listen</h3><p>Written summaries are ready for ChatGPT Read Aloud. Downloadable natural narration is added when a suitable voice service is available.</p></article>
+        <article><span class="step">04</span><h3>Limitations stay visible</h3><p>Surrogate outcomes, open-label designs, narrow populations, sponsor involvement, and uncertain generalizability are never buried.</p></article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <p class="eyebrow">ABOUT</p>
+      <h2>Built for thoughtful use at the point of care.</h2>
+      <p>This educational evidence review is designed for clinicians and informed readers. It does not replace the full article, local protocols, specialist consultation, or individualized medical judgment.</p>
+    </section>
+  </main>
+
+  <footer><span>All Medicine · Open Medicine Publication Reviews</span><span>Educational synthesis · Updated November 2026</span></footer>
+
+  <dialog id="study-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+  <dialog id="brief-dialog" aria-labelledby="brief-dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <div id="brief-dialog-content"></div>
+  </dialog>
+  <script src="briefs.js"></script>
+  <script src="data.js"></script>
+  <script src="briefs-app.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

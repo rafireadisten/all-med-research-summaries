@@ -1,0 +1,51 @@
+Family Medicine Evidence Brief: audio recap of the five most recent editions, October thirteenth through seventeenth, twenty twenty-six.
+
+Here are the highest-yield practice points.
+
+October thirteenth.
+
+First, advanced heart failure referral. A JAMA review reinforced the I NEED HELP warning signs: repeated admissions, inotrope use, worsening kidney or liver function, escalating diuretics, low blood pressure, intolerance of guideline-directed therapy, very low ejection fraction, defibrillator shocks, and persistent congestion. The practical message is to refer before irreversible organ dysfunction or frailty removes options. Do not wait for cardiogenic shock or a final admission.
+
+Second, pregnancy and anti-C-G-R-P migraine monoclonal antibodies. A JAMA Neurology analysis found a possible increase in spontaneous abortion, with a hazard ratio around one point four two. This is not proof of causation, but it is enough to change counseling. For patients who are pregnant or planning pregnancy, review whether to stop treatment, discuss the drug's long half-life, and favor better-established options when feasible.
+
+Third, hospital alcohol withdrawal. In a hospital-medicine comparison, phenobarbital was not clearly superior to diazepam. The action is not to switch protocols on the assumption that phenobarbital is universally better. Use a standardized pathway, match the drug to local expertise and patient risk, and monitor closely for oversedation and respiratory compromise.
+
+October fourteenth.
+
+First, sickle-cell vaso-occlusive pain. Intravenous arginine did not improve clinically important outcomes. It should not be added routinely to standard inpatient analgesia. Continue prompt, individualized opioid treatment, adjunctive nonopioid therapy, hydration when indicated, and surveillance for acute chest syndrome and other complications.
+
+Second, hereditary cancer testing. Digital education and coaching produced a modest increase in completion of genetic testing. The likely value is operational: use structured reminders, decision support, and navigation to close the gap between identifying a high-risk patient and actually completing counseling and testing. The benefit was modest, so digital outreach should supplement rather than replace clinician discussion.
+
+Third, medium-vessel ischemic stroke. Imaging-defined perfusion mismatch did not identify a subgroup with a clear benefit from thrombectomy. Do not use that signal alone to justify routine endovascular treatment for medium-vessel occlusion outside appropriate protocols or specialist decision-making.
+
+Fourth, critical-care transfusion practice. Cold-stored platelets remained effective through twenty-one days in the selected setting studied. This may improve availability for bleeding emergencies, especially where conventional platelet supply is limited. Implementation depends on blood-bank protocols, regulatory requirements, and the exact patient population.
+
+October fifteenth.
+
+First, septic shock. Starting vasopressin earlier did not improve the major clinical outcome compared with usual timing. Norepinephrine remains the default first-line vasopressor. Add vasopressin when needed to reduce catecholamine exposure or for refractory hypotension, but do not assume that very early routine use improves survival.
+
+Second, surgical septic shock. Intraoperative dobutamine plus norepinephrine reduced acute kidney injury in the reported trial. This is potentially important but not yet a blanket protocol. Consider the patient's perfusion phenotype and cardiac output, and recognize that dobutamine can cause tachyarrhythmia and increase myocardial oxygen demand. Replication and details of the enrolled surgical population matter.
+
+Third, suicide prevention after crisis-line contact. Caring letters did not reduce suicide mortality in the study. Continue compassionate follow-up, but do not rely on low-intensity messaging alone. Use active safety planning, rapid clinical follow-up, lethal-means counseling, treatment of underlying illness, and escalation when risk remains high.
+
+October sixteenth.
+
+First, genitourinary symptoms in breast-cancer survivors receiving aromatase inhibitors. Vaginal carbon-dioxide laser did not perform better than sham or nonhormonal management. Do not recommend it as a proven therapy. Begin with moisturizers and lubricants, assess infection and dermatologic causes, and coordinate any consideration of local hormonal therapy with oncology and gynecology.
+
+Second, prehospital brain injury testing. G-F-A-P showed promise as a blood biomarker, but this remains preliminary. It should not replace neurologic examination, validated decision rules, or indicated imaging, and it should not independently determine transport destination.
+
+Third, intensive-care sedation. In the SAVE I-C-U trial, inhaled isoflurane did not reduce mortality. It may remain a sedation option in equipped units, but it should not be selected for an expected survival advantage. Consider workflow, device needs, environmental exposure, hemodynamics, and staff experience.
+
+October seventeenth.
+
+First, diabetes. The F-D-A approved once-weekly insulin efsitora alfa-gobe for adults with type two diabetes. For patients who need basal insulin but face injection burden or adherence problems, a weekly option may help. The safety discipline changes: dose conversion must be exact, hypoglycemia can persist longer, and missed-dose instructions must be explicit. Early prescribing should follow the official label and local formulary guidance.
+
+Second, resistant hypertension. A new A-C-C pathway emphasizes confirming true resistance before adding drugs. Verify standardized blood-pressure technique and home readings, assess adherence, remove medications that raise pressure, screen for secondary causes, and optimize a core regimen that generally includes a renin-angiotensin system blocker, a long-acting calcium-channel blocker, and an effective diuretic. Mineralocorticoid-receptor antagonists remain a common next step when appropriate, with potassium and kidney-function monitoring.
+
+Third, fall prevention. The eSTEPS clinical decision-support intervention improved delivery of evidence-based fall-risk care. In primary care, embed screening and action prompts into workflow: medication review, orthostatic vital signs when indicated, gait and balance assessment, vision and footwear review, exercise or physical-therapy referral, and home-safety interventions.
+
+Fourth, exercise prescription. An A-C-C statement supports treating physical activity as a vital sign and prescribing it concretely. Ask about weekly aerobic and strength activity, document it, and give a specific, progressive plan rather than generic advice. Tailor intensity for cardiovascular disease, frailty, symptoms, and functional limitations.
+
+Overall takeaway: the five-day run favored disciplined de-implementation as much as new treatment. Avoid unproven add-ons such as routine arginine, early vasopressin, vaginal laser, or biomarker-driven decisions without validation. At the same time, strengthen referral timing, hypertension workup, fall prevention, precise exercise prescribing, and careful adoption of once-weekly basal insulin.
+
+End of recap.

@@ -1,0 +1,31 @@
+Family Medicine Evidence Brief for September 1, 2026.
+
+Today there are four non-duplicative pivotal items: three primarily outpatient and one inpatient.
+
+First: early ambulatory monitoring after unexplained syncope. This is a potentially practice-changing, cross-setting randomized trial, highlighted in the New England Journal of Medicine.
+
+After an unrevealing emergency evaluation, immediate fourteen-day wearable E C G monitoring did not significantly reduce recurrent syncope at one year. However, it detected clinically important arrhythmias in twenty-two percent of patients, compared with nine percent under standard care, and produced a diagnosis sooner: a median of twenty-two days rather than fifty-five days.
+
+The practical action is to arrange extended ambulatory E C G monitoring promptly for adults discharged after unexplained syncope, rather than waiting for another event or a delayed cardiology appointment. The important limitation is that the trial's primary clinical endpoint was neutral. More pacemaker and antiarrhythmic treatment does not by itself prove better patient-important outcomes.
+
+Second: intensive blood-pressure control and dementia prevention. This outpatient cluster-randomized trial is practice-changing.
+
+Among nearly thirty-four thousand adults, a team-based program targeting blood pressure below one hundred thirty over eighty produced a sustained systolic reduction and lowered seven-year dementia incidence from ten point five-five percent to eight point eight-five percent. That is a relative reduction of approximately fifteen percent.
+
+For adults with hypertension who can tolerate intensive treatment, consider structured medication titration, adherence support, and nonphysician team follow-up. Cognitive protection can now be discussed alongside cardiovascular benefit. The main limitation is that the study took place in rural China and tested an intensive care-delivery system, so the entire effect may not transfer to other practice settings.
+
+Third: respiratory syncytial virus vaccination and hospitalization. This is a potentially practice-changing outpatient trial, highlighted by the American College of Cardiology and relevant to pulmonary medicine.
+
+In the pragmatic DAN R S V trial, involving more than five hundred thousand adults, the R S V pre-F vaccine reduced R S V-related respiratory hospitalization by about seventy percent during the first season. Serious adverse-event rates were similar between groups.
+
+The immediate action is to proactively identify older and high-risk adults who meet current vaccination recommendations, preferably using standing orders or preventive-care outreach before R S V season. Absolute event rates were low, and the broad enrollment should not be interpreted as supporting universal adult vaccination outside current recommendations. The best timing for revaccination also remains uncertain.
+
+Fourth: catheter-directed thrombolysis for intermediate-high-risk pulmonary embolism. This is a potentially practice-changing inpatient randomized trial, highlighted in the New England Journal of Medicine.
+
+PRAGUE twenty-six randomized five hundred fifty-eight normotensive patients who had pulmonary embolism, right-ventricular dysfunction, and positive cardiac biomarkers. Catheter-directed thrombolysis plus anticoagulation reduced the seven-day composite of death, recurrent pulmonary embolism, or cardiorespiratory deterioration from six point eight percent to zero point seven percent. Most of the benefit came from preventing clinical deterioration.
+
+For an inpatient with both right-ventricular dysfunction and biomarker elevation, activate a pulmonary-embolism response team or obtain early interventional consultation. Do not extrapolate this result to low-risk pulmonary embolism. Important limitations include short primary follow-up, enrollment in a single country, and two intracranial hemorrhages in the intervention group. Routine adoption should therefore follow institutional pathway and guideline review.
+
+Finally, no new, non-duplicative article from American Family Physician, the Journal of Osteopathic Medicine, or Osteopathic Family Physician crossed the forty-five-day pivotal-lookback threshold today.
+
+That concludes the Family Medicine Evidence Brief for September 1, 2026.
