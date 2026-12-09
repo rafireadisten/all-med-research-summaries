@@ -1,5 +1,5 @@
 """Generate approved narration only; never modify written briefs."""
-import hashlib, json, os, re, subprocess, tempfile, urllib.request
+import hashlib, json, os, re, subprocess, tempfile, urllib.request, urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -58,10 +58,28 @@ def generate(text, voice, model):
     req = urllib.request.Request('https://api.elevenlabs.io/v1/text-to-speech/'+voice+'?output_format=mp3_44100_128',
         data=json.dumps({'text':text,'model_id':model}).encode(),
         headers={'xi-api-key':os.environ['ELEVENLABS_API_KEY'],'Content-Type':'application/json','Accept':'audio/mpeg'})
-    with urllib.request.urlopen(req, timeout=120) as response:
-        if response.headers.get_content_type() != 'audio/mpeg':
-            raise ValueError('Unexpected audio response')
-        return response.read(20_000_001)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as response:
+            if response.headers.get_content_type() != 'audio/mpeg':
+                raise ValueError('Unexpected audio response')
+            return response.read(20_000_001)
+    except urllib.error.HTTPError as exc:
+        try:
+            detail = json.loads(exc.read(8192)).get('detail', {})
+            status = detail.get('status', 'unknown')
+            message = str(detail.get('message', ''))
+        except (ValueError, AttributeError):
+            status = 'unknown'
+            message = 'No structured error details'
+        for value in (os.getenv('ELEVENLABS_API_KEY', ''), voice, text):
+            if value:
+                message = message.replace(value, '[REDACTED]')
+                status = str(status).replace(value, '[REDACTED]')
+        raise RuntimeError(
+            f'ElevenLabs HTTP {exc.code}: '
+            f'{json.dumps(str(status)[:100])} — '
+            f'{json.dumps(message[:500])}'
+        ) from None
 
 if __name__ == '__main__':
     run()
