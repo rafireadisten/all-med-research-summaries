@@ -52,3 +52,6 @@ briefEls.dialog.addEventListener("click",event=>{if(event.target===briefEls.dial
 
 renderBriefTypes();
 renderBriefs();
+
+// Audio Engine v0.1: hydrate existing players from generated manifest.
+fetch('audio/index.json').then(r=>r.ok?r.json():{}).then(index=>{for(const brief of briefs){const file=index[brief.id]?.file;if(typeof file==='string' && /^audio\/[a-zA-Z0-9_-]+\.mp3$/.test(file))brief.audio=file;}renderBriefs();}).catch(()=>{});

@@ -1,0 +1,33 @@
+name: All Medicine audio
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 12 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: all-medicine-audio
+  cancel-in-progress: false
+jobs:
+  generate:
+    if: vars.AUDIO_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python -m unittest discover -s audio_engine -p 'test_*.py'
+      - run: python audio_engine/engine.py
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+      - run: |
+          git config user.name "all-medicine-audio[bot]"
+          git config user.email "all-medicine-audio@users.noreply.github.com"
+          git add dist/audio
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive approved audio reviews"
+            git push
+          fi
