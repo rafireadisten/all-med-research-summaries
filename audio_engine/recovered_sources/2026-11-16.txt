@@ -1,0 +1,108 @@
+Family Medicine Evidence Brief — November 16, 2026
+
+Main shortlist
+
+Selection mix for the main brief: three OUTPATIENT items and no INPATIENT item. The 3:1 target was not forced because no newly published, nonduplicative inpatient trial, guideline, or substantive review crossed the threshold today. The separate neurology, psychiatry, critical-care, hospital-medicine, and osteopathic tracks are excluded from this count.
+
+1) PULMONARY MEDICINE — 2026 GINA strategy for asthma management and prevention
+
+PRACTICE-CHANGING · OUTPATIENT · Guideline / strategy report
+
+Clinical bottom line: GINA recommends objective confirmation of asthma whenever possible, ICS-containing treatment for essentially all patients, and no SABA-only treatment. Low-dose ICS-formoterol remains the preferred adult/adolescent reliever strategy because it reduces severe exacerbations compared with SABA-based regimens. The 2026 update expands anti-inflammatory-reliever options in children and updates severe-asthma biologic selection and acute and post-discharge care.
+
+Who it applies to: Adults, adolescents, children, and most preschoolers with suspected or established asthma, including patients after an acute exacerbation and those with difficult-to-treat disease.
+
+What to do differently: Audit patients using SABA alone; confirm variable airflow limitation; check technique, adherence, risk factors, and comorbidities; move eligible adults and adolescents toward Track 1 ICS-formoterol; use age-specific pediatric pathways; and schedule early post-exacerbation reassessment with a written action plan.
+
+Key limitations: International strategy rather than a jurisdiction-specific regulatory guideline; some inhaler combinations, triple therapy, biologics, and pediatric AIR uses are not approved or accessible everywhere; recommendations span heterogeneous evidence and require local formulary adaptation.
+
+Original publication date: October 8, 2026; the parallel European Respiratory Journal publication appeared November 5. Sources: Global Initiative for Asthma and American Journal of Respiratory and Critical Care Medicine. [Official GINA strategy report](https://ginasthma.org/2026-gina-strategy-report/) · [Peer-reviewed executive summary](https://doi.org/10.1093/ajrccm/aamag542)
+
+PICO-T: Not applicable — Evidence type: annually updated international evidence-based guideline and strategy report.
+
+Clinical influence score: 9.3/10 — An authoritative global strategy directly changes diagnosis confirmation, reliever prescribing, pediatric step therapy, severe-asthma referral, and post-exacerbation follow-up. Cited by: 0 (OpenAlex exact-title/DOI search, as of November 16, 2026). Citation score: 5.0/10. Overall rank score: 8.2/10.
+
+2) NEJM HIGHLIGHT — Personalized mRNA neoantigen therapy plus pembrolizumab after resected high-risk melanoma
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Phase 3 randomized clinical trial
+
+Clinical bottom line: In 1,137 patients with completely resected stage IIB to IV cutaneous melanoma, adding individualized intismeran autogene to adjuvant pembrolizumab improved 24-month recurrence-free survival from 70.0% to 82.2% and distant-metastasis-free survival from 80.2% to 88.5%.
+
+Who it applies to: Patients after complete resection of stage IIB to IV cutaneous melanoma who are candidates for adjuvant pembrolizumab.
+
+What to do differently: Ensure prompt medical-oncology follow-up for adjuvant therapy and trial or future-access discussion. Do not delay currently indicated pembrolizumab while the individualized vaccine remains investigational or pending regulatory review.
+
+Key limitations: Investigational product with complex personalized manufacturing; industry-funded; median follow-up 24.6 months; nonproportional hazards with no early separation before 6 months; overall-survival benefit is not yet established; grade 3 or higher adverse events occurred in 23.6% versus 20.3%.
+
+Original publication date: November 11, 2026. Source: New England Journal of Medicine. [Original article](https://doi.org/10.1056/NEJMoa2609762)
+
+PICO-T: Population: 1,137 patients with completely resected stage IIB to IV cutaneous melanoma | Intervention: Intismeran autogene 1 mg intramuscularly every 3 weeks for 9 doses plus pembrolizumab | Control: Placebo plus pembrolizumab | Outcomes: Recurrence-free survival; distant-metastasis-free survival and grade 3 or higher adverse events | Trial type: Multinational phase 3 double-blind randomized placebo-controlled trial.
+
+Clinical influence score: 9.2/10 — The first positive phase 3 personalized neoantigen-therapy trial produced a large recurrence reduction in high-risk melanoma, but access and survival benefit remain unresolved. Cited by: 1 (OpenAlex, as of November 16, 2026). Citation score: 6.0/10. Overall rank score: 8.4/10.
+
+3) JAMA HIGHLIGHT — Tirzepatide for adolescents with obesity (SURMOUNT-ADOLESCENTS)
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Phase 3 randomized clinical trial
+
+Clinical bottom line: Among 160 adolescents, once-weekly tirzepatide plus lifestyle treatment reduced BMI by 18.5% at 72 weeks versus a 0.5% increase with placebo; 79.6% versus 28.5% achieved at least a 5% BMI reduction.
+
+Who it applies to: Adolescents aged 12 to younger than 18 years with obesity or overweight plus at least one obesity-related complication.
+
+What to do differently: Intensify longitudinal obesity care and consider referral to pediatric obesity or endocrinology services for approved pharmacotherapy and future tirzepatide eligibility. Do not prescribe it routinely for adolescent obesity until regulatory status and pediatric guidance are clear.
+
+Key limitations: Only 160 participants; limited racial and ethnic diversity; almost all had obesity rather than overweight and very few had type 2 diabetes; most were Tanner stage 5; 72-week duration; 9.3% discontinued treatment because of adverse events; sponsor-funded; long-term growth, durability, and rare harms are unknown.
+
+Original publication date: November 15, 2026. Source: JAMA. [Original article](https://doi.org/10.1001/jama.2026.23420)
+
+PICO-T: Population: 160 adolescents aged 12 to younger than 18 years with obesity or overweight plus at least one obesity-related complication | Intervention: Once-weekly tirzepatide escalated to a maximum tolerated 5, 10, or 15 mg dose plus lifestyle intervention | Control: Placebo plus lifestyle intervention | Outcomes: Percent change in BMI at 72 weeks; BMI-response thresholds, cardiometabolic measures, physical function, and adverse events | Trial type: Multicenter phase 3 double-blind randomized placebo-controlled trial.
+
+Clinical influence score: 8.7/10 — A large BMI effect in a high-risk pediatric population could broaden treatment after regulatory review, but immediate prescribing is limited by approval status and long-term safety uncertainty. Cited by: 0 located (OpenAlex exact-title/DOI search, as of November 16, 2026). Citation score: 5.0/10. Overall rank score: 7.8/10.
+
+No new nonduplicative ACC or AHA publication crossed the main-brief threshold today.
+
+45-DAY PIVOTAL LOOKBACK
+
+No new nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article crossed the separate pivotal threshold. The required osteopathic article appears below.
+
+Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day scan crossed the practice-changing or potentially practice-changing threshold today. The November 9 azetukalner phase 3 trial and November 15 asundexian update were already reported and were not repeated.
+
+Daily Psychiatry Update
+
+No nonduplicative article in the rolling 60-day scan crossed the practice-changing or potentially practice-changing threshold today. The HPTN 094 mobile addiction/HIV-care trial was already reported and was not repeated.
+
+Critical Care Update
+
+No nonduplicative consequential guideline, trial, or substantive review crossed the threshold today. A November 11 single-center pilot of guanfacine for ICU delirium was feasibility-focused and did not justify inclusion.
+
+Hospital Medicine Update
+
+No nonduplicative consequential guideline, trial, or substantive review crossed the threshold today.
+
+Osteopathic Medical Research
+
+45-DAY LOOKBACK — Obesity-education gaps among U.S. osteopathic medical students
+
+Journal of Osteopathic Medicine · Cross-sectional survey · PRELIMINARY/INTERESTING · OUTPATIENT
+
+Clinical bottom line: In a 208-student national survey, 32.7% felt unprepared or very unprepared to manage obesity and provide nutrition education, and only 14.1% reported a standardized-patient obesity-counseling encounter. This identifies a teaching gap, not evidence that osteopathic graduates provide inferior care.
+
+Who it applies to: Osteopathic medical students, faculty, residency educators, and family physicians supervising trainees in obesity care.
+
+What to do differently: Add observed, stigma-aware obesity counseling, evidence-based medication selection, nutrition counseling, and longitudinal follow-up to clinical teaching. The survey does not justify changing patient treatment on its own.
+
+Key limitations: Only 208 self-selected respondents from 42 schools; low and unquantified response rate; recruitment through student-organization channels; self-reported confidence rather than tested knowledge or patient outcomes; responses were not analyzed by training year.
+
+Original publication date: October 19, 2026. Source: Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2025-0073)
+
+PICO-T: Population: 208 first- through fourth-year students enrolled at U.S. osteopathic medical schools | Intervention: Exposure to existing obesity and nutrition education | Control: Students reporting different degrees or types of educational exposure | Outcomes: Self-reported preparedness, comfort, standardized-patient exposure, and comfort addressing weight bias | Trial type: Exploratory quantitative cross-sectional survey.
+
+Clinical influence score: 3.8/10 — The study identifies a plausible training gap relevant to common primary care, but it measures self-selected student perceptions rather than clinician competence or patient outcomes. Cited by: 0 located (OpenAlex exact-title/DOI search, as of November 16, 2026). Citation score: 3.0/10. Overall rank score: 3.6/10.
+
+Audio status
+
+Natural-voice MP3 synthesis remains unavailable in the publishing environment. To avoid the robotic narration previously rejected, no synthetic fallback was posted. The written brief remains compatible with ChatGPT Read Aloud. Article-level and combined downloadable MP3s will be retried when natural-voice synthesis becomes available.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-16.md. Historical narration source draft; audio not authorized.
