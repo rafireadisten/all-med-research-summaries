@@ -1,5 +1,15 @@
 window.BRIEFS = [
   {
+    "id": "2026-12-10",
+    "date": "2026-12-10",
+    "type": "Daily brief",
+    "title": "Family Medicine Evidence Brief — December 10, 2026",
+    "summary": "Research draft: JAMA reports 30-year primary-prevention statin benefit, clinical review of anomalous coronary origin, pediatric TB regimen guidance, and a neutral cord-milking trial; separate updates cover intracranial angioplasty, PTSD/ADHD, ICU medication expertise, pediatric complicated pneumonia, and osteopathic OMT evidence.",
+    "topics": ["Statins", "Primary prevention", "Anomalous coronary artery", "Tuberculosis", "Neonatal resuscitation", "Intracranial atherosclerosis", "PTSD", "ADHD", "Critical care pharmacy", "Pediatric pneumonia", "Osteopathic medicine"],
+    "file": "briefs/2026-12-10.md",
+    "audio": null
+  },
+  {
     "id": "2026-12-09",
     "date": "2026-12-09",
     "type": "Daily brief",
