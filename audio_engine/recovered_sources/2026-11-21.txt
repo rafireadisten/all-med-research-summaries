@@ -1,0 +1,106 @@
+Family Medicine Evidence Brief — November 21, 2026
+
+Main shortlist
+
+Selection mix: one OUTPATIENT item and no INPATIENT item (1:0). The 3:1 target was not forced because no newly published, nonduplicative inpatient trial, guideline, or substantive review crossed the clinical-importance threshold today. The separate neurology, psychiatry, critical-care, hospital-medicine, and osteopathic tracks are excluded from this count.
+
+1) FDA / JAMA HIGHLIGHT — First once-weekly basal insulin approved for pediatric type 2 diabetes
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · FDA regulatory announcement · Pediatric endocrinology
+
+Clinical bottom line: FDA approved Awiqli (insulin icodec-abae), a U-700 long-acting insulin, once weekly for patients aged 10 years or older with type 2 diabetes, as an adjunct to diet and exercise. It is the first once-weekly insulin approved for children, but pediatric support comes from a single-dose pharmacokinetic study of only 18 patients plus adult efficacy and pharmacometric bridging—not a pediatric comparative outcomes trial.
+
+Who it applies to: Patients aged 10 years or older with type 2 diabetes who need basal insulin, especially when daily injections create an adherence barrier. It does not apply to type 1 diabetes or children younger than 10 years.
+
+What to do differently: Consider once-weekly insulin only after careful shared decision-making—preferably with pediatric endocrinology—when basal insulin is indicated. Give explicit day-of-week and missed-dose instructions, verify the U-700 pen dose at every use, intensify glucose monitoring during initiation or switching, and never withdraw the product into a syringe.
+
+Key limitations: No pediatric randomized efficacy or long-term safety trial; only 18 pediatric participants in the PK study; effectiveness was inferred from adult data and modeling; a weekly insulin error or excess dose may prolong hypoglycemia; cost, coverage, and real-world adherence are unknown.
+
+Publication date: FDA action October 23, 2026; highlighted in JAMA medical news November 20, 2026. Source: U.S. Food and Drug Administration. [Official publication](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-once-weekly-insulin-type-2-diabetes-mellitus-pediatric-patients)
+
+PICO-T: Not applicable — Evidence type: FDA regulatory approval based on adult efficacy plus pediatric pharmacokinetic and pharmacometric bridging.
+
+Clinical influence score: 8.0/10 — A genuinely new dosing option may reduce injection burden, but the pediatric evidence is bridging evidence rather than a comparative outcomes trial. Cited by: 0 (Crossref record for the companion JAMA news publication, as of November 21, 2026). Citation score: 5.0/10. Overall rank score: 7.3/10.
+
+45-DAY PIVOTAL LOOKBACK
+
+No new, nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article in the preceding 45 days crossed the pivotal threshold. The new JOM survey selected for the required osteopathic track appears below and is graded as preliminary rather than pivotal.
+
+Daily Neurology Update
+
+1) Movement disorders / environmental neurology — Agent Orange exposure and Parkinson disease
+
+JAMA NEUROLOGY HIGHLIGHT · POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Electronic-health-record cohort study
+
+Clinical bottom line: Among 4,468,509 Vietnam-era U.S. veterans followed for a mean 12.5 years, Agent Orange registry exposure was associated with Parkinson disease (HR 1.44), REM sleep behavior disorder (HR 1.78), and dementia with Lewy bodies (HR 1.66). Direct or occupational exposure showed stronger associations, including HR 1.99 for Parkinson disease and HR 2.25 for REM sleep behavior disorder; estimated 15-year excess Parkinson disease was 4.6 per 1,000 with registry exposure and 15.4 per 1,000 with direct or occupational exposure.
+
+Who it applies to: Vietnam-era veterans with documented or likely Agent Orange exposure, particularly those who handled or sprayed herbicides or served in Operation Ranch Hand or the Army Chemical Corps.
+
+What to do differently: Ask about Agent Orange and direct herbicide exposure; in exposed veterans, lower the threshold to evaluate bradykinesia, tremor, rigidity, gait change, dream enactment, cognitive fluctuation, or hallucinations and refer to neurology when indicated. Document exposure and connect eligible patients with VA pathways. Do not order biomarkers or imaging to screen asymptomatic people solely because of exposure.
+
+Key limitations: Observational association cannot prove causality; registry exposure was partly self-reported; diagnoses came from EHR data; surveillance and residual-confounding bias remain; 98% of the cohort was male; the study does not validate a screening interval or test.
+
+Original publication date: November 16, 2026. Source: JAMA Neurology. [Original article](https://doi.org/10.1001/jamaneurol.2026.4219)
+
+PICO-T: Population: 4,468,509 Vietnam-era U.S. veterans without prevalent synucleinopathy | Intervention: Agent Orange registry, direct, or occupational exposure | Control: No documented Agent Orange exposure | Outcomes: Incident Parkinson disease, REM sleep behavior disorder, and dementia with Lewy bodies | Trial type: EHR-based retrospective cohort study.
+
+Clinical influence score: 8.2/10 — The very large cohort identifies an actionable exposure history for a high-risk aging population, although it does not establish a screening protocol or causality. Cited by: 0 (Crossref, as of November 21, 2026). Citation score: 5.0/10. Overall rank score: 7.4/10.
+
+Only one nonduplicative neurology article crossed the threshold.
+
+Daily Psychiatry Update
+
+1) Addiction / behavioral health — Online sports betting legalization and mental-health care use
+
+JAMA PSYCHIATRY HIGHLIGHT · POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Quasi-experimental cohort study
+
+Clinical bottom line: Across 61,951,305 employer-insured enrollee-years, state online-sports-betting legalization was associated with small absolute increases in antidepressant and antianxiety fills and outpatient depression and anxiety diagnoses. It was not associated with detectable changes in substance-use-disorder medication or behavioral-health emergency or inpatient care.
+
+Who it applies to: Adults aged 18–64 years, especially patients with new or worsening depression, anxiety, insomnia, debt, relationship strain, or loss of control in states with readily available online betting.
+
+What to do differently: Ask directly about app-based betting, loss chasing, debt, sleep disruption, and impaired control when mood or anxiety worsens; screen for gambling disorder and suicide risk when indicated; counsel on limits or self-exclusion and refer to addiction or behavioral-health treatment. Do not infer individual causality or prescribe psychotropic medication solely because betting is available.
+
+Key limitations: State legalization was an ecological exposure, not proof that an individual bet; claims included only employer-insured people; co-occurring state trends and residual confounding remain; absolute changes were small; the study did not directly measure gambling disorder, debt, or suicide outcomes.
+
+Original publication date: October 14, 2026. Source: JAMA Psychiatry. [Original article](https://doi.org/10.1001/jamapsychiatry.2026.3175)
+
+PICO-T: Population: 61,951,305 enrollee-years among employer-insured adults aged 18–64 | Intervention: Residence in a state after online-sports-betting legalization | Control: Pre-legalization periods and states without legalization by study end | Outcomes: Psychotropic fills and outpatient, ED, or inpatient depression, anxiety, and SUD diagnoses | Trial type: Staggered difference-in-differences quasi-experimental cohort study.
+
+Clinical influence score: 7.4/10 — It supports a concrete exposure question in common outpatient mental-health presentations, but the exposure is policy-level and the effect sizes are small. Cited by: 0 (Crossref, as of November 21, 2026). Citation score: 5.0/10. Overall rank score: 6.8/10.
+
+Only one nonduplicative psychiatry article crossed the threshold.
+
+Critical Care Update
+
+No newly published, nonduplicative critical-care guideline, trial, or substantive review crossed the clinical-action threshold today. Yesterday's pediatric CPR cohort was not repeated.
+
+Hospital Medicine Update
+
+No newly published, nonduplicative hospital-medicine guideline, trial, or substantive review crossed the clinical-action threshold today. Yesterday's inpatient deprescribing trial was not repeated.
+
+Osteopathic Medical Research
+
+NEW — Preparedness of osteopathic medical students to address vaccine hesitancy
+
+Journal of Osteopathic Medicine · Cross-sectional survey · PRELIMINARY/INTERESTING · OUTPATIENT
+
+Clinical bottom line: Among 1,415 U.S. osteopathic medical students, 87.1% reported no formal vaccine-communication training; most wanted formal instruction. Clinical students reported greater counseling confidence, and most real-world vaccine conversations occurred during family-medicine rotations, but confidence was self-reported and patient outcomes were not measured.
+
+Who it applies to: Osteopathic medical students, family-medicine preceptors, clerkship leaders, and residency educators.
+
+What to do differently: Build supervised vaccine-counseling encounters with structured feedback, motivational interviewing, simulation, standardized patients, and myth-specific tools into family-medicine teaching. Do not equate exposure or confidence with demonstrated competence.
+
+Key limitations: Convenience/volunteer sample, self-report, uncertain national representativeness, confidence rather than observed skill, no patient outcomes, and cross-sectional design that cannot show clinical exposure caused improvement.
+
+Original publication date: November 16, 2026. Source: Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2026-0110)
+
+PICO-T: Population: 1,415 U.S. osteopathic medical students | Intervention: Greater clinical exposure and training status | Control: Preclinical or lower-exposure students | Outcomes: Self-reported vaccine-counseling preparedness, confidence, exposure, and training needs | Trial type: Prospective cross-sectional anonymous survey.
+
+Clinical influence score: 5.2/10 — It identifies a concrete training gap in the setting where most conversations occurred, but measures confidence rather than competence or patient outcomes. Cited by: 0 (Crossref, as of November 21, 2026). Citation score: 5.0/10. Overall rank score: 5.2/10.
+
+Audio status
+
+The natural-voice synthesis retry could not start: the connected Pollo AI account reports 0 available credits, a Free plan, and no active subscription. Therefore the three research-article MP3 summaries, their HTML audio players and direct download links, and the combined November 21 Daily Audio Brief remain unavailable. The written brief and all four evidence-detail entries were published; audio will be retried on the next run, and no robotic fallback was substituted.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-21.md. Historical narration source draft; audio not authorized.
