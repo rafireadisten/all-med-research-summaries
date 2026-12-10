@@ -1,0 +1,44 @@
+Family Medicine Evidence Brief — November 2, 2026
+
+Main brief
+
+No new general-medicine publication crossed the practice-changing threshold. The November 1 American College of Cardiology update summarized earlier nutrition guidance and reaffirmed the prior perioperative guideline without changing its recommendations.
+
+Daily Neurology Update
+
+No nonduplicative article crossed the inclusion threshold.
+
+Daily Psychiatry Update
+
+Mindfulness-Oriented Recovery Enhancement for opioid use disorder
+
+POTENTIALLY PRACTICE-CHANGING · CROSS-SETTING · Randomized active-control neuroimaging trial · JAMA Psychiatry
+
+Among adults with opioid use disorder receiving inpatient rehabilitation, eight weekly group sessions combining mindfulness, drug-cue reappraisal, and savoring natural rewards altered drug-related prefrontal responses and were associated with a small improvement in abstinence duration about four months after treatment.
+
+Clinical action: Consider a structured mindfulness-based program as an adjunct for motivated patients when trained care is available. It must not replace buprenorphine, methadone, naltrexone, or standard relapse-prevention care.
+
+Key limitations: Small, predominantly male sample; one inpatient rehabilitation setting; attrition; imaging rather than a clinical outcome was primary.
+
+Critical Care Update
+
+No nonduplicative article crossed the inclusion threshold.
+
+Hospital Medicine Update
+
+No nonduplicative article crossed the inclusion threshold.
+
+Osteopathic Medical Research
+
+Osteopathic manipulative treatment for migraine
+
+PRELIMINARY/INTERESTING · OUTPATIENT · Systematic review and meta-analysis · Journal of Osteopathic Medicine
+
+Five randomized trials involving 258 adults found an average 0.38 fewer migraine days per month with osteopathic manipulative treatment versus control. The statistically significant average effect is unlikely to be clinically important by itself.
+
+Clinical action: Do not substitute osteopathic treatment for established migraine preventive medication or behavioral treatment. It may be discussed as an optional adjunct with realistic expectations.
+
+Key limitations: Only five trials, highly variable techniques and populations, and extreme heterogeneity (I² 99.8%).
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification is claimed. Short historical brief; completeness not established. Source: dist/briefs/2026-11-02.md. Historical plain-text narration source draft; audio not authorized.
