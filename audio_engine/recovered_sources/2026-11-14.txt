@@ -1,0 +1,122 @@
+Family Medicine Evidence Brief — November 14, 2026
+
+Main shortlist
+
+Selection mix across the main and hospital-medicine tracks: two outpatient-immediate items and one inpatient/cross-setting item (2:1). The 3:1 target was not forced because no additional nonduplicative outpatient publication met the threshold.
+
+1) THE BMJ — Withholding ACE inhibitors or ARBs on the morning of noncardiac surgery
+
+PRACTICE-CHANGING · CROSS-SETTING (counts OUTPATIENT) · Randomized clinical trial · PERIOPERATIVE MEDICINE
+
+Clinical bottom line: In 2,012 adults aged 60 to 80 years, omitting the morning ACE inhibitor or ARB dose reduced treated perioperative hypotension from 45.5% to 31.2% (adjusted OR 0.52) and vasopressor use from 41.1% to 28.5%, without a detected difference in 30-day complications or mortality.
+
+Who it applies to: Older adults with hypertension taking an ACE inhibitor or ARB who are undergoing noncardiac surgery under general anesthesia.
+
+What to do differently: Explicitly reconcile preoperative ACE inhibitor and ARB instructions and coordinate omission of the morning dose when intraoperative hypotension is a concern. Do not automatically extrapolate to HFrEF, unstable hypertension, or other antihypertensive classes.
+
+Key limitations: Five Chinese tertiary hospitals; predominantly lower-risk patients and ARB use; hemodynamic rather than patient-centered primary outcome; short-to-moderate procedures; 30-day follow-up; not powered to establish cardiovascular or mortality safety in high-risk subgroups.
+
+Publication date: November 11, 2026. Source: The BMJ. [Original article](https://doi.org/10.1136/bmj-2026-101087)
+
+PICO-T: Population: 2,036 adults aged 60 to 80 taking an ACE inhibitor or ARB and scheduled for noncardiac surgery under general anesthesia | Intervention: Placebo instead of the usual ACE inhibitor or ARB on surgery morning | Control: Usual morning ACE inhibitor or ARB | Outcomes: Treated perioperative hypotension; duration, vasopressor use, postoperative hypotension, 30-day complications, and mortality | Trial type: Multicenter double-blind randomized placebo-controlled trial.
+
+Clinical influence score: 8.6/10 — A large blinded trial gives a simple preoperative medication instruction and quantifies a substantial hypotension reduction. Cited by: 0 located (OpenAlex exact-title/DOI search, November 14, 2026). Citation score: 5.0/10. Overall rank score: 7.7/10.
+
+2) JAMA NETWORK OPEN — Clinician training and text messages for HPV vaccination
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Multilevel randomized clinical trial · PREVENTIVE CARE
+
+Clinical bottom line: Across 30 Florida pediatric practices, 59 clinicians, and 7,234 children, assigned clinician training and parent text messaging did not improve HPV vaccine initiation or completion. Vaccination was higher when messages were actually received, indicating an implementation problem rather than proof that reminders never work.
+
+Who it applies to: Primary-care practices using clinician scripts, electronic outreach, or reminder-recall to improve adolescent HPV vaccination.
+
+What to do differently: Continue strong presumptive HPV recommendations and reminder-recall, but verify message delivery, maintain accurate contact information, and track closed-loop initiation and series completion rather than assuming that assigning an automated campaign changes coverage.
+
+Key limitations: Practices with below-average baseline uptake; substantial message nonreceipt and possible contamination; the as-received association was post hoc and nonrandomized; clinician recommendation rates were self-reported; generalizability to integrated messaging systems is uncertain.
+
+Publication date: November 13, 2026. Source: JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.42247)
+
+PICO-T: Population: 59 clinicians and 7,234 children aged 10 to 12 in 30 Florida pediatric practices | Intervention: Bundled or cancer-focused clinician communication training and aligned parent texts | Control: Deferred training and no texts | Outcomes: HPV-vaccine initiation and series completion over two years | Trial type: Doubly randomized multilevel cluster and individual randomized clinical trial.
+
+Clinical influence score: 7.2/10 — The trial identifies why a common vaccination strategy can fail and supports delivery verification rather than passive automation. Cited by: 0 located (OpenAlex exact-title/DOI search, November 14, 2026). Citation score: 5.0/10. Overall rank score: 6.7/10.
+
+No newly published, nonduplicative ACC or AHA official publication crossed the threshold today. The qualifying NEJM trial appears in Hospital Medicine Update.
+
+45-DAY PIVOTAL LOOKBACK
+
+No new nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article crossed the separate pivotal threshold. The required osteopathic lookback appears below.
+
+Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day scan crossed the practice-changing or potentially practice-changing threshold today.
+
+Daily Psychiatry Update
+
+Child and adolescent psychiatry — ADHD classroom interventions
+
+Randomized crossover clinical trial · POTENTIALLY PRACTICE-CHANGING · OUTPATIENT
+
+Clinical bottom line: Moderate-dose methylphenidate improved academic productivity by 22% and quiz scores by 3.9 points. Medication and enhanced behavior intervention reduced classroom rule violations by 37% and 61%, respectively, while extended time, frequent breaks, low-distraction space, and standing did not improve measured outcomes.
+
+Who it applies to: Elementary-school children with ADHD whose treatment plans include medication, classroom behavior supports, or Section 504/IEP accommodations.
+
+What to do differently: Prioritize evidence-based medication and structured positive-behavior supports with measurable targets. Do not assume a generic accommodation list is therapeutic, while retaining individualized and legally required supports when a child demonstrates benefit.
+
+Key limitations: Summer treatment-program classrooms rather than ordinary schools; rapid daily changes in accommodations; short-term performance outcomes; no full-school-year achievement or broad safety assessment; individual responders may have been obscured.
+
+Original publication date: November 13, 2026. Source: JAMA Pediatrics. [Original article](https://doi.org/10.1001/jamapediatrics.2026.5973)
+
+PICO-T: Population: 280 children with ADHD in kindergarten through sixth grade; 255 started and 235 completed | Intervention: Academic accommodations, enhanced behavior intervention, and methylphenidate ER 0.3 mg/kg in randomized crossover conditions | Control: No accommodation, general classroom, and placebo | Outcomes: Rule violations, correctly completed seatwork, and quiz scores | Trial type: Crossover randomized clinical trial.
+
+Clinical influence score: 8.2/10 — The study directly tests widely used school supports and reinforces treatments with measurable classroom benefit, although real-world replication is needed. Cited by: 0 located (OpenAlex exact-title/DOI search, November 14, 2026). Citation score: 5.0/10. Overall rank score: 7.4/10. No second psychiatry article qualified.
+
+Critical Care Update
+
+No nonduplicative consequential guideline, trial, or substantive review crossed the threshold. A 100-patient guanfacine ICU-delirium pilot was not included because its adjusted clinical analysis was neutral and it was designed primarily to establish feasibility.
+
+Hospital Medicine Update
+
+1) NEJM — PEPPER: aspirin, warfarin, or rivaroxaban after hip or knee arthroplasty
+
+PRACTICE-CHANGING · CROSS-SETTING (immediate implication INPATIENT/DISCHARGE) · Randomized comparative-effectiveness noninferiority trial
+
+Clinical bottom line: Aspirin 81 mg twice daily did not meet noninferiority versus rivaroxaban or warfarin for death or symptomatic VTE through six months. Rivaroxaban and warfarin likewise did not meet safety noninferiority versus aspirin. The trial does not prove that any one regimen is superior overall.
+
+Who it applies to: Adults undergoing elective total hip or knee arthroplasty who need postoperative and postdischarge thromboprophylaxis.
+
+What to do differently: Do not describe aspirin-from-day-one as equivalent to anticoagulation. At discharge, document agent and duration after individualized assessment of thrombotic, bleeding, wound, renal, adherence, monitoring, and cost considerations with the surgical team.
+
+Key limitations: Primary per-protocol analysis excluded about 19% of randomized participants; highest-thrombotic-risk patients were underrepresented; open-label treatment; composite outcomes and noninferiority design; no agent established overall superiority.
+
+Publication date: November 11, 2026. Source: New England Journal of Medicine. [Original article](https://doi.org/10.1056/NEJMoa2602435)
+
+PICO-T: Population: 18,883 adults undergoing elective total hip or knee arthroplasty; 15,317 in the primary per-protocol analysis | Intervention: Aspirin 81 mg twice daily for 30 days | Control: Warfarin targeted to INR 2.0 or rivaroxaban 10 mg daily for 30 days | Outcomes: Death or symptomatic VTE; bleeding, wound reoperation, or myocardial infarction through six months | Trial type: Pragmatic randomized comparative-effectiveness noninferiority trial.
+
+Clinical influence score: 9.2/10 — A very large head-to-head trial directly challenges assumed equivalence among common postarthroplasty prophylaxis strategies. Cited by: 0 located (OpenAlex exact-title/DOI search, November 14, 2026). Citation score: 5.0/10. Overall rank score: 8.2/10. No second hospital-medicine article qualified.
+
+Osteopathic Medical Research
+
+12-MONTH LOOKBACK — OMT for mechanical low back pain
+
+Journal of Osteopathic Medicine · Scoping review and meta-analysis · PRELIMINARY/INTERESTING · OUTPATIENT
+
+Clinical bottom line: A scoping review identified 10 prospective randomized trials and reported statistically significant improvements in pain, Oswestry disability, and Roland-Morris function with OMT. The abstract does not provide pooled effect sizes, certainty ratings, or adverse-event estimates needed to judge clinical magnitude.
+
+Who it applies to: Adults with mechanical low back pain considering clinician-delivered OMT as part of multimodal care.
+
+What to do differently: OMT may be offered by a trained clinician as an adjunct to exercise, education, activity restoration, and other guideline-concordant nonopioid care; do not present the synthesis as proof of large or durable benefit.
+
+Key limitations: Scoping-review methodology, heterogeneous populations and OMT delivery, overlapping evidence with a previously reported short-term low-back-pain meta-analysis, abstract-level omission of pooled estimates and risk-of-bias details, and uncertain durability and harms reporting.
+
+Original publication date: July 13, 2026. Source: Journal of Osteopathic Medicine. [Original article](https://doi.org/10.1515/jom-2026-0017)
+
+PICO-T: Population: Adults with mechanical low back pain, including pregnant participants, across 10 prospective randomized trials | Intervention: OMT by licensed osteopathic clinicians | Control: Sham, usual care, or other trial comparators | Outcomes: Pain, Oswestry disability, Roland-Morris function, and quality of life | Trial type: Scoping review with meta-analysis of randomized controlled trials.
+
+Clinical influence score: 5.5/10 — The review supports OMT as a possible adjunct but is insufficiently quantitative and heterogeneous for strong practice claims. Cited by: 0 located (OpenAlex exact-title/DOI search, November 14, 2026). Citation score: 2.5/10. Overall rank score: 4.8/10.
+
+Audio status
+
+Natural-voice MP3 synthesis remains unavailable in the publishing environment. To avoid the robotic narration previously rejected, no synthetic fallback was posted. The written brief remains compatible with ChatGPT Read Aloud. Article-level and combined downloadable MP3s will be retried when natural-voice synthesis becomes available.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-14.md. Historical narration source draft; audio not authorized.
