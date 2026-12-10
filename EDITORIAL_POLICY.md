@@ -1,8 +1,27 @@
-# All Medicine editorial policy v1.0
-Effective 2026-12-11 (America/New_York). Prospective only.
+# All Medicine editorial policy v1.1
 
-Every article summary must disclose actual verification status: V0 — no source verification; V1 — AI source check against accessible material; V2 — separate enhanced AI cross-check; V3 — human research editor with medical training; V4 — licensed physician review with relevant expertise. Record source access scope (none, abstract, full text), references, review date and reviewer type. Never imply human review from AI checks. Verification level is not a guarantee of accuracy.
+Effective 2026-12-11 (America/New_York). Applies prospectively to All Medicine research summaries and daily briefs. Historical records are not retroactively relabeled or released.
 
-Independent human verification is not a prerequisite for publication. V0 may be published as explicitly preliminary, unverified reporting; do not invent citations or present unsupported claims as established facts or prescribing guidance. Missing or inaccurate disclosure must be corrected before release. Written briefs and narration scripts must disclose article-level status and overall review coverage. Preserve source text, status and correction history in GitHub. Audio generation remains separately disabled pending authorization. Historical records are not retroactively relabeled by this policy.
+## Verification classifications
 
-Automation requirements: validate disclosure fields and allowed values before publication; record actual checks, not assumed checks; flag unavailable sources and consequential uncertainty; maintain revision history. Human review may be added retrospectively. Implementation of automated enforcement is separate from this policy document.
+- V0 — no source verification.
+- V1 — AI source check against accessible material.
+- V2 — separate enhanced AI cross-check.
+- V3 — human research editor with medical training.
+- V4 — licensed physician review with relevant expertise.
+
+Record only checks that actually occurred. AI may record a human review only when the review is documented. Verification status is separate from evidence strength, clinical influence, and publication approval.
+
+## Required footer and automatic approval
+
+End each written article summary and any narration source text with the following visible Markdown footer. Use the codes exactly as shown and replace the placeholders with actual review details.
+
+```markdown
+**Verification: V0/V1/V2/V3/V4 (choose one)** | **Source access:** none / abstract / full text (identify the scope actually used for each reference; specify limited access where needed) | **References:** direct URLs checked, or none checked | **Review date:** YYYY-MM-DD (Eastern time) | **Reviewer type:** actual reviewer type
+```
+
+For a multi-article brief, place the footer at the bottom of each article summary and end the brief with a short **Verification coverage** footer listing the number at each level and material access gaps. Preserve these footers in the public rendering and the archived Markdown.
+
+When the AI has assigned and written the actual level and validated all required disclosures for the exact text being released, the summary is automatically approved for **written publication** on the existing All Medicine Site under the owner's standing authorization. No separate manual sign-off is required. Record **Publication approval: AUTO-APPROVED** in the brief's final footer (or alongside the verification footer for a standalone summary). A missing or inaccurate disclosure keeps the affected content **HOLD** until corrected and revalidated. Never infer approval from the presence of a code alone. Unverified V0 material may be released only if it is explicitly labeled preliminary and unverified, without unsupported clinical claims or prescribing guidance. Never invent sources, citation counts, or checks.
+
+Preserve the written text, disclosures, approval status, and correction history in the private GitHub archive. Revalidate any correction before release and keep the audit trail. Approval is not a substitute for clinical review, and it is not proof of a successful Site update. Verify the live write and report publication failures separately from approval and archival status. Audio generation, ElevenLabs, MP3 creation, and changes to AUDIO_ENABLED remain disabled pending separate authorization.
