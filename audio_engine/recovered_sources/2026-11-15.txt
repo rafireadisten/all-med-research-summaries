@@ -1,0 +1,106 @@
+Family Medicine Evidence Brief — November 15, 2026
+
+Main shortlist
+
+Selection mix for the main brief: two OUTPATIENT items and no INPATIENT item. The 3:1 target was not forced because no newly published, nonduplicative inpatient trial, guideline, or substantive review crossed the threshold today. The separate neurology and osteopathic tracks are excluded from this count.
+
+1) ENDOCRINOLOGY — ADA/EASD 2026 consensus on type 2 diabetes
+
+PRACTICE-CHANGING · OUTPATIENT · Consensus report
+
+Clinical bottom line: The 2026 ADA/EASD consensus moves type 2 diabetes care beyond glucose targets: consider SGLT2 inhibitors and/or GLP-1-based therapy earlier, potentially from diagnosis, and consider earlier combination use when cardiovascular disease, chronic kidney disease, or heart failure coexists. It also embeds weight, sleep, metabolic liver disease, behavior, and psychosocial health in routine care.
+
+Who it applies to: Nonpregnant adults with type 2 diabetes, especially those with ASCVD, heart failure, CKD, obesity, metabolic dysfunction-associated steatotic liver disease, or high treatment burden.
+
+What to do differently: At diagnosis and medication review, assess organ-risk conditions rather than waiting for serial A1C failure before using organ-protective therapy. Individualize cost, access, renal function, tolerability, frailty, and preference.
+
+Key limitations: Consensus rather than a newly randomized trial; evidence is heterogeneous and implementation is cost-sensitive; pregnancy is excluded; an October 28 correction accompanies the report; not every patient needs dual incretin/SGLT2 therapy.
+
+Original publication date: October 2, 2026; JAMA highlighted the update on November 13. Source: ADA/EASD, *Diabetes Care*. [Official consensus report](https://doi.org/10.2337/dci26-0141)
+
+PICO-T: Not applicable — Evidence type: multidisciplinary consensus report informed by a systematic examination of evidence published since 2022.
+
+Clinical influence score: 9.1/10 — An authoritative 45-page update directly changes common primary-care medication sequencing and broadens monitoring beyond A1C. Cited by: 0 located (OpenAlex exact-title/DOI search, as of November 15, 2026). Citation score: 5.0/10. Overall rank score: 8.1/10.
+
+2) ACOG / JAMA HIGHLIGHT — GLP-1 receptor agonists in pregnancy and lactation
+
+PRACTICE-CHANGING · OUTPATIENT · Practice advisory
+
+Clinical bottom line: ACOG advises against GLP-1 receptor agonist use during pregnancy, recommends considering discontinuation 1 to 2 months before conception, and calls for contraception and replacement metabolic-care planning. Lactation decisions require shared decision-making, with avoidance for preterm infants and neonates.
+
+Who it applies to: Patients who can become pregnant and use GLP-1-based therapy for diabetes or weight management, including those planning pregnancy or breastfeeding.
+
+What to do differently: At prescribing and refill visits, document pregnancy intention and contraception, plan an agent-specific washout and alternative glycemic or weight-management strategy before conception, and monitor infant weight closely if postpartum treatment is chosen after shared decision-making.
+
+Key limitations: Practice advisory based largely on observational and animal evidence; human pregnancy and milk-transfer data remain sparse; washout timing and lactation recommendations vary by agent. Inadvertent early exposure has not shown a consistent major-malformation signal and is not itself proof of fetal injury.
+
+Original publication date: October 23, 2026; JAMA highlighted the advisory on November 13. Source: American College of Obstetricians and Gynecologists. [Official practice advisory](https://www.acog.org/clinical/guidance/practice-advisory/2026/10/use-of-glucagon-like-peptide-1-receptor-agonists-in-pregnancy-and-lactation)
+
+PICO-T: Not applicable — Evidence type: ACOG practice advisory based on animal, observational, systematic-review, pharmacokinetic, and product-label evidence.
+
+Clinical influence score: 8.8/10 — The advisory gives immediately actionable prescribing, contraceptive, preconception, and postpartum instructions for a rapidly expanding drug class. Cited by: 0 indexed (OpenAlex exact-title search, as of November 15, 2026). Citation score: 5.0/10. Overall rank score: 7.9/10.
+
+No newly published, nonduplicative NEJM, ACC, or AHA item crossed the main-brief threshold today. The NEJM OCEANIC-STROKE evidence and new FDA action appear in the separate neurology track below.
+
+45-DAY PIVOTAL LOOKBACK
+
+No new nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article crossed the separate pivotal threshold. The required osteopathic article appears below as a 12-month lookback.
+
+Daily Neurology Update
+
+Stroke — NEJM OCEANIC-STROKE plus FDA approval of asundexian
+
+Phase 3 randomized clinical trial with regulatory approval · PRACTICE-CHANGING · CROSS-SETTING (immediate implication: INPATIENT/DISCHARGE)
+
+Clinical bottom line: FDA approved asundexian 50 mg once daily with antiplatelet therapy after recent mild-to-moderate noncardioembolic ischemic stroke or high-risk TIA. In OCEANIC-STROKE, ischemic stroke occurred in 6.2% with asundexian versus 8.4% with placebo (HR 0.74), while major bleeding occurred in 1.9% versus 1.7%.
+
+Who it applies to: Adults treated within 72 hours of a qualifying noncardioembolic stroke (NIHSS 15 or lower) or high-risk TIA with nonlacunar or atherosclerotic features and a planned antiplatelet regimen.
+
+What to do differently: Add eligibility for asundexian to poststroke medication reconciliation and discharge planning. Exclude atrial fibrillation, review hepatic function and interactions, counsel about gastrointestinal bleeding, avoid combined P-gp/strong CYP3A4 inducers, and coordinate holds for procedures and after thrombolysis.
+
+Key limitations: Industry-funded trial; median treatment about 14 months; gastrointestinal and lower-GI bleeding increased despite a neutral major-bleeding endpoint; FDA analyses found more major bleeding in patients older than 75 and during the first 90 days; not approved for atrial fibrillation or moderate/severe hepatic impairment; long-term net benefit is unknown.
+
+Original trial publication date: April 15, 2026. FDA approval date: November 9, 2026. Sources: [NEJM original trial](https://doi.org/10.1056/NEJMoa2513880) · [FDA approval and prescribing precautions](https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk) · [ACC trial summary](https://www.acc.org/latest-in-cardiology/journal-scans/2026/04/22/11/23/oceanic-stroke)
+
+PICO-T: Population: 12,327 adults within 72 hours of noncardioembolic ischemic stroke (NIHSS ≤15) or high-risk TIA with atherosclerotic or nonlacunar features | Intervention: Asundexian 50 mg once daily plus planned single or dual antiplatelet therapy | Control: Placebo plus planned antiplatelet therapy | Outcomes: Ischemic stroke; cardiovascular death, myocardial infarction, or stroke; major bleeding | Trial type: Multinational phase 3 double-blind randomized placebo-controlled trial, followed by FDA approval.
+
+Clinical influence score: 9.8/10 — A positive 12,327-patient outcomes trial has now become an FDA-approved secondary-prevention option with concrete dosing and safety instructions. Cited by: 72 (OpenAlex, as of November 15, 2026). Citation score: 10.0/10. Overall rank score: 9.9/10. No second neurology article qualified.
+
+Daily Psychiatry Update
+
+No nonduplicative article in the rolling 60-day scan crossed the practice-changing or potentially practice-changing threshold today.
+
+Critical Care Update
+
+No nonduplicative consequential guideline, trial, or substantive review crossed the threshold today.
+
+Hospital Medicine Update
+
+No nonduplicative consequential guideline, trial, or substantive review crossed the threshold today.
+
+Osteopathic Medical Research
+
+12-MONTH LOOKBACK — Cold water exposure therapy and insulin-related outcomes
+
+Journal of Osteopathic Medicine · Scoping review · PRELIMINARY/INTERESTING · OUTPATIENT
+
+Clinical bottom line: Only six heterogeneous human studies met review criteria. Four reported improved insulin sensitivity or peripheral glucose use, but one suggested increased insulin resistance and another found reduced cold-stimulated brown-fat glucose uptake. The evidence does not support prescribing cold-water exposure for insulin resistance.
+
+Who it applies to: Adults asking whether cold plunges, cold suits, or immersion can improve metabolic health or substitute for diabetes prevention or treatment.
+
+What to do differently: Explain that the evidence is small, mostly acute, and inconsistent. Do not substitute cold exposure for nutrition, physical activity, weight management, or proven diabetes medications; discuss cold-related cardiovascular and injury risks individually.
+
+Key limitations: Scoping rather than effect-estimating systematic review; six English-language human studies; mostly acute sessions; heterogeneous protocols; mainly healthy participants; no pooled patient-important outcome, durability estimate, or robust safety synthesis.
+
+Original publication date: September 25, 2026. Source: Journal of Osteopathic Medicine. [Original article](https://doi.org/10.1515/jom-2026-0083)
+
+PICO-T: Population: Healthy human participants in six studies, generally adults aged 18 to 55 years or older | Intervention: Non-shivering cold-water exposure, cold suits, or partial/full-body immersion | Control: Baseline, thermoneutral exposure, or other study-specific comparators | Outcomes: Insulin sensitivity, glucose utilization, and brown-adipose-tissue glucose uptake | Trial type: Scoping review of heterogeneous human experimental studies.
+
+Clinical influence score: 3.2/10 — Useful mainly for correcting wellness claims; the evidence is too small and heterogeneous to justify treatment. Cited by: 0 located (OpenAlex exact-title/DOI search, as of November 15, 2026). Citation score: 3.0/10. Overall rank score: 3.2/10.
+
+Audio status
+
+Natural-voice MP3 synthesis remains unavailable in the publishing environment. To avoid the robotic narration previously rejected, no synthetic fallback was posted. The written brief remains compatible with ChatGPT Read Aloud. Article-level and combined downloadable MP3s will be retried when natural-voice synthesis becomes available.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-15.md. Historical narration source draft; audio not authorized.
