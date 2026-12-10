@@ -1,0 +1,176 @@
+Family Medicine Evidence Brief — November 20, 2026
+
+Main shortlist
+
+Selection mix: three OUTPATIENT items and no INPATIENT item (3:0). The 3:1 target was not forced because no newly published, nonduplicative inpatient trial, guideline, or substantive review matched the clinical importance of today’s outpatient evidence. The separate neurology, psychiatry, critical-care, hospital-medicine, and osteopathic tracks are excluded from this count.
+
+1) ACC HIGHLIGHT — Earlier lipid lowering in the era of early atherosclerosis detection
+
+PRACTICE-CHANGING · OUTPATIENT · Scientific statement · Cardiovascular prevention
+
+Clinical bottom line: The 2026 ACC scientific statement shifts lipid decisions toward lifetime risk and cumulative atherogenic-lipoprotein exposure, not only 10-year risk. It supports earlier treatment when elevated LDL burden, risk enhancers, family history, or selective imaging identifies meaningful subclinical atherosclerosis, while preserving shared decision-making for younger adults with low short-term risk.
+
+Who it applies to: Adults without clinical ASCVD whose treatment decision is uncertain, particularly younger adults with elevated LDL-C, strong family history, multiple risk enhancers, or suspected early atherosclerosis.
+
+What to do differently: Document lifetime as well as short-term risk, cumulative LDL burden, family history, and risk enhancers; use coronary-artery calcium or other validated imaging selectively when it will change a decision; intensify adherence and combination therapy for clearly high-risk patients. Do not automatically medicate every low-10-year-risk young adult solely because of age or an imaging opportunity.
+
+Key limitations: This is a scientific statement, not a formal graded guideline or a new randomized trial; decades-long treatment of very-low-short-term-risk young adults lacks direct outcomes-trial evidence; imaging, access, cost, radiation, and incidental findings matter; recommendations should be reconciled with the 2026 dyslipidemia guideline.
+
+Publication date: November 19, 2026. Source: American College of Cardiology / Journal of the American College of Cardiology. [Official publication](https://doi.org/10.1016/j.jacc.2026.10.067)
+
+PICO-T: Not applicable — Evidence type: ACC scientific statement.
+
+Clinical influence score: 8.6/10 — It changes the preventive workflow from short-term risk alone toward cumulative exposure and selective subclinical-disease detection, but it is consensus guidance rather than new outcomes-trial evidence. Cited by: 0 (Crossref, as of November 20, 2026). Citation score: 5.0/10. Overall rank score: 7.7/10.
+
+2) JAMA HIGHLIGHT — Medical imaging and pediatric brain-tumor risk
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Retrospective cohort study · Diagnostic imaging
+
+Clinical bottom line: In 3.70 million children followed for 45.7 million person-years, cumulative ionizing-radiation dose from medical imaging was associated with a dose-related rise in brain and central-nervous-system tumors. Exposure comparable to one head CT was associated with an estimated 7.9 excess tumors per 10,000 children by age 21—about one excess tumor per 1,266 head CTs—while the absolute risk remained small.
+
+Who it applies to: Children and adolescents for whom CT, fluoroscopy, or another ionizing study is being considered, especially those likely to undergo repeated imaging.
+
+What to do differently: Verify that imaging will change management, retrieve prior studies, use validated decision rules and pediatric dose optimization, and choose ultrasound or MRI when diagnostically adequate. Never delay an emergently indicated CT because of this observational risk estimate.
+
+Key limitations: Observational data cannot eliminate confounding by indication or reverse causation; organ doses were estimated; technologies and protocols changed over time; brain tumors were rare; association does not prove that an individual scan caused a tumor.
+
+Publication date: November 19, 2026. Source: JAMA. [Original article](https://doi.org/10.1001/jama.2026.20441)
+
+PICO-T: Population: 3,704,860 children in six U.S. health systems and Ontario, followed from birth or enrollment | Intervention: Cumulative brain radiation from medical imaging, lagged two years | Control: No or lower cumulative imaging-radiation exposure | Outcomes: Incident brain/CNS tumors, dose-response, and estimated excess absolute risk | Trial type: Multicenter retrospective cohort study.
+
+Clinical influence score: 8.4/10 — The very large dose-reconstructed cohort adds an actionable absolute-risk estimate to pediatric imaging justification and dose minimization, while not challenging emergent indicated imaging. Cited by: 0 (Crossref, as of November 20, 2026). Citation score: 5.0/10. Overall rank score: 7.6/10.
+
+3) JAMA NETWORK OPEN HIGHLIGHT — MFGM-enriched infant formula and cognition
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Randomized clinical trial · Pediatrics/nutrition
+
+Clinical bottom line: Among 416 exclusively formula-fed term infants, milk-fat-globule-membrane–enriched formula did not improve the primary 12-month mean Bayley-IV cognitive score versus standard formula (100.1 vs 99.4; adjusted difference 0.68, 95% CI −1.94 to 3.31). A lower rate of cognitive delay was secondary and hypothesis-generating, not proof of average cognitive benefit.
+
+Who it applies to: Families of healthy term infants who are exclusively formula-fed and are considering premium MFGM-enriched products for neurodevelopmental benefit.
+
+What to do differently: Do not recommend or ask families to pay more for MFGM-enriched formula to improve average cognition. Support breastfeeding when feasible and desired, but reassure families that standard iron-fortified formula remains appropriate; do not use the secondary delay signal as a marketing claim.
+
+Key limitations: Single metropolitan Australian region; the primary outcome was null; multiple secondary comparisons and baseline caregiver-education imbalance weaken secondary signals; the study was not powered for uncommon cognitive delay; the manufacturer funded the trial and supplied both formulas.
+
+Publication date: November 19, 2026. Source: JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.44537)
+
+PICO-T: Population: 416 healthy term infants younger than two months who were exclusively formula-fed | Intervention: MFGM-enriched formula through 12 months | Control: Standard formula; a nonrandomized breastfed reference group was also followed | Outcomes: Bayley-IV cognitive score at 12 months; cognitive delay and language/cognitive outcomes through 24 months | Trial type: Double-blind randomized clinical trial.
+
+Clinical influence score: 7.7/10 — A blinded trial provides a useful deimplementation message for a common premium product, although secondary developmental signals require replication. Cited by: 0 (Crossref, as of November 20, 2026). Citation score: 5.0/10. Overall rank score: 7.0/10.
+
+45-DAY PIVOTAL LOOKBACK
+
+No new, nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article in the preceding 45 days crossed the pivotal threshold. The new JOM pilot selected for the required osteopathic track appears below, graded honestly as preliminary rather than pivotal.
+
+Daily Neurology Update
+
+1) Cognitive neurology — Earlier disclosure of Alzheimer blood biomarkers
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Randomized clinical trial
+
+Clinical bottom line: In 220 memory-clinic outpatients with subjective cognitive decline, MCI, or mild dementia, disclosure of plasma p-tau217 and neurofilament light results at three rather than nine months increased very-high-confidence etiologic diagnoses at three months (50.0% vs 4.6%), advanced targeted management, reduced planned neuropsychological retesting, and increased planned discharge to primary care without detected emotional harm.
+
+Who it applies to: Symptomatic patients already undergoing specialist cognitive evaluation—not asymptomatic population screening.
+
+What to do differently: Refer cognitive symptoms when biomarker testing could change diagnosis or management; if a biomarker is obtained, disclose it through structured counseling with a documented downstream plan. Do not treat a blood result as a standalone diagnosis or use it for population screening.
+
+Key limitations: Single Spanish memory clinic, small sample, nine-month follow-up, no cognitive or functional outcome, and management changes involved diagnostic planning and symptomatic treatment rather than proof of disease-modifying benefit.
+
+Original publication date: October 5, 2026 online; November 1 issue. Source: JAMA Neurology. [Original article](https://doi.org/10.1001/jamaneurol.2026.3497)
+
+PICO-T: Population: 220 memory-clinic outpatients with subjective cognitive decline, MCI, or mild dementia | Intervention: Disclosure of p-tau217 and neurofilament-light results at three months | Control: Disclosure delayed until nine months | Outcomes: Very-high-confidence etiologic diagnosis; management changes and emotional outcomes | Trial type: Single-center randomized clinical trial.
+
+Clinical influence score: 8.1/10 — It demonstrates that timely, structured biomarker disclosure changes real diagnostic and management decisions without measured psychological harm, but only in a specialty-memory-clinic pathway. Cited by: 0 (Crossref, as of November 20, 2026). Citation score: 5.0/10. Overall rank score: 7.3/10.
+
+2) Cognitive neurology — Hearing aids in older adults with MCI
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Randomized clinical trial
+
+Clinical bottom line: In 703 older adults with moderate-to-severe hearing loss and MCI, hearing aids did not significantly reduce progression to dementia-level impairment over 24 months (3.09% vs 4.74%; risk difference −2.07 points, 95% CI −4.74 to 0.61). A secondary cognitive-improvement signal does not establish dementia prevention.
+
+Who it applies to: Adults aged 60 years or older with clinically important hearing loss and MCI.
+
+What to do differently: Recommend hearing aids for hearing, communication, participation, and quality-of-life benefits when appropriate, but do not promise dementia prevention; continue standard MCI evaluation, vascular-risk management, exercise, medication review, and follow-up.
+
+Key limitations: Open-label Shanghai trial, low dementia event rate, about 13% attrition, CDR-based endpoints, 24-month duration, and secondary cognitive-improvement findings that require confirmation.
+
+Original publication date: September 28, 2026 online; November 1 issue. Source: JAMA Neurology. [Original article](https://doi.org/10.1001/jamaneurol.2026.3395)
+
+PICO-T: Population: 703 adults aged 60 years or older with moderate-to-severe hearing loss and MCI | Intervention: Hearing-aid fitting and support | Control: Hearing-health education | Outcomes: Conversion to dementia-level impairment at 24 months; cognitive improvement and adverse events | Trial type: Open-label randomized clinical trial.
+
+Clinical influence score: 7.6/10 — The trial directly tempers a common dementia-prevention claim while preserving established hearing-related benefits. Cited by: 1 (Crossref, as of November 20, 2026). Citation score: 7.0/10. Overall rank score: 7.5/10.
+
+Daily Psychiatry Update
+
+No nonduplicative article with an original publication date inside the rolling 60-day window crossed the practice-changing or potentially practice-changing threshold. Small or neutral trials were not added for quota filling.
+
+Critical Care Update
+
+Pediatric resuscitation — Rescue-breathing CPR after out-of-hospital arrest
+
+POTENTIALLY PRACTICE-CHANGING · CROSS-SETTING · Cohort study
+
+Clinical bottom line: In a Japanese registry of 26,785 pediatric out-of-hospital cardiac arrests, rescue-breathing CPR was associated with better neurologically favorable survival than compression-only CPR, while either form was better than no CPR. The result reinforces the distinctive importance of ventilation in pediatric arrest, which is often respiratory or asphyxial.
+
+Who it applies to: Infants and children with out-of-hospital cardiac arrest, their caregivers, schools, coaches, clinicians, and community CPR educators.
+
+What to do differently: Preserve rescue breaths in pediatric CPR training and caregiver counseling, especially for respiratory/asphyxial arrest; if a rescuer cannot or will not ventilate, compression-only CPR remains preferable to no CPR and should start immediately.
+
+Key limitations: Observational registry data from Japan over 19 years; trained-rescuer, arrest-cause, and temporal confounding remain; CPR type may be misclassified; association is not causal.
+
+Publication date: November 19, 2026. Source: JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.44991)
+
+PICO-T: Population: 26,785 children with out-of-hospital cardiac arrest in Japan, 2005–2023 | Intervention: Bystander rescue-breathing CPR | Control: Compression-only CPR or no bystander CPR | Outcomes: Neurologically favorable survival and overall survival | Trial type: Nationwide retrospective registry cohort study.
+
+Clinical influence score: 8.0/10 — The study reinforces a clinically crucial pediatric distinction for community and clinician training, although its comparative estimates remain observational. Cited by: 0 (Crossref, as of November 20, 2026). Citation score: 5.0/10. Overall rank score: 7.3/10.
+
+Only one nonduplicative critical-care article crossed the threshold.
+
+Hospital Medicine Update
+
+Geriatric hospital medicine — Drug Burden Index stewardship
+
+POTENTIALLY PRACTICE-CHANGING · INPATIENT · Stepped-wedge cluster randomized clinical trial
+
+Clinical bottom line: Among 4,827 older inpatients at six hospitals, an EMR Drug Burden Index plus stewardship pharmacist increased deprescribing of anticholinergic or sedative medicines by only 5.3 percentage points, and the effect disappeared after active stewardship ended. Passive scoring and education were insufficient for durable change.
+
+Who it applies to: Older inpatients taking medicines with anticholinergic or sedative burden, especially those with falls, delirium, cognitive impairment, frailty, or polypharmacy.
+
+What to do differently: Use patient-level pharmacist/clinician review, shared decisions, taper plans, and explicit discharge communication rather than relying on an EMR score or education alone; build ongoing ownership if the program is expected to persist.
+
+Key limitations: Australian hospitals; open stepped-wedge design; smaller intervention sample; process rather than patient outcomes; modest borderline effect; baseline deprescribing was already common.
+
+Publication date: November 9, 2026. Source: JAMA Internal Medicine. [Original article](https://doi.org/10.1001/jamainternmed.2026.5571)
+
+PICO-T: Population: 4,827 older inpatients prescribed at least one Drug Burden Index medicine across six hospitals | Intervention: EMR Drug Burden Index, education, and stewardship-pharmacist review | Control: Usual care; a post-stewardship sustainability phase followed | Outcomes: Deprescribing of at least one DBI medicine; discharge recommendations and adverse events | Trial type: Stepped-wedge cluster randomized clinical trial.
+
+Clinical influence score: 7.8/10 — The trial shows that deprescribing requires active, sustained patient-level stewardship and prevents overreliance on passive EMR tools. Cited by: 0 (Crossref, as of November 20, 2026). Citation score: 5.0/10. Overall rank score: 7.1/10.
+
+Only one nonduplicative hospital-medicine article crossed the threshold.
+
+Osteopathic Medical Research
+
+NEW — Systemic immune biomarkers after osteopathic lymphatic pump technique
+
+Journal of Osteopathic Medicine · Prospective controlled pilot study · PRELIMINARY/INTERESTING · OUTPATIENT
+
+Clinical bottom line: In 32 healthy adults, osteopathic manipulative treatment incorporating lymphatic pump technique did not produce a consistent acute systemic cytokine, chemokine, immunoglobulin, or leukocyte-marker signature versus sham; confidence intervals were wide and all crossed the null.
+
+Who it applies to: Healthy adults and clinicians considering biologic claims about acute systemic immune effects of lymphatic pump technique; it does not establish effects in patients with infection or inflammatory disease.
+
+What to do differently: Do not promise measurable systemic immune activation or use lymphatic pump technique as a substitute for vaccination, antimicrobials, or disease-specific therapy. If used for another reason, describe immune effects as unproven.
+
+Key limitations: Only 32 healthy volunteers, alternating rather than concealed random assignment, one post-treatment time point, large interindividual variability, biomarker rather than clinical outcomes, and no disease population.
+
+Original publication date: November 16, 2026. Source: Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2026-0115)
+
+PICO-T: Population: 32 healthy adults aged 22–69 years | Intervention: OMT incorporating lymphatic pump technique | Control: Sham intervention | Outcomes: Acute change in circulating cytokines, chemokines, immunoglobulins, and leukocyte markers | Trial type: Prospective controlled pilot study with alternating group assignment.
+
+Clinical influence score: 4.5/10 — It appropriately constrains a biologic claim, but the tiny healthy-volunteer biomarker study has little direct patient-care evidence. Cited by: 0 (Crossref, as of November 20, 2026). Citation score: 5.0/10. Overall rank score: 4.6/10.
+
+Audio status
+
+The natural-voice synthesis retry could not start: the connected Pollo AI account reports 0 available credits, a Free plan, and no active subscription. Therefore all eight article-level MP3 summaries, their HTML audio players and direct download links, and the combined November 20 Daily Audio Brief remain unavailable. The written brief and all article-detail pages were published; audio will be retried on the next run, and no robotic fallback was substituted.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-20.md. Historical narration source draft; audio not authorized.
