@@ -1,0 +1,54 @@
+Family Medicine Evidence Brief — November 28, 2026
+
+Main shortlist
+
+No genuinely important, newly published and nonduplicative guideline, randomized trial, consequential observational study, or substantive clinical review appeared after the November 27 brief. The main list is therefore empty rather than padded. There is no outpatient-to-inpatient ratio to report today.
+
+The newest NEJM material remains the November 26 issue covered yesterday; JAMA's latest online clinical research remains dated November 25; and the ACC/AHA guidance pages did not add a new practice-changing publication after the preceding scan.
+
+45-DAY PIVOTAL LOOKBACK
+
+No new, nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article in the preceding 45 days crossed the pivotal threshold. Previously reported AFP respiratory-vaccine, aortic-dissection, asthma, lipid, and falls material was not repeated. The required osteopathic article below is a nonduplicative 12-month lookback.
+
+Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day window crossed the PRACTICE-CHANGING or POTENTIALLY PRACTICE-CHANGING threshold today. No new qualifying stroke, rehabilitation, neurotrauma, neurosurgery, epilepsy, EEG, spine, or clinical-neurophysiology publication appeared after the preceding brief.
+
+Daily Psychiatry Update
+
+No nonduplicative article crossed the threshold. The latest JAMA Psychiatry online group remains dated November 25; the actionable first-episode-psychosis prognostic study was already reported, while the other biomarker, preclinical, and viewpoint articles do not support a new clinical action.
+
+Critical Care Update
+
+No newly published, nonduplicative critical-care guideline, trial, or substantive review crossed the clinical-action threshold. Previously reported pulmonary-embolism, sepsis, and ventilation trials were not repeated.
+
+Hospital Medicine Update
+
+No newly published, nonduplicative hospital-medicine guideline, trial, or substantive review crossed the threshold for admission, inpatient management, discharge planning, or post-hospital follow-up.
+
+Osteopathic Medical Research
+
+12-MONTH LOOKBACK — Ultrasonographic evaluation of osteopathic techniques for thoracic outlet syndrome
+
+Journal of Osteopathic Medicine · Prospective nonrandomized crossover pilot study · PRELIMINARY/INTERESTING · OUTPATIENT
+
+Clinical bottom line: In 14 volunteers with thoracic-outlet symptoms, subclavian-artery diameter and end-diastolic velocity increased after examination and OMT compared with a preceding 10-minute rest period. The study measured immediate ultrasound surrogates and did not test symptom relief, diagnostic accuracy, function, or durable benefit.
+
+Who it applies to: Adults with symptoms that may suggest neurogenic or vascular thoracic outlet syndrome; the study does not establish that participants had a definitive clinical diagnosis.
+
+What to do differently: Do not use these Doppler changes to diagnose thoracic outlet syndrome or present OMT as established treatment. Evaluate neurologic and vascular red flags, follow standard diagnostic and referral pathways, and regard manual therapy as an optional adjunct only after contraindications are excluded.
+
+Key limitations: Only 14 volunteers and 28 arms; nonrandomized fixed sequence; no sham treatment, washout, blinded assessment, patient-important outcome, or follow-up; arm-level measurements may not be independent; multiple surrogate outcomes and substantial order, expectation, and regression effects.
+
+Original publication date: August 11, 2026. Source: Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2025-0264)
+
+PICO-T: Population: 14 adults with thoracic-outlet symptoms; 28 arms assessed, including 14 with a positive vascular maneuver | Intervention: Physical examination followed by osteopathic manipulative treatment | Control: Within-participant measurements at baseline and after a 10-minute rest period | Outcomes: Immediate subclavian-artery diameter, peak systolic and end-diastolic velocity, and heart rate | Trial type: Prospective nonrandomized fixed-sequence two-period crossover pilot study.
+
+Clinical influence score: 3.5/10 — The experiment may help develop a mechanistic imaging protocol, but its size, fixed sequence, and surrogate-only outcomes provide no basis for changing diagnosis or treatment. Cited by: 0 (Crossref, as of November 28, 2026). Citation score: 2.0/10. Overall rank score: 3.1/10.
+
+Audio status
+
+The natural-voice synthesis retry failed before generation: the connected Pollo AI account reports 0 available credits, a Free plan, and no active subscription. Therefore the osteopathic thoracic-outlet article MP3, its HTML audio player and direct download link, and the combined November 28 Daily Audio Brief remain unavailable. Audio will be retried on the next run.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-28.md. Historical narration source draft; audio not authorized.
