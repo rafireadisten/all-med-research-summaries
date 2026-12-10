@@ -1,0 +1,70 @@
+Family Medicine Evidence Brief — November 22, 2026
+
+Main shortlist
+
+No newly published, nonduplicative guideline, consequential trial, or substantive review crossed the main-list threshold in the overnight window. The main setting count is therefore 0 OUTPATIENT to 0 INPATIENT; the 3:1 target was not padded. NEJM, JAMA/JAMA Network, ACC, AHA, major general journals, and the requested specialty sources were screened. The separate neurology, psychiatry, critical-care, hospital-medicine, and osteopathic tracks are excluded from this count.
+
+45-DAY PIVOTAL LOOKBACK
+
+No new, nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician publication in the preceding 45 days crossed the pivotal threshold. The required osteopathic item below is a 12-month lookback and is graded as preliminary because its evidence is primarily observational.
+
+Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day window crossed the PRACTICE-CHANGING or POTENTIALLY PRACTICE-CHANGING threshold today. New biomarker and epidemiologic reports did not yet provide a validated change in primary-care testing, referral, surveillance, or treatment.
+
+Daily Psychiatry Update
+
+1) Psychopharmacology / obsessive-compulsive disorder — Comparative efficacy and tolerability of medications
+
+THE LANCET PSYCHIATRY · POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Systematic review and network meta-analysis
+
+Clinical bottom line: Across 52 double-blind randomized trials involving 7,316 participants, clomipramine had the largest estimated short-term efficacy for OCD. In adults it was more effective than placebo with high-certainty evidence and more effective than fluoxetine with low-certainty evidence, but it was less tolerable than placebo and nearly all active comparators. Apparent superiority over individual SSRIs in children and adolescents rested on very-low-certainty indirect comparisons.
+
+Who it applies to: Children, adolescents, and adults with diagnosed OCD for whom medication is being considered, particularly after inadequate exposure-and-response-prevention therapy or an adequate SSRI trial.
+
+What to do differently: Continue exposure and response prevention plus an SSRI as the usual first-line approach. Discuss clomipramine as a potentially more efficacious but less tolerable specialist-guided option after inadequate first-line response; review overdose risk, anticholinergic effects, seizures, drug interactions, orthostasis, and cardiac conduction, and obtain ECG or other monitoring when clinically appropriate. Do not move clomipramine ahead of SSRIs in children solely on very-low-certainty indirect rankings.
+
+Key limitations: Trials lasted only 8–16 weeks; most medication comparisons were indirect; pediatric networks were small and low or very low certainty; the review does not establish long-term effectiveness, relapse prevention, comparative overdose safety, or the benefit of combining medication with high-quality psychotherapy.
+
+Original publication date: November 11, 2026. Source: The Lancet Psychiatry. [Original article](https://doi.org/10.1016/S2215-0366(26)00328-7)
+
+PICO-T: Population: 7,316 participants with OCD across 52 double-blind randomized trials, including 822 children/adolescents and 6,494 adults | Intervention: Licensed or recommended OCD pharmacotherapy, including clomipramine and SSRIs | Control: Placebo or another active medication | Outcomes: OCD symptom change at 8–16 weeks and discontinuation because of adverse events | Trial type: Systematic review and random-effects network meta-analysis of randomized controlled trials.
+
+Clinical influence score: 8.0/10 — The synthesis directly informs medication sequencing and shared decision-making for a disabling disorder, although indirect and short-term evidence prevents a simple winner-take-all ranking. Cited by: 0 (Crossref, as of November 22, 2026). Citation score: 5.0/10. Overall rank score: 7.3/10.
+
+Only one nonduplicative psychiatry article crossed the threshold.
+
+Critical Care Update
+
+No newly published, nonduplicative critical-care guideline, trial, or substantive review crossed the clinical-action threshold today.
+
+Hospital Medicine Update
+
+No newly published, nonduplicative hospital-medicine guideline, trial, or substantive review crossed the clinical-action threshold today.
+
+Osteopathic Medical Research
+
+12-MONTH LOOKBACK — Beta blockers in cocaine-associated cardiovascular disease
+
+Journal of Osteopathic Medicine · Critical systematic review · PRELIMINARY/INTERESTING · CROSS-SETTING
+
+Clinical bottom line: A structured review of 26 human studies concluded that the traditional concern about universal “unopposed alpha” harm from beta blockers in people using cocaine may be overstated. Mixed alpha/beta blockers and beta-1-selective agents were associated with favorable hemodynamic control and few reported adverse events, but the evidence was heterogeneous and largely observational, with no definitive randomized trial.
+
+Who it applies to: Adults with current or prior cocaine use who also have heart failure, coronary disease, tachyarrhythmia, or another evidence-based indication for beta-blocker therapy. Acutely intoxicated patients with chest pain or severe hypertension require emergency assessment.
+
+What to do differently: Do not automatically withhold an otherwise indicated chronic beta blocker solely because of a history of cocaine use. Clarify current use and intoxication, treat substance-use disorder, and coordinate cardiac care; mixed alpha/beta blockade or a beta-1-selective agent may be considered after individual risk assessment. During acute cocaine toxicity, follow emergency protocols and do not interpret this review as overturning guideline cautions about isolated beta blockade during active intoxication.
+
+Key limitations: No pooled effect estimate; heterogeneous case reports and observational studies; confounding by indication and selection bias; limited agent-specific and timing data; literature search ended in August 2024; guideline recommendations remain cautious for acute intoxication; AI tools assisted bias-checklist completion although investigators made the final judgments.
+
+Original publication date: April 24, 2026. Source: Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2025-0117)
+
+PICO-T: Population: Patients with cocaine exposure and acute or chronic cardiovascular disease across 26 human studies | Intervention: Beta-blocker treatment, including mixed alpha/beta and beta-1-selective agents | Control: No beta blocker or alternative cardiovascular management, varying by study | Outcomes: Hemodynamic control, cardiovascular events, heart-failure outcomes, adverse events, and mortality | Trial type: Critical systematic review of heterogeneous human observational and interventional evidence.
+
+Clinical influence score: 6.2/10 — The review may prevent inappropriate lifelong withholding of guideline-directed therapy, but it cannot resolve acute-intoxication safety because randomized evidence is absent. Cited by: 0 (Crossref, as of November 22, 2026). Citation score: 5.0/10. Overall rank score: 5.9/10.
+
+Audio status
+
+The natural-voice synthesis retry could not start: the connected Pollo AI account reports 0 available credits, a Free plan, and no active subscription. Therefore both research-article MP3 summaries, their HTML audio players and direct download links, and the combined November 22 Daily Audio Brief remain unavailable. The written brief and both evidence-detail entries were published; audio will be retried on the next run, and no robotic fallback was substituted.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-22.md. Historical narration source draft; audio not authorized.
