@@ -1,0 +1,86 @@
+Family Medicine Evidence Brief — November 10, 2026
+
+Main shortlist
+
+Main-setting mix: one outpatient-immediate item and no inpatient item. No inpatient publication since the preceding brief met the clinical-consequence threshold, so the edition is intentionally unbalanced rather than padded.
+
+1) JAMA / AHA — Oral orforglipron for obstructive sleep apnea (ATTAIN-OSA)
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Two phase 3 randomized trials
+
+Clinical bottom line: In two separate 52-week trials totaling 712 adults with overweight or obesity and moderate-to-severe obstructive sleep apnea, oral orforglipron reduced apnea-hypopnea index by an additional 13.2 events/hour versus placebo among participants not receiving positive-airway-pressure therapy and by 12.0 events/hour among those receiving PAP. Gastrointestinal events occurred in about 68% to 71% of treated participants.
+
+Who it applies to: Adults with BMI at least 27 and moderate-to-severe OSA, with or without PAP treatment. The trials excluded diabetes, mild OSA, and BMI below 27.
+
+What to do differently: Continue PAP and established OSA care; reinforce weight treatment and discuss available approved therapies. Track regulatory status, but do not prescribe orforglipron specifically for OSA until that indication is approved and its role versus tirzepatide and other options is defined.
+
+Key limitations: Fifty-two-week follow-up, predominantly severe OSA, low racial diversity, narrow exclusions, uncertain patient-perceived sleep benefit, frequent gastrointestinal adverse effects, and extensive sponsor involvement.
+
+Publication date: November 9, 2026. Source: JAMA / AHA Scientific Sessions. [Original article](https://doi.org/10.1001/jama.2026.24080)
+
+PICO-T: Population: 712 adults with BMI at least 27 and moderate-to-severe OSA, analyzed in separate non-PAP and PAP cohorts | Intervention: Once-daily oral orforglipron titrated to the maximum tolerated dose | Control: Placebo, with background PAP continued in trial 2 | Outcomes: Change in apnea-hypopnea index at 52 weeks; hypoxemia burden, weight, inflammation, sleep impairment, and adverse events | Trial type: Two multicenter double-blind phase 3 randomized placebo-controlled trials.
+
+Clinical influence score: 8.7/10 — Replicated phase 3 efficacy in PAP and non-PAP cohorts could expand OSA pharmacotherapy if regulators approve the indication. Cited by: 0 located (OpenAlex exact-title search, November 10, 2026). Citation score: 5.0/10. Overall rank score: 7.8/10.
+
+45-DAY PIVOTAL LOOKBACK
+
+No nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article crossed the separate pivotal threshold. The required osteopathic article appears below as a 12-month lookback and is graded honestly as preliminary.
+
+Daily Neurology Update
+
+JAMA Neurology — Azetukalner for drug-resistant focal seizures (X-TOLE2)
+
+Seizure medicine · Phase 3 randomized trial · POTENTIALLY PRACTICE-CHANGING · OUTPATIENT
+
+Clinical bottom line: Among 374 adults with at least four focal seizures monthly despite one to three antiseizure medications, adjunctive azetukalner reduced median monthly seizure frequency by 34.5% at 15 mg and 53.2% at 25 mg versus 10.4% with placebo over 12 weeks. A 50% or greater reduction occurred in 37.6%, 54.8%, and 20.8%, respectively.
+
+Who it applies to: Adults with drug-resistant focal epilepsy experiencing at least four focal seizures per month despite stable background treatment.
+
+What to do differently: Confirm adherence and diagnosis and refer persistent seizures for epilepsy-specialist management. Azetukalner is a promising investigational option, not a current routine prescription; if it becomes available, dose-related neurologic adverse effects will require careful counseling and monitoring.
+
+Key limitations: Twelve-week treatment, participant-recorded seizures, no active comparator, few older adults, sponsor funding, and a 14.5% discontinuation rate at 25 mg with dose-related dizziness, tremor, aphasia, confusion, gait disturbance, and visual symptoms.
+
+Publication date: November 9, 2026. Source: JAMA Neurology. [Original article](https://doi.org/10.1001/jamaneurol.2026.4141)
+
+PICO-T: Population: 374 adults with at least 4 focal seizures monthly despite 1 to 3 stable antiseizure medications | Intervention: Azetukalner 15 mg or 25 mg once daily with the evening meal | Control: Placebo | Outcomes: Median percentage change in monthly focal-seizure frequency over 12 weeks; 50% responder rate, patient global improvement, and adverse events | Trial type: Multicenter double-blind phase 3 randomized placebo-controlled trial.
+
+Clinical influence score: 8.4/10 — Large seizure-frequency reductions in a refractory population, but availability and longer-term comparative safety remain unresolved. Cited by: 0 located (OpenAlex exact-title search, November 10, 2026). Citation score: 5.0/10. Overall rank score: 7.6/10. No second neurology article qualified.
+
+Daily Psychiatry Update
+
+No nonduplicative article in the rolling 60-day window crossed the required actionability threshold today.
+
+Critical Care Update
+
+No nonduplicative guideline, trial, or substantive review crossed the threshold today.
+
+Hospital Medicine Update
+
+No nonduplicative guideline, trial, or substantive review crossed the threshold today.
+
+Osteopathic Medical Research
+
+12-MONTH LOOKBACK — Biodynamic attentive touch and postural stability in healthy adults
+
+Journal of Osteopathic Medicine · Randomized controlled trial · PRELIMINARY/INTERESTING · OUTPATIENT
+
+Clinical bottom line: In 210 healthy adults, one 15-minute biodynamic osteopathic session using light attentive touch produced an immediate reduction in center-of-pressure velocity variance versus matched nonattentive touch and no treatment. The trial measured only an immediate laboratory balance surrogate—not symptoms, function, falls, or durability.
+
+Who it applies to: Healthy adults aged 18 to 65; it does not establish benefit in older adults, people with balance disorders, rehabilitation patients, or patients at risk for falls.
+
+What to do differently: Do not add this intervention to routine fall-prevention or rehabilitation care on the basis of this study. Treat it as mechanistic evidence that warrants replication in symptomatic populations using patient-important outcomes.
+
+Key limitations: Single private clinic and one experienced practitioner, healthy volunteers, practitioner unblinded, immediate surrogate only, no clinical or durable outcome, and speculative proposed neurophysiology.
+
+Original publication date: July 30, 2026. Source: Journal of Osteopathic Medicine. [Original article](https://doi.org/10.1515/jom-2025-0101)
+
+PICO-T: Population: 210 healthy adults aged 18 to 65 | Intervention: One 15-minute biodynamic osteopathic session using light attentive touch | Control: Matched nonattentive-touch sham and no-treatment rest | Outcomes: Immediate change in center-of-pressure velocity variance with eyes open and closed | Trial type: Single-center parallel three-arm randomized controlled trial.
+
+Clinical influence score: 4.8/10 — Randomization and a sham control are strengths, but an immediate surrogate in healthy volunteers does not justify clinical use. Cited by: 0 located (OpenAlex exact-title search, November 10, 2026). Citation score: 2.0/10. Overall rank score: 4.1/10.
+
+Audio status
+
+Natural-voice MP3 synthesis remains unavailable in the publishing environment. To avoid the robotic narration previously rejected, no synthetic fallback was posted. The written brief remains compatible with ChatGPT Read Aloud. Article-level and combined downloadable MP3s will be retried when natural-voice synthesis becomes available.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-10.md. Historical narration source draft; audio not authorized.
