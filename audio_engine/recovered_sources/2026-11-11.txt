@@ -1,0 +1,104 @@
+Family Medicine Evidence Brief — November 11, 2026
+
+Main shortlist
+
+Main-setting mix: two outpatient-immediate items and no inpatient item. The strongest inpatient finding appears in the separate Hospital Medicine Update. The main shortlist is intentionally unbalanced rather than padded.
+
+1) NEJM — Retatrutide for knee osteoarthritis pain and obesity
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Two phase 3 randomized trials · NONDUPLICATE CATCH-UP
+
+Clinical bottom line: Across two phase 3 trials enrolling 1,019 adults without diabetes who had painful knee osteoarthritis and BMI at least 27, once-weekly retatrutide produced about 1.35 to 1.83 points more WOMAC pain reduction than placebo on a 0-to-10 scale. In TRIUMPH-4, body weight fell 20.0% to 23.7% versus 4.6% with placebo.
+
+Who it applies to: Adults without diabetes who have obesity or overweight plus symptomatic knee osteoarthritis.
+
+What to do differently: Continue exercise, weight management, analgesic optimization, and appropriate orthopedic referral. Treat retatrutide as a promising investigational option—not a current knee-OA prescription—and follow regulatory review and evidence on durability and joint-replacement outcomes.
+
+Key limitations: Investigational drug, placebo rather than active obesity or OA comparators, adults without diabetes, treatment completion only about three quarters, gastrointestinal adverse effects and more serious adverse events with retatrutide, and no evidence yet that it slows structural progression or prevents arthroplasty.
+
+Publication date: November 8, 2026. Source: New England Journal of Medicine. [Original article](https://doi.org/10.1056/NEJMoa2610676)
+
+PICO-T: Population: 1,019 adults without diabetes who had painful knee osteoarthritis and BMI at least 27 | Intervention: Once-weekly subcutaneous retatrutide (9 or 12 mg for 68 weeks; 4, 9, or 12 mg for 80 weeks) | Control: Placebo | Outcomes: Change in WOMAC pain; body weight, function, and adverse events | Trial type: Two multicenter double-blind phase 3 randomized placebo-controlled trials.
+
+Clinical influence score: 8.8/10 — Replicated phase 3 improvements in pain and weight could materially alter management of obesity-associated knee OA, but the drug remains investigational. Cited by: 0 located (OpenAlex exact-title search, November 11, 2026). Citation score: 5.0/10. Overall rank score: 7.9/10.
+
+2) JAMA NETWORK OPEN — Long-term inhaled mometasone in sickle cell disease without asthma
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Randomized clinical trial · PULMONARY MEDICINE
+
+Clinical bottom line: In 77 adults with sickle cell disease and episodic cough or wheeze but no asthma, 48 weeks of mometasone increased soluble VCAM-1, a disease-severity biomarker, by 42% versus placebo. All clinical-utilization point estimates also favored placebo, but none was statistically significant.
+
+Who it applies to: Adults with sickle cell disease and episodic cough or wheeze in whom asthma has not been definitively diagnosed.
+
+What to do differently: Do not use long-term inhaled corticosteroids solely for cough or wheeze in sickle cell disease without confirming asthma; reassess with spirometry and appropriate pulmonary evaluation. This result does not argue against indicated inhaled corticosteroids in confirmed asthma.
+
+Key limitations: Single-center trial, only 77 adults, biomarker primary outcome, modified intention-to-treat analysis, and not powered for pain crises, acute chest syndrome, hospitalization, or other patient-important clinical outcomes; children and patients with confirmed asthma were excluded.
+
+Publication date: November 10, 2026. Source: JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.42232)
+
+PICO-T: Population: 77 adults with sickle cell disease and episodic cough or wheeze but no definitive asthma | Intervention: Mometasone furoate 220 micrograms inhaled once daily for 48 weeks | Control: Matching placebo inhaler | Outcomes: Percentage change in soluble VCAM-1; laboratory, functional, patient-reported, utilization, and safety outcomes | Trial type: Single-center triple-blind randomized placebo-controlled trial.
+
+Clinical influence score: 7.6/10 — A randomized harm signal supports de-implementing an empiric long-term therapy, though the trial was small and driven by a surrogate. Cited by: 0 located (OpenAlex exact-title search, November 11, 2026). Citation score: 5.0/10. Overall rank score: 7.0/10.
+
+45-DAY PIVOTAL LOOKBACK
+
+No nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article crossed the separate pivotal threshold. The required osteopathic article appears below as a 12-month lookback and is graded honestly as preliminary.
+
+Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day window crossed the required actionability threshold today.
+
+Daily Psychiatry Update
+
+No nonduplicative article in the rolling 60-day window crossed the required actionability threshold today.
+
+Critical Care Update
+
+No nonduplicative guideline, trial, or substantive review crossed the threshold today.
+
+Hospital Medicine Update
+
+JAMA NETWORK OPEN — Ibuprofen use and acute kidney injury in hospitalized adults
+
+POTENTIALLY PRACTICE-CHANGING · INPATIENT · Retrospective active-comparator cohort study
+
+Clinical bottom line: Among 78,656 hospitalized adults receiving at least 24 hours of analgesia, ibuprofen was associated with more AKI than oxycodone after weighting (IRR 1.22; 95% CI, 1.09–1.38), including severe AKI (IRR 1.36) and kidney-replacement therapy (IRR 3.29). Associations were larger after surgery and in critical illness. No excess was detected in a post hoc low-risk subgroup younger than 60 with preserved kidney function (IRR 0.94; 95% CI, 0.75–1.18).
+
+Who it applies to: Hospitalized adults needing acute analgesia, particularly postoperative, critically ill, older, renally vulnerable, volume-depleted, hypotensive, or nephrotoxin-exposed patients.
+
+What to do differently: Before inpatient ibuprofen, explicitly assess critical illness, postoperative status, hemodynamics, eGFR, age, volume status, and concurrent nephrotoxins. Avoid reflexive NSAID use in high-risk patients, while not defaulting every low-risk patient to opioids.
+
+Key limitations: Nonrandomized single-system data from 2004 to 2017, substantial baseline treatment selection, residual confounding including incomplete hypotension, volume-depletion, and sepsis data, oxycodone is an imperfect comparator, and the reassuring low-risk subgroup was post hoc.
+
+Publication date: November 10, 2026. Source: JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.42745)
+
+PICO-T: Population: 78,656 adults hospitalized in three Philadelphia hospitals without end-stage kidney disease or NSAID contraindications | Intervention: At least 24 hours of ibuprofen for acute pain | Control: At least 24 hours of oxycodone | Outcomes: AKI, stage 2 or 3 AKI, and incident kidney-replacement therapy through treatment end, discharge, or 14 days | Trial type: Retrospective active-comparator cohort study with balancing weights.
+
+Clinical influence score: 7.4/10 — A very large clinically focused cohort supports practical inpatient analgesic risk stratification, but causal certainty remains observational. Cited by: 0 located (OpenAlex exact-title search, November 11, 2026). Citation score: 5.0/10. Overall rank score: 6.8/10. No second hospital-medicine article qualified.
+
+Osteopathic Medical Research
+
+12-MONTH LOOKBACK — Osteopathic manipulative treatment for intractable hiccups
+
+Journal of Osteopathic Medicine · Uncontrolled case series / pilot study · PRELIMINARY/INTERESTING · OUTPATIENT
+
+Clinical bottom line: Five adults with hiccups lasting more than 30 days recorded a fall in mean daily hiccups from 16.37 before one individualized OMT session to 5.66 afterward over seven-day observation periods. With no concurrent control, this cannot establish treatment efficacy.
+
+Who it applies to: Adults with persistent or intractable hiccups after appropriate diagnostic evaluation; the study does not identify a reliable responder phenotype.
+
+What to do differently: Do not delay evaluation for medication, metabolic, thoracic, gastrointestinal, neurologic, or malignant causes of persistent hiccups or replace established therapy. OMT may be discussed only as an uncertain adjunct after appropriate workup.
+
+Key limitations: Only five participants, uncontrolled pre-post design, self-recorded outcomes, one practitioner and individualized techniques, regression-to-the-mean and placebo effects, multiple participant-level tests, and no durable follow-up.
+
+Original publication date: April 17, 2026. Source: Journal of Osteopathic Medicine. [Original article](https://doi.org/10.1515/jom-2025-0253)
+
+PICO-T: Population: 5 adults with daily hiccups persisting longer than 30 days | Intervention: One individualized osteopathic manipulative treatment session | Control: none | Outcomes: Self-recorded daily hiccup frequency and associated symptoms for 7 days before and after treatment | Trial type: Uncontrolled pre-post case series / pilot study.
+
+Clinical influence score: 3.5/10 — A structured pilot in a difficult condition is hypothesis-generating only; the design cannot support routine clinical adoption. Cited by: 0 (OpenAlex, November 11, 2026). Citation score: 1.5/10. Overall rank score: 3.0/10.
+
+Audio status
+
+Natural-voice MP3 synthesis remains unavailable in the publishing environment. To avoid the robotic narration previously rejected, no synthetic fallback was posted. The written brief remains compatible with ChatGPT Read Aloud. Article-level and combined downloadable MP3s will be retried when natural-voice synthesis becomes available.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-11.md. Historical narration source draft; audio not authorized.
