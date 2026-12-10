@@ -1,0 +1,11 @@
+[Unit]
+Description=Queue the prototype event at 4:30 a.m. America/New_York
+
+[Timer]
+OnCalendar=*-*-* 04:30:00 America/New_York
+OnBootSec=2min
+AccuracySec=1s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

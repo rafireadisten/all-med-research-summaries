@@ -1,0 +1,12 @@
+{
+  "id": "prototype-event-scheduler",
+  "name": "Prototype Event Scheduler",
+  "version": "0.1.0",
+  "status": "prototype",
+  "description": "Prototype event scheduler for an on-server app. Designed for multi-platform LLM development and based on the workflow pattern of the OpenAI GPT Automations engine: trigger, saved instructions, handler, and durable result. This is an independent implementation and does not call the hosted ChatGPT scheduler.",
+  "runtime": "Python 3.11+ on Linux",
+  "entrypoint": "scheduler.py",
+  "handler": {"interface": "subprocess", "promptInput": "stdin", "resultOutput": "stdout (UTF-8 Markdown)", "llmProvider": "configurable via handler"},
+  "schedule": {"frequency": "daily", "localTime": "04:30", "timezone": "America/New_York", "adapter": "systemd"},
+  "demoHandler": "demo_handler.py"
+}

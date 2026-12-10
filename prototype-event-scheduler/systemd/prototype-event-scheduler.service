@@ -1,0 +1,12 @@
+[Unit]
+Description=Run the prototype scheduler with the local demo handler
+
+[Service]
+Type=oneshot
+User=applet-scheduler
+WorkingDirectory=/opt/prototype-event-scheduler
+StateDirectory=prototype-event-scheduler
+StateDirectoryMode=0700
+UMask=0077
+TimeoutStartSec=25min
+ExecStart=/usr/bin/python3 /opt/prototype-event-scheduler/scheduler.py --state-dir /var/lib/prototype-event-scheduler -- /usr/bin/python3 /opt/prototype-event-scheduler/demo_handler.py
