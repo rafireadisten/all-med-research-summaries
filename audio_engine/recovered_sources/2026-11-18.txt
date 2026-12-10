@@ -1,0 +1,154 @@
+Family Medicine Evidence Brief — November 18, 2026
+
+Main shortlist
+
+Selection mix: two OUTPATIENT items and one INPATIENT item (2:1). The 3:1 target was not forced because no additional newly published, nonduplicative outpatient trial, guideline, or substantive review crossed the threshold. The separate neurology, critical-care, hospital-medicine, psychiatry, and osteopathic tracks are excluded from this count.
+
+1) NEJM HIGHLIGHT — Semaglutide for obesity in children aged 6 to younger than 12 years
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Phase 3 randomized trial · Endocrinology
+
+Clinical bottom line: In 167 children with obesity, weekly semaglutide plus a reduced-calorie diet and increased activity produced a 17.8-percentage-point greater BMI reduction than placebo at week 104 (−9.4% vs +8.4%). At week 68, 79% versus 23% improved by at least one BMI category, and 38% versus 2% fell below the obesity threshold.
+
+Who it applies to: Children aged 6 to younger than 12 years with obesity who are receiving structured family-based lifestyle treatment.
+
+What to do differently: Intensify longitudinal, family-based obesity care and refer children with severe obesity or complications to pediatric obesity or endocrinology services for multidisciplinary treatment and future eligibility. Do not prescribe semaglutide routinely for this age group before regulatory approval and pediatric guidance.
+
+Key limitations: Only 167 participants; sponsor-funded; medication was combined with behavioral treatment; adverse events were common and gastrointestinal events were more frequent with semaglutide; long-term growth, puberty, bone, mental-health, rare-harm, and post-discontinuation outcomes remain uncertain.
+
+Publication date: November 16, 2026. Source: New England Journal of Medicine. [Original article](https://doi.org/10.1056/NEJMoa2604058)
+
+PICO-T: Population: 167 children aged 6 to younger than 12 years with obesity | Intervention: Once-weekly subcutaneous semaglutide, maximum 1.7 or 2.4 mg based on body weight, plus diet and activity treatment | Control: Placebo plus the same lifestyle treatment | Outcomes: Percent change in BMI at week 68; BMI at week 104, BMI-category improvement, loss of obesity classification, and adverse events | Trial type: Multinational phase 3 double-blind randomized placebo-controlled trial.
+
+Clinical influence score: 8.7/10 — The large sustained BMI effect could open the first effective medication pathway for obesity below age 12, but prescribing awaits approval and longer-term safety evidence. Cited by: 0 located (OpenAlex exact-title/DOI search, as of November 18, 2026). Citation score: 5.0/10. Overall rank score: 7.8/10.
+
+2) AAFP / AMERICAN FAMILY PHYSICIAN — Do not delay total knee arthroplasty solely for a BMI target
+
+45-DAY PIVOTAL LOOKBACK · POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Evidence-based clinical inquiry · Sports/musculoskeletal medicine
+
+Clinical bottom line: Obesity increases perioperative risk, but current systematic reviews and guidelines do not show consistent benefit from requiring preoperative weight loss or justify delaying indicated total knee arthroplasty solely until a predetermined BMI is reached.
+
+Who it applies to: Adults with obesity and symptomatic moderate-to-severe knee osteoarthritis for whom nonoperative therapy is ineffective and arthroplasty is being considered.
+
+What to do differently: Optimize diabetes, smoking, nutrition, mobility, blood pressure, and surgical risk through shared decision-making, but do not make an arbitrary BMI threshold the sole reason for delaying referral or surgery.
+
+Key limitations: This is an evidence synthesis rather than a new trial; randomized weight-loss evidence totals only 198 participants; most long-term evidence is observational and vulnerable to confounding; individualized surgical and anesthetic risk still matters.
+
+Original publication date: November 1, 2026. Source: American Family Physician. [Official publication](https://www.aafp.org/afp/2026/1100/fpin-ci-weight-loss-total-knee-arthroplasty-obesity)
+
+PICO-T: Not applicable — Evidence type: evidence-based clinical inquiry synthesizing systematic reviews, cohort studies, and an orthopedic guideline.
+
+Clinical influence score: 7.8/10 — It addresses a common referral barrier and may prevent prolonged disability caused by unsupported BMI-only delays. Cited by: 0 located (OpenAlex exact-title search, as of November 18, 2026). Citation score: 5.0/10. Overall rank score: 7.1/10.
+
+3) AAFP / AMERICAN FAMILY PHYSICIAN — Rule-out pathway for suspected acute thoracic aortic dissection
+
+45-DAY PIVOTAL LOOKBACK · PRACTICE-CHANGING · INPATIENT · Guideline summary
+
+Clinical bottom line: In adults with an Aortic Dissection Detection Risk Score (ADD-RS) of 1 or less, a highly sensitive D-dimer below 500 ng/mL FEU may rule out acute aortic dissection without advanced imaging. ADD-RS above 1 or a positive D-dimer should prompt CT angiography; concerning focused cardiac ultrasound findings require definitive imaging regardless of score.
+
+Who it applies to: Hemodynamically stable adults in acute care with possible nontraumatic thoracic aortic dissection; it does not replace immediate resuscitation and surgical consultation in unstable or high-probability presentations.
+
+What to do differently: Use an explicit ADD-RS-first pathway rather than gestalt or chest radiography alone; order D-dimer only in low-risk patients, obtain CTA when the score is above 1 or D-dimer is at least 500 ng/mL FEU, and escalate immediately when bedside ultrasound or examination is concerning.
+
+Key limitations: AFP summarizes an ACEP policy rather than new primary evidence; the miss estimate is not zero; ultrasound performance is operator-dependent; the combined ultrasound/D-dimer evidence included only 307 patients; atypical and painless dissections remain important.
+
+Original publication date: November 1, 2026. Source: American Family Physician summary of ACEP guidance. [Official publication](https://www.aafp.org/afp/2026/1100/practice-guidelines-thoracic-aortic-dissection)
+
+PICO-T: Not applicable — Evidence type: guideline summary of an updated American College of Emergency Physicians clinical policy.
+
+Clinical influence score: 8.8/10 — A structured pathway may reduce both missed lethal dissections and unnecessary CTA in a high-stakes acute presentation. Cited by: 0 located (OpenAlex exact-title search, as of November 18, 2026). Citation score: 5.0/10. Overall rank score: 7.9/10.
+
+45-DAY PIVOTAL LOOKBACK
+
+The two qualifying American Family Physician items appear in the main shortlist. No additional nonduplicative AFP, Journal of Osteopathic Medicine, or Osteopathic Family Physician article crossed the pivotal threshold. The required osteopathic lookback appears below.
+
+Daily Neurology Update
+
+Movement disorders — Nicotinamide riboside for early Parkinson disease (NOPARK)
+
+JAMA HIGHLIGHT · Phase 3 randomized clinical trial · POTENTIALLY PRACTICE-CHANGING · OUTPATIENT
+
+Clinical bottom line: In 410 adults with early Parkinson disease, nicotinamide riboside 500 mg twice daily for 52 weeks did not slow progression. MDS-UPDRS parts I–III worsened by 2.45 points versus an improvement of 0.27 with placebo (adjusted difference 2.72 points, 95% CI 0.47 to 4.98, favoring placebo), and nonmotor symptoms also worsened more.
+
+Who it applies to: Adults with Parkinson disease diagnosed within two years, Hoehn and Yahr stage below 3, imaging-confirmed dopaminergic denervation, and stable dopaminergic treatment.
+
+What to do differently: Do not recommend nicotinamide riboside as a disease-modifying supplement. Ask about over-the-counter NAD-precursor use and continue evidence-based dopaminergic therapy, exercise, rehabilitation, and neurology follow-up.
+
+Key limitations: Eleven Norwegian centers; 52-week follow-up; participants had early, treated disease; the between-group motor difference was smaller than the trial’s individual clinically important worsening threshold; results do not address other doses or populations.
+
+Original publication date: October 8, 2026. Source: JAMA. [Original article](https://doi.org/10.1001/jama.2026.18828)
+
+PICO-T: Population: 410 adults aged 35 years or older with Parkinson disease diagnosed within 2 years, Hoehn and Yahr stage below 3, abnormal dopamine-transporter imaging, and stable treatment | Intervention: Oral nicotinamide riboside 500 mg twice daily for 52 weeks | Control: Placebo | Outcomes: Change in MDS-UPDRS parts I–III; nonmotor symptoms, component scores, imaging, and serious adverse events | Trial type: Multicenter phase 3 double-blind randomized placebo-controlled trial.
+
+Clinical influence score: 8.3/10 — A well-powered negative phase 3 trial directly discourages an increasingly marketed supplement for disease modification. Cited by: 0 located (OpenAlex exact-title/DOI search, as of November 18, 2026). Citation score: 5.0/10. Overall rank score: 7.5/10. No second neurology article qualified.
+
+Daily Psychiatry Update
+
+No nonduplicative article in the rolling 60-day scan crossed the practice-changing or potentially practice-changing threshold today.
+
+Critical Care Update
+
+CHEST — Ulinastatin for sepsis (ADJUST)
+
+POTENTIALLY PRACTICE-CHANGING · INPATIENT · Randomized clinical trial
+
+Clinical bottom line: In 335 analyzed adults with Sepsis-3 sepsis, adjunctive IV ulinastatin did not reduce 28-day mortality versus placebo (23.6% vs 22.9%; HR 1.03, 95% CI 0.66 to 1.61) and increased adverse events (56.8% vs 42.7%).
+
+Who it applies to: Adults admitted to participating Chinese ICUs within 48 hours of meeting Sepsis-3 criteria.
+
+What to do differently: Do not add routine ulinastatin to guideline-concordant sepsis care; prioritize prompt antibiotics when indicated, source control, hemodynamic support, and organ-specific management.
+
+Key limitations: Conducted in China; modest sample with wide confidence intervals; five post-intervention withdrawals; practice patterns and access differ internationally; the trial does not exclude benefit in an unidentified phenotype.
+
+Publication date: November 6, 2026. Source: CHEST. [Original article](https://doi.org/10.1016/j.chest.2026.10.033)
+
+PICO-T: Population: 347 randomized adult ICU patients meeting Sepsis-3 criteria within 48 hours; 335 in the intention-to-treat analysis | Intervention: IV ulinastatin 400,000 IU every 8 hours for up to 10 days plus standard care | Control: Placebo plus standard care | Outcomes: 28-day all-cause mortality; ICU, hospital, and 90-day mortality, length of stay, and adverse events | Trial type: Multicenter double-blind randomized placebo-controlled trial.
+
+Clinical influence score: 7.8/10 — It provides a clear deimplementation result for an adjunct used in some health systems and identifies excess adverse events. Cited by: 0 located (OpenAlex exact-title/DOI search, as of November 18, 2026). Citation score: 5.0/10. Overall rank score: 7.1/10. No second critical-care article qualified.
+
+Hospital Medicine Update
+
+AHA HIGHLIGHT — Peripheral artery disease in acute-care settings
+
+PRACTICE-CHANGING · CROSS-SETTING (immediate implication: INPATIENT) · Scientific statement
+
+Clinical bottom line: The AHA identifies hospitalization as a missed opportunity to recognize PAD, prevent wounds and access complications, initiate cardiovascular and limb-protective treatment, and secure vascular follow-up. Acute limb ischemia remains a bedside diagnosis and true emergency requiring urgent revascularization.
+
+Who it applies to: Hospitalized adults with known or suspected PAD, chronic limb-threatening ischemia, wounds, frailty, or exposure to arterial access and mechanical circulatory support.
+
+What to do differently: Perform limb and skin examinations, offload pressure, review medications and bleeding risk, use protocol-driven ultrasound-guided vascular access, start indicated risk-reduction therapy, arrange documented vascular follow-up, and obtain immediate vascular evaluation for the six Ps of acute limb ischemia.
+
+Key limitations: A scientific statement rather than a formally graded guideline or new trial; recommendations synthesize heterogeneous evidence; medication choices require individualized bleeding, renal, access, and formulary assessment; multidisciplinary resources vary.
+
+Publication date: November 16, 2026. Source: American Heart Association / Circulation. [Official publication](https://doi.org/10.1161/CIR.0000000000001479)
+
+PICO-T: Not applicable — Evidence type: American Heart Association scientific statement.
+
+Clinical influence score: 8.8/10 — It turns common inpatient PAD findings into specific limb-safety, medication, emergency-recognition, and discharge actions. Cited by: 0 located (OpenAlex exact-title/DOI search, as of November 18, 2026). Citation score: 5.0/10. Overall rank score: 7.9/10. No second hospital-medicine article qualified.
+
+Osteopathic Medical Research
+
+12-MONTH LOOKBACK — Cardiac rehabilitation after stroke
+
+Journal of Osteopathic Medicine · Systematic review · PRELIMINARY/INTERESTING · CROSS-SETTING
+
+Clinical bottom line: Across 12 heterogeneous studies of cardiac rehabilitation after stroke, reported serious and fatal events were attributed to comorbidity or unrelated illness rather than rehabilitation, and all studies reported some functional improvement, although statistical significance varied. The evidence supports considering supervised cardiac-rehabilitation principles, not assuming proven benefit from a single standardized protocol.
+
+Who it applies to: Medically stable stroke survivors transitioning from inpatient care to outpatient rehabilitation, especially those with cardiovascular comorbidity or low aerobic capacity.
+
+What to do differently: During discharge planning and follow-up, assess exercise safety, fall risk, swallowing and neurologic deficits, and cardiovascular status; coordinate stroke rehabilitation and consider a supervised, individualized aerobic program when accessible rather than prescribing unsupervised generic exercise.
+
+Key limitations: Only 12 studies; mixed randomized and nonrandomized designs, interventions, populations, and outcome measures; adverse-event attribution was study-reported; no pooled effect estimate; publication and selection bias are possible.
+
+Original publication date: August 3, 2026. Source: Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2026-0081)
+
+PICO-T: Population: Stroke survivors in 12 eligible rehabilitation studies | Intervention: Cardiac rehabilitation or structured aerobic and cardiovascular conditioning | Control: Usual care, alternative rehabilitation, or within-group comparison, varying by study | Outcomes: Adverse events, withdrawals, and functional outcomes | Trial type: Systematic review of randomized, nonrandomized, cohort, case-control, and large case-series evidence.
+
+Clinical influence score: 5.8/10 — It supports coordinated exercise referral after stroke, but heterogeneous low-certainty evidence prevents a protocol-level recommendation. Cited by: 0 located (OpenAlex exact-title/DOI search, as of November 18, 2026). Citation score: 3.5/10. Overall rank score: 5.2/10.
+
+Audio status
+
+Natural-voice MP3 synthesis remains unavailable in the publishing environment. To avoid the robotic narration previously rejected, no synthetic fallback was posted. The written brief remains compatible with ChatGPT Read Aloud. Article-level and combined downloadable MP3s will be retried when natural-voice synthesis becomes available.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-18.md. Historical narration source draft; audio not authorized.
