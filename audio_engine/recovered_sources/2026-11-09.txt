@@ -1,0 +1,138 @@
+Family Medicine Evidence Brief — November 9, 2026
+
+Main shortlist
+
+Main-setting mix: 3 outpatient-immediate items and 1 inpatient-immediate item. COAST-AF is cross-setting but counted toward outpatient practice because the immediate family-medicine action is referral and counseling before or after electrophysiology care.
+
+1) JAMA / AHA — Team-based single-pill combination therapy for uncontrolled hypertension
+
+PRACTICE-CHANGING · OUTPATIENT · Cluster randomized trial
+
+Clinical bottom line: Across 40 primary-care clinics and 1,706 adults, a team-based single-pill-combination strategy produced an additional 10.1-mm Hg systolic reduction at 18 months and increased control below 130/80 from 29.2% to 69.5%. Serious adverse events were similar.
+
+Who it applies to: Adults with persistent uncontrolled hypertension despite access to guideline-recommended therapy.
+
+What to do differently: Favor simplified single-pill combinations, home monitoring, nurse or pharmacist support, adherence coaching, and systematic audit-feedback when feasible rather than serial high-dose monotherapy.
+
+Key limitations: Medication simplification was bundled with team-based implementation; unblinded clinics in Colombia and Jamaica; no cardiovascular-event endpoint; participating systems supplied medications.
+
+Publication date: November 8, 2026. Source: JAMA. [Original article](https://doi.org/10.1001/jama.2026.24169)
+
+PICO-T: Population: 1,706 adults with uncontrolled hypertension in 40 primary-care clinics | Intervention: Team-based single-pill combinations, home BP monitoring, coaching, and audit-feedback | Control: Guideline-based standard care | Outcomes: Systolic-BP change at 18 months; BP below 130/80, adherence, satisfaction, and serious adverse events | Trial type: Pragmatic multicountry cluster randomized clinical trial.
+
+Clinical influence score: 9.2/10 — Large, durable primary-care BP improvement. Cited by: 0 (OpenAlex exact-title search, November 9, 2026). Citation score: 5.0/10. Overall rank score: 8.2/10.
+
+2) JAMA — ISCHEMIA-EXTEND long-term survival
+
+PRACTICE-CHANGING · OUTPATIENT · Randomized-trial extended follow-up
+
+Clinical bottom line: Among 5,179 patients with stable coronary disease and moderate or severe ischemia, 11-year mortality was similar with initial invasive and conservative strategies: 25.8% versus 26.9%; adjusted HR 0.97.
+
+Who it applies to: Stable patients with preserved or mildly reduced EF, no left-main disease, no recent ACS, and no unacceptable angina.
+
+What to do differently: Do not recommend routine angiography or revascularization solely to prolong life in trial-matching patients. Prioritize guideline-directed medical therapy and reserve invasive management for unacceptable symptoms, high-risk anatomy, acute instability, or failed therapy.
+
+Key limitations: Excluded left-main disease, EF below 35%, recent ACS, and unacceptable angina; extended follow-up primarily assessed mortality.
+
+Publication date: November 7, 2026. Source: JAMA. [Original article](https://doi.org/10.1001/jama.2026.20375)
+
+PICO-T: Population: 5,179 adults with stable coronary disease, moderate/severe ischemia, EF at least 35%, and no left-main disease or unacceptable angina | Intervention: Initial invasive strategy plus guideline-directed therapy | Control: Initial conservative guideline-directed therapy with invasive management for failure | Outcomes: All-cause, cardiovascular, and noncardiovascular mortality through 13 years | Trial type: Long-term intention-to-treat follow-up of an international randomized trial.
+
+Clinical influence score: 9.0/10 — Eleven-year results close a major survival uncertainty. Cited by: 0 (OpenAlex exact-title search, November 9, 2026). Citation score: 5.0/10. Overall rank score: 8.0/10.
+
+3) JAMA / AHA — Low-voltage-area ablation for persistent atrial fibrillation
+
+POTENTIALLY PRACTICE-CHANGING · CROSS-SETTING · Randomized trial
+
+Clinical bottom line: In 508 patients, adding low-voltage-area ablation to pulmonary-vein isolation did not significantly reduce recurrence overall (49.4% vs 57.5%; HR 0.82; P=.11). A prespecified subgroup with mapped low-voltage areas had less recurrence.
+
+Who it applies to: Adults considering a first catheter ablation for persistent AF lasting more than three months.
+
+What to do differently: Do not assume empiric additional substrate ablation should accompany PVI for everyone; discuss a mapping-guided strategy when low-voltage substrate is present.
+
+Key limitations: Single-blind Canadian trial, modified intention-to-treat analysis, subgroup uncertainty, and longer procedure and radiofrequency times.
+
+Publication date: November 8, 2026. [Original JAMA article](https://doi.org/10.1001/jama.2026.24331)
+
+PICO-T: Population: 508 adults undergoing first ablation for persistent AF | Intervention: PVI plus low-voltage-area ablation | Control: PVI alone | Outcomes: Atrial arrhythmia recurrence; AF burden, repeat procedures, utilization, and safety | Trial type: Multicenter single-blind randomized clinical trial.
+
+Clinical influence score: 8.3/10. Cited by: 0 (OpenAlex exact-title search, November 9, 2026). Citation score: 5.0/10. Overall rank score: 7.5/10.
+
+4) NEJM / ACC / AHA — Left bundle-branch pacing for atrioventricular block
+
+PRACTICE-CHANGING · INPATIENT · Randomized trial
+
+Clinical bottom line: Among 685 adults with AV block, left bundle-branch pacing reduced death, heart-failure hospitalization, or pacing-induced cardiomyopathy from 19.2% to 8.5% over median 35 months; the trial stopped early for superiority.
+
+Who it applies to: Patients with second-degree or complete AV block, or symptomatic slow AF, undergoing permanent pacemaker implantation.
+
+What to do differently: When substantial ventricular pacing is expected, request electrophysiology discussion of conduction-system pacing rather than default right-ventricular pacing.
+
+Key limitations: Early stopping; benefit was driven mainly by heart-failure and cardiomyopathy outcomes rather than proven mortality reduction; results depend on operator expertise.
+
+Publication date: November 8, 2026. [Official AHA report](https://newsroom.heart.org/news/novel-pacemaker-technique-reduced-cardiac-events-in-people-with-a-heart-rhythm-disorder)
+
+PICO-T: Population: 685 adults with AV block or symptomatic slow AF undergoing pacemaker implantation | Intervention: Left bundle-branch pacing | Control: Right-ventricular pacing | Outcomes: Death, heart-failure hospitalization, or pacing-induced cardiomyopathy; procedural and device outcomes | Trial type: International multicenter randomized superiority trial.
+
+Clinical influence score: 9.3/10. Cited by: 0 (OpenAlex exact-title search, November 9, 2026). Citation score: 5.0/10. Overall rank score: 8.2/10.
+
+45-DAY PIVOTAL LOOKBACK
+
+No nonduplicative AFP, Journal of Osteopathic Medicine, or Osteopathic Family Physician item crossed the separate pivotal threshold. The required osteopathic RCT appears below as a 12-month lookback.
+
+Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day window crossed the practice-changing or potentially practice-changing threshold after yesterday’s post-stroke blood-pressure trial.
+
+Daily Psychiatry Update
+
+No nonduplicative article crossed the required actionability threshold.
+
+Critical Care Update
+
+NEJM / ACC / AHA — RACE-CARS community and EMS intervention
+
+POTENTIALLY PRACTICE-CHANGING · CROSS-SETTING · Cluster randomized trial
+
+Clinical bottom line: Across 60 North Carolina counties and 22,459 cardiac arrests, dispatcher training, community CPR/AED education, and expanded first-responder defibrillation did not improve survival to discharge with favorable neurologic outcome versus usual care: approximately 9.0% versus 9.4%.
+
+Action: Do not expect a broad education package alone to improve survival. Systems should measure dispatch recognition, bystander CPR, AED use, response times, and implementation fidelity and sustain targeted quality improvement.
+
+Key limitations: Complex bundled intervention, cluster design, secular changes and contamination, and a late rise in bystander CPR suggesting that duration may matter.
+
+Publication date: November 8, 2026. [Original article](https://doi.org/10.1056/NEJMoa2612757)
+
+PICO-T: Population: 22,459 adults with out-of-hospital cardiac arrest across 60 counties | Intervention: Dispatcher training, community CPR/AED education, and expanded first-responder defibrillation | Control: Usual response | Outcomes: Survival with favorable neurologic status; bystander CPR and defibrillation | Trial type: Registry-based county-level cluster randomized trial.
+
+Clinical influence score: 8.4/10 — Very large pragmatic systems trial with a credible negative result. Cited by: 0 (OpenAlex exact-title search, November 9, 2026). Citation score: 5.0/10. Overall rank score: 7.6/10. No second critical-care article qualified.
+
+Hospital Medicine Update
+
+No nonduplicative guideline, trial, or substantive review crossed the threshold today.
+
+Osteopathic Medical Research
+
+12-MONTH LOOKBACK — Osteopathic treatment for grade II cervical whiplash
+
+Journal of Osteopathic Medicine · Randomized controlled trial · PRELIMINARY/INTERESTING · OUTPATIENT
+
+Clinical bottom line: In 52 adults, conventional care plus personalized osteopathic treatment improved short-term pain, medication use, and four-week Whiplash Disability Questionnaire scores versus conventional care alone. The pattern was not fully consistent: the 21-day disability comparison favored control.
+
+Who it applies to: Adults aged 18–55 with grade II whiplash-associated disorder after neurologic, rheumatic, and other exclusions.
+
+What to do differently: Do not replace active rehabilitation or guideline-concordant analgesia. A trained clinician may offer osteopathic treatment as a short-term adjunct after red flags and instability are excluded.
+
+Key limitations: Single Spanish center, 52 participants, unclear blinding and concealment, multiple outcomes and time points, four-week follow-up, and internally inconsistent disability results.
+
+Original publication date: February 9, 2026. Source: Journal of Osteopathic Medicine. [Original article](https://doi.org/10.1515/jom-2025-0038)
+
+PICO-T: Population: 52 adults aged 18–55 with grade II whiplash | Intervention: Conventional care plus personalized osteopathic treatment | Control: Conventional care alone | Outcomes: Pain, disability, medication use, mobility, and quality of life through four weeks | Trial type: Single-center randomized controlled clinical trial.
+
+Clinical influence score: 5.8/10. Cited by: 0 (OpenAlex, November 9, 2026). Citation score: 2.0/10. Overall rank score: 4.9/10.
+
+Audio status
+
+Natural-voice MP3 synthesis remains unavailable in the publishing environment. To avoid the robotic narration previously rejected, no synthetic fallback was posted. The written brief remains compatible with ChatGPT Read Aloud; article-level and combined downloadable MP3s will be retried when natural-voice synthesis becomes available.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification is claimed. Source: dist/briefs/2026-11-09.md. Historical plain-text narration source draft; audio not authorized.
