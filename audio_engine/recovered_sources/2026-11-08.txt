@@ -1,0 +1,122 @@
+Family Medicine Evidence Brief — November 8, 2026
+
+Main shortlist
+
+Main-setting mix: 3 outpatient items and 0 inpatient items. The imbalance reflects the evidence rather than padding; inpatient-focused scanning is reported separately.
+
+1) NEJM / AHA — Pelacarsen lowered Lp(a) but not cardiovascular events
+
+PRACTICE-CHANGING · OUTPATIENT · Phase 3 randomized trial
+
+Clinical bottom line: In 8,350 adults with established ASCVD and Lp(a) at least 70 mg/dL, monthly pelacarsen lowered Lp(a) about 78% but did not reduce major cardiovascular events over a median 4.7 years (12.3% vs 12.1%; HR 1.02).
+
+Who it applies to: Adults with established cardiovascular disease and markedly elevated Lp(a).
+
+What to do differently: Do not treat biomarker reduction as proof of benefit or use pelacarsen outside research. Continue evidence-based LDL lowering and aggressive control of other modifiable risks.
+
+Key limitations: Secondary-prevention population only, one agent and dose, sponsor-funded, and the result does not disprove Lp(a) causality or other Lp(a)-lowering approaches.
+
+Publication date: November 7, 2026. Source: New England Journal of Medicine / AHA. [Original article](https://doi.org/10.1056/NEJMoa2610159)
+
+PICO-T: Population: 8,350 adults with established ASCVD and Lp(a) at least 70 mg/dL | Intervention: Pelacarsen 80 mg subcutaneously monthly | Control: Placebo | Outcomes: Cardiovascular death, MI, stroke, or urgent coronary revascularization; Lp(a) reduction and adverse events | Trial type: International double-blind phase 3 randomized placebo-controlled trial.
+
+Clinical influence score: 9.2/10 — First pivotal Lp(a)-targeted outcomes trial; profound biomarker lowering did not translate into benefit. Cited by: 0 (OpenAlex search, November 8, 2026). Citation score: 5.0/10 — Neutral age-adjusted score for a one-day-old paper. Overall rank score: 8.2/10.
+
+2) NEJM / ACC / AHA — Statin discontinuation in multimorbid older adults
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Randomized noninferiority trial
+
+Clinical bottom line: Among 1,880 adults aged at least 70 with at least two chronic conditions and no ASCVD, stopping statins met the two-year noninferiority criterion for MI, ischemic stroke, or death, although events were numerically higher with discontinuation (12.7% vs 9.2%) over median 103 weeks.
+
+Who it applies to: Older adults taking statins solely for primary prevention whose multimorbidity, frailty, treatment burden, adverse effects, or goals make continuation uncertain.
+
+What to do differently: Do not routinely stop statins because of age. Use supervised shared decision-making; never extrapolate to established ASCVD.
+
+Key limitations: Open-label European trial, noninferiority framework, short horizon for prevention, and a numerically higher event count after discontinuation.
+
+Publication date: November 7, 2026. Source: New England Journal of Medicine / ACC / AHA. [Original article](https://doi.org/10.1056/NEJMoa2606634)
+
+PICO-T: Population: 1,880 adults aged at least 70 with at least two chronic conditions taking a statin for primary prevention | Intervention: Statin discontinuation | Control: Statin continuation | Outcomes: Nonfatal MI, nonfatal ischemic stroke, or death at 2 years; longer-follow-up cardiovascular events | Trial type: Multicenter open-label randomized noninferiority trial.
+
+Clinical influence score: 8.8/10 — Direct randomized evidence informs a common, preference-sensitive deprescribing decision. Cited by: 0 (OpenAlex search, November 8, 2026). Citation score: 5.0/10. Overall rank score: 7.9/10.
+
+3) NEJM / AHA / ACC — Intensive blood-pressure control in high-risk type 2 diabetes
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Randomized trial
+
+Clinical bottom line: In 9,476 high-risk adults with type 2 diabetes, a systolic target below 120 mm Hg did not significantly reduce major cardiovascular events compared with below 140 mm Hg over a median four years (6.0% vs 6.7%).
+
+Who it applies to: Adults at least 50 years old with type 2 diabetes, systolic pressure 130–180 mm Hg, and established or elevated cardiovascular risk.
+
+What to do differently: Do not impose a universal below-120 target; individualize using cardiovascular risk, orthostasis, kidney function, treatment burden, and current guidelines.
+
+Key limitations: Open-label targets, Brazilian setting, fewer events than anticipated, and the comparison does not establish below 140 as optimal for every patient.
+
+Publication date: November 7, 2026. Source: AHA / simultaneous NEJM report. [Official AHA report](https://newsroom.heart.org/news/intensive-blood-pressure-therapy-did-not-cut-cardiovascular-events-in-adults-with-diabetes)
+
+PICO-T: Population: 9,476 adults at least 50 with type 2 diabetes and high cardiovascular risk | Intervention: Systolic BP target below 120 mm Hg | Control: Target below 140 mm Hg | Outcomes: Cardiovascular death, MI, stroke, or hospitalization for unstable angina or heart failure; renal and treatment adverse events | Trial type: Multicenter open-label randomized superiority trial.
+
+Clinical influence score: 8.6/10 — A large outcomes trial directly tests a common high-intensity target. Cited by: 0 (OpenAlex search, November 8, 2026). Citation score: 5.0/10. Overall rank score: 7.7/10.
+
+45-DAY PIVOTAL LOOKBACK
+
+No nonduplicative AFP, Journal of Osteopathic Medicine, or Osteopathic Family Physician item crossed the separate pivotal threshold. The required osteopathic RCT appears below as a 12-month lookback.
+
+Daily Neurology Update
+
+NEJM / AHA — Intensive blood-pressure control after ischemic stroke or TIA
+
+Stroke prevention · Randomized trial · PRACTICE-CHANGING · OUTPATIENT
+
+Clinical bottom line: Among 4,368 adults with prior ischemic stroke or TIA, a systolic target below 120 mm Hg reduced four-year major cardiovascular events from 13.5% to 10.9% (HR 0.79; NNT about 38), but increased a composite renal outcome from 2.2% to 3.9% (NNH about 59).
+
+Applicable population: Stable stroke or TIA survivors with hypertension; participants entered a median one year after the index event.
+
+What to do differently: Discuss a carefully monitored below-120 target when tolerated, checking renal function, electrolytes, orthostasis, falls, and adherence during titration.
+
+Key limitations: Open-label, 30 Brazilian centers, not an acute-stroke trial, and renal events increased.
+
+Publication date: November 7, 2026. [Original article](https://doi.org/10.1056/NEJMoa2612924)
+
+PICO-T: Population: 4,368 adults with previous ischemic stroke or TIA and elevated BP | Intervention: Systolic BP target below 120 mm Hg | Control: Target below 140 mm Hg | Outcomes: Cardiovascular death, MI, stroke, or hospitalization for unstable angina or heart failure; renal outcomes | Trial type: Multicenter open-label randomized trial.
+
+Clinical influence score: 9.0/10 — Meaningful absolute benefit offset by measurable renal harm. Cited by: 0 (OpenAlex search, November 8, 2026). Citation score: 5.0/10. Overall rank score: 8.0/10. No second nonduplicative neurology article crossed the threshold.
+
+Daily Psychiatry Update
+
+No nonduplicative article crossed the practice-changing or potentially practice-changing threshold.
+
+Critical Care Update
+
+No nonduplicative guideline, trial, or substantive review crossed the threshold with sufficient verified detail for inclusion today.
+
+Hospital Medicine Update
+
+No nonduplicative guideline, trial, or substantive review crossed the threshold today.
+
+Osteopathic Medical Research
+
+12-MONTH LOOKBACK — OMT versus ibuprofen for acute neck or low-back pain in the ED
+
+Journal of Osteopathic Medicine · Randomized controlled trial · PRELIMINARY/INTERESTING · CROSS-SETTING
+
+Clinical bottom line: In 35 analyzed adults, five minutes of OMT was not significantly different from ibuprofen 400 mg for pain reduction at 30 minutes (median 2 vs 1 points; P=0.11) or 60 minutes (2.5 vs 2; P=0.22). The trial was far too small to establish equivalence.
+
+Applicable population: Adults presenting to one urban ED with acute neck or low-back pain.
+
+What to do differently: Do not replace evidence-based analgesia or active rehabilitation on this evidence; a trained clinician may consider OMT as an optional adjunct when safe and preferred.
+
+Key limitations: Single-center, unblinded, only 38 randomized and 35 analyzed, unequal groups, heterogeneous pain sites, short follow-up, and no equivalence margin.
+
+Original publication date: March 6, 2026. Journal/source: Journal of Osteopathic Medicine. [Original article](https://jom.osteopathic.org/abstract/osteopathic-manipulative-treatment-vs-standard-therapy-in-the-management-of-acute-neck-and-low-back-pain-in-the-emergency-department/)
+
+PICO-T: Population: 38 adults with acute neck or low-back pain; 35 analyzed | Intervention: Five minutes of hands-on OMT | Control: Oral ibuprofen 400 mg | Outcomes: Pain reduction at 30 and 60 minutes; satisfaction and adverse events | Trial type: Prospective single-center randomized controlled trial.
+
+Clinical influence score: 5.7/10 — Pragmatic randomization is useful, but severe imprecision prevents a practice claim. Cited by: 0 (OpenAlex search, November 8, 2026). Citation score: 2.0/10. Overall rank score: 4.8/10.
+
+Audio status
+
+Natural-voice MP3 synthesis is unavailable in the current publishing environment. To avoid the robotic narration previously rejected, no synthetic fallback was posted. The complete written brief remains compatible with ChatGPT’s built-in Read Aloud feature; article-level and combined downloadable MP3s will be retried when natural-voice synthesis is available.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification is claimed. Source: dist/briefs/2026-11-08.md. Historical plain-text narration source draft; audio not authorized.
