@@ -1,0 +1,12 @@
+All Medicine — 2026-10-31
+STATUS: PARTIAL RECOVERY; NOT APPROVED FOR AUDIO GENERATION
+Provenance: historical ChatGPT conversation retrieval, December 10, 2026. Topic-level reconstruction, not verbatim original narration. Complete original daily text not retrieved. Clinical claims and links require verification.
+
+Draft narration:
+Today's recovered research topics include oral pritelivir for refractory herpes simplex infection, intensive blood pressure lowering in chronic kidney disease, the ACC exercise prescription statement, and dobutamine during surgical source control in septic shock.
+
+Reference leads (not for narration):
+https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-treat-lesions-caused-herpes-simplex-virus
+https://jamanetwork.com/journals/jamacardiology/fullarticle/2854798
+https://doi.org/10.1016/j.jacc.2026.09.008
+https://jamanetwork.com/journals/jama/article-abstract/2855463
