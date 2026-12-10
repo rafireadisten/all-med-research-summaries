@@ -1,5 +1,22 @@
 window.BRIEFS = [
   {
+    "id": "2026-12-09",
+    "date": "2026-12-09",
+    "type": "Daily brief",
+    "title": "Family Medicine Evidence Brief — December 9, 2026",
+    "summary": "Research draft pending clinical verification: HPV vaccination timing, infant vitamin D, newborn vitamin K, bronchiolitis follow-up, ketamine analgosedation and osteopathic research.",
+    "topics": [
+      "HPV vaccination",
+      "Vitamin D",
+      "Vitamin K",
+      "Bronchiolitis",
+      "Ketamine",
+      "Osteopathic medicine"
+    ],
+    "file": "briefs/2026-12-09.md",
+    "audio": null
+  },
+  {
     id: "2026-12-08",
     date: "2026-12-08",
     type: "Daily brief",
