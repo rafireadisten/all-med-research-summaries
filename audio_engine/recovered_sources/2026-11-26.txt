@@ -1,0 +1,106 @@
+Family Medicine Evidence Brief — November 26, 2026
+
+Main shortlist
+
+The qualifying main evidence contains 1 OUTPATIENT item and 1 INPATIENT item when the Critical Care Update is counted, a 1:1 mix. This falls short of the 3:1 outpatient target because only one new outpatient article crossed the threshold; no weaker article was added. Psychiatry and osteopathic tracks remain outside this count.
+
+1) Polygenic risk scores and PSA levels for prostate cancer and related mortality
+
+JAMA NETWORK OPEN HIGHLIGHT · POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Prospective cohort study
+
+Clinical bottom line: Among 59,067 men followed for 10 years, clinically significant prostate-cancer risk was 0.5% with baseline PSA below 1 ng/mL, 5.9% with PSA 1 to below 3, and 21% with PSA at least 3. A polygenic score in the highest quintile identified 2- to more than 3-fold higher risk within PSA strata and was associated with prostate-cancer mortality.
+
+Who it applies to: Men participating in shared decision-making about PSA screening, particularly those with PSA at least 1 ng/mL or a family history of prostate cancer.
+
+What to do differently: Use family history now and continue guideline-based PSA interpretation. Polygenic risk may eventually refine repeat-testing or MRI referral, especially in the PSA 1-to-below-3 range, but routine prostate PRS testing is premature until ancestry performance, thresholds, clinical utility, and downstream harms are validated.
+
+Key limitations: Observational Swedish STHLM3 cohort; selection and ancestry limit generalizability; the score was not tested as a screening strategy; no randomized evidence that PRS-guided MRI or biopsy improves outcomes or reduces harms; prostate-cancer deaths were relatively uncommon.
+
+Original publication date: November 25, 2026. Source: JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.46318)
+
+PICO-T: Population: 59,067 men in the prospective Swedish STHLM3 study with baseline PSA and 10-year follow-up | Intervention: Higher prostate-cancer polygenic risk score or positive family history within PSA strata | Control: Lower polygenic risk or no family history within the same PSA strata | Outcomes: Clinically significant prostate cancer and prostate-cancer-specific mortality over 10 years | Trial type: Prospective observational cohort study.
+
+Clinical influence score: 7.8/10 — The large cohort shows meaningful risk separation within common PSA ranges, but routine genetic testing remains premature without utility trials and broader validation. Cited by: 0 (Crossref, as of November 26, 2026). Citation score: 5.0/10. Overall rank score: 7.1/10.
+
+45-DAY PIVOTAL LOOKBACK
+
+No new, nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article in the preceding 45 days crossed the pivotal threshold. Previously reported AAFP vaccine, aortic-dissection, and other pivotal guidance was not repeated. The required osteopathic item below is a nonduplicative 12-month lookback.
+
+Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day window crossed the PRACTICE-CHANGING or POTENTIALLY PRACTICE-CHANGING threshold today. New CTE biomarker, neuroimaging, and investigational-treatment reports were not ready for clinical adoption.
+
+Daily Psychiatry Update
+
+1) First-episode psychosis — Predicting later treatment resistance from routine clinical data
+
+JAMA PSYCHIATRY HIGHLIGHT · POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Prognostic model development and validation study
+
+Clinical bottom line: In 25,665 people with first-episode psychosis across 10 NHS trusts, a routinely collected-data model predicted clozapine initiation within eight years with a mean C statistic of 0.71 and negative predictive value of 0.96, but positive predictive value was only 0.15.
+
+Who it applies to: Adolescents and adults presenting to specialist services with first-episode psychosis; the model is not validated as a primary-care diagnostic tool.
+
+What to do differently: Do not use the model to diagnose treatment resistance or initiate clozapine. Carefully document antipsychotic dose, duration, adherence, response, substance use, and adverse effects, and expedite specialist reassessment after inadequate response to two adequate trials. A validated future tool could support earlier stratification.
+
+Key limitations: Retrospective UK EHR data from one network; clozapine initiation is an imperfect proxy influenced by access and prescribing practice; PPV was low; validation remained within-network; no prospective clinical-utility or outcomes trial.
+
+Original publication date: November 25, 2026. Source: JAMA Psychiatry. [Original article](https://doi.org/10.1001/jamapsychiatry.2026.3943)
+
+PICO-T: Population: 25,665 individuals with first-episode psychosis across 10 UK NHS mental health trusts | Intervention: Higher predicted risk from 179 routinely recorded baseline clinical, demographic, comorbidity, and medication variables | Control: Lower predicted risk | Outcomes: Clozapine initiation within eight years; broader treatment resistance defined by clozapine or at least three nonclozapine antipsychotics | Trial type: Retrospective prognostic model development with nested leave-one-trust-out validation.
+
+Clinical influence score: 7.2/10 — It may eventually shorten delays to clozapine assessment, but low PPV and lack of prospective external validation prevent routine deployment. Cited by: 0 (Crossref, as of November 26, 2026). Citation score: 5.0/10. Overall rank score: 6.7/10.
+
+Only one psychiatry article crossed the threshold.
+
+Critical Care Update
+
+1) Telehealth support for coordinated spontaneous awakening and breathing trials — TEACH
+
+JAMA HIGHLIGHT · POTENTIALLY PRACTICE-CHANGING · INPATIENT · Cluster randomized clinical trial
+
+Clinical bottom line: Across 12 hospitals, adding real-time telehealth support to audit and feedback increased coordinated SAT/SBT adherence from a common 43.9% baseline to 90.3%, versus 77.6% with audit and feedback alone. The intervention produced an adjusted gain of 1.02 ventilator-free days through day 28; 30- and 90-day mortality did not differ.
+
+Who it applies to: ICUs caring for invasively ventilated adults, especially systems with persistently low adherence to coordinated spontaneous awakening and breathing trials and existing telehealth infrastructure.
+
+What to do differently: Measure eligible-day SAT/SBT performance. When adherence remains low, consider a real-time remote dashboard and clinician-support workflow in addition to audit and feedback, while retaining protocolized bedside safety screening and local implementation review.
+
+Key limitations: Single integrated health system and only 12 clusters; baseline ventilator-free days differed; the absolute benefit was modest with a confidence interval near zero; no mortality improvement; staffing and infrastructure may limit transportability.
+
+Original publication date: November 25, 2026. Source: JAMA. [Original article](https://doi.org/10.1001/jama.2026.25197)
+
+PICO-T: Population: 10,982 adults receiving invasive mechanical ventilation during intervention periods at 12 hospitals, plus 1,789 patients in a common baseline period | Intervention: Real-time ICU telehealth monitoring and support for coordinated SAT/SBT plus audit and feedback | Control: Standard audit and feedback alone | Outcomes: Eligible-day SAT/SBT adherence and ventilator-free days through day 28; mortality, reintubation, delirium/coma-free days, and length of stay | Trial type: Multicenter cluster randomized implementation-effectiveness trial with a common baseline period.
+
+Clinical influence score: 8.4/10 — The pragmatic trial demonstrated a large process improvement and modest patient-centered benefit, but the single-system cluster design and infrastructure needs limit immediate universal adoption. Cited by: 1 (Crossref, as of November 26, 2026). Citation score: 7.0/10. Overall rank score: 8.1/10.
+
+Only one critical-care article crossed the threshold.
+
+Hospital Medicine Update
+
+No additional newly published, nonduplicative hospital-medicine guideline, trial, or substantive review crossed the clinical-action threshold. A large neonatal discharge-readiness cohort was informative for service planning but did not validate an earlier-discharge protocol and was not included.
+
+Osteopathic Medical Research
+
+12-MONTH LOOKBACK — Long-term chronic pain outcomes among patients treated by osteopathic physicians
+
+Journal of Osteopathic Medicine · Retrospective cohort study · PRELIMINARY/INTERESTING · OUTPATIENT
+
+Clinical bottom line: In a per-protocol registry analysis of 1,078 adults with chronic low back pain, those consistently treated by osteopathic physicians had statistically better adjusted pain, disability, and physical-function scores over as long as 36 months. Standardized effects were small, and treatment assignment was not randomized.
+
+Who it applies to: Adults with chronic low back pain receiving longitudinal primary or musculoskeletal care; the study does not isolate OMT from other components of osteopathic practice.
+
+What to do differently: Do not interpret physician degree or receipt of OMT as proven causal treatment. Continue guideline-based active rehabilitation and biopsychosocial care. The findings support prospective study of whether manipulation, physician empathy, continuity, or other specific components add benefit.
+
+Key limitations: Nonrandomized per-protocol reanalysis of a previously studied registry; only 132 patients received osteopathic care versus 946 allopathic care; self-reported physician type and outcomes; selection and residual confounding; bundled exposure; recovery was rare.
+
+Original publication date: June 15, 2026. Source: Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2025-0228)
+
+PICO-T: Population: 1,078 US adults aged 21-79 years with chronic low back pain followed in the PRECISION registry | Intervention: Consistent treatment by an osteopathic physician | Control: Consistent treatment by an allopathic physician | Outcomes: Pain, disability, pain impact, physical function, quality of life, widespread pain, and recovery through 36 months | Trial type: Per-protocol analysis of a retrospective longitudinal cohort.
+
+Clinical influence score: 5.0/10 — Long follow-up and repeated measurements are useful, but small effects, selection concerns, and the bundled exposure make the results hypothesis-generating. Cited by: 0 (Crossref, as of November 26, 2026). Citation score: 2.0/10. Overall rank score: 4.3/10.
+
+Audio status
+
+The natural-voice synthesis retry failed before generation: the connected Pollo AI account reports 0 available credits, a Free plan, and no active subscription. Therefore the required prostate-risk, TEACH, first-episode-psychosis, and osteopathic chronic-pain article MP3s, their HTML audio players and direct download links, and the combined November 26 Daily Audio Brief remain unavailable. The written brief and all four evidence-detail entries were published; audio will be retried on the next run, and no robotic fallback was substituted.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-26.md. Historical narration source draft; audio not authorized.
