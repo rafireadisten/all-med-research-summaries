@@ -1,0 +1,76 @@
+Family Medicine Evidence Brief — November 30, 2026
+
+The primary window was evidence newly indexed after the November 29 brief, supplemented by the required lookbacks. One nonduplicative outpatient trial cleared the main-list threshold; no inpatient item did, so the main selection is 1 OUTPATIENT to 0 INPATIENT rather than the 3:1 target. Adding a weak inpatient article solely to create a denominator would reduce the brief's value. The neurology, psychiatry, critical-care, hospital-medicine, and osteopathic tracks remain outside that count.
+
+Main shortlist
+
+1) JAMA NETWORK OPEN — Closed-loop telemedicine for treated hypertension
+
+POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Randomized clinical trial
+
+Clinical bottom line: Among 364 adults with treated essential hypertension, home BP monitoring plus telemedicine review, clinician-supervised titration, and single-pill-combination delivery lowered office systolic BP 3.9 mm Hg more than home monitoring and usual care at six months. BP-control rates were not significantly different, and adverse-event-related discontinuation was higher with the intervention: 8.3% versus 0.5%.
+
+Who it applies to: Adults aged 18 to 75 years with treated essential hypertension and persistently elevated office BP who can measure BP at home and use telemedicine.
+
+What to do differently: Use validated home readings in a closed-loop workflow with timely clinician review and medication titration when staffing and access permit. Include orthostatic and adverse-effect surveillance; the intervention's excess discontinuation argues against automatic algorithmic escalation.
+
+Key limitations: Open-label trial at four Chinese centers; small sample and six-month follow-up; both groups received free monitors and a combination-pill run-in; free medication and delivery confound the telemedicine effect; no significant difference in BP-control rates or cardiovascular outcomes; limited generalizability to older, frail, multimorbid, or digitally excluded patients.
+
+Original publication date: November 25, 2026. Source: JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.45941)
+
+PICO-T: Population: 364 adults aged 18 to 75 years with treated essential hypertension and elevated office BP at screening | Intervention: Home BP monitoring plus telemedicine review, clinician-supervised titration, and free single-pill-combination medication delivery | Control: Home BP monitoring and usual hypertension care after the same single-pill-combination run-in | Outcomes: Change in office systolic BP at six months; diastolic BP, BP control, adherence, quality of life, adverse events, and treatment discontinuation | Trial type: Four-center open-label parallel-group randomized clinical trial.
+
+Clinical influence score: 7.4/10 — The trial supports a concrete remote-management workflow and a modest BP benefit, but the neutral control-rate result and excess discontinuation limit immediate broad adoption.  
+Cited by: 0 (Crossref, as of November 30, 2026).  
+Citation score: 5.0/10 — Neutral age-adjusted score for a paper published five days ago.  
+Overall rank score: 6.8/10 — 75% clinical influence and 25% citation score.
+
+45-DAY PIVOTAL LOOKBACK
+
+No nonduplicative AAFP/American Family Physician, JOM, or OFP article from the preceding 45 days crossed the pivotal threshold. The required osteopathic article appears in its separate section below and is not counted in the main-list balance.
+
+Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day stroke, rehabilitation, neurotrauma, neurosurgery, spine, seizure, EEG, or neurophysiology scan crossed the practice-changing or potentially practice-changing threshold today.
+
+Daily Psychiatry Update
+
+No nonduplicative article in the rolling 60-day psychiatry scan crossed the threshold. A 48-patient, six-week, open-label trial of aripiprazole versus bupropion augmentation for anxious depression was explicitly exploratory and was not promoted into this section.
+
+Critical Care Update
+
+No additional nonduplicative critical-care guideline, consequential trial, or substantive review crossed the threshold today. The recent PITSTOP and TEACH trials were already reported and were not repeated.
+
+Hospital Medicine Update
+
+No additional nonduplicative hospital-medicine guideline, consequential trial, or substantive review crossed the threshold today. Recent inpatient mobility and deprescribing trials were already reported and were not repeated.
+
+Osteopathic Medical Research
+
+12-MONTH LOOKBACK — OMT utilization among adults prescribed long-term opioids
+
+PRELIMINARY/INTERESTING · OUTPATIENT · Retrospective cross-sectional EHR study
+
+Clinical bottom line: In a national EHR sample of 98,892 adults with pain conditions and at least three opioid prescriptions, only 1.4% had a recorded OMT encounter. Recorded use was more common in younger, female, and White patients and less common in Black and Hispanic patients. This is evidence about utilization and access, not OMT effectiveness or opioid reduction.
+
+Who it applies to: Adults receiving repeated outpatient opioid prescriptions for common pain-provoking conditions, and health systems evaluating access to nonpharmacologic pain care.
+
+What a family physician might do differently: For patients receiving ongoing opioids, offer evidence-based nonpharmacologic options according to diagnosis, preference, availability, and contraindications, and audit local referral barriers. Do not tell patients that this study shows OMT reduces opioid dose, pain, disability, or harm.
+
+Key limitations: Retrospective deidentified EHR data; incomplete exposure and prescription coding; no pain severity, clinician availability, geography, patient preference, opioid-duration, dose-change, clinical-outcome, or causal analysis; reasons for demographic differences are unknown.
+
+Original publication date: June 11, 2026. Journal/source: Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2024-0265)
+
+PICO-T: Population: 98,892 adults with one of seven pain-provoking conditions and at least three opioid prescriptions in a national outpatient EHR database | Intervention: Recorded receipt of osteopathic manipulative treatment | Control: No recorded osteopathic manipulative treatment | Outcomes: OMT utilization prevalence and associations with age, sex, race, ethnicity, payer, pain conditions, and prescribed opioid dose | Trial type: Retrospective cross-sectional analysis of a national deidentified EHR database.
+
+Clinical influence score: 4.2/10 — The large sample identifies a measurable access gap relevant to multimodal pain care, but it provides no evidence of clinical benefit or opioid reduction.  
+Cited by: 0 (Crossref, as of November 30, 2026).  
+Citation score: 2.5/10 — No citations after several months and limited causal or outcome relevance.  
+Overall rank score: 3.8/10 — 75% clinical influence and 25% citation score.
+
+Audio status
+
+The natural-voice synthesis retry failed before generation: the connected Pollo AI account reports 0 available credits, a Free plan, and no active subscription. Therefore the required hypertension and osteopathic-utilization article MP3s, their HTML audio players and direct download links, and the combined November 30 Daily Audio Brief remain unavailable. The written brief and both evidence-detail entries were published; audio will be retried on the next run, and no robotic fallback was substituted.
+
+
+Editorial verification disclosure: V0 — no new source verification performed during archival preparation. Historical verification status unknown. No human certification claimed. Source: dist/briefs/2026-11-30.md. Historical narration source draft; audio not authorized.
