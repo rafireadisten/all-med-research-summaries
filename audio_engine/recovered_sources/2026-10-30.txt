@@ -1,0 +1,10 @@
+All Medicine — 2026-10-30
+STATUS: PARTIAL RECOVERY; NOT APPROVED FOR AUDIO GENERATION
+Provenance: historical ChatGPT conversation retrieval, December 10, 2026. Topic-level reconstruction, not verbatim original narration. Complete original daily text not retrieved. Clinical claims and links require verification.
+
+Draft narration:
+Today's recovered research topics include the multisociety statement on female-specific cardiovascular prevention, and the ASPIRED study of ambulatory monitoring after syncope.
+
+Reference leads (not for narration):
+https://doi.org/10.1161/CIR.0000000000001482
+https://doi.org/10.1056/NEJMoa2605812
