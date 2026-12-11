@@ -60,13 +60,14 @@ jobs:
           const home=readFileSync(dir+'index.html','utf8');
           const player=readFileSync(dir+'radio.html','utf8');
           const page=readFileSync(dir+'music.html','utf8');
+          assert.match(home,/src="prototype\/radio.html\?v=mix-1"/);
           for(const html of [home,player,page]){
             for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(m[1]);
           }
           assert.equal((home.match(/href="prototype\/music.html"/g)||[]).length,2);
-          assert.match(home,/allmed-radio-pause/);
-          assert.match(player,/allmed-radio-pause/);
-          assert.match(player,/allmed-radio-unlock/);
+          assert.doesNotMatch(home,/allmed-radio-pause|syncNarration/);
+          assert.doesNotMatch(player,/allmed-radio-pause|Narration playing/);
+          assert.doesNotMatch(player,/allmed-radio-unlock|locked/);
           assert.match(player,/id="next"/);
           assert.match(player,/preload="none"/);
           assert.doesNotMatch(player,/<audio[^>]*\bautoplay\b/);
