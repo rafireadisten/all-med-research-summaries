@@ -24,6 +24,8 @@ jobs:
           run-id: 48715215931
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: recovered-audio
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Validate and restore only batch 001
         run: |
           python3 - <<'PY'
