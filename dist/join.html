@@ -7,19 +7,32 @@
   <meta name="theme-color" content="#101212">
   <title>Join a board | All Medicine</title>
   <link rel="stylesheet" href="styles.css?v=join-1">
+  <script src="site.js?v=title-menu-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#join">Skip to joining information</a>
-  <header class="site-header">
+  <header class="site-header" id="top">
     <div class="page-width header-inner">
-      <a class="brand" href="./">All Medicine</a>
-      <nav class="join-nav" aria-label="Page navigation">
-        <a class="header-link" href="archive.html">Archive</a>
-        <a class="header-link" href="join.html" aria-current="page">Join</a>
-        <a class="header-link" href="#contact">Contact</a>
-      </nav>
+      <button class="brand" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-menu">All Medicine</button>
+      <a class="header-link" href="#contact">Contact</a>
     </div>
   </header>
+
+  <dialog id="site-menu" class="site-menu" aria-labelledby="site-menu-title">
+    <div class="site-menu-heading">
+      <h2 id="site-menu-title">All Medicine</h2>
+      <button class="dialog-close" type="button" aria-label="Close menu" autofocus>Close</button>
+    </div>
+    <nav aria-label="All Medicine menu">
+      <a href="./">Home</a>
+      <a href="./#daily-audio">Audio briefs</a>
+      <a href="archive.html#site-search">Written briefs</a>
+      <a href="archive.html">Archive</a>
+      <a href="./#method">How we review</a>
+      <a href="#join">Join</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </dialog>
 
   <main class="page-width join-page" id="join">
     <header class="archive-intro join-intro">
@@ -34,17 +47,17 @@
         <article class="card join-board">
           <h3>Medical Editorial Board</h3>
           <p>Contribute clinical perspective, evidence appraisal, source verification, and clear editorial review of medical research summaries.</p>
-          <a class="button button-secondary" href="mailto:rafi@readisten.com?subject=All%20Medicine%20%E2%80%94%20Medical%20Editorial%20Board">Express interest<span class="visually-hidden"> in the Medical Editorial Board</span></a>
+          <a class="join-link" href="mailto:rafi@readisten.com?subject=All%20Medicine%20%E2%80%94%20Medical%20Editorial%20Board">Express interest<span class="visually-hidden"> in the Medical Editorial Board</span></a>
         </article>
         <article class="card join-board">
           <h3>Design, Arts, and Engineering Board</h3>
           <p>Contribute to visual communication, illustration, audio, accessible experiences, and the technology that brings research to readers.</p>
-          <a class="button button-secondary" href="mailto:rafi@readisten.com?subject=All%20Medicine%20%E2%80%94%20Design%2C%20Arts%2C%20and%20Engineering%20Board">Express interest<span class="visually-hidden"> in the Design, Arts, and Engineering Board</span></a>
+          <a class="join-link" href="mailto:rafi@readisten.com?subject=All%20Medicine%20%E2%80%94%20Design%2C%20Arts%2C%20and%20Engineering%20Board">Express interest<span class="visually-hidden"> in the Design, Arts, and Engineering Board</span></a>
         </article>
         <article class="card join-board">
           <h3>Medical Research and Medical Design and Engineering Board</h3>
           <p>Connect medical research with design and engineering to develop useful tools, research methods, and ways to explain evidence.</p>
-          <a class="button button-secondary" href="mailto:rafi@readisten.com?subject=All%20Medicine%20%E2%80%94%20Medical%20Research%20and%20Medical%20Design%20and%20Engineering%20Board">Express interest<span class="visually-hidden"> in the Medical Research and Medical Design and Engineering Board</span></a>
+          <a class="join-link" href="mailto:rafi@readisten.com?subject=All%20Medicine%20%E2%80%94%20Medical%20Research%20and%20Medical%20Design%20and%20Engineering%20Board">Express interest<span class="visually-hidden"> in the Medical Research and Medical Design and Engineering Board</span></a>
         </article>
       </div>
     </section>
@@ -53,7 +66,14 @@
       <h2 id="contact-title">Contact us to join</h2>
       <p>Email <a href="mailto:rafi@readisten.com">rafi@readisten.com</a> with the board you’re interested in, a short introduction, your relevant experience, and how you’d like to contribute. You can include links to your work or a portfolio.</p>
       <p>Interested in more than one board? Mention each in your email.</p>
-      <a class="button button-primary" href="mailto:rafi@readisten.com?subject=All%20Medicine%20%E2%80%94%20Board%20membership%20inquiry">Email Rafi</a>
+      <p class="join-contact-label">Helpful details to include:</p>
+      <ul class="join-checklist">
+        <li>Which board you want to join</li>
+        <li>Your background and expertise</li>
+        <li>Examples of relevant work</li>
+        <li>Your expected availability</li>
+      </ul>
+      <a class="join-link" href="mailto:rafi@readisten.com?subject=All%20Medicine%20%E2%80%94%20Board%20membership%20inquiry">Email Rafi</a>
     </section>
   </main>
 
@@ -63,5 +83,12 @@
       <p><a href="./">Home</a> · <a href="archive.html">Research archive</a> · <a href="mailto:rafi@readisten.com">Contact: rafi@readisten.com</a></p>
     </div>
   </footer>
+
+  <nav class="bottom-nav" aria-label="Site navigation">
+    <a href="./">Home</a>
+    <a href="archive.html">Archive</a>
+    <a href="#join" aria-current="location">Join</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </body>
 </html>
