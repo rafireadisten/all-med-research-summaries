@@ -419,5 +419,320 @@
       "review_date": "2026-12-10",
       "reviewer": "AI research synthesis; no independent clinician review"
     }
+  },
+  {
+    "id": "2026-11-02",
+    "source": "2026-11-02.md",
+    "source_sha256": "d7ffecac0fc1f106e12ab9e887d078f4f5be5e4b7352b9ad5649bed161a7d76c",
+    "narration": "Audio draft. All Medicine, November 2, 2026. Today’s archived brief covers mindfulness training alongside opioid use disorder care, and a review of osteopathic treatment for migraine. The mindfulness trial used a small inpatient sample.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-03",
+    "source": "2026-11-03.md",
+    "source_sha256": "0f551abfa49a3a1a30fb8b88922f292b1a86d93ad80b78503fb92a2e5a6ea832",
+    "narration": "Audio draft. All Medicine, November 3, 2026. Today’s archived brief covers medication strategies after left atrial appendage closure, intensive exposure therapy for obsessive compulsive disorder, and kinesiology tape for knee pain. The cardiology trial studied one device.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-04",
+    "source": "2026-11-04.md",
+    "source_sha256": "94dd101a4ef4c1f3ff03073cc075e337ce820ce773f44f3c925ad81f64c07062",
+    "narration": "Audio draft. All Medicine, November 4, 2026. Today’s archived brief covers earlier valve replacement for selected adults with moderate aortic stenosis, late-window stroke thrombectomy, and manual treatment for chronic low back pain. Both procedural studies used selected populations.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-05",
+    "source": "2026-11-05.md",
+    "source_sha256": "e2d16dc271bb87ee01e13752abe5a8343953df2124f0a3c37b27b54827f7851c",
+    "narration": "Audio draft. All Medicine, November 5, 2026. Today’s archived brief covers a maternal mental health chatbot, shoulder injury after vaccination, and remote cardiology referrals. The edition also covers integrated addiction care and a study of manual therapy for depression.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-06",
+    "source": "2026-11-06.md",
+    "source_sha256": "020a555baf64b8676d37d5496329182ce6a932d39f5b92efa3724db40c422edf",
+    "narration": "Audio draft. All Medicine, November 6, 2026. Today’s archived brief covers newborn vitamin K, cataract preoperative testing, molecular testing in rural lung cancer care, and thrombectomy for mild stroke. The stroke study addresses a specifically selected population.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-07",
+    "source": "2026-11-07.md",
+    "source_sha256": "812de71233472b946bd1b56274dab42e7e56703c9e9295dfa34fad50d17e85c1",
+    "narration": "Audio draft. All Medicine, November 7, 2026. Today’s archived brief covers severe triglyceride elevation, endocrine treatment for breast cancer in older adults, bladder medicines and dementia, and inhaled sedation in intensive care.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-08",
+    "source": "2026-11-08.md",
+    "source_sha256": "3f1441d24bd2f7e2fea7f501c1da4add0ea1c39f943e04af3951bb50b6ed3361",
+    "narration": "Audio draft. All Medicine, November 8, 2026. Today’s archived brief covers lipoprotein A treatment, statin discontinuation in older adults, and blood pressure targets in diabetes and after stroke. The individual trials answer different prevention questions.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-09",
+    "source": "2026-11-09.md",
+    "source_sha256": "feb153db3ecf7ef08353648696fc8bfc3ed054b3159f1cd5ca2b0672a278faee",
+    "narration": "Audio draft. All Medicine, November 9, 2026. Today’s archived brief covers team-based hypertension treatment, stable coronary disease, atrial fibrillation ablation, and pacing for heart block. There is also a look at community cardiac arrest response.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-10",
+    "source": "2026-11-10.md",
+    "source_sha256": "e31f0f23252ec0387e01560aa683a4862c35fb8445968f057989766edbe05a78",
+    "narration": "Audio draft. All Medicine, November 10, 2026. Today’s archived brief covers oral weight treatment in obstructive sleep apnea and a trial in drug-resistant focal epilepsy. The sleep apnea studies excluded people with diabetes.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-11",
+    "source": "2026-11-11.md",
+    "source_sha256": "8e2dfed300a759c464c57f4de2fcf284732a050a49f526f2f05a76b94670ccb1",
+    "narration": "Audio draft. All Medicine, November 11, 2026. Today’s archived brief covers knee pain and obesity, inhaled steroids in sickle cell disease, and inpatient kidney injury after ibuprofen. The sickle cell trial was small and centered on a biomarker.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-12",
+    "source": "2026-11-12.md",
+    "source_sha256": "1e2393ddc6de6a513ab313c6587804321a260286b80d6bee05e794d9040ad522",
+    "narration": "Audio draft. All Medicine, November 12, 2026. Today’s archived brief covers anti-inflammatory therapy in cardiovascular disease with chronic kidney disease, fracture prevention medication, and structured home visits for child safety. The fracture comparison was observational.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-13",
+    "source": "2026-11-13.md",
+    "source_sha256": "6e4077f0bc6d5c423beb2b01211ee5e60bf34f8fae696cb0de507bdf373b1dc9",
+    "narration": "Audio draft. All Medicine, November 13, 2026. Today’s archived brief covers nutrition support during cancer treatment, aspirin for preeclampsia prevention, and intensive rehabilitation for preschool children with cerebral palsy. The rehabilitation trial was small.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-14",
+    "source": "2026-11-14.md",
+    "source_sha256": "e866e197cd30bcbe9d6b61172cc5c733ffe04b3936f576b0ff5e54203a87f0f8",
+    "narration": "Audio draft. All Medicine, November 14, 2026. Today’s archived brief covers blood pressure medicines before surgery, HPV vaccine outreach, ADHD classroom interventions, and clot prevention after joint replacement. These assess distinct clinical decisions.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-15",
+    "source": "2026-11-15.md",
+    "source_sha256": "b2e8a0c447ef1da0ba65a3104ff53aa30d05d92b37ee099a9bcfc6340f860ba8",
+    "narration": "Audio draft. All Medicine, November 15, 2026. Today’s archived brief covers type two diabetes consensus guidance, GLP-one medicines around pregnancy and lactation, and secondary stroke prevention. Consensus guidance and randomized trials answer different questions.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-16",
+    "source": "2026-11-16.md",
+    "source_sha256": "01738b5894e571c732324115a0228c1eeedf8a767ec84a8b3813a7b7de460bf0",
+    "narration": "Audio draft. All Medicine, November 16, 2026. Today’s archived brief covers asthma guidance, personalized immunotherapy after melanoma surgery, and tirzepatide in adolescent obesity. The cancer study concerns a selected surgical population.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-17",
+    "source": "2026-11-17.md",
+    "source_sha256": "1bac1df1a6f22d3ff0a0b4aca6b95e52095926ce26d492ad0c9d0b34f749b07c",
+    "narration": "Audio draft. All Medicine, November 17, 2026. Today’s archived brief covers seasonal immunization guidance, GLP-one use after an insurance coverage change, and mobility interventions for older hospital patients. Policy and treatment studies should be interpreted separately.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-18",
+    "source": "2026-11-18.md",
+    "source_sha256": "2a953c551d467702acf3d3854e8164c92e67f9537795dccd2171ea15fa4f43b0",
+    "narration": "Audio draft. All Medicine, November 18, 2026. Today’s archived brief covers semaglutide in younger children, knee replacement eligibility, and the evaluation of suspected aortic dissection. The edition also reviews research on early Parkinson disease and sepsis.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-19",
+    "source": "2026-11-19.md",
+    "source_sha256": "dd64121c2f09da6eafbc8fb039526a54cac35e940b3329eab12b8eaef74d4044",
+    "narration": "Audio draft. All Medicine, November 19, 2026. Today’s archived brief covers autoimmune lung disease guidance, maternal anemia and acute heart failure, and conversations about vaccination. Many recommendations in the lung disease guideline rely on lower-certainty evidence.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-20",
+    "source": "2026-11-20.md",
+    "source_sha256": "f9e9844e2d23ab609032a8edb12f90621858074e0e3e94e1d6e6414d64126a5a",
+    "narration": "Audio draft. All Medicine, November 20, 2026. Today’s archived brief covers lipid lowering, pediatric imaging, infant formula, and cognitive care. The imaging study was observational and could not eliminate confounding.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-21",
+    "source": "2026-11-21.md",
+    "source_sha256": "1b871df4125610638803e0d4d6f82d1f12894d75718f3502050a8255dc6c4ce0",
+    "narration": "Audio draft. All Medicine, November 21, 2026. Today’s archived brief covers weekly basal insulin in pediatric diabetes, Agent Orange exposure and Parkinson disease, and sports betting policy and mental health care. The exposure studies cannot establish individual causation.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  {
+    "id": "2026-11-22",
+    "source": "2026-11-22.md",
+    "source_sha256": "79d19ef1453f71717d2e75645fc2c1b2eb47346583b696b0bee3b3fcb878ec9d",
+    "narration": "Audio draft. All Medicine, November 22, 2026. Today’s archived brief covers medication comparisons for obsessive compulsive disorder and a review of beta blockers in cocaine-associated cardiovascular disease. The OCD trials were short and comparisons were often indirect.\n\nVerification: V0. AI adapted the written brief without a new check of the original sources.",
+    "approved": false,
+    "release_as_draft": true,
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
   }
 ]
