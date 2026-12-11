@@ -91,7 +91,11 @@ function renderDayAudio(container, date) {
       ${entry.provider === "ElevenLabs" ? '<p class="audio-empty">AI narration · ElevenLabs</p>' : ""}
       ${audioControls(entry.file, entry.title)}${audioDraftDetails(entry)}`
     : `<p>No audio brief is available for this date yet.</p>`}
-    ${written ? `<a class="audio-source" href="${escapeHtml(written.file)}">Read the written brief and references</a>` : ""}`;
+    ${written ? `<div class="audio-readalong">
+      <h4>Highlighted date brief</h4>
+      <p>${escapeHtml(written.summary)}</p>
+      <a class="audio-source" href="${escapeHtml(written.file)}">Read the written brief and references</a>
+    </div>` : ""}`;
   const player = container.querySelector("audio");
   player?.addEventListener("error", () => {
     const unavailable = document.createElement("p");
