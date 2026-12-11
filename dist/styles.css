@@ -533,3 +533,10 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 #today-audio { margin-top: .5rem; }
 #today-audio, #today-audio a { color: var(--text); }
 #today-audio p + p { margin-top: .25rem; }
+
+.hero-brief-link {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: underline;
+}
+.hero-brief-link:hover { text-decoration-thickness: 2px; }
