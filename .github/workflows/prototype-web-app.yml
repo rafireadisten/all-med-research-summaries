@@ -1,0 +1,92 @@
+name: Prototype Web App - Dual Audio Engine
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'dist/prototype/**'
+      - 'dist/briefs-app.js'
+      - 'scripts/stage-pages.mjs'
+      - '.github/workflows/prototype-web-app.yml'
+  pull_request:
+    paths:
+      - 'dist/prototype/**'
+      - 'dist/briefs-app.js'
+      - 'scripts/stage-pages.mjs'
+      - '.github/workflows/prototype-web-app.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  brief-audio:
+    name: "Engine 1 - Evidence brief narration"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage approved content
+        run: node scripts/stage-pages.mjs
+      - name: Check narration integration and released assets
+        run: |
+          node --check pages-ready/briefs-app.js
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync,existsSync} from 'node:fs';
+          const home=readFileSync('pages-ready/prototype/index.html','utf8');
+          const index=JSON.parse(readFileSync('pages-ready/audio/index.json','utf8'));
+          assert.match(home,/id="today-audio"/);
+          assert.match(home,/id="audio-week-player"/);
+          assert.match(home,/src="briefs-app\.js/);
+          for(const entry of Object.values(index)){
+            assert.match(entry.file,/^audio\/[\w-]+\.mp3$/);
+            assert.ok(existsSync('pages-ready/'+entry.file),entry.file);
+          }
+          console.log('Validated '+Object.keys(index).length+' indexed narrations');
+          JS
+  music-radio:
+    name: "Engine 2 - Musopen classical radio"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate radio module and priority integration
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          import vm from 'node:vm';
+          const home=readFileSync('dist/prototype/index.html','utf8');
+          const radio=readFileSync('dist/prototype/radio.html','utf8');
+          for(const html of [home,radio]){
+            for(const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(match[1]);
+          }
+          assert.match(home,/src="prototype\/radio.html"/);
+          assert.match(home,/allmed-radio-pause/);
+          assert.match(radio,/allmed-radio-pause/);
+          assert.match(radio,/https:\/\/live\.musopen\.org:8085\/streamvbr0/);
+          assert.match(radio,/preload="none"/);
+          assert.doesNotMatch(radio,/<audio[^>]*\bautoplay\b/);
+          assert.match(radio,/id="play"/);
+          assert.match(radio,/id="pause"/);
+          console.log('Static checks passed; browser playback remains separate.');
+          JS
+      - name: Probe external stream (diagnostic only)
+        continue-on-error: true
+        run: |
+          set +e
+          curl --location --connect-timeout 8 --max-time 15 --max-filesize 2097152 --dump-header /tmp/radio-headers --output /tmp/radio-sample 'https://live.musopen.org:8085/streamvbr0'
+          result=$?
+          set -e
+          cat /tmp/radio-headers || true
+          if test -s /tmp/radio-sample; then
+            file /tmp/radio-sample
+          else
+            echo "::warning::No stream bytes received; curl exit $result"
+            exit 1
+          fi
+  prototype:
+    name: Dual audio integration checks
+    needs: [brief-audio, music-radio]
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Both static engine checks passed. Live playback requires a browser test; deployment is managed by the existing Pages workflow."
