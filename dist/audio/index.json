@@ -695,5 +695,13 @@
       "reviewer": "AI adaptation",
       "references": []
     }
+  },
+  "2026-12-11": {
+    "file": "audio/2026-12-11-24562715d55c0ca5.mp3",
+    "fingerprint": "24562715d55c0ca58eb5f0412bd8bfd67bdabf7c5c981a0cfdc6437e8fa05c3a",
+    "source_sha256": "2abc328902686fb3240e9df5678a5938b19a043e7ef777e31284d4087b7ee73b",
+    "provider": "ElevenLabs",
+    "publication_status": "approved",
+    "narration_mode": "full-text"
   }
 }
