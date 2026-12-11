@@ -2,6 +2,92 @@
   "2026-12-08": {
     "file": "audio/2026-12-08-abe0986220c67e7b.mp3",
     "fingerprint": "abe0986220c67e7bd082aeecb6a60ef7ca852af43f0129a9cb08a7cd94075537",
-    "source_sha256": "ce3fe2b8156d13c45abc63f65ae5d309ebb0782f2892765945145b9669ca9f08"
+    "source_sha256": "ce3fe2b8156d13c45abc63f65ae5d309ebb0782f2892765945145b9669ca9f08",
+    "provider": "ElevenLabs",
+    "publication_status": "reviewed"
+  },
+  "2026-12-07": {
+    "file": "audio/2026-12-07-d3f8f9993ce2e982.mp3",
+    "fingerprint": "d3f8f9993ce2e982d5a3f6d3181ef3c972cd5ffcf55e1ec1f9a851c91a522993",
+    "source_sha256": "fc2bfc779ac5f7890f2aab33185218cf6d8a4bb5021ae64f9f1f7a22c2e5ef87",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "Accessible original article records, abstracts or official guidance for the points read; full-text reviews were limited",
+      "references": [
+        "https://doi.org/10.1001/jama.2026.27662",
+        "https://doi.org/10.1001/jama.2026.19722",
+        "https://doi.org/10.1515/jom-2024-0183"
+      ],
+      "review_date": "2026-12-10",
+      "reviewer": "AI source check; no independent clinician review recorded"
+    }
+  },
+  "2026-12-09": {
+    "file": "audio/2026-12-09-9553939db0b042ae.mp3",
+    "fingerprint": "9553939db0b042aee2b4bc955cc5a5ab25bff3addb0777593910a8d9084f39b2",
+    "source_sha256": "f163490bfa5d5a594ad3377ec4b42894b8c9ae1c7e8bbe5991f17b8e51509d71",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "Accessible original article records, abstracts or official guidance for the points read; full-text reviews were limited",
+      "references": [
+        "https://doi.org/10.1001/jama.2026.25893",
+        "https://doi.org/10.1001/jamanetworkopen.2026.47723",
+        "https://doi.org/10.1001/jama.2026.21764",
+        "https://doi.org/10.1002/jhm.70551",
+        "https://doi.org/10.1097/CCM.0000000000007341",
+        "https://doi.org/10.1515/jom-2026-0115"
+      ],
+      "review_date": "2026-12-10",
+      "reviewer": "AI source check; no independent clinician review recorded"
+    }
+  },
+  "2026-12-10": {
+    "file": "audio/2026-12-10-be76887da1fe66d5.mp3",
+    "fingerprint": "be76887da1fe66d5e3d6926dc0c43555e2982948ef1a3bc8d2af35f3f976e632",
+    "source_sha256": "e5513b3c0c72b2eef2177b021e268cdc2217f976db87fe701e7ff03833cb4f73",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "Accessible original article records, abstracts or official guidance for the points read; full-text reviews were limited",
+      "references": [
+        "https://doi.org/10.1001/jama.2026.22665",
+        "https://doi.org/10.1001/jama.2026.20682",
+        "https://doi.org/10.1001/jama.2026.21776",
+        "https://doi.org/10.1164/rccm.202410-2096ST",
+        "https://doi.org/10.1001/jama.2026.24529",
+        "https://doi.org/10.1001/jama.2026.23893",
+        "https://doi.org/10.1001/jamapsychiatry.2026.3925",
+        "https://doi.org/10.1001/jama.2026.21381",
+        "https://doi.org/10.1002/jhm.70567",
+        "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-in-infants-and-children/",
+        "https://doi.org/10.1515/jom-2025-0226",
+        "https://doi.org/10.1007/s00134-026-08668-z"
+      ],
+      "review_date": "2026-12-10",
+      "reviewer": "AI source check; no independent clinician review recorded"
+    }
+  },
+  "2026-12-05": {
+    "file": "audio/2026-12-05-0593147fd7cfda49.mp3",
+    "fingerprint": "0593147fd7cfda490cfef7c7a110f54de0031d7b61f1885ee3a7d5755ea9ab1c",
+    "source_sha256": "6bfe56d474db23238d82c289bfeb02d96f0afd538ea37d1c004e22098b8ae265",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1001/jamanetworkopen.2026.47291",
+        "https://doi.org/10.1001/jamanetworkopen.2026.47345",
+        "https://doi.org/10.1515/jom-2025-0076"
+      ]
+    }
   }
 }
