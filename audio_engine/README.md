@@ -1,4 +1,43 @@
-# Audio Engine v0.1
-Set Actions secret ELEVENLABS_API_KEY and variable ELEVENLABS_VOICE_ID. Select a licensed voice. Set AUDIO_ENABLED to true only after review. The daily workflow runs at 12:00 UTC (7 AM EST / 8 AM EDT); manual dispatch is also supported after merge. No API calls occur with an empty queue.
-Add approved records to approved.json: id (matching dist/briefs.js), source (filename under dist/briefs), source_sha256 (SHA-256 of exact source bytes), narration (reviewed plain-text script, max 5000 characters), approved (true). Do not include patient data or unlicensed text. Clinician must verify numerical values, PICO, limitations and citations against originals before approval. Source changes invalidate approval. Longer reviews require future chunking support. No automatic clinical approval or script generation.
-The workflow stores MP3 and index in dist/audio; existing written briefs remain untouched. Serve dist via an authorized static host. Private repository is not automatically a public website; do not publish private archive without separate authorization. Existing canonical ChatGPT Site is not updated by this workflow. API charges may occur on failed runs; no automatic HTTP retries. Set provider-side credit cap. Old MP3 versions remain archived. 
+# Daily ElevenLabs audio
+
+Owner activation authorized December 10, 2026. GitHub Actions uses the existing
+`ELEVENLABS_API_KEY` secret, `ELEVENLABS_VOICE_ID` variable, and `AUDIO_ENABLED=true`.
+The configured voice must be licensed for this use.
+
+## Add each new daily edition
+
+1. Finalize the written source in `dist/briefs/` and its matching ID in `dist/briefs.js`.
+2. Write a plain-text narration of at most 5,000 characters: opening, selected study
+   findings and absolute numbers, practical relevance, limitations, closing, and
+   the actual verification disclosures required by `EDITORIAL_POLICY.md`.
+3. Stage it: `python3 audio_engine/prepare.py YYYY-MM-DD YYYY-MM-DD.md /path/to/narration.txt`.
+   This computes the source hash and adds an **unapproved** candidate.
+4. Complete the narration review. A clinician must verify numbers, PICO,
+   limitations, and citations against originals before setting `approved: true`
+   in `audio_engine/approved.json`. Do not include patient data or unlicensed text.
+5. Commit and push. Approved queue/source changes on main trigger generation.
+   Daily catch-up runs at 12:00 UTC (7 AM EST / 8 AM EDT); manual dispatch is also
+   supported. Source changes invalidate approval and fail before billable calls.
+
+## Generation and delivery
+
+The engine uses ElevenLabs Flash v2.5 and MP3 output. The **project budget** is
+5,000 characters per run (across pending scripts), even though the provider model
+supports longer input. Over-budget scripts are deferred; split longer reviews
+into separately reviewed editions for now. No automatic clinical approval or
+script generation is performed. Existing recordings are reused when source,
+script, voice, and model match. No synthesis request occurs with an empty queue.
+
+MP3s are validated with ffmpeg, archived under `dist/audio`, and indexed in
+`dist/audio/index.json`. Old versions remain archived. The audio workflow saves
+an artifact, commits generated output, and its successful completion triggers
+the existing GitHub Pages deployment. The homepage and brief archive load the
+manifest and show the latest available recording with its matching written brief.
+This does not update the separate canonical ChatGPT Site.
+
+API charges can occur on failed runs; there are no automatic HTTP retries. Keep
+a provider-side credit cap. A successful run with zero new recordings means the
+queue was empty, unapproved, deferred, or already generated; it does not prove
+that new synthesis credits are available. Check Actions logs for the outcome.
+
+Tests: `python3 -m unittest discover -s audio_engine -p 'test_*.py'`.

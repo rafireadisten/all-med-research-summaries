@@ -51,7 +51,7 @@ function linkDialog(dialog) {
 
 async function readJson(path) {
   try {
-    const response = await fetch(path);
+    const response = await fetch(path, { cache: "no-cache" });
     return response.ok ? await response.json() : null;
   } catch {
     return null;

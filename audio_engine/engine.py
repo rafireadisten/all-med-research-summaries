@@ -15,6 +15,22 @@ def run(root=ROOT, synth=None):
     voice = os.getenv('ELEVENLABS_VOICE_ID', '')
     model = 'eleven_flash_v2_5'
     budget = min(5000, int(os.getenv('AUDIO_MAX_CHARS', '5000')))
+    if budget < 1:
+        raise ValueError('AUDIO_MAX_CHARS must be positive')
+    # Validate every approval before making any billable requests.
+    for item in queue:
+        if item.get('approved') is not True:
+            continue
+        if not re.fullmatch(r'[a-zA-Z0-9_-]{1,80}', item['id']):
+            raise ValueError('Invalid brief ID')
+        source = (root/'dist/briefs'/item['source']).resolve()
+        if source.parent != (root/'dist/briefs').resolve():
+            raise ValueError('Invalid source')
+        if digest(source.read_bytes()) != item['source_sha256']:
+            raise ValueError('Source changed; review again')
+        if not isinstance(item.get('narration'), str) or not item['narration'].strip():
+            raise ValueError('Empty narration')
+    generated = 0
     for item in queue:
         if item.get('approved') is not True:
             continue
@@ -33,12 +49,15 @@ def run(root=ROOT, synth=None):
         filename = ident+'-'+fingerprint[:16]+'.mp3'
         target = out/filename
         if records.get(ident, {}).get('fingerprint') == fingerprint and target.is_file():
+            print('Already generated:', ident)
             continue
         if len(script) > budget:
             print('Deferred:', ident)
             continue
         if not re.fullmatch(r'[a-zA-Z0-9_-]+', voice):
             raise ValueError('Set ELEVENLABS_VOICE_ID')
+        if synth is None and not os.getenv('ELEVENLABS_API_KEY'):
+            raise ValueError('Set ELEVENLABS_API_KEY')
         budget -= len(script)
         data = (synth or generate)(script, voice, model)
         with tempfile.NamedTemporaryFile(dir=out, suffix='.mp3', delete=False) as tmp:
@@ -49,10 +68,13 @@ def run(root=ROOT, synth=None):
             temp.replace(target)
         finally:
             temp.unlink(missing_ok=True)
-        records[ident] = {'file':'audio/'+filename,'fingerprint':fingerprint,'source_sha256':item['source_sha256']}
+        records[ident] = {'file':'audio/'+filename,'fingerprint':fingerprint,'source_sha256':item['source_sha256'],'provider':'ElevenLabs'}
         pending = index.with_suffix('.tmp')
         pending.write_text(json.dumps(records, indent=2)+'\n')
         pending.replace(index)
+        generated += 1
+        print('Generated:', ident)
+    print('Audio run complete:', generated, 'new recording(s)')
 
 def generate(text, voice, model):
     req = urllib.request.Request('https://api.elevenlabs.io/v1/text-to-speech/'+voice+'?output_format=mp3_44100_128',

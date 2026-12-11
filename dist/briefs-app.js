@@ -9,6 +9,7 @@ const moreBriefs = document.querySelector("#more-briefs");
 const briefDialog = document.querySelector("#brief-dialog");
 const briefContent = document.querySelector("#brief-dialog-content");
 const recordingPaths = new Map();
+const elevenLabsRecordings = new Set();
 const briefPageSize = 6;
 let visibleBriefs = briefPageSize;
 let currentBriefRequest;
@@ -48,7 +49,9 @@ function renderAudioEditions() {
     <article class="audio-entry">
       <time datetime="${escapeHtml(brief.date)}">${formatDate(brief.date)}</time>
       <h3>${escapeHtml(brief.title)}</h3>
+      ${elevenLabsRecordings.has(brief.id) ? '<p>AI narration · ElevenLabs</p>' : ''}
       ${audioControls(recordingPaths.get(brief.id), brief.title)}
+      <a href="${escapeHtml(brief.file)}" target="_blank" rel="noopener">Read matching brief and references</a>
     </article>`).join("");
   document.querySelector("#audio-empty").hidden = available.length > 0;
 }
@@ -63,6 +66,7 @@ async function openBrief(brief) {
       <span>${escapeHtml(brief.type)}</span></p>
     <h2 id="brief-dialog-title">${escapeHtml(brief.title)}</h2>
     ${audio ? audioControls(audio, brief.title) : ""}
+    ${elevenLabsRecordings.has(brief.id) ? '<p>AI narration generated with ElevenLabs. Consult the written brief for references and review disclosures.</p>' : ''}
     <pre class="brief-full-text" aria-busy="true">Loading brief…</pre>
     <a class="source-link" href="${address}" target="_blank" rel="noopener">Open original brief</a>
   </article>`;
@@ -106,6 +110,7 @@ Promise.all([audioFiles, generatedBriefAudio]).then(([archivedAudio, generatedAu
     const file = generatedAudio?.[brief.id]?.file;
     if (typeof file === "string" && /^audio\/[\w-]+\.mp3$/.test(file)) {
       recordingPaths.set(brief.id, file);
+      elevenLabsRecordings.add(brief.id);
     } else if (archivedAudio.has(brief.audio)) {
       recordingPaths.set(brief.id, brief.audio);
     }
