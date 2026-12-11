@@ -491,9 +491,34 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 }
 .site-menu-heading { display: flex; gap: .75rem; align-items: center; justify-content: space-between; }
 .site-menu-heading h2 { font-size: 1.5rem; }
-.site-menu nav { display: grid; gap: .4rem; margin-top: 1.25rem; }
-.site-menu nav a { color: var(--text); background: var(--background); padding: .85rem; text-decoration: none; }
-.site-menu nav a:hover { background: var(--elevated); }
+.site-menu .dialog-close {
+  width: auto;
+  padding: 0 .15rem;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: .9rem;
+}
+.site-menu nav {
+  display: grid;
+  justify-items: start;
+  gap: .2rem;
+  margin-top: 1rem;
+}
+.site-menu nav a {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--text);
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+.site-menu nav a:hover,
+.site-menu .dialog-close:hover {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: .24em;
+}
 @media (prefers-reduced-motion: no-preference) {
   .site-menu[open] { animation: am-menu-slide-in 200ms ease-out; }
   @keyframes am-menu-slide-in { from { transform: translateX(-100%); } }
