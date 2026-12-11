@@ -443,27 +443,27 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 /* Let the landscape reach the viewport edge while the caption follows the text grid. */
 .hero {
   --art-bleed: max(var(--page-gutter), calc((100vw - var(--width)) / 2));
-  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
-  grid-template-areas: "landscape introduction";
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "landscape" "introduction";
   gap: clamp(1.5rem, 4vw, 4rem);
   padding-block-start: 0;
 }
-.hero-copy { grid-area: introduction; padding-block-start: clamp(1.5rem, 4vw, 3.5rem); }
+.hero-copy { grid-area: introduction; padding-block-start: 0; }
 .hero-art {
   grid-area: landscape;
   align-self: start;
-  margin-inline-start: calc(-1 * var(--art-bleed));
+  margin-inline: calc(-1 * var(--art-bleed));
   border: 0;
   background: transparent;
 }
 .hero-art img {
   aspect-ratio: 1.65;
   object-position: center;
-  border-right: 1px solid var(--line);
+  height: clamp(13rem, 30vw, 29rem);
   mask-image: linear-gradient(to right, transparent 0, #000 clamp(0.75rem, 2.5vw, 1.75rem));
 }
 .hero-art figcaption {
-  margin-inline-start: var(--art-bleed);
+  margin-inline: var(--art-bleed);
   padding-inline: 0;
   border-top: 1px solid var(--line);
 }
