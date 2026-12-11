@@ -1,0 +1,45 @@
+name: ALL Music - ElevenLabs Private Review
+
+# Copy this workflow and scripts/generate_music.py into a PRIVATE review repository.
+# Public repository runs are deliberately blocked.
+on:
+  workflow_dispatch:
+    inputs:
+      approve_generation:
+        description: 'Approve one 300-second track (estimated $0.75)'
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: allmed-music-request-001
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: inputs.approve_generation == true && github.event.repository.private == true && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment: music-review
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install audio validation tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Generate once
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          umask 077
+          python scripts/generate_music.py --approve --output-dir "${RUNNER_TEMP}/allmed-music-review"
+      - name: Retain for private review
+        uses: actions/upload-artifact@v4
+        with:
+          name: allmed-music-review-001
+          path: ${{ runner.temp }}/allmed-music-review/
+          retention-days: 7
+          if-no-files-found: error
