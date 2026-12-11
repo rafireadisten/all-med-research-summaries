@@ -1,6 +1,7 @@
 """Generate reviewed recordings or explicitly labeled audio drafts."""
-import hashlib, json, os, re, subprocess, tempfile, urllib.request, urllib.error
+import hashlib, json, os, re, shutil, urllib.request, urllib.error
 from pathlib import Path
+from full_text import eligible_dates, speech_text, split_speech, record_full_text, write_validated_audio
 
 ROOT = Path(__file__).resolve().parents[1]
 def digest(data):
@@ -30,13 +31,19 @@ def run(root=ROOT, synth=None):
     voice = os.getenv('ELEVENLABS_VOICE_ID', '')
     model = 'eleven_flash_v2_5'
     budget = min(5000, int(os.getenv('AUDIO_MAX_CHARS', '5000')))
+    chunk_limit = budget
     if budget < 1:
         raise ValueError('AUDIO_MAX_CHARS must be positive')
     # Validate all eligible records before making any billable requests.
+    dates = eligible_dates(root)
+    full_items = []
+    for day in dates:
+        blob = (root/'dist/briefs'/f'{day}.txt').read_bytes()
+        full_items.append((day, digest(blob), speech_text(blob.decode('utf-8'))))
     pending_items = []
     for item in queue:
         status = publication_status(item)
-        if status is None:
+        if status is None or item.get('id') in dates:
             continue
         if not re.fullmatch(r'[a-zA-Z0-9_-]{1,80}', item['id']):
             raise ValueError('Invalid brief ID')
@@ -48,7 +55,39 @@ def run(root=ROOT, synth=None):
         if not isinstance(item.get('narration'), str) or not item['narration'].strip():
             raise ValueError('Empty narration')
         pending_items.append((item,status))
+    def synthesize(script):
+        if not re.fullmatch(r'[a-zA-Z0-9_-]+', voice):
+            raise ValueError('Set ELEVENLABS_VOICE_ID')
+        if synth is None and not os.getenv('ELEVENLABS_API_KEY'):
+            raise ValueError('Set ELEVENLABS_API_KEY')
+        return (synth or generate)(script, voice, model)
+
     generated = 0
+    for ident, source_hash, script in full_items:
+        fingerprint = digest(json.dumps(
+            ['full-text-v1', source_hash, script, voice, model, chunk_limit],
+            ensure_ascii=False,
+        ).encode())
+        filename = ident+'-'+fingerprint[:16]+'.mp3'
+        target = out/filename
+        progress = out/'.narration-progress'/fingerprint
+        record = {'file':'audio/'+filename, 'fingerprint':fingerprint,
+                  'source_sha256':source_hash, 'provider':'ElevenLabs',
+                  'publication_status':'approved', 'narration_mode':'full-text'}
+        if records.get(ident) == record and target.is_file():
+            print('Already generated:', ident)
+            continue
+        budget, complete = record_full_text(
+            split_speech(script, chunk_limit), target, progress, budget, synthesize,
+        )
+        if not complete:
+            print('Full text pending:', ident)
+            break
+        records[ident] = record
+        write_index(index, records)
+        shutil.rmtree(progress)
+        generated += 1
+        print('Generated full text:', ident)
     for item,status in pending_items:
         ident = item['id']
         if not re.fullmatch(r'[a-zA-Z0-9_-]{1,80}', ident):
@@ -77,20 +116,8 @@ def run(root=ROOT, synth=None):
         if len(script) > budget:
             print('Deferred:', ident)
             continue
-        if not re.fullmatch(r'[a-zA-Z0-9_-]+', voice):
-            raise ValueError('Set ELEVENLABS_VOICE_ID')
-        if synth is None and not os.getenv('ELEVENLABS_API_KEY'):
-            raise ValueError('Set ELEVENLABS_API_KEY')
         budget -= len(script)
-        data = (synth or generate)(script, voice, model)
-        with tempfile.NamedTemporaryFile(dir=out, suffix='.mp3', delete=False) as tmp:
-            tmp.write(data)
-            temp = Path(tmp.name)
-        try:
-            subprocess.run(['ffmpeg','-v','error','-xerror','-i',str(temp),'-f','null','-'],check=True)
-            temp.replace(target)
-        finally:
-            temp.unlink(missing_ok=True)
+        write_validated_audio(target, synthesize(script))
         records[ident] = record
         write_index(index, records)
         generated += 1

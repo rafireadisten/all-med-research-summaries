@@ -1,33 +1,18 @@
 import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { runInNewContext } from "node:vm";
+import { isReleased, readBriefIndex } from "./brief-release.mjs";
 
-const editorialStart = "2026-12-11";
 const sourceDir = path.resolve("dist");
 const releaseDir = path.resolve("pages-ready");
 const generatedPath = /^audio\/[\w-]+-[a-f0-9]{16}\.mp3$/;
 
-function isReleased(brief, text) {
-  const lines = text.replaceAll("**", "").split(/\r?\n/);
-  const opening = [brief.summary ?? "", ...lines.slice(0, 8)];
-  if (opening.some(line => /^\s*(?:>\s*)?(?:research draft\b|publication approval:\s*HOLD\b)/i.test(line))) return false;
-  if (brief.date < editorialStart) return true;
-  return lines.slice(-16).some(line => /^\s*(?:[>\-]\s*)?Publication approval:\s*AUTO-APPROVED\s*$/.test(line));
-}
-
 if (existsSync(releaseDir)) throw new Error("Use a fresh pages-ready directory");
-const sandbox = { window: Object.create(null) };
-runInNewContext(readFileSync(path.join(sourceDir, "briefs.js"), "utf8"), sandbox, { timeout: 1000 });
-const briefs = sandbox.window.BRIEFS;
-if (!Array.isArray(briefs)) throw new Error("Brief index is missing");
+const briefs = readBriefIndex(sourceDir);
 
 const published = [];
 const sourceBriefs = new Map();
 for (const brief of briefs) {
-  if (!/^briefs\/[\w-]+\.(?:md|txt)$/.test(brief.file) || !/^\d{4}-\d{2}-\d{2}$/.test(brief.date)) {
-    throw new Error(`Invalid brief metadata: ${brief.id}`);
-  }
   const source = readFileSync(path.join(sourceDir, brief.file));
   sourceBriefs.set(brief.id, { brief, hash: createHash("sha256").update(source).digest("hex") });
   if (!isReleased(brief, source.toString("utf8"))) continue;
@@ -36,7 +21,8 @@ for (const brief of briefs) {
 
 cpSync(sourceDir, releaseDir, {
   recursive: true,
-  filter: file => file !== path.join(sourceDir, "briefs"),
+  filter: file => file !== path.join(sourceDir, "briefs") &&
+    file !== path.join(sourceDir, "audio", ".narration-progress"),
 });
 mkdirSync(path.join(releaseDir, "briefs"));
 for (const brief of published) cpSync(path.join(sourceDir, brief.file), path.join(releaseDir, brief.file));

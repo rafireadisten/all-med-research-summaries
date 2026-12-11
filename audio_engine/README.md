@@ -4,33 +4,34 @@ Owner activation authorized December 10, 2026. GitHub Actions uses the existing
 `ELEVENLABS_API_KEY` secret, `ELEVENLABS_VOICE_ID` variable, and `AUDIO_ENABLED=true`.
 The configured voice must be licensed for this use.
 
-## Add each new daily edition
+## Daily editions from December 11, 2026
 
-1. Finalize the written source in `dist/briefs/` and its matching ID in `dist/briefs.js`.
-2. Write a plain-text narration of at most 5,000 characters: opening, selected study
-   findings and absolute numbers, practical relevance, limitations, closing, and
-   the actual verification disclosures required by `EDITORIAL_POLICY.md`.
-3. Stage it: `python3 audio_engine/prepare.py YYYY-MM-DD YYYY-MM-DD.md /path/to/narration.txt`.
-   This computes the source hash and adds an **unapproved** candidate.
-4. For reviewed audio, a clinician must verify numbers, PICO, limitations, and citations before setting `approved: true`. To release it as an audio draft instead, begin the script with `Audio draft.` and add its actual verification disclosure, including `Verification: Vn`, at the end. Pass `--release-as-draft verification.json` with `level`, `source_access`, `references`, `review_date`, and `reviewer`. This keeps `approved: false` and does not grant clinical approval. Do not include patient data or unlicensed text.
-5. Commit and push. Reviewed and explicitly labeled draft queue/source changes on main trigger generation.
-   Daily catch-up runs at 12:00 UTC (7 AM EST / 8 AM EDT); manual dispatch is also
-   supported. Source changes invalidate approval and fail before billable calls.
+Archive the complete original daily brief as `dist/briefs/YYYY-MM-DD.txt` and
+index it in `dist/briefs.js`. When it passes the written publication gate in
+`EDITORIAL_POLICY.md`, GitHub Actions uses that exact source for narration.
+It reads the BLUF, PICO-T fields, salient biomedical and clinical takeaways,
+limitations, and verification disclosures. Formatting marks are cleaned for
+speech, and raw source URLs remain in the linked written brief. No separate
+shortened script is needed.
+
+The existing manual queue remains available for approved and clearly labeled
+draft narrations. To stage one, run
+`python3 audio_engine/prepare.py YYYY-MM-DD YYYY-MM-DD.md /path/to/narration.txt`.
+Its 5,000-character script limit and existing approval rules still apply.
 
 ## Generation and delivery
 
-The engine uses ElevenLabs Flash v2.5 and MP3 output. The **project budget** is
-5,000 characters per run (across pending scripts), even though the provider model
-supports longer input. Over-budget scripts are deferred; split longer reviews
-into separately reviewed editions for now. No automatic clinical approval or
-script generation is performed. Existing recordings are reused when source,
-script, voice, and model match. No synthesis request occurs with an empty queue.
+The engine uses ElevenLabs Flash v2.5. The **project budget** is 5,000
+characters per run across all pending scripts. Long daily briefs resume in
+later runs without sending previously validated chunks back to ElevenLabs.
+The workflow checks every four hours and supports manual dispatch. No synthesis
+request occurs with an empty queue.
 
-MP3s are validated with ffmpeg, archived under `dist/audio`, and indexed in
-`dist/audio/index.json`. Old versions remain archived. The audio workflow saves
-an artifact, commits generated output, and its successful completion triggers
-the existing GitHub Pages deployment. The homepage selects the current Eastern date and provides a Monday–Sunday player with downloads. The written brief is linked only when released; audio drafts retain their label and source-check details.
-This does not update the separate canonical ChatGPT Site.
+MP3s are validated with ffmpeg and enter `dist/audio/index.json` only after
+every part is complete. Existing recordings are reused when the source,
+narration text, voice and model match. GitHub Pages supplies the public written
+archive, weekly audio player and downloads. The ChatGPT Site mirrors that
+public deployment; it does not publish separate copies of briefs or audio.
 
 API charges can occur on failed runs; there are no automatic HTTP retries. Keep
 a provider-side credit cap. A successful run with zero new recordings means the

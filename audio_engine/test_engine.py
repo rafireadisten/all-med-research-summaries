@@ -15,7 +15,7 @@ class Tests(unittest.TestCase):
         return item
 
     def test_generate_and_skip_existing_recording(self):
-        with tempfile.TemporaryDirectory() as d, patch.dict(os.environ, {'ELEVENLABS_VOICE_ID':'testvoice'}), patch('engine.subprocess.run'):
+        with tempfile.TemporaryDirectory() as d, patch.dict(os.environ, {'ELEVENLABS_VOICE_ID':'testvoice'}), patch('full_text.subprocess.run'):
             root=Path(d)
             self.fixture(root)
             synth=unittest.mock.Mock(return_value=b'mp3-fixture')
