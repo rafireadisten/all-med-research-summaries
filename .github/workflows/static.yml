@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
   # Commits made by GITHUB_TOKEN do not trigger another push workflow.
   workflow_run:
-    workflows: ['All Medicine audio']
+    workflows: ['All Medicine audio', 'Recover NEJM batch 001 audio']
     types: [completed]
     branches: [main]
 
