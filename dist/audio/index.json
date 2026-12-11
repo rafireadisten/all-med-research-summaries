@@ -401,5 +401,201 @@
       "review_date": "2026-12-10",
       "reviewer": "AI research synthesis; no independent clinician review"
     }
+  },
+  "2026-11-02": {
+    "file": "audio/2026-11-02-af673deaa158ea30.mp3",
+    "fingerprint": "af673deaa158ea305706cad2ce4fe0696501af571f75831f045760d941915025",
+    "source_sha256": "d7ffecac0fc1f106e12ab9e887d078f4f5be5e4b7352b9ad5649bed161a7d76c",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-03": {
+    "file": "audio/2026-11-03-098de30654568689.mp3",
+    "fingerprint": "098de3065456868950bf6ff811056108841eea15161dc0f205facdfe6af27102",
+    "source_sha256": "0f551abfa49a3a1a30fb8b88922f292b1a86d93ad80b78503fb92a2e5a6ea832",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-04": {
+    "file": "audio/2026-11-04-5290d8118cd67ccc.mp3",
+    "fingerprint": "5290d8118cd67ccc5d976274bee359eef8f698e7a56dc0e46cb2c35152f3bac8",
+    "source_sha256": "94dd101a4ef4c1f3ff03073cc075e337ce820ce773f44f3c925ad81f64c07062",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-05": {
+    "file": "audio/2026-11-05-55d7f779563bc1e4.mp3",
+    "fingerprint": "55d7f779563bc1e45ebcdb6d9e1aa37ff748ce24e03247c607740895e4c13d9f",
+    "source_sha256": "e2d16dc271bb87ee01e13752abe5a8343953df2124f0a3c37b27b54827f7851c",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-06": {
+    "file": "audio/2026-11-06-01b179ba28c4bae5.mp3",
+    "fingerprint": "01b179ba28c4bae5296edfeb2db224c2df81146ee1650c4eb77c9afe80460c22",
+    "source_sha256": "020a555baf64b8676d37d5496329182ce6a932d39f5b92efa3724db40c422edf",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-07": {
+    "file": "audio/2026-11-07-e3f3dd4bc3327487.mp3",
+    "fingerprint": "e3f3dd4bc3327487756328a2f68cd6a106f8901eea90c117897bbdb8b4caa9eb",
+    "source_sha256": "812de71233472b946bd1b56274dab42e7e56703c9e9295dfa34fad50d17e85c1",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-08": {
+    "file": "audio/2026-11-08-b2e0446b9857574f.mp3",
+    "fingerprint": "b2e0446b9857574fc7c253ccf4e0e86b3e766d6f05952863485e54eb498cdee4",
+    "source_sha256": "3f1441d24bd2f7e2fea7f501c1da4add0ea1c39f943e04af3951bb50b6ed3361",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-09": {
+    "file": "audio/2026-11-09-b25c5f7ff4499a17.mp3",
+    "fingerprint": "b25c5f7ff4499a17224dd5b691f04b0be5c7e90f3a4010321c87833530540c13",
+    "source_sha256": "feb153db3ecf7ef08353648696fc8bfc3ed054b3159f1cd5ca2b0672a278faee",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-10": {
+    "file": "audio/2026-11-10-d6d72fd10c0ad11d.mp3",
+    "fingerprint": "d6d72fd10c0ad11dc9652fd1b8a7a4b02ef4719ca305b3fbbbd4cbc26f075625",
+    "source_sha256": "e31f0f23252ec0387e01560aa683a4862c35fb8445968f057989766edbe05a78",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-11": {
+    "file": "audio/2026-11-11-63edddb53be0a8e2.mp3",
+    "fingerprint": "63edddb53be0a8e226b59e659657a09a1c9c230ff0618cc957bf83ed83e39786",
+    "source_sha256": "8e2dfed300a759c464c57f4de2fcf284732a050a49f526f2f05a76b94670ccb1",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-12": {
+    "file": "audio/2026-11-12-7376fe21d2a0753e.mp3",
+    "fingerprint": "7376fe21d2a0753e3209c0d916e37b0537b143ae20390e722b89db565856893a",
+    "source_sha256": "1e2393ddc6de6a513ab313c6587804321a260286b80d6bee05e794d9040ad522",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-13": {
+    "file": "audio/2026-11-13-86ab8ee4d859a9f8.mp3",
+    "fingerprint": "86ab8ee4d859a9f80555f40f791b89a2c85356b3a45d0744c4d94370a8e45725",
+    "source_sha256": "6e4077f0bc6d5c423beb2b01211ee5e60bf34f8fae696cb0de507bdf373b1dc9",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-14": {
+    "file": "audio/2026-11-14-c120d3f5249899d7.mp3",
+    "fingerprint": "c120d3f5249899d7d39b46ef7254cff0cd31221fdc7baa102b0dd7ca3135c89c",
+    "source_sha256": "e866e197cd30bcbe9d6b61172cc5c733ffe04b3936f576b0ff5e54203a87f0f8",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
+  },
+  "2026-11-15": {
+    "file": "audio/2026-11-15-a8ca304496f834ac.mp3",
+    "fingerprint": "a8ca304496f834ac848ef66f9cd65067abc311674e24af7b7f61e404a279e0a0",
+    "source_sha256": "b2e8a0c447ef1da0ba65a3104ff53aa30d05d92b37ee099a9bcfc6340f860ba8",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "source_access": "Archived brief only. Original sources were not independently checked for the narration.",
+      "review_date": "2026-12-11",
+      "reviewer": "AI adaptation",
+      "references": []
+    }
   }
 }
