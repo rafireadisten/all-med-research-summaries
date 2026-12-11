@@ -122,10 +122,9 @@ img { display: block; max-width: 100%; }
   object-fit: cover;
 }
 .hero-art figcaption {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.25rem 1rem;
+  display: grid;
+  justify-items: start;
+  gap: 0.25rem;
   padding: 0.8rem 0.95rem;
   color: var(--muted);
   font-size: 0.8125rem;
