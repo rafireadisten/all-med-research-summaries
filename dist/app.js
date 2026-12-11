@@ -120,11 +120,13 @@ function openStudy(study) {
     ${articleSpecialty(study)}
     <p>${escapeHtml(study.bottomLine)}</p>
     ${audio ? audioControls(audio, study.title) : ""}
+    ${study.verification ? `<p class="card-meta">${escapeHtml(study.verification)}</p>` : ""}
+    ${study.summaryFile ? `<p><a href="${escapeHtml(study.summaryFile)}">Read or download individual summary text</a></p>` : ""}
     ${picoBox(study)}
     ${scoreBox(study)}
     <h4>What to do differently</h4><p>${escapeHtml(study.action)}</p>
     <h4>Key limitations</h4><p>${escapeHtml(study.limits)}</p>
-    <div class="card-footer"><a class="source-link" href="${escapeHtml(study.url)}" target="_blank" rel="noopener">Original publication</a>
+    <div class="card-footer"><a class="source-link" href="${escapeHtml(study.url)}" target="_blank" rel="noopener">${escapeHtml(study.sourceLabel ?? "Original publication")}</a>
       ${correctionLink}</div>
   </article>`;
   studyDialog.showModal();

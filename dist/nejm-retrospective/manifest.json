@@ -1,0 +1,415 @@
+{
+  "collection": "NEJM retrospective 001",
+  "dateBasis": "weekly audio issue",
+  "count": 50,
+  "months": {
+    "2026-12": [
+      {
+        "id": "nejm-retro-001-01",
+        "title": "Giredestrant in early breast cancer",
+        "date": "2026-12-10",
+        "specialty": "Oncology / Breast",
+        "file": "2026-12/nejm-retro-001-01.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-02",
+        "title": "Durvalumab and enfortumab vedotin in muscle-invasive bladder cancer",
+        "date": "2026-12-10",
+        "specialty": "Oncology / Genitourinary",
+        "file": "2026-12/nejm-retro-001-02.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-03",
+        "title": "Timing of PCI in patients undergoing TAVI",
+        "date": "2026-12-10",
+        "specialty": "Cardiology / Structural and interventional",
+        "file": "2026-12/nejm-retro-001-03.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-04",
+        "title": "Sibeprenlimab in IgA nephropathy: final phase 3 analysis",
+        "date": "2026-12-10",
+        "specialty": "Nephrology / Glomerular disease",
+        "file": "2026-12/nejm-retro-001-04.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-05",
+        "title": "CAR-T-associated HLH-like syndrome in lupus",
+        "date": "2026-12-10",
+        "specialty": "Rheumatology / Cellular therapy safety",
+        "file": "2026-12/nejm-retro-001-05.md",
+        "level": "V0"
+      },
+      {
+        "id": "nejm-retro-001-06",
+        "title": "Prehospital extracorporeal life support in refractory cardiac arrest",
+        "date": "2026-12-03",
+        "specialty": "Emergency medicine / Resuscitation",
+        "file": "2026-12/nejm-retro-001-06.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-07",
+        "title": "Short or long antibiotic regimens in orthopedics",
+        "date": "2026-12-03",
+        "specialty": "Infectious disease / Bone and joint infection",
+        "file": "2026-12/nejm-retro-001-07.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-08",
+        "title": "Clopidogrel or dual antiplatelet therapy in high-ischemic-risk patients",
+        "date": "2026-12-03",
+        "specialty": "Cardiology / Interventional",
+        "file": "2026-12/nejm-retro-001-08.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-09",
+        "title": "Survodutide in obesity and type 2 diabetes",
+        "date": "2026-12-03",
+        "specialty": "Endocrinology / Obesity and diabetes",
+        "file": "2026-12/nejm-retro-001-09.md",
+        "level": "V1"
+      }
+    ],
+    "2026-11": [
+      {
+        "id": "nejm-retro-001-10",
+        "title": "Catheter-directed thrombolysis in intermediate-high-risk pulmonary embolism",
+        "date": "2026-11-26",
+        "specialty": "Pulmonary medicine / Thromboembolism",
+        "file": "2026-11/nejm-retro-001-10.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-11",
+        "title": "Eplontersen for transthyretin amyloid cardiomyopathy",
+        "date": "2026-11-26",
+        "specialty": "Cardiology / Amyloid cardiomyopathy",
+        "file": "2026-11/nejm-retro-001-11.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-12",
+        "title": "Sacituzumab tirumotecan plus pembrolizumab in PD-L1-negative NSCLC",
+        "date": "2026-11-26",
+        "specialty": "Oncology / Thoracic",
+        "file": "2026-11/nejm-retro-001-12.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-13",
+        "title": "Blood-pressure lowering across cardiovascular risk spectrum",
+        "date": "2026-11-26",
+        "specialty": "Cardiology / Prevention",
+        "file": "2026-11/nejm-retro-001-13.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-14",
+        "title": "Anbenitamab plus HB1801 in HER2-positive advanced breast cancer",
+        "date": "2026-11-19",
+        "specialty": "Oncology / Breast",
+        "file": "2026-11/nejm-retro-001-14.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-15",
+        "title": "Aspirin omission at primary PCI in STEMI",
+        "date": "2026-11-19",
+        "specialty": "Cardiology / Acute coronary syndrome",
+        "file": "2026-11/nejm-retro-001-15.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-16",
+        "title": "Thrombectomy for mild stroke with large-vessel occlusion",
+        "date": "2026-11-19",
+        "specialty": "Neurology / Vascular neurology",
+        "file": "2026-11/nejm-retro-001-16.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-17",
+        "title": "Rivaroxaban then aspirin versus aspirin alone after arthroplasty",
+        "date": "2026-11-12",
+        "specialty": "Hematology / Thrombosis",
+        "file": "2026-11/nejm-retro-001-17.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-18",
+        "title": "Prevention of venous thromboembolism after hip or knee replacement",
+        "date": "2026-11-12",
+        "specialty": "Hematology / Thrombosis",
+        "file": "2026-11/nejm-retro-001-18.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-19",
+        "title": "Prasugrel versus ticagrelor in acute coronary syndromes",
+        "date": "2026-11-12",
+        "specialty": "Cardiology / Acute coronary syndrome",
+        "file": "2026-11/nejm-retro-001-19.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-20",
+        "title": "Ravulizumab in IgA nephropathy",
+        "date": "2026-11-12",
+        "specialty": "Nephrology / Glomerular disease",
+        "file": "2026-11/nejm-retro-001-20.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-21",
+        "title": "Retatrutide for obesity",
+        "date": "2026-11-05",
+        "specialty": "Endocrinology / Obesity",
+        "file": "2026-11/nejm-retro-001-21.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-22",
+        "title": "Targeted coronary CT angiography in acute chest pain",
+        "date": "2026-11-05",
+        "specialty": "Cardiology / Imaging",
+        "file": "2026-11/nejm-retro-001-22.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-23",
+        "title": "Plozasiran for severe hypertriglyceridemia and pancreatitis risk",
+        "date": "2026-11-05",
+        "specialty": "Endocrinology / Lipidology",
+        "file": "2026-11/nejm-retro-001-23.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-24",
+        "title": "Prevalence of silent atherosclerosis across adult life",
+        "date": "2026-11-05",
+        "specialty": "Cardiology / Prevention",
+        "file": "2026-11/nejm-retro-001-24.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-25",
+        "title": "Povetacicept in IgA nephropathy",
+        "date": "2026-11-05",
+        "specialty": "Nephrology / Glomerular disease",
+        "file": "2026-11/nejm-retro-001-25.md",
+        "level": "V1"
+      }
+    ],
+    "2026-10": [
+      {
+        "id": "nejm-retro-001-26",
+        "title": "Intermittent or continuous renal replacement in acute kidney injury",
+        "date": "2026-10-29",
+        "specialty": "Nephrology / Acute kidney injury",
+        "file": "2026-10/nejm-retro-001-26.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-27",
+        "title": "Immediate ambulatory ECG monitoring in syncope",
+        "date": "2026-10-29",
+        "specialty": "Cardiology / Electrophysiology",
+        "file": "2026-10/nejm-retro-001-27.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-28",
+        "title": "Tozorakimab to prevent COPD exacerbations",
+        "date": "2026-10-29",
+        "specialty": "Pulmonary medicine / COPD",
+        "file": "2026-10/nejm-retro-001-28.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-29",
+        "title": "Continuous glucose monitoring in non-insulin-treated type 2 diabetes",
+        "date": "2026-10-29",
+        "specialty": "Endocrinology / Diabetes technology",
+        "file": "2026-10/nejm-retro-001-29.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-30",
+        "title": "Milvexian after acute coronary syndrome",
+        "date": "2026-10-22",
+        "specialty": "Cardiology / Antithrombotic therapy",
+        "file": "2026-10/nejm-retro-001-30.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-31",
+        "title": "Ianalumab in Sjogren disease",
+        "date": "2026-10-22",
+        "specialty": "Rheumatology / Sjogren disease",
+        "file": "2026-10/nejm-retro-001-31.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-32",
+        "title": "Response-tailored or standard antibiotics for infective endocarditis",
+        "date": "2026-10-22",
+        "specialty": "Infectious disease / Endocarditis",
+        "file": "2026-10/nejm-retro-001-32.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-33",
+        "title": "Tambotatug pelitecan in small-cell lung cancer",
+        "date": "2026-10-22",
+        "specialty": "Oncology / Thoracic",
+        "file": "2026-10/nejm-retro-001-33.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-34",
+        "title": "Lonvoguran ziclumeran in hereditary angioedema",
+        "date": "2026-10-15",
+        "specialty": "Allergy/immunology / Angioedema",
+        "file": "2026-10/nejm-retro-001-34.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-35",
+        "title": "Ponatinib-blinatumomab versus imatinib-chemotherapy in Ph-positive ALL",
+        "date": "2026-10-15",
+        "specialty": "Hematology / Leukemia",
+        "file": "2026-10/nejm-retro-001-35.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-36",
+        "title": "Icotrokinra for ulcerative colitis",
+        "date": "2026-10-15",
+        "specialty": "Gastroenterology / IBD",
+        "file": "2026-10/nejm-retro-001-36.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-37",
+        "title": "Long-acting HIV therapy in African adults with adherence challenges",
+        "date": "2026-10-15",
+        "specialty": "Infectious disease / HIV",
+        "file": "2026-10/nejm-retro-001-37.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-38",
+        "title": "Tricuspid valve intervention in heart failure",
+        "date": "2026-10-08",
+        "specialty": "Cardiology / Structural heart disease",
+        "file": "2026-10/nejm-retro-001-38.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-39",
+        "title": "Multicancer early-detection screening and late-stage cancer diagnosis",
+        "date": "2026-10-08",
+        "specialty": "Oncology / Screening",
+        "file": "2026-10/nejm-retro-001-39.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-40",
+        "title": "Vasopressors or fluids in early septic shock",
+        "date": "2026-10-08",
+        "specialty": "Critical care / Sepsis",
+        "file": "2026-10/nejm-retro-001-40.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-41",
+        "title": "Optogenetic therapy for restoring aspects of visual function",
+        "date": "2026-10-08",
+        "specialty": "Ophthalmology / Retina",
+        "file": "2026-10/nejm-retro-001-41.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-42",
+        "title": "Atorvastatin and disability-free survival in older adults",
+        "date": "2026-10-01",
+        "specialty": "Geriatrics / Cardiovascular prevention",
+        "file": "2026-10/nejm-retro-001-42.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-43",
+        "title": "Obexelimab for IgG4-related disease",
+        "date": "2026-10-01",
+        "specialty": "Rheumatology / IgG4 disease",
+        "file": "2026-10/nejm-retro-001-43.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-44",
+        "title": "Giredestrant plus everolimus in advanced breast cancer",
+        "date": "2026-10-01",
+        "specialty": "Oncology / Breast",
+        "file": "2026-10/nejm-retro-001-44.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-45",
+        "title": "Weekly oral islatravir-lenacapavir for HIV-1",
+        "date": "2026-10-01",
+        "specialty": "Infectious disease / HIV",
+        "file": "2026-10/nejm-retro-001-45.md",
+        "level": "V1"
+      }
+    ],
+    "2026-09": [
+      {
+        "id": "nejm-retro-001-46",
+        "title": "Anticoagulation for atrial fibrillation with intermediate stroke risk",
+        "date": "2026-09-24",
+        "specialty": "Cardiology / Electrophysiology",
+        "file": "2026-09/nejm-retro-001-46.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-47",
+        "title": "Oveporexton for narcolepsy type 1",
+        "date": "2026-09-24",
+        "specialty": "Neurology / Sleep medicine",
+        "file": "2026-09/nejm-retro-001-47.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-48",
+        "title": "Phase 1 anito-cel CAR-T study in myeloma",
+        "date": "2026-09-24",
+        "specialty": "Hematology / Plasma cell malignancy",
+        "file": "2026-09/nejm-retro-001-48.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-49",
+        "title": "Etuvetidigene autotemcel in Wiskott-Aldrich syndrome",
+        "date": "2026-09-24",
+        "specialty": "Allergy/immunology / Primary immunodeficiency",
+        "file": "2026-09/nejm-retro-001-49.md",
+        "level": "V1"
+      },
+      {
+        "id": "nejm-retro-001-50",
+        "title": "Colonoscopy intervals after adenoma removal",
+        "date": "2026-09-17",
+        "specialty": "Gastroenterology / Endoscopy",
+        "file": "2026-09/nejm-retro-001-50.md",
+        "level": "V0"
+      }
+    ]
+  }
+}
