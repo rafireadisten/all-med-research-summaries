@@ -19,7 +19,7 @@
   <header class="site-header" id="top">
     <div class="page-width header-inner">
       <button class="brand" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-menu">All Medicine</button>
-      <a class="header-link" href="how.html">How</a>
+      <div style="display:flex;align-items:center;gap:1rem"><a class="header-link" href="#prototype">Prototype</a><a class="header-link" href="how.html">How</a></div>
     </div>
   </header>
 
@@ -37,7 +37,7 @@
       <a href="join.html">Join</a>
       <a href="join.html#contact">Contact</a>
       <a href="about.html">About</a>
-      <a href="prototype/index.html">Prototype</a>
+      <a href="#prototype">Prototype</a>
     </nav>
   </dialog>
 
@@ -85,6 +85,18 @@
       </div>
     </section>
 
+    <section class="content-section" id="prototype" aria-labelledby="prototype-title">
+      <h2 id="prototype-title">Prototype</h2>
+      <p style="margin-top:.75rem;color:var(--muted)">Experimental All Medicine web applications. The published research and narration archive remains separate from prototype features.</p>
+      <details style="margin-top:1rem;padding:1rem;border:1px solid var(--line);background:var(--surface)">
+        <summary style="cursor:pointer;font-weight:700;color:var(--accent)">Explore prototype pages</summary>
+        <div style="display:grid;gap:1rem;margin-top:1rem">
+          <div><a href="prototype/index.html"><strong>Dual audio web app</strong></a><p>Front-page research briefs and a lower-right classical music widget.</p></div>
+          <div><a href="prototype/music.html"><strong>Classical music player</strong></a><p>Experimental music playback and track selection.</p></div>
+          <div><a href="prototype/music-about.html"><strong>Music sources and credits</strong></a><p>Playback methods, recording sources and attribution.</p></div>
+        </div>
+      </details>
+    </section>
   </main>
 
   <nav class="bottom-nav" aria-label="Site navigation">
@@ -94,7 +106,7 @@
     <a href="join.html">Join</a>
     <a href="how.html">How</a>
     <a href="about.html">About</a>
-      <a href="prototype/index.html">Prototype</a>
+    <a href="#prototype">Prototype</a>
   </nav>
 </body>
 </html>
