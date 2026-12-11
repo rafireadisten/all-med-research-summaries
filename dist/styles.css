@@ -51,12 +51,20 @@ img { display: block; max-width: 100%; }
 
 .site-header { border-bottom: 1px solid var(--line); }
 .header-inner {
+  width: 100%;
   min-height: 4.5rem;
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: stretch;
   gap: 1rem;
+  padding-inline-end: max(var(--page-gutter), calc((100% - var(--width)) / 2));
 }
+.brand-group {
+  display: flex;
+  align-items: stretch;
+  gap: clamp(.65rem, 2vw, 1rem);
+}
+.header-inner .header-link { align-self: center; }
 .brand {
   display: inline-flex;
   align-items: center;
@@ -70,14 +78,17 @@ img { display: block; max-width: 100%; }
 .brand-mark {
   display: grid;
   place-items: center;
-  width: 2.25rem;
-  height: 2.25rem;
+  width: clamp(3.75rem, 8vw, 4.5rem);
+  flex-shrink: 0;
+  padding: 0;
+  border: 0;
   border-radius: 0;
   background: var(--accent);
   color: var(--accent-ink);
-  font-size: 0.875rem;
-  letter-spacing: -0.07em;
 }
+.brand-mark:hover { background: var(--text); }
+.brand-mark:focus-visible { outline-color: var(--accent-ink); outline-offset: -5px; }
+.brand-mark svg { display: block; width: 65%; height: auto; }
 .header-link { color: var(--muted); font-size: 0.9rem; text-decoration: none; }
 
 .hero {
@@ -486,3 +497,25 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 .audio-week-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0; }
 .audio-week-nav .button { min-height: 2.75rem; padding: .35rem .65rem; }
 .audio-week-nav .button:disabled { opacity: .45; cursor: default; }
+
+.site-menu {
+  position: fixed;
+  inset: 0 auto 0 0;
+  margin: 0;
+  width: min(21rem, 85vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  overflow-y: auto;
+  border: 0;
+  padding: 1.25rem;
+}
+.site-menu-heading { display: flex; gap: .75rem; align-items: center; justify-content: space-between; }
+.site-menu-heading h2 { font-size: 1.5rem; }
+.site-menu nav { display: grid; gap: .4rem; margin-top: 1.25rem; }
+.site-menu nav a { color: var(--text); background: var(--background); padding: .85rem; text-decoration: none; }
+.site-menu nav a:hover { background: var(--elevated); }
+@media (prefers-reduced-motion: no-preference) {
+  .site-menu[open] { animation: am-menu-slide-in 200ms ease-out; }
+  @keyframes am-menu-slide-in { from { transform: translateX(-100%); } }
+}

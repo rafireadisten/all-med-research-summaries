@@ -113,3 +113,26 @@ document.querySelector('.bottom-nav a[href="#site-search"]')?.addEventListener("
   archiveSearch.focus({ preventScroll: true });
 });
 highlightNavigation();
+
+const menuButton = document.querySelector(".site-header .brand-mark");
+const siteMenu = document.querySelector("#site-menu");
+if (menuButton && siteMenu) {
+  menuButton.addEventListener("click", () => {
+    siteMenu.showModal();
+    menuButton.setAttribute("aria-expanded", "true");
+  });
+  siteMenu.addEventListener("click", event => {
+    const target = event.target;
+    if (target.closest(".dialog-close, nav a")) {
+      siteMenu.close();
+    } else if (target === siteMenu) {
+      const bounds = siteMenu.getBoundingClientRect();
+      if (event.clientX < bounds.left || event.clientX >= bounds.right ||
+          event.clientY < bounds.top || event.clientY >= bounds.bottom) siteMenu.close();
+    }
+  });
+  siteMenu.addEventListener("close", () => {
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.focus({ preventScroll: true });
+  });
+}
