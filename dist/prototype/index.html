@@ -101,11 +101,10 @@
     <a href="how.html">How</a>
     <a href="about.html">About</a>
   </nav>
-<iframe class="radio-frame" id="classical-radio" src="prototype/radio.html" title="All Medicine classical radio" allow="autoplay"></iframe>
+<iframe class="radio-frame" id="classical-radio" src="prototype/radio.html?v=mix-1" title="All Medicine classical radio" allow="autoplay"></iframe>
 <script>
 const frame=document.getElementById('classical-radio');
 addEventListener('message',e=>{if(e.origin===location.origin&&e.source===frame.contentWindow&&e.data?.type==='allmed-radio-size')frame.classList.toggle('collapsed',e.data.collapsed===true)});
-function syncNarration(){const active=[...document.querySelectorAll('audio,video')].some(a=>!a.paused&&!a.ended);frame.contentWindow.postMessage({type:active?'allmed-radio-pause':'allmed-radio-unlock'},location.origin)}
-for(const event of ['play','pause','ended','emptied'])document.addEventListener(event,syncNarration,true);frame.addEventListener('load',syncNarration);new MutationObserver(syncNarration).observe(document.getElementById('daily-audio'),{childList:true,subtree:true});
+// Music and research narration are independent media players.
 </script></body>
 </html>
