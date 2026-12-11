@@ -53,7 +53,7 @@ writeFileSync(audioIndexPath, JSON.stringify(releaseAudio, null, 2) + "\n");
 // Version the filtered index so caches cannot serve the unchecked archive list.
 const index = readFileSync(path.join(releaseDir, "briefs.js"));
 const fingerprint = createHash("sha256").update(index).digest("hex").slice(0, 12);
-for (const page of ["index.html", "archive.html"]) {
+for (const page of ["index.html", "archive.html", "prototype/index.html"].filter(page => existsSync(path.join(releaseDir, page)))) {
   const htmlFile = path.join(releaseDir, page);
   writeFileSync(htmlFile, readFileSync(htmlFile, "utf8").replace(/src="briefs\.js(?:\?v=[\w-]+)?"/, `src="briefs.js?v=${fingerprint}"`));
 }
