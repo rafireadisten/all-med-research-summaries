@@ -1,16 +1,134 @@
-const studies=window.STUDIES;const state={q:"",category:"All",setting:"All",type:"All"};
-const el={grid:document.querySelector("#study-grid"),count:document.querySelector("#result-count"),empty:document.querySelector("#empty"),search:document.querySelector("#search"),clear:document.querySelector("#clear"),dialog:document.querySelector("#study-dialog"),dialogContent:document.querySelector("#dialog-content")};
-const typeGroup=t=>t.includes("Randomized")?"Randomized":t.includes("Meta")?"Review / meta-analysis":t==="Guideline"?"Guideline":"Other";
-const unique=key=>["All",...new Set(studies.map(s=>key==="type"?typeGroup(s.type):s[key]))];
-function filters(id,key,values){const root=document.querySelector(id);root.innerHTML=values.map(v=>`<button class="chip ${state[key]===v?"active":""}" data-key="${key}" data-value="${v}">${v}</button>`).join("");}
-function renderFilters(){filters("#category-filters","category",unique("category"));filters("#setting-filters","setting",unique("setting"));filters("#type-filters","type",["All","Randomized","Review / meta-analysis","Guideline"]);document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{state[b.dataset.key]=b.dataset.value;renderFilters();render();}));}
-function picoText(s){if(!s.pico)return `PICO-T: Not applicable · ${s.evidenceType}`;return `PICO-T · ${s.pico.population} · ${s.pico.intervention} vs ${s.pico.control}`;}
-const audioPath=s=>s.audio===false?null:`audio/articles/${s.id}.mp3`;
-function card(s){const audio=audioPath(s);return `<article class="study-card"><div class="card-top"><span class="badge ${s.status==="Practice-changing"?"high":""}">${s.status}</span><span class="journal">${s.journal}</span></div><h3>${s.title}</h3><p>${s.bottomLine}</p><p class="pico-preview">${picoText(s)}</p><div class="card-footer"><button type="button" data-open="${s.id}">Read details →</button><span>${s.category} · ${s.setting}</span></div>${audio?`<a class="card-audio-download" href="${audio}" download aria-label="Download audio summary for ${s.title}">Download audio summary ↓</a>`:`<span class="card-audio-download">Natural narration temporarily unavailable</span>`}</article>`;}
-function getFiltered(){const q=state.q.toLowerCase().trim();return studies.filter(s=>(state.category==="All"||s.category===state.category)&&(state.setting==="All"||s.setting===state.setting)&&(state.type==="All"||typeGroup(s.type)===state.type)&&(!q||JSON.stringify(s).toLowerCase().includes(q)));}
-function render(){const list=getFiltered();el.count.textContent=`${list.length} ${list.length===1?"publication":"publications"}`;el.grid.innerHTML=list.map(card).join("");el.empty.hidden=list.length>0;el.grid.hidden=list.length===0;document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>openStudy(b.dataset.open)));}
-function picoBox(s){if(!s.pico)return `<div class="pico-box"><strong>PICO-T: Not applicable</strong><br>${s.evidenceType}. A classic intervention–comparator structure would be misleading.</div>`;const p=s.pico;return `<div class="pico-box"><strong>PICO-T</strong><br><b>Population:</b> ${p.population}<br><b>Intervention:</b> ${p.intervention}<br><b>Control:</b> ${p.control}<br><b>Outcomes:</b> ${p.outcomes}<br><b>Trial type:</b> ${p.trialType}</div>`;}
-function scoreBox(s){if(s.clinicalScore===undefined)return "";return `<div class="score-box"><strong>Evidence ranking</strong><span><b>Clinical influence:</b> ${s.clinicalScore.toFixed(1)}/10 — ${s.clinicalRationale}</span><span><b>Cited by:</b> ${s.citationCount} (${s.citationSource}, as of ${s.citationAsOf})</span><span><b>Citation score:</b> ${s.citationScore.toFixed(1)}/10, age-normalized</span><span><b>Overall rank:</b> ${s.overallScore.toFixed(1)}/10 (75% clinical influence, 25% citation score)</span></div>`;}
-function openStudy(id){const s=studies.find(x=>x.id===id);const audio=audioPath(s);const audioBlock=audio?`<div class="article-audio"><strong>Audio summary</strong><audio controls preload="metadata"><source src="${audio}" type="audio/mpeg">Your browser does not support HTML audio.</audio><a href="${audio}" download>Download MP3 ↓</a></div>`:`<div class="article-audio"><strong>Natural narration temporarily unavailable</strong><p>The written summary remains available for ChatGPT Read Aloud. A basic robotic fallback was intentionally not published.</p></div>`;const correctionLink=s.correctionUrl?` <a class="source-link" href="${s.correctionUrl}" target="_blank" rel="noopener">Open official correction ↗</a>`:"";el.dialogContent.innerHTML=`<article class="dialog-body"><div class="card-meta"><span class="badge ${s.status==="Practice-changing"?"high":""}">${s.status}</span><span class="journal">${s.journal} · ${s.date}</span></div><h2 id="dialog-title">${s.title}</h2><p>${s.bottomLine}</p>${audioBlock}${picoBox(s)}${scoreBox(s)}<h4>What to do differently</h4><p>${s.action}</p><h4>Key limitations</h4><p>${s.limits}</p><a class="source-link" href="${s.url}" target="_blank" rel="noopener">Open original source ↗</a>${correctionLink}</article>`;el.dialog.showModal();}
-el.search.addEventListener("input",e=>{state.q=e.target.value;render();});el.clear.addEventListener("click",()=>{Object.assign(state,{q:"",category:"All",setting:"All",type:"All"});el.search.value="";renderFilters();render();});document.querySelector(".dialog-close").addEventListener("click",()=>el.dialog.close());el.dialog.addEventListener("click",e=>{if(e.target===el.dialog)el.dialog.close();});
-renderFilters();render();
+const studies = window.STUDIES ?? [];
+const studySearchIndex = new Map(studies.map(study => [
+  study.id,
+  searchText(JSON.stringify(study) + " " + formatDate(study.date)),
+]));
+const publicationFilters = document.querySelector("#publication-filters");
+const categoryFilter = document.querySelector("#category-filter");
+const settingFilter = document.querySelector("#setting-filter");
+const typeFilter = document.querySelector("#type-filter");
+const studyGrid = document.querySelector("#study-grid");
+const morePublications = document.querySelector("#more-publications");
+const studyDialog = document.querySelector("#study-dialog");
+const studyContent = document.querySelector("#dialog-content");
+const studyPageSize = 6;
+let publicationAudio = new Set();
+let visiblePublications = studyPageSize;
+
+function studyType(type) {
+  if (/guideline|guidance/i.test(type)) return "Guideline";
+  if (/meta-analysis|systematic review/i.test(type)) return "Review / meta-analysis";
+  if (/\brandomi[sz]ed\b/i.test(type) && !/non[- ]randomi[sz]ed/i.test(type)) return "Randomized";
+  return "Other";
+}
+
+addFilterOptions(categoryFilter, studies.map(study => study.category));
+addFilterOptions(settingFilter, studies.map(study => study.setting));
+addFilterOptions(typeFilter, studies.map(study => studyType(study.type)));
+linkDialog(studyDialog);
+
+function articleAudioPath(study) {
+  const path = "audio/articles/" + study.id + ".mp3";
+  return study.audio !== false && publicationAudio.has(path) ? path : null;
+}
+
+function publicationCard(study) {
+  const audio = articleAudioPath(study);
+  const pico = study.pico;
+  return `<article class="card study-card">
+    <div class="card-meta"><span class="${study.status === "Practice-changing" ? "highlight" : ""}">${escapeHtml(study.status)}</span>
+      <time datetime="${escapeHtml(study.date)}">${formatDate(study.date)}</time></div>
+    <h3>${escapeHtml(study.title)}</h3>
+    <p>${escapeHtml(study.bottomLine)}</p>
+    ${pico ? `<p class="pico-preview"><strong>PICO-T</strong> · ${escapeHtml(pico.population)} · ${escapeHtml(pico.intervention)} vs ${escapeHtml(pico.control)}</p>` : ""}
+    <div class="card-footer">
+      <button class="card-action" type="button" data-study="${escapeHtml(study.id)}">Read review</button>
+      ${audio ? `<a href="${escapeHtml(audio)}" download>Download MP3</a>` : ""}
+    </div>
+  </article>`;
+}
+
+function renderPublications() {
+  const words = searchWords();
+  const found = studies.filter(study => (
+    (!categoryFilter.value || study.category === categoryFilter.value)
+    && (!settingFilter.value || study.setting === settingFilter.value)
+    && (!typeFilter.value || studyType(study.type) === typeFilter.value)
+    && words.every(word => studySearchIndex.get(study.id).includes(word))
+  ));
+  updateCount("#result-count", found.length, "publication");
+  studyGrid.innerHTML = found.slice(0, visiblePublications).map(publicationCard).join("");
+  document.querySelector("#empty").hidden = found.length > 0;
+  morePublications.hidden = found.length <= visiblePublications;
+}
+
+function picoBox(study) {
+  const pico = study.pico;
+  if (!pico) return `<div class="pico-box"><strong>Evidence type</strong><p>${escapeHtml(study.evidenceType)}</p></div>`;
+  return `<div class="pico-box"><strong>PICO-T</strong><dl>
+    <dt>Population</dt><dd>${escapeHtml(pico.population)}</dd>
+    <dt>Intervention</dt><dd>${escapeHtml(pico.intervention)}</dd>
+    <dt>Comparator</dt><dd>${escapeHtml(pico.control)}</dd>
+    <dt>Outcomes</dt><dd>${escapeHtml(pico.outcomes)}</dd>
+    <dt>Trial type</dt><dd>${escapeHtml(pico.trialType)}</dd>
+  </dl></div>`;
+}
+
+function scoreBox(study) {
+  if (typeof study.clinicalScore !== "number") return "";
+  return `<div class="score-box"><strong>Evidence ranking</strong>
+    <span><b>Clinical influence</b> · ${study.clinicalScore.toFixed(1)}/10 · ${escapeHtml(study.clinicalRationale)}</span>
+    <span><b>Citations</b> · ${escapeHtml(study.citationCount)} (${escapeHtml(study.citationSource)}, as of ${escapeHtml(study.citationAsOf)})</span>
+    <span><b>Citation score</b> · ${study.citationScore.toFixed(1)}/10, age-normalized</span>
+    <span><b>Overall rank</b> · ${study.overallScore.toFixed(1)}/10 (75% clinical influence, 25% citation score)</span>
+  </div>`;
+}
+
+function openStudy(study) {
+  const audio = articleAudioPath(study);
+  const correctionLink = study.correctionUrl
+    ? `<a class="source-link" href="${escapeHtml(study.correctionUrl)}" target="_blank" rel="noopener">Official correction</a>` : "";
+  studyContent.innerHTML = `<article class="dialog-body">
+    <p class="card-meta"><span>${escapeHtml(study.status)}</span>
+      <span>${escapeHtml(study.journal)}</span>
+      <time datetime="${escapeHtml(study.date)}">${formatDate(study.date)}</time></p>
+    <h2 id="dialog-title">${escapeHtml(study.title)}</h2>
+    <p>${escapeHtml(study.bottomLine)}</p>
+    ${audio ? audioControls(audio, study.title) : ""}
+    ${picoBox(study)}
+    ${scoreBox(study)}
+    <h4>What to do differently</h4><p>${escapeHtml(study.action)}</p>
+    <h4>Key limitations</h4><p>${escapeHtml(study.limits)}</p>
+    <div class="card-footer"><a class="source-link" href="${escapeHtml(study.url)}" target="_blank" rel="noopener">Original publication</a>
+      ${correctionLink}</div>
+  </article>`;
+  studyDialog.showModal();
+  studyContent.scrollTop = 0;
+}
+
+studyGrid.addEventListener("click", event => {
+  const button = event.target.closest("[data-study]");
+  if (button) openStudy(studies.find(study => study.id === button.dataset.study));
+});
+
+function resetStudyPage() {
+  visiblePublications = studyPageSize;
+  renderPublications();
+}
+
+archiveSearch.addEventListener("input", resetStudyPage);
+publicationFilters.addEventListener("submit", event => event.preventDefault());
+publicationFilters.addEventListener("change", resetStudyPage);
+publicationFilters.addEventListener("reset", () => requestAnimationFrame(resetStudyPage));
+morePublications.addEventListener("click", () => {
+  const previousCount = visiblePublications;
+  visiblePublications += studyPageSize;
+  renderPublications();
+  studyGrid.children[previousCount]?.querySelector("button").focus();
+});
+
+renderPublications();
+audioFiles.then(files => {
+  publicationAudio = files;
+  renderPublications();
+});

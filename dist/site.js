@@ -1,0 +1,115 @@
+const archiveSearch = document.querySelector("#archive-search");
+
+function escapeHtml(value) {
+  const entities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" };
+  return String(value ?? "").replace(/[&<>"]/g, character => entities[character]);
+}
+
+const dateFormatter = new Intl.DateTimeFormat("en-US", {
+  year: "numeric",
+  month: "long",
+  day: "numeric",
+  timeZone: "UTC",
+});
+
+function formatDate(date) {
+  return dateFormatter.format(new Date(date + "T12:00:00Z"));
+}
+
+function searchText(value) {
+  return value.normalize("NFKD").toLowerCase().replace(/\p{Diacritic}/gu, "")
+    .replace(/[^\p{Letter}\p{Number}]+/gu, " ").trim();
+}
+
+function searchWords() {
+  return searchText(archiveSearch.value).split(" ").filter(Boolean);
+}
+
+function updateCount(selector, count, noun) {
+  const label = count + " " + noun + (count === 1 ? "" : "s");
+  const sectionCount = document.querySelector(selector);
+  sectionCount.textContent = label;
+  sectionCount.dataset.count = count;
+  document.querySelector("#search-" + noun + "-count").textContent = label;
+  document.querySelector("#search-results").hidden = !archiveSearch.value.trim();
+}
+
+function addFilterOptions(select, values) {
+  const options = Array.from(new Set(values)).sort((a, b) => a.localeCompare(b));
+  select.append(...options.map(value => new Option(value, value)));
+}
+
+function linkDialog(dialog) {
+  dialog.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener("close", () => {
+    dialog.querySelectorAll("audio").forEach(audio => audio.pause());
+  });
+}
+
+async function readJson(path) {
+  try {
+    const response = await fetch(path);
+    return response.ok ? await response.json() : null;
+  } catch {
+    return null;
+  }
+}
+
+const audioCatalog = readJson("audio/available.json");
+const audioFiles = audioCatalog.then(catalog => new Set(catalog?.files ?? []));
+const generatedBriefAudio = audioCatalog.then(catalog => {
+  return catalog?.generatedBriefIndex ? readJson("audio/index.json") : null;
+});
+
+function audioControls(path, label) {
+  return `<div class="audio-controls">
+    <audio controls preload="none" src="${escapeHtml(path)}" aria-label="${escapeHtml(label)}"></audio>
+    <a href="${escapeHtml(path)}" download>Download MP3</a>
+  </div>`;
+}
+
+document.querySelector("#search-form").addEventListener("submit", event => {
+  event.preventDefault();
+  const briefsFound = Number(document.querySelector("#brief-count").dataset.count);
+  const publicationsFound = Number(document.querySelector("#result-count").dataset.count);
+  const showPublications = !briefsFound && publicationsFound;
+  window.location.hash = showPublications ? "#evidence" : "#briefs";
+  document.querySelector(showPublications ? "#publication-title" : "#brief-archive-title")
+    .focus({ preventScroll: true });
+});
+
+document.querySelector("#clear-search").addEventListener("click", () => {
+  archiveSearch.value = "";
+  archiveSearch.dispatchEvent(new Event("input"));
+  archiveSearch.focus();
+});
+
+const navLinks = Array.from(document.querySelectorAll(".bottom-nav a"));
+const navSections = navLinks.map(link => document.querySelector(link.hash));
+
+function highlightNavigation() {
+  const active = navSections.findLastIndex(section => section.getBoundingClientRect().top <= 110);
+  navLinks.forEach((link, index) => {
+    if (index === Math.max(0, active)) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  });
+}
+
+let navigationFrame = 0;
+function queueNavigationUpdate() {
+  if (navigationFrame) return;
+  navigationFrame = requestAnimationFrame(() => {
+    highlightNavigation();
+    navigationFrame = 0;
+  });
+}
+
+window.addEventListener("scroll", queueNavigationUpdate, { passive: true });
+window.addEventListener("resize", queueNavigationUpdate);
+document.querySelector('.bottom-nav a[href="#site-search"]').addEventListener("click", () => {
+  archiveSearch.focus({ preventScroll: true });
+});
+highlightNavigation();
