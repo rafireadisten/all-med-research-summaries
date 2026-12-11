@@ -8,16 +8,14 @@
   <meta property="og:description" content="Search clinical evidence briefs and publication reviews, with PICO-T summaries and original sources.">
   <meta name="theme-color" content="#101212">
   <title>All Medicine: Open Medicine Publication Reviews</title>
-  <link rel="stylesheet" href="styles.css?v=1a768d8a60e8">
+  <link rel="stylesheet" href="styles.css?v=815515996e98">
   <script src="briefs.js?v=1861d8573f27" defer></script>
-  <script src="data.js?v=44c86635e62b" defer></script>
-  <script src="site.js?v=99b594a06189" defer></script>
-  <script src="briefs-app.js?v=ef45f9817e20" defer></script>
-  <script src="app.js?v=7c5788c8b2e7" defer></script>
+  <script src="site.js?v=74b4735a199c" defer></script>
+  <script src="briefs-app.js?v=ca3adf371f99" defer></script>
   <script type="module" src="artwork.js?v=d8185eda4297"></script>
 </head>
 <body>
-  <a class="skip-link" href="#briefs">Skip to briefs</a>
+  <a class="skip-link" href="#daily-audio">Skip to audio</a>
   <header class="site-header" id="top">
     <div class="page-width header-inner">
       <a class="brand" href="#top" aria-label="All Medicine home">
@@ -35,8 +33,7 @@
         <h1 id="home-title">Family medicine <span>evidence briefs</span></h1>
         <p class="hero-description">Research and guideline updates for primary care, with practical takeaways, study limitations, and links to the original publications.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#briefs">Browse the briefs</a>
-          <a class="button button-secondary" href="#daily-audio">Listen to a brief</a>
+          <a class="button button-primary" href="#daily-audio">Today’s audio brief</a>
         </div>
       </div>
       <figure class="hero-art">
@@ -53,76 +50,20 @@
       </figure>
     </section>
 
-    <section class="search-panel" id="site-search" aria-labelledby="search-label">
-      <form id="search-form" role="search" aria-labelledby="search-label">
-        <label id="search-label" for="archive-search">Search the archive</label>
-        <div class="search-control">
-          <span class="search-icon" aria-hidden="true"></span>
-          <input id="archive-search" type="search" name="q" placeholder="Search by topic, date, specialty, or journal" autocomplete="off">
-          <button class="button button-primary search-submit" type="submit">Search</button>
-        </div>
-      </form>
-      <div class="search-results" id="search-results" aria-live="polite" hidden>
-        <a id="search-brief-count" href="#briefs"></a>
-        <a id="search-publication-count" href="#evidence"></a>
-        <button class="text-button" id="clear-search" type="button">Clear search</button>
-      </div>
-    </section>
-
-    <noscript><p class="empty">Enable JavaScript to browse the archive and play available recordings.</p></noscript>
-
-    <section class="content-section" id="briefs" aria-labelledby="brief-archive-title">
-      <header class="section-header">
-        <div>
-          <h2 id="brief-archive-title" tabindex="-1">Brief archive</h2>
-          <p>Daily editions, multi-day recaps, and monthly reviews.</p>
-        </div>
-        <label class="field" for="brief-type">
-          <span>Edition</span>
-          <select id="brief-type"><option value="">All editions</option></select>
-        </label>
-      </header>
-      <p id="brief-count" class="result-count"></p>
-      <div id="brief-grid" class="card-grid"></div>
-      <p id="brief-empty" class="empty" hidden>No matching briefs. Try another search or edition.</p>
-      <button id="more-briefs" class="button button-secondary more-button" type="button" hidden>Show more briefs</button>
-    </section>
-
     <section class="content-section audio-section" id="daily-audio" aria-labelledby="daily-audio-title">
       <div class="audio-intro">
-        <h2 id="daily-audio-title">Audio briefings</h2>
-        <p>Play or download available briefings with AI narration, newest first. Each recording links to its written brief and references.</p>
-      </div>
-      <div id="audio-editions" class="audio-editions"></div>
-      <p id="audio-empty" class="audio-empty" hidden>For editions in ChatGPT, you can listen using Read Aloud.</p>
-    </section>
-
-    <section class="content-section" id="evidence" aria-labelledby="publication-title">
-      <header class="section-header">
-        <div>
-          <h2 id="publication-title" tabindex="-1">Publication reviews</h2>
-          <p>Individual studies and guidelines with original sources.</p>
+        <h2 id="daily-audio-title">Today’s audio brief</h2>
+        <p>Listen to the day’s family medicine brief with ElevenLabs narration, or download the MP3.</p>
+        <div class="today-audio" id="today-audio" aria-live="polite">
+          <p class="audio-empty">Checking for today’s recording…</p>
         </div>
-      </header>
-      <form id="publication-filters" class="filter-row" aria-label="Filter publications">
-        <label class="field" for="category-filter">
-          <span>Specialty</span>
-          <select id="category-filter" name="category"><option value="">All specialties</option></select>
-        </label>
-        <label class="field" for="setting-filter">
-          <span>Setting</span>
-          <select id="setting-filter" name="setting"><option value="">All settings</option></select>
-        </label>
-        <label class="field" for="type-filter">
-          <span>Evidence type</span>
-          <select id="type-filter" name="type"><option value="">All types</option></select>
-        </label>
-        <button class="text-button" id="clear-filters" type="reset">Clear filters</button>
-      </form>
-      <p id="result-count" class="result-count"></p>
-      <div id="study-grid" class="card-grid"></div>
-      <p id="empty" class="empty" hidden>No matching publications. Try another search or clear the filters.</p>
-      <button id="more-publications" class="button button-secondary more-button" type="button" hidden>Show more publications</button>
+      </div>
+      <div class="week-audio" aria-labelledby="week-audio-title">
+        <h3 id="week-audio-title">This week’s audio briefs</h3>
+        <p id="audio-week-range" class="audio-empty"></p>
+        <div id="audio-week-days" class="audio-week-days" role="group" aria-label="Choose a day of the week"></div>
+        <div id="audio-week-player" class="today-audio" aria-live="polite"></div>
+      </div>
     </section>
 
     <section class="content-section method" id="method" aria-labelledby="method-title">
@@ -132,6 +73,9 @@
         <div><dt>PICO-T</dt><dd>Research summaries identify the population, intervention, comparator, outcomes, and trial type when applicable.</dd></div>
         <div><dt>Sources and limitations</dt><dd>Publication reviews link to the original research or guidance and give the limitations alongside the findings.</dd></div>
       </dl>
+    </section>
+    <section class="content-section archive-entry" aria-label="Research and education archive">
+      <a class="button button-primary" href="archive.html">Archive <span aria-hidden="true">→</span></a>
     </section>
   </main>
 
@@ -144,19 +88,8 @@
 
   <nav class="bottom-nav" aria-label="Site navigation">
     <a href="#top" aria-current="location">Home</a>
-    <a href="#site-search">Search</a>
-    <a href="#briefs">Briefs</a>
     <a href="#daily-audio">Audio</a>
-    <a href="#evidence">Publications</a>
+    <a href="#method">How we review</a>
   </nav>
-
-  <dialog id="study-dialog" aria-labelledby="dialog-title">
-    <div class="dialog-bar"><button class="dialog-close" type="button" aria-label="Close publication">×</button></div>
-    <div id="dialog-content" class="dialog-scroll"></div>
-  </dialog>
-  <dialog id="brief-dialog" aria-labelledby="brief-dialog-title">
-    <div class="dialog-bar"><button class="dialog-close" type="button" aria-label="Close brief">×</button></div>
-    <div id="brief-dialog-content" class="dialog-scroll"></div>
-  </dialog>
 </body>
 </html>

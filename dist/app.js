@@ -1,10 +1,15 @@
-const studies = window.STUDIES ?? [];
+const studies = (window.STUDIES ?? []).map(study => {
+  const [general, sub] = window.SPECIALTY_TAGS?.[study.id] ?? [];
+  return { ...study, generalSpecialty: study.generalSpecialty ?? general ?? study.category,
+    subspecialty: study.subspecialty ?? sub ?? "Unclassified" };
+});
 const studySearchIndex = new Map(studies.map(study => [
   study.id,
   searchText(JSON.stringify(study) + " " + formatDate(study.date)),
 ]));
 const publicationFilters = document.querySelector("#publication-filters");
 const categoryFilter = document.querySelector("#category-filter");
+const subspecialtyFilter = document.querySelector("#subspecialty-filter");
 const settingFilter = document.querySelector("#setting-filter");
 const typeFilter = document.querySelector("#type-filter");
 const studyGrid = document.querySelector("#study-grid");
@@ -22,7 +27,24 @@ function studyType(type) {
   return "Other";
 }
 
-addFilterOptions(categoryFilter, studies.map(study => study.category));
+addFilterOptions(categoryFilter, studies.map(study => study.generalSpecialty));
+
+function refreshSubspecialties() {
+  const selection = subspecialtyFilter.value;
+  const relevant = studies.filter(study => !categoryFilter.value || study.generalSpecialty === categoryFilter.value);
+  subspecialtyFilter.replaceChildren(new Option("All subspecialties", ""));
+  addFilterOptions(subspecialtyFilter, relevant.map(study => study.subspecialty));
+  if (Array.from(subspecialtyFilter.options).some(option => option.value === selection)) {
+    subspecialtyFilter.value = selection;
+  }
+}
+
+refreshSubspecialties();
+categoryFilter.addEventListener("change", refreshSubspecialties);
+
+function articleSpecialty(study) {
+  return `<p class="article-specialty">${escapeHtml(study.generalSpecialty)} › ${escapeHtml(study.subspecialty)}</p>`;
+}
 addFilterOptions(settingFilter, studies.map(study => study.setting));
 addFilterOptions(typeFilter, studies.map(study => studyType(study.type)));
 linkDialog(studyDialog);
@@ -39,6 +61,7 @@ function publicationCard(study) {
     <div class="card-meta"><span class="${study.status === "Practice-changing" ? "highlight" : ""}">${escapeHtml(study.status)}</span>
       <time datetime="${escapeHtml(study.date)}">${formatDate(study.date)}</time></div>
     <h3>${escapeHtml(study.title)}</h3>
+    ${articleSpecialty(study)}
     <p>${escapeHtml(study.bottomLine)}</p>
     ${pico ? `<p class="pico-preview"><strong>PICO-T</strong> · ${escapeHtml(pico.population)} · ${escapeHtml(pico.intervention)} vs ${escapeHtml(pico.control)}</p>` : ""}
     <div class="card-footer">
@@ -51,7 +74,8 @@ function publicationCard(study) {
 function renderPublications() {
   const words = searchWords();
   const found = studies.filter(study => (
-    (!categoryFilter.value || study.category === categoryFilter.value)
+    (!categoryFilter.value || study.generalSpecialty === categoryFilter.value)
+    && (!subspecialtyFilter.value || study.subspecialty === subspecialtyFilter.value)
     && (!settingFilter.value || study.setting === settingFilter.value)
     && (!typeFilter.value || studyType(study.type) === typeFilter.value)
     && words.every(word => studySearchIndex.get(study.id).includes(word))
@@ -93,6 +117,7 @@ function openStudy(study) {
       <span>${escapeHtml(study.journal)}</span>
       <time datetime="${escapeHtml(study.date)}">${formatDate(study.date)}</time></p>
     <h2 id="dialog-title">${escapeHtml(study.title)}</h2>
+    ${articleSpecialty(study)}
     <p>${escapeHtml(study.bottomLine)}</p>
     ${audio ? audioControls(audio, study.title) : ""}
     ${picoBox(study)}
@@ -119,7 +144,10 @@ function resetStudyPage() {
 archiveSearch.addEventListener("input", resetStudyPage);
 publicationFilters.addEventListener("submit", event => event.preventDefault());
 publicationFilters.addEventListener("change", resetStudyPage);
-publicationFilters.addEventListener("reset", () => requestAnimationFrame(resetStudyPage));
+publicationFilters.addEventListener("reset", () => requestAnimationFrame(() => {
+  refreshSubspecialties();
+  resetStudyPage();
+}));
 morePublications.addEventListener("click", () => {
   const previousCount = visiblePublications;
   visiblePublications += studyPageSize;

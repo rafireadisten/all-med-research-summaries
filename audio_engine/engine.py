@@ -1,10 +1,25 @@
-"""Generate approved narration only; never modify written briefs."""
+"""Generate reviewed recordings or explicitly labeled audio drafts."""
 import hashlib, json, os, re, subprocess, tempfile, urllib.request, urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 def digest(data):
     return hashlib.sha256(data).hexdigest()
+
+def publication_status(item):
+    if item.get('approved') is True:
+        return 'reviewed'
+    if item.get('release_as_draft') is not True:
+        return None
+    verification = item.get('verification') or {}
+    if verification.get('level') not in {'V0','V1','V2','V3','V4'} or not all(
+        verification.get(key) for key in ('source_access','review_date','reviewer')
+    ) or not isinstance(verification.get('references'),list):
+        raise ValueError('Audio drafts need verification metadata')
+    script = item.get('narration')
+    if not isinstance(script,str) or not script.lower().startswith('audio draft.') or f"Verification: {verification['level']}" not in script:
+        raise ValueError('Audio drafts need a spoken draft label and verification level')
+    return 'draft'
 
 def run(root=ROOT, synth=None):
     queue = json.loads((root/'audio_engine/approved.json').read_text())
@@ -17,9 +32,11 @@ def run(root=ROOT, synth=None):
     budget = min(5000, int(os.getenv('AUDIO_MAX_CHARS', '5000')))
     if budget < 1:
         raise ValueError('AUDIO_MAX_CHARS must be positive')
-    # Validate every approval before making any billable requests.
+    # Validate all eligible records before making any billable requests.
+    pending_items = []
     for item in queue:
-        if item.get('approved') is not True:
+        status = publication_status(item)
+        if status is None:
             continue
         if not re.fullmatch(r'[a-zA-Z0-9_-]{1,80}', item['id']):
             raise ValueError('Invalid brief ID')
@@ -30,10 +47,9 @@ def run(root=ROOT, synth=None):
             raise ValueError('Source changed; review again')
         if not isinstance(item.get('narration'), str) or not item['narration'].strip():
             raise ValueError('Empty narration')
+        pending_items.append((item,status))
     generated = 0
-    for item in queue:
-        if item.get('approved') is not True:
-            continue
+    for item,status in pending_items:
         ident = item['id']
         if not re.fullmatch(r'[a-zA-Z0-9_-]{1,80}', ident):
             raise ValueError('Invalid brief ID')
@@ -48,8 +64,15 @@ def run(root=ROOT, synth=None):
         fingerprint = digest(json.dumps([item['source_sha256'], script, voice, model], ensure_ascii=False).encode())
         filename = ident+'-'+fingerprint[:16]+'.mp3'
         target = out/filename
+        record = {'file':'audio/'+filename,'fingerprint':fingerprint,'source_sha256':item['source_sha256'],
+                  'provider':'ElevenLabs','publication_status':status}
+        if status == 'draft':
+            record['verification'] = item['verification']
         if records.get(ident, {}).get('fingerprint') == fingerprint and target.is_file():
             print('Already generated:', ident)
+            if records[ident] != record:
+                records[ident] = record
+                write_index(index, records)
             continue
         if len(script) > budget:
             print('Deferred:', ident)
@@ -68,13 +91,16 @@ def run(root=ROOT, synth=None):
             temp.replace(target)
         finally:
             temp.unlink(missing_ok=True)
-        records[ident] = {'file':'audio/'+filename,'fingerprint':fingerprint,'source_sha256':item['source_sha256'],'provider':'ElevenLabs'}
-        pending = index.with_suffix('.tmp')
-        pending.write_text(json.dumps(records, indent=2)+'\n')
-        pending.replace(index)
+        records[ident] = record
+        write_index(index, records)
         generated += 1
         print('Generated:', ident)
     print('Audio run complete:', generated, 'new recording(s)')
+
+def write_index(index, records):
+    pending = index.with_suffix('.tmp')
+    pending.write_text(json.dumps(records, indent=2)+'\n')
+    pending.replace(index)
 
 def generate(text, voice, model):
     req = urllib.request.Request('https://api.elevenlabs.io/v1/text-to-speech/'+voice+'?output_format=mp3_44100_128',

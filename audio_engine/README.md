@@ -12,10 +12,8 @@ The configured voice must be licensed for this use.
    the actual verification disclosures required by `EDITORIAL_POLICY.md`.
 3. Stage it: `python3 audio_engine/prepare.py YYYY-MM-DD YYYY-MM-DD.md /path/to/narration.txt`.
    This computes the source hash and adds an **unapproved** candidate.
-4. Complete the narration review. A clinician must verify numbers, PICO,
-   limitations, and citations against originals before setting `approved: true`
-   in `audio_engine/approved.json`. Do not include patient data or unlicensed text.
-5. Commit and push. Approved queue/source changes on main trigger generation.
+4. For reviewed audio, a clinician must verify numbers, PICO, limitations, and citations before setting `approved: true`. To release it as an audio draft instead, begin the script with `Audio draft.` and add its actual verification disclosure, including `Verification: Vn`, at the end. Pass `--release-as-draft verification.json` with `level`, `source_access`, `references`, `review_date`, and `reviewer`. This keeps `approved: false` and does not grant clinical approval. Do not include patient data or unlicensed text.
+5. Commit and push. Reviewed and explicitly labeled draft queue/source changes on main trigger generation.
    Daily catch-up runs at 12:00 UTC (7 AM EST / 8 AM EDT); manual dispatch is also
    supported. Source changes invalidate approval and fail before billable calls.
 
@@ -31,8 +29,7 @@ script, voice, and model match. No synthesis request occurs with an empty queue.
 MP3s are validated with ffmpeg, archived under `dist/audio`, and indexed in
 `dist/audio/index.json`. Old versions remain archived. The audio workflow saves
 an artifact, commits generated output, and its successful completion triggers
-the existing GitHub Pages deployment. The homepage and brief archive load the
-manifest and show the latest available recording with its matching written brief.
+the existing GitHub Pages deployment. The homepage selects the current Eastern date and provides a Monday–Sunday player with downloads. The written brief is linked only when released; audio drafts retain their label and source-check details.
 This does not update the separate canonical ChatGPT Site.
 
 API charges can occur on failed runs; there are no automatic HTTP retries. Keep

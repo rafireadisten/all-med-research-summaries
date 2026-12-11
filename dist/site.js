@@ -71,7 +71,7 @@ function audioControls(path, label) {
   </div>`;
 }
 
-document.querySelector("#search-form").addEventListener("submit", event => {
+document.querySelector("#search-form")?.addEventListener("submit", event => {
   event.preventDefault();
   const briefsFound = Number(document.querySelector("#brief-count").dataset.count);
   const publicationsFound = Number(document.querySelector("#result-count").dataset.count);
@@ -81,13 +81,13 @@ document.querySelector("#search-form").addEventListener("submit", event => {
     .focus({ preventScroll: true });
 });
 
-document.querySelector("#clear-search").addEventListener("click", () => {
+document.querySelector("#clear-search")?.addEventListener("click", () => {
   archiveSearch.value = "";
   archiveSearch.dispatchEvent(new Event("input"));
   archiveSearch.focus();
 });
 
-const navLinks = Array.from(document.querySelectorAll(".bottom-nav a"));
+const navLinks = Array.from(document.querySelectorAll('.bottom-nav a[href^="#"]'));
 const navSections = navLinks.map(link => document.querySelector(link.hash));
 
 function highlightNavigation() {
@@ -109,7 +109,7 @@ function queueNavigationUpdate() {
 
 window.addEventListener("scroll", queueNavigationUpdate, { passive: true });
 window.addEventListener("resize", queueNavigationUpdate);
-document.querySelector('.bottom-nav a[href="#site-search"]').addEventListener("click", () => {
+document.querySelector('.bottom-nav a[href="#site-search"]')?.addEventListener("click", () => {
   archiveSearch.focus({ preventScroll: true });
 });
 highlightNavigation();
