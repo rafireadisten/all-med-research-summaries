@@ -114,7 +114,7 @@ document.querySelector('.bottom-nav a[href="#site-search"]')?.addEventListener("
 });
 highlightNavigation();
 
-const menuButton = document.querySelector(".site-header .brand-mark");
+const menuButton = document.querySelector('.site-header button[aria-controls="site-menu"]');
 const siteMenu = document.querySelector("#site-menu");
 if (menuButton && siteMenu) {
   menuButton.addEventListener("click", () => {
