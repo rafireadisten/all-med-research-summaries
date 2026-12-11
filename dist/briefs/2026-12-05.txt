@@ -1,0 +1,96 @@
+# Family Medicine Evidence Brief — December 5, 2026
+
+The primary window was evidence published or indexed after the December 4 brief, supplemented by the specified rolling lookbacks. Two outpatient-facing studies cleared the main-list threshold. No inpatient study was strong enough to add solely to approximate 3:1, so today's main-list balance is 2 outpatient to 0 inpatient. Neurology, psychiatry, critical care, hospital medicine, and osteopathic research remain outside that count.
+
+## Main shortlist
+
+### 1) **JAMA Network Open** — Opioid continuation, tapering, or buprenorphine switching and pain intensity among US veterans
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Retrospective target trial emulation**
+
+**Clinical bottom line:** Among 3,746 veterans receiving higher-risk long-term opioid therapy, adjusted pain scores at 12 to 18 months fell by 0.62 points after switching to buprenorphine, 0.31 points after tapering, and 0.08 points with unchanged full-agonist continuation on a 0-to-10 scale. The observational design cannot establish that the treatment strategy caused the difference.
+
+**Who it applies to:** Adults receiving long-term full-agonist opioids whose treatment has an unfavorable benefit-to-risk balance, including patients with high dose exposure or other overdose risk factors but without overt opioid use disorder in this study.
+
+**What to do differently:** When full-agonist opioid risks outweigh benefits, discuss a patient-centered taper and consider buprenorphine as an analgesic and harm-reduction option rather than assuming either strategy will worsen pain. Screen separately for opioid use disorder, avoid involuntary rapid tapering, and coordinate conversion with pain or addiction expertise when needed.
+
+**Key limitations:** Nonrandomized VA electronic-record study with treatment-selection and residual confounding; 91% male and median age 65; pain reduction was modest; pain scores were missing for 19% at 12 to 18 months; function, overdose, withdrawal, mental-health crisis, and quality of life were not comparative outcomes.
+
+**Original publication date:** December 4, 2026. **Source:** JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.47291)
+
+**PICO-T:** Population: 3,746 US veterans receiving higher-risk long-term opioid therapy without overt opioid use disorder, median age 65 years | Intervention: Switch to buprenorphine or taper full-agonist opioids | Control: Continue full-agonist opioid therapy without major change | Outcomes: Change in patient-reported pain intensity at 6 to 12 and 12 to 18 months | Trial type: Retrospective comparative-effectiveness target trial emulation.
+
+**Clinical influence score: 8.0/10** — The study addresses a common high-risk primary-care decision and counters the assumption that tapering or buprenorphine necessarily worsens pain, while its observational design prevents a prescriptive mandate.  
+**Cited by: 0** (Crossref, as of December 5, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old publication.  
+**Overall rank score: 7.3/10** — 75% clinical influence and 25% citation score.
+
+### 2) **JAMA Network Open** — 15- vs 25-fraction elective nodal radiotherapy for oligorecurrent prostate cancer (RHAPSODY)
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Open-label phase 2 randomized clinical trial**
+
+**Clinical bottom line:** In 81 treated men with PET-detected nodal-only prostate-cancer recurrence, late grade 3 or worse gastrointestinal or genitourinary toxicity occurred in 5.7% after 15 fractions and 0% after 25 fractions. Both regimens remained below the prespecified 15% unacceptable-toxicity threshold, but the study did not establish efficacy equivalence.
+
+**Who it applies to:** Men with PET-detected subdiaphragmatic nodal-only recurrence after previous prostate or postprostatectomy radiotherapy who are being considered for elective nodal salvage radiotherapy.
+
+**What to do differently:** Ask radiation oncology whether the 15-fraction regimen is appropriate when treatment burden is important. Describe it as a phase 2 safety-supported option rather than an established equivalent standard.
+
+**Key limitations:** Only 81 treated patients at two Mayo Clinic centers; open-label 2:1 randomization; powered for within-group toxicity rather than between-group efficacy or equivalence; mixed PET tracers and photon/proton techniques; all patients had prior radiotherapy and planned androgen-deprivation therapy; later toxicity may emerge beyond the 24-month primary window.
+
+**Original publication date:** December 4, 2026. **Source:** JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.47345)
+
+**PICO-T:** Population: 84 men with prior prostate or postprostatectomy radiotherapy and PET-detected subdiaphragmatic nodal-only prostate-cancer recurrence; 81 initiated protocol therapy | Intervention: Elective nodal radiotherapy in 15 fractions with simultaneous integrated boost | Control: Elective nodal radiotherapy in 25 fractions with simultaneous integrated boost | Outcomes: Late grade 3 or worse gastrointestinal or genitourinary toxicity through 24 months; acute and lower-grade toxicity | Trial type: Two-center open-label phase 2 randomized safety trial.
+
+**Clinical influence score: 7.2/10** — A shorter salvage-radiotherapy course could materially reduce treatment burden, but the small safety trial does not prove equivalent disease control or comparative toxicity.  
+**Cited by: 0** (Crossref, as of December 5, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old publication.  
+**Overall rank score: 6.7/10** — 75% clinical influence and 25% citation score.
+
+## 45-DAY PIVOTAL LOOKBACK
+
+No additional nonduplicative AAFP/American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article from the preceding 45 days crossed the pivotal threshold for the main list. No new ACC or AHA publication qualified after the December 4 brief.
+
+No additional hospital-medicine, cardiovascular-surgery, vascular-surgery, endocrinology, pulmonary, thoracic-surgery, general-neurosurgery, sports-medicine, exercise-medicine, nutritional-research, or psychiatry publication cleared the specialty threshold.
+
+## Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day stroke, rehabilitation, neurotrauma, neurosurgery, spine, seizure, EEG, or clinical-neurophysiology scan newly crossed the practice-changing or potentially practice-changing threshold. Previously reported trials were not repeated.
+
+## Daily Psychiatry Update
+
+No nonduplicative article in the rolling 60-day psychiatry scan newly crossed the practice-changing or potentially practice-changing threshold.
+
+## Critical Care Update
+
+No additional nonduplicative critical-care guideline, consequential trial, or substantive review crossed the threshold.
+
+## Hospital Medicine Update
+
+No additional nonduplicative hospital-medicine guideline, consequential trial, or substantive review crossed the threshold.
+
+## Osteopathic Medical Research
+
+### **Journal of Osteopathic Medicine** — Objective cervical tissue changes and pain after direct-method OMT
+
+**LOOKBACK · PRELIMINARY/INTERESTING · OUTPATIENT · Randomized active-comparator mechanistic trial**
+
+**Clinical bottom line:** In 213 relatively healthy adults randomized to cervical muscle-energy or high-velocity low-amplitude treatment, direct-method OMT produced immediate changes in instrument-measured cervical tissue hysteresis and lower self-reported pain among participants with neck pain. Without a sham or untreated group, the study cannot separate technique effects from expectation, natural variation, or nonspecific touch.
+
+**Who it applies to:** Relatively healthy adults aged 18 to 65 with midcervical somatic dysfunction; only 47% reported neck pain.
+
+**What a family physician might do differently:** Do not use this study to claim that cervical OMT is superior to sham, usual care, exercise, or medication, or to prefer muscle energy over HVLA. For carefully screened patients without cervical contraindications, OMT may remain an optional adjunct while evidence-based exercise, education, and appropriate diagnostic evaluation continue.
+
+**Key limitations:** No sham or untreated control; predominantly healthy medical-school-campus sample; only one immediate session and no functional or durable outcomes; one treating physician; study conducted in 2012 and stopped before the planned indirect-technique groups; proprietary device measurements of uncertain clinical importance.
+
+**Original online publication date:** April 29, 2026; December 2026 issue indexing. **Journal/source:** Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2025-0076)
+
+**PICO-T:** Population: 213 relatively healthy adults aged 18 to 65 years with C3 to C5 somatic dysfunction; 47% reported neck pain | Intervention: Single-segment cervical muscle-energy treatment | Control: Single-segment cervical high-velocity low-amplitude treatment | Outcomes: Immediate cervical tissue-hysteresis measures, diagnostic and treatment pressures, and pre-post pain scores | Trial type: Partially blinded randomized active-comparator mechanistic trial.
+
+**Clinical influence score: 4.8/10** — The study adds objective mechanistic measurements but cannot establish comparative clinical efficacy because both groups received active OMT and outcomes were immediate.  
+**Cited by: 0** (Crossref, as of December 5, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score; no citation advantage over similar 2026 osteopathic studies.  
+**Overall rank score: 4.9/10** — 75% clinical influence and 25% citation score.
+
+## Audio status
+
+Natural-voice synthesis was retried after the written brief was finalized. The connected Pollo AI account still reports **0 available credits**, a Free plan, and no active subscription, so generation could not start. The three required article-summary MP3 files, their HTML audio players and direct download links, and the combined December 5 Daily Audio Brief are unavailable. The written brief and three new evidence-detail entries were published; audio will be retried on the next run.

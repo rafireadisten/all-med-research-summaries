@@ -1,0 +1,155 @@
+# Family Medicine Evidence Brief — November 5, 2026
+
+## Main brief
+
+The main selection is 3 outpatient items to 0 inpatient items. No new, nonduplicative inpatient article crossed the threshold, so this edition does not add a weaker inpatient paper simply to satisfy the target ratio.
+
+### 1. Generative AI chatbot did not improve maternal mental health
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Randomized clinical trial · JAMA NETWORK OPEN · Published November 4, 2026**
+
+**Clinical bottom line:** In 400 pregnant or postpartum people from racial and ethnic minoritized groups, a maternal-health AI chatbot did not improve anxiety, depression, health care use, postpartum care, contraception, or sleep over 12 months compared with an active control.
+
+**Who it applies to:** Pregnant people and parents of infants younger than 6 months considering digital maternal-health support.
+
+**What to do differently:** Do not rely on a stand-alone generative-AI chatbot to screen or treat perinatal anxiety or depression. If offered, pair it with validated screening, human review, and an escalation pathway.
+
+**Key limitations:** Self-selected English-speaking online sample, survey missingness, one chatbot, and exploratory secondary outcomes; the intervention included automated safety alerts and some human follow-up.
+
+**PICO-T:** Population: 400 pregnant people or parents of infants younger than 6 months, aged 14 or older, from racial and ethnic minoritized groups | Intervention: generative-AI maternal-health chatbot | Control: monthly children's books | Outcomes: GAD-7 and PHQ-9 at 12 months; utilization and postpartum outcomes | Trial type: two-group randomized clinical trial.
+
+**Clinical influence score: 7.0/10** — Direct randomized evidence about a rapidly spreading care tool with a clear de-implementation message.  
+**Cited by: 0** (OpenAlex search, as of November 5, 2026).  
+**Citation score: 5.0/10** — Age-normalized; zero citations is expected one day after publication.  
+**Overall rank score: 6.5/10** — 75% clinical influence, 25% citation score.
+
+Source: https://doi.org/10.1001/jamanetworkopen.2026.41062
+
+### 2. Shoulder injury after COVID-19 versus influenza vaccination
+
+**PRELIMINARY/INTERESTING · OUTPATIENT · Population-based retrospective cohort · JAMA INTERNAL MEDICINE · Published November 4, 2026**
+
+**Clinical bottom line:** Across 1,901,588 deltoid vaccinations, shoulder injury related to vaccine administration was rare but more frequent after COVID-19 than influenza vaccination: 1.84 versus 1.15 per 10,000, adjusted relative risk 1.63. The absolute excess was about 7 per 100,000 vaccinations.
+
+**Who it applies to:** Adults receiving deltoid COVID-19 or influenza vaccination and clinicians administering vaccines or evaluating persistent shoulder pain.
+
+**What to do differently:** Continue recommended vaccination, use correct deltoid landmarking and needle length, and evaluate persistent post-vaccination shoulder pain rather than dismissing it as expected soreness.
+
+**Key limitations:** Observational design, residual confounding, formulation- and system-specific data, natural-language-processing case ascertainment, and no proof that vaccine product rather than administration factors caused the difference.
+
+**PICO-T:** Population: 1,366,362 adults receiving 1,901,588 intramuscular deltoid COVID-19 or influenza vaccines | Intervention: COVID-19 vaccination | Control: influenza vaccination | Outcomes: shoulder injury beginning within 7 days and lasting more than 30 days | Trial type: population-based retrospective cohort study.
+
+**Clinical influence score: 6.8/10** — Relevant to common preventive care, but the event is very rare and the design is observational.  
+**Cited by: 0** (OpenAlex search, as of November 5, 2026).  
+**Citation score: 5.0/10** — Age-normalized.  
+**Overall rank score: 6.4/10**.
+
+Source: https://doi.org/10.1001/jamainternmed.2026.5899
+
+### 3. Telemedicine-first cardiology referral after the pandemic
+
+**PRELIMINARY/INTERESTING · OUTPATIENT · Retrospective cohort · JAMA NETWORK OPEN · Published November 4, 2026**
+
+**Clinical bottom line:** Among 5,735 first cardiology referrals, telemedicine was associated with fewer repeat cardiology visits and no detected difference in short-term hospitalization or time to cardiovascular diagnosis compared with in-person consultation.
+
+**Who it applies to:** Stable adults referred for undifferentiated symptoms or suspected heart failure, coronary disease, or atrial fibrillation in systems with reliable virtual access.
+
+**What to do differently:** A telemedicine-first cardiology consultation can be reasonable for selected stable patients; unstable symptoms, concerning examination or ECG findings, and digital barriers still warrant in-person or urgent evaluation.
+
+**Key limitations:** Nonrandomized pandemic-era study in one integrated system, residual selection bias, high portal access, and pooled telephone/video visits. No detected difference does not establish equivalence.
+
+**PICO-T:** Population: 5,735 adults receiving a first cardiology referral | Intervention: initial cardiology consultation by telemedicine | Control: in-person consultation | Outcomes: repeat visits, emergency visits, hospitalization, and time to cardiovascular diagnosis | Trial type: retrospective cohort study.
+
+**Clinical influence score: 6.5/10** — Highly relevant access model, but causal confidence is limited by selection.  
+**Cited by: 0** (OpenAlex search, as of November 5, 2026).  
+**Citation score: 5.0/10** — Age-normalized.  
+**Overall rank score: 6.1/10**.
+
+Source: https://doi.org/10.1001/jamanetworkopen.2026.42091
+
+## 45-DAY PIVOTAL LOOKBACK
+
+No new, nonduplicative AAFP/American Family Physician or Osteopathic Family Physician article crossed the pivotal threshold. The required nonduplicative Journal of Osteopathic Medicine paper appears in “Osteopathic Medical Research.”
+
+## Daily Neurology Update
+
+No nonduplicative article crossed the practice-changing or potentially practice-changing threshold in the rolling 60-day scan. The functional-seizure internet trial remains in the library but was not repeated.
+
+## Daily Psychiatry Update
+
+### Mobile integrated addiction and HIV-prevention care
+
+**POTENTIALLY PRACTICE-CHANGING · CROSS-SETTING (immediate outpatient implication) · Randomized clinical trial · JAMA PSYCHIATRY · Published November 4, 2026**
+
+**Clinical bottom line:** A mobile unit combining MOUD, PrEP, and peer navigation did not significantly improve the prespecified 26-week PrEP or MOUD uptake outcomes compared with peer navigation to community services. A lower mortality signal was secondary and based on few events.
+
+**Who it applies to:** HIV-negative adults who inject drugs, have opioid use disorder, and are not receiving MOUD.
+
+**What to do differently:** Use low-barrier mobile or integrated care when feasible, but do not promise improved PrEP or MOUD uptake from this model alone. Retain active peer navigation and direct treatment initiation.
+
+**Key limitations:** Open-label, neutral primary outcomes, secondary mortality result with 17 deaths, five-city urban sample, and participants already willing to consider MOUD.
+
+**PICO-T:** Population: 409 adults actively injecting drugs with opioid use disorder in five U.S. cities | Intervention: mobile integrated PrEP and MOUD plus peer navigation | Control: peer navigation to community services | Outcomes: PrEP and MOUD uptake at 26 weeks; 52-week uptake and mortality | Trial type: multisite open-label randomized clinical trial.
+
+**Clinical influence score: 7.6/10** — High-risk population and pragmatic care model; neutral primary outcomes limit the conclusion.  
+**Cited by: 0** (OpenAlex search, as of November 5, 2026).  
+**Citation score: 5.0/10** — Age-normalized.  
+**Overall rank score: 7.0/10**.
+
+Source: https://doi.org/10.1001/jamapsychiatry.2026.3644
+
+### Brief digital intervention for perinatal anxiety risk
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Phase 2b randomized clinical trial · JAMA NETWORK OPEN · Published November 4, 2026**
+
+**Clinical bottom line:** A four-week self-guided digital intervention modestly reduced anxiety symptoms at 8 weeks in pregnant people with elevated repetitive negative thinking; the adjusted GAD-7 difference was 1.5 points and some benefit persisted postpartum.
+
+**Who it applies to:** Pregnant people at 16 to 28 weeks with elevated repetitive negative thinking and up to moderate anxiety.
+
+**What to do differently:** Consider the intervention as an optional adjunct, not as a substitute for validated screening, suicide-risk assessment, psychotherapy, or indicated medication.
+
+**Key limitations:** UK phase 2b trial, predominantly White and highly educated sample, modest effect, self-report outcomes, and unadjusted secondary comparisons.
+
+**PICO-T:** Population: 268 pregnant people at 16 to 28 weeks with elevated repetitive negative thinking | Intervention: 12 self-guided RELAX sessions over 4 weeks plus usual care | Control: usual care | Outcomes: GAD-7 at 8 weeks; depression, repetitive negative thinking, pregnancy anxiety, function, and postpartum anxiety | Trial type: parallel-group phase 2b randomized clinical trial.
+
+**Clinical influence score: 7.4/10** — Scalable randomized adjunct for a common condition, tempered by a modest effect and narrow sample.  
+**Cited by: 0** (OpenAlex search, as of November 5, 2026).  
+**Citation score: 5.0/10** — Age-normalized.  
+**Overall rank score: 6.8/10**.
+
+Source: https://doi.org/10.1001/jamanetworkopen.2026.41069
+
+## Critical Care Update
+
+No new, nonduplicative guideline, trial, or substantive review crossed the threshold. No filler item was added.
+
+## Hospital Medicine Update
+
+No new, nonduplicative guideline, trial, or substantive review crossed the threshold. No filler item was added.
+
+## Osteopathic Medical Research
+
+### Manual therapy modalities and depression
+
+**12-MONTH LOOKBACK · PRELIMINARY/INTERESTING · OUTPATIENT · Systematic review without meta-analysis · JOURNAL OF OSTEOPATHIC MEDICINE · Online April 27, 2026; November 2026 issue**
+
+**Clinical bottom line:** Many of the 97 included studies reported improved depressive symptoms after manual therapies, but only 17 studies enrolled patients with a specific psychiatric diagnosis and the review did not calculate a pooled comparative effect. Only 5 of 10 OMT studies reported benefit.
+
+**Who it applies to:** Patients with depressive symptoms who ask about manual therapy as a complement to standard care.
+
+**What to do differently:** Do not substitute manual therapy for evidence-based depression treatment. If used for another indication, frame any mood benefit as uncertain and adjunctive while maintaining measurement-based psychiatric care.
+
+**Key limitations:** Marked heterogeneity across modalities and populations, no quantitative meta-analysis, variable controls and quality, publication-bias risk, and few studies in diagnosed psychiatric populations.
+
+**PICO-T:** Population: participants in 97 studies assessing depressive symptoms, including 17 studies with a psychiatric diagnosis | Intervention: manual therapies including massage, acupressure, chiropractic, craniosacral therapy, OMT, reflexology, and related modalities | Control: variable controls or pre-post comparison; some studies had no concurrent control | Outcomes: change in validated depressive-symptom measures | Trial type: systematic review without meta-analysis.
+
+**Clinical influence score: 5.5/10** — Useful for counseling, but heterogeneity and lack of pooled comparative effects sharply limit actionability.  
+**Cited by: 0** (OpenAlex, as of November 5, 2026).  
+**Citation score: 2.0/10** — Age-normalized against other six-month-old reviews.  
+**Overall rank score: 4.6/10**.
+
+Source: https://doi.org/10.1515/jom-2025-0214
+
+## Audio and publication status
+
+The written brief and six nonduplicative study records were added to the public evidence library. Natural-sounding MP3 synthesis was unavailable in the publishing environment; the only available local voice was the robotic fallback previously rejected, so no new MP3s were published. The written brief remains compatible with ChatGPT Read Aloud.

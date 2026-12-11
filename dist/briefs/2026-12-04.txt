@@ -1,0 +1,159 @@
+# Family Medicine Evidence Brief — December 4, 2026
+
+The primary window was evidence published or newly indexed after the December 3 brief, supplemented by the specified rolling lookbacks. Four main-list trials cleared the threshold: three have their most immediate implication in outpatient care and one in inpatient discharge planning, meeting the 3:1 selection target. The neurology and osteopathic tracks remain outside that count.
+
+## Main shortlist
+
+### 1) **NEJM** — Short systemic antibiotics after orthopedic-infection surgery with local antibiotics (SOLARIO)
+
+**PRACTICE-CHANGING · CROSS-SETTING, COUNTED INPATIENT · Open-label noninferiority randomized clinical trial**
+
+**Clinical bottom line:** After surgery for orthopedic infection with implantation of a local-antibiotic carrier, systemic antibiotics for 7 days or less were noninferior to 4 weeks or more for definite treatment failure at 12 months (11.1% vs 14.1%). Treatment-related symptoms by week 6 were much less common with short therapy (17.2% vs 45.2%).
+
+**Who it applies to:** Adults who have undergone surgical source control for orthopedic infection and received an implanted local-antibiotic carrier.
+
+**What to do differently:** Have infectious-disease and orthopedic teams explicitly consider a 7-day-or-shorter systemic course in the discharge plan rather than defaulting to at least 4 weeks. Do not extrapolate to patients without local antibiotics or adequate source control.
+
+**Key limitations:** Open-label; the 10-percentage-point noninferiority margin was wide; 25 randomized patients were excluded from the primary analysis; the result does not establish short therapy for nonsurgical infection, retained infected hardware without adequate source control, bacteremia, or endocarditis.
+
+**Original online publication date:** September 16, 2026; December 3 issue. **Source:** NEJM. [Original article](https://doi.org/10.1056/NEJMoa2506756)
+
+**PICO-T:** Population: 500 adults after surgery for orthopedic infection with implantation of a local-antibiotic carrier; 475 in the primary analysis | Intervention: Postoperative systemic antibiotics for 7 days or less | Control: Postoperative systemic antibiotics for at least 4 weeks | Outcomes: Definite treatment failure by 12 months; treatment-related symptoms by week 6 | Trial type: Multicenter open-label noninferiority randomized clinical trial.
+
+**Clinical influence score: 9.1/10** — A large randomized trial directly shortens discharge antibiotic exposure after source control while preserving 12-month outcomes and markedly reducing treatment burden.  
+**Cited by: 4** (Crossref, as of December 4, 2026).  
+**Citation score: 7.5/10** — Strong early citation activity for a publication about 11 weeks old.  
+**Overall rank score: 8.7/10** — 75% clinical influence and 25% citation score.
+
+### 2) **NEJM** — Clopidogrel monotherapy vs extended DAPT after drug-eluting stenting (A-CLOSE)
+
+**PRACTICE-CHANGING · OUTPATIENT · Open-label noninferiority randomized clinical trial**
+
+**Clinical bottom line:** At 12 months after drug-eluting-stent implantation, clopidogrel monotherapy was noninferior to extended clopidogrel-plus-aspirin DAPT for net adverse events over the next 24 months (5.0% vs 5.1%). The balance matters: monotherapy more than doubled ischemic events (3.7% vs 1.6%; HR 2.33) while reducing BARC 2, 3, or 5 bleeding (1.8% vs 4.1%; HR 0.43).
+
+**Who it applies to:** Patients with high-risk clinical or coronary-lesion features who have completed 12 uneventful months after drug-eluting-stent PCI.
+
+**What to do differently:** Do not automatically stop aspirin at 12 months in a high-ischemic-risk patient. Reassess ischemic and bleeding risk with cardiology and use shared decision-making: extended DAPT prevents more ischemic events but causes more clinically relevant bleeding.
+
+**Key limitations:** Open-label, South Korean population, clopidogrel-based regimens only, and a composite primary outcome that combined ischemic benefit with bleeding harm; noninferiority for net events does not mean the strategies are interchangeable for an individual patient.
+
+**Original online publication date:** August 29, 2026; December 3 issue. **Source:** NEJM. [Original article](https://doi.org/10.1056/NEJMoa2608533)
+
+**PICO-T:** Population: 3,203 South Korean patients with high-risk clinical or lesion features 12 months after drug-eluting-stent implantation | Intervention: Clopidogrel monotherapy for 24 months | Control: Extended DAPT with clopidogrel plus aspirin | Outcomes: Net adverse clinical events; death, MI, stent thrombosis, or stroke; BARC 2, 3, or 5 bleeding | Trial type: Open-label noninferiority randomized clinical trial.
+
+**Clinical influence score: 8.8/10** — The trial quantifies a clinically large ischemia-bleeding tradeoff that should change how high-risk patients are counseled when DAPT reaches 12 months.  
+**Cited by: 7** (Crossref, as of December 4, 2026).  
+**Citation score: 8.0/10** — High early citation activity among publications of similar age.  
+**Overall rank score: 8.6/10** — 75% clinical influence and 25% citation score.
+
+### 3) **JAMA Oncology** — Transperineal vs transrectal repeat prostate biopsy (PREVENT-2)
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Open-label randomized clinical trial**
+
+**Clinical bottom line:** Among 961 men undergoing active-surveillance or repeat prostate biopsy, transperineal biopsy without routine antibiotics caused no 7-day infections versus 2 infections with transrectal biopsy using targeted prophylaxis; the difference was not statistically significant. Transperineal biopsy detected more Grade Group 2 or higher cancer (43% vs 36%) and less Grade Group 1 cancer (27% vs 37%), but average pain was modestly higher (3.8 vs 3.2 on a 0-to-10 scale).
+
+**Who it applies to:** Men undergoing active-surveillance biopsy or repeat biopsy after a prior negative biopsy.
+
+**What to do differently:** Discuss office-based transperineal biopsy as an antibiotic-sparing option with no infections observed and a higher yield of clinically significant cancer in this trial; counsel that discomfort may be modestly greater and local expertise matters.
+
+**Key limitations:** Open-label academic-center trial, only two infections and therefore limited power for the primary safety difference, 7-day infection follow-up, repeat-biopsy population rather than biopsy-naive men, and detection differences that may reflect sampling or upgrading rather than better long-term outcomes.
+
+**Original publication date:** December 3, 2026. **Source:** JAMA Oncology. [Original article](https://doi.org/10.1001/jamaoncol.2026.5015)
+
+**PICO-T:** Population: 961 adult men undergoing active-surveillance biopsy or repeat biopsy after a prior negative biopsy at 17 US academic centers | Intervention: Transperineal prostate biopsy without routine antibiotic prophylaxis | Control: Transrectal biopsy with targeted antibiotic prophylaxis | Outcomes: 7-day infection; Grade Group 2 or higher cancer detection, low-grade cancer detection, and patient-reported pain | Trial type: Multicenter open-label randomized clinical trial.
+
+**Clinical influence score: 8.4/10** — A large randomized comparison supports an antibiotic-sparing biopsy route and suggests better clinically significant cancer detection, though the infection endpoint was underpowered.  
+**Cited by: 0** (Crossref, as of December 4, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old publication.  
+**Overall rank score: 7.6/10** — 75% clinical influence and 25% citation score.
+
+### 4) **JAMA Oncology** — Frozen gloves and socks for docetaxel-induced nail toxicity (BANQUISE)
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Open-label randomized clinical trial**
+
+**Clinical bottom line:** In 280 women receiving sequential docetaxel for early breast cancer, frozen gloves and socks reduced grade 2 or worse nail toxicity at 8 weeks from 37% to 18% and lowered dermatologist-assessed toxicity through week 24, without improving quality of life.
+
+**Who it applies to:** Patients receiving a similar three-cycle docetaxel regimen for early breast cancer.
+
+**What to do differently:** Offer extremity cryotherapy as an optional supportive-care measure if the infusion service can deliver it safely. Explain that 41% to 43% reported severe discomfort and 35% to 42% reported pain.
+
+**Key limitations:** Open-label French trial using a specific three-cycle docetaxel regimen; data collection ended in 2019; adherence was incomplete; discomfort and pain were common; quality of life did not improve; results may not generalize to other taxanes, doses, schedules, or cooling devices.
+
+**Original publication date:** December 3, 2026. **Source:** JAMA Oncology. [Original article](https://doi.org/10.1001/jamaoncol.2026.5003)
+
+**PICO-T:** Population: 280 women with early breast cancer receiving three cycles of docetaxel after fluorouracil, epirubicin, and cyclophosphamide | Intervention: Frozen gloves and socks from 15 minutes before until 15 minutes after docetaxel | Control: Standard care without cryotherapy | Outcomes: Grade 2 or worse nail toxicity at 8 weeks; dermatologist nail-toxicity scores at weeks 8 and 24, quality of life, discomfort, and pain | Trial type: Multicenter open-label randomized clinical trial.
+
+**Clinical influence score: 7.6/10** — The intervention nearly halved clinically important nail toxicity and is immediately usable, but tolerability and lack of quality-of-life benefit limit its reach.  
+**Cited by: 0** (Crossref, as of December 4, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old publication.  
+**Overall rank score: 7.0/10** — 75% clinical influence and 25% citation score.
+
+## 45-DAY PIVOTAL LOOKBACK
+
+No additional nonduplicative AAFP/American Family Physician or Osteopathic Family Physician article from the preceding 45 days crossed the pivotal threshold. The Journal of Osteopathic Medicine article selected for the required osteopathic track is summarized below. No qualifying ACC or AHA publication newer than the December 3 brief was identified.
+
+No additional cardiovascular-surgery, vascular-surgery, endocrinology, pulmonary, thoracic-surgery, general-neurosurgery, sports-medicine, exercise-medicine, nutritional-research, or hospital-medicine publication cleared the specialty threshold beyond the main-list items above.
+
+## Daily Neurology Update
+
+### **JAMA** — Three-year outcomes of balloon angioplasty for symptomatic intracranial stenosis (BASIS)
+
+**Stroke · Prespecified secondary analysis of a randomized clinical trial · POTENTIALLY PRACTICE-CHANGING · CROSS-SETTING**
+
+**Clinical bottom line:** In BASIS, submaximal balloon angioplasty plus aggressive medical management had reduced 1-year stroke, death, or qualifying-artery revascularization compared with medical management alone; the prespecified follow-up now shows that the reduction in stroke-related events was sustained through 3 years, with few new events after year 1.
+
+**Who it applies to:** Adults aged 35 to 80 with a recent TIA or ischemic stroke from 70% to 99% symptomatic intracranial atherosclerotic stenosis who remain at high recurrence risk despite optimized medical therapy.
+
+**What to do differently:** Seek timely evaluation at an experienced cerebrovascular center for possible submaximal angioplasty. Do not treat the result as support for routine community stenting or intervention in the immediate post-stroke period.
+
+**Key limitations:** Secondary long-term analysis; open-label trial conducted at experienced centers in China; participants were treated 14 to 90 days after qualifying stroke or within 90 days of TIA; few events occurred after year 1; device, operator, anatomy, and patient selection limit generalizability.
+
+**Original publication date:** December 3, 2026. **Source:** JAMA. [Original article](https://doi.org/10.1001/jama.2026.23893)
+
+**PICO-T:** Population: 501 adults aged 35 to 80 years in China with recent TIA or ischemic stroke from 70% to 99% symptomatic intracranial atherosclerotic stenosis | Intervention: Submaximal balloon angioplasty plus aggressive medical management | Control: Aggressive medical management alone | Outcomes: Stroke in the qualifying-artery territory or all-cause death through 24 and 36 months; functional status and vascular events | Trial type: Prespecified 3-year secondary analysis of a multicenter randomized clinical trial.
+
+**Clinical influence score: 8.2/10** — Durable three-year benefit strengthens referral for a narrowly selected, high-risk stroke population, but implementation depends on expert centers and careful timing.  
+**Cited by: 0** (Crossref, as of December 4, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old publication.  
+**Overall rank score: 7.4/10** — 75% clinical influence and 25% citation score.
+
+No second nonduplicative neurology article crossed the threshold.
+
+## Daily Psychiatry Update
+
+No nonduplicative article in the rolling 60-day psychiatry scan newly crossed the practice-changing or potentially practice-changing threshold. The December 2 fasting experiment in 60 healthy young men was mechanistic and produced transient mood and biomarker changes, without a practice-ready diagnostic or treatment action.
+
+## Critical Care Update
+
+No additional nonduplicative critical-care guideline, consequential trial, or substantive review crossed the threshold.
+
+## Hospital Medicine Update
+
+SOLARIO is ranked first in the main list because its immediate implication is the inpatient-to-discharge antibiotic plan. No second nonduplicative hospital-medicine item crossed the threshold.
+
+## Osteopathic Medical Research
+
+### **Journal of Osteopathic Medicine** — OMT for post-stroke depression: a case report
+
+**LOOKBACK · PRELIMINARY/INTERESTING · OUTPATIENT · Case report**
+
+**Clinical bottom line:** A 64-year-old woman with mild depressive symptoms after stroke had PHQ-9 improvement from 5 to 0 after three OMT sessions, symptom recurrence after a two-month pause, and improvement after another session. This uncontrolled single case cannot establish efficacy.
+
+**Who it applies to:** The report describes one adult with mild post-stroke depressive symptoms who was already receiving psychotherapy and had declined medication.
+
+**What a family physician might do differently:** Do not replace measurement-based depression care, psychotherapy, indicated medication, or suicide-risk assessment with OMT. If a patient requests OMT and has no contraindication, discuss it only as an adjunct with explicit uncertainty and continued PHQ-9 monitoring.
+
+**Key limitations:** Single patient, no control, unblinded self-reported outcomes, concurrent psychotherapy, regression to the mean and expectancy effects, mild baseline symptoms, and no evidence for functional recovery, durability, or comparative benefit.
+
+**Original publication date:** November 23, 2026. **Journal/source:** Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2026-0020)
+
+**PICO-T:** Population: One 64-year-old woman with mild depressive symptoms four months after a left middle cerebral artery stroke | Intervention: Three OMT sessions every two weeks, followed by another session after symptom recurrence and maintenance every 4 to 6 weeks | Control: none | Outcomes: PHQ-9 and immediate self-reported mood, sleep, irritability, hopelessness, and anxiety symptoms | Trial type: Case report.
+
+**Clinical influence score: 3.2/10** — The temporal pattern is hypothesis-generating only and should not change post-stroke depression standards without controlled trials.  
+**Cited by: 0** (Crossref, as of December 4, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a recent publication.  
+**Overall rank score: 3.7/10** — 75% clinical influence and 25% citation score.
+
+## Audio status
+
+Natural-voice synthesis was retried after the written brief was finalized. The connected Pollo AI account still reports **0 available credits**, a Free plan, and no active subscription, so generation could not start. The six required article-summary MP3 files, their HTML audio players and direct download links, and the combined December 4 Daily Audio Brief are unavailable. The written brief and six new evidence-detail entries were published; audio will be retried on the next run.

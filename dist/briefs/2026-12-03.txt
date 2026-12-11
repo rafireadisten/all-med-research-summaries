@@ -1,0 +1,138 @@
+# Family Medicine Evidence Brief — December 3, 2026
+
+The primary window was evidence published or indexed after the December 2 brief, supplemented by the specified specialty and journal lookbacks. Four main-list items crossed the threshold: three are immediately outpatient-facing and one is cross-setting with its most immediate implication around TAVI discharge and follow-up, giving the intended 3:1 balance. Neurology, psychiatry, critical care, hospital medicine, and osteopathic research remain outside that count.
+
+## Main shortlist
+
+### 1) **JAMA** — Initiate HPV vaccination at age 9 to 10 years
+
+**PRACTICE-CHANGING · OUTPATIENT · Pragmatic cluster randomized clinical trial**
+
+**Clinical bottom line:** Across 31 pediatric practices and 62,246 patients, a policy to initiate HPV vaccination at age 9 to 10 years produced earlier two-dose completion and raised completion by age 13 from 45.1% to 61.7% compared with initiating at age 11 to 12 years. Tdap and meningococcal-vaccine receipt was not reduced.
+
+**Who it applies to:** Children eligible to begin HPV vaccination and pediatric, family-medicine, or medicine-pediatrics practices designing their routine vaccine schedule.
+
+**What to do differently:** Make a strong, routine HPV-vaccine recommendation beginning at age 9 or 10 and use standing orders, prompts, and reminder-recall systems to complete the two-dose series before age 13.
+
+**Key limitations:** Only 31 urban practices in California and Colorado; clinicians in both groups received communication and workflow training; the outcome was vaccine completion rather than HPV infection or cancer; cluster-level confidence intervals were wide for some secondary outcomes.
+
+**Original publication date:** December 2, 2026. **Source:** JAMA. [Original article](https://doi.org/10.1001/jama.2026.25893)
+
+**PICO-T:** Population: 62,246 children followed at 31 pediatric or medicine-pediatrics practices in California and Colorado | Intervention: Practice policy recommending HPV-vaccine initiation at age 9 to 10 years | Control: Practice policy recommending initiation at age 11 to 12 years | Outcomes: Age at two-dose-series completion; completion and initiation by age 13, plus Tdap and meningococcal vaccination | Trial type: Pragmatic two-state cluster randomized clinical trial.
+
+**Clinical influence score: 9.2/10** — A large pragmatic trial shows that a simple, immediately implementable primary-care policy substantially improves timely HPV-series completion.  
+**Cited by: 0** (Crossref, as of December 3, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old publication.  
+**Overall rank score: 8.2/10** — 75% clinical influence and 25% citation score.
+
+### 2) **JAMA** — Comprehensive CFTR sequencing for reproductive carrier screening
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Retrospective diagnostic-yield cohort study**
+
+**Clinical bottom line:** Among 175,858 people receiving routine reproductive carrier screening, full CFTR sequencing with deletion-duplication analysis identified 6,142 carriers. Commonly used 23-, 32-, and 100-variant sets would have detected only 55.0%, 57.5%, and 65.8%, respectively.
+
+**Who it applies to:** People considering pregnancy or undergoing prenatal carrier screening, their partners, and clinicians selecting a cystic-fibrosis carrier assay.
+
+**What to do differently:** Review whether the ordered assay uses limited variant genotyping or full-gene sequencing. Discuss the larger ancestry-neutral yield, uncertain-variant counseling burden, partner testing, cost, and coverage before changing panels.
+
+**Key limitations:** Single commercial laboratory and retrospective design; 98% of screened patients were female; analytic yield was compared rather than reproductive or health outcomes; rare-variant penetrance and counseling consequences were not evaluated; broader sequencing may increase cost and downstream testing.
+
+**Original publication date:** December 2, 2026. **Source:** JAMA. [Original article](https://doi.org/10.1001/jama.2026.22376)
+
+**PICO-T:** Population: 175,858 individuals undergoing routine reproductive cystic-fibrosis carrier screening at one US national commercial laboratory | Intervention: Full CFTR gene sequencing with deletion-duplication analysis | Control: ACMG/ACOG-23, commercial 32-variant, and ACMG-100 genotyping sets | Outcomes: Carrier detection, distinct pathogenic or likely pathogenic variant detection, and copy-number-variant contribution | Trial type: Retrospective diagnostic-yield cohort study.
+
+**Clinical influence score: 8.0/10** — The very large ancestry-neutral cohort exposes a major detection gap in widely used carrier panels, but patient-important benefit and implementation tradeoffs remain untested.  
+**Cited by: 0** (Crossref, as of December 3, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old publication.  
+**Overall rank score: 7.3/10** — 75% clinical influence and 25% citation score.
+
+### 3) **NEJM AI** — Risk-guided rheumatology referral after a positive ANA test (AURA)
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Pragmatic randomized clinical trial**
+
+**Clinical bottom line:** At one academic health system, EHR risk scoring plus expedited rheumatology evaluation for high-risk ANA-positive patients shortened median time to autoimmune-disease diagnosis from 138 to 43 days among those diagnosed; the overall diagnosis-time hazard ratio was 1.9.
+
+**Who it applies to:** Adults with a new positive ANA result and primary-care or health-system teams deciding referral urgency.
+
+**What to do differently:** Do not use a positive ANA alone as an automatic referral or reassurance signal. Where a validated local model exists, combine ANA features with clinical data to prioritize high-risk patients for faster rheumatology evaluation; routine practices should await external validation before implementing this exact model.
+
+**Key limitations:** Single health system; substantial postrandomization exclusions left 1,960 analyzed of 2,385 randomized; the study changed referral timing rather than symptoms, treatment, or long-term outcomes; 23% vs 16% diagnostic yield among early rheumatology evaluations did not reach significance; the model requires external validation and workflow support.
+
+**Original online publication date:** November 6, 2026; December issue publication. **Source:** NEJM AI. [Original article](https://doi.org/10.1056/AIoa2600112)
+
+**PICO-T:** Population: 2,385 adults with an incident positive ANA randomized at one academic health system; 1,960 included after postrandomization exclusions | Intervention: EHR prediction model with expedited rheumatology invitation for high-risk patients | Control: Risk score calculated but not acted on, with usual referral care | Outcomes: Time from positive ANA to systemic autoimmune-disease diagnosis; diagnostic yield among patients evaluated within 6 months | Trial type: Single-system pragmatic randomized clinical trial.
+
+**Clinical influence score: 7.8/10** — The randomized workflow materially accelerated diagnosis after a common, poorly triaged test result, but it is not yet a portable primary-care rule.  
+**Cited by: 1** (Crossref, as of December 3, 2026).  
+**Citation score: 6.5/10** — Above-neutral citation activity for a publication less than one month old.  
+**Overall rank score: 7.5/10** — 75% clinical influence and 25% citation score.
+
+### 4) **JAMA Cardiology** — Empagliflozin after TAVI (EMPAVR)
+
+**POTENTIALLY PRACTICE-CHANGING · CROSS-SETTING, COUNTED INPATIENT · Double-blind randomized clinical trial**
+
+**Clinical bottom line:** In 206 adults undergoing TAVI for severe symptomatic aortic stenosis, empagliflozin 10 mg daily for six months did not improve indexed left-ventricular mass regression, strain, NT-proBNP, or KCCQ-12 symptoms compared with placebo.
+
+**Who it applies to:** Older adults undergoing TAVI who do not already have an established heart-failure, diabetes, or chronic-kidney-disease indication for an SGLT2 inhibitor.
+
+**What to do differently:** Do not start empagliflozin solely to promote reverse remodeling after uncomplicated TAVI. Continue SGLT2 inhibition when indicated for heart failure, diabetes, or chronic kidney disease and individualize post-TAVI care with cardiology.
+
+**Key limitations:** Single tertiary center, six-month follow-up, CT-based surrogate primary outcome, lower adherence with empagliflozin, exclusion of LVEF below 45% and eGFR below 30, and inadequate power for death or heart-failure hospitalization; it does not negate established SGLT2 indications.
+
+**Original publication date:** December 2, 2026. **Source:** JAMA Cardiology. [Original article](https://doi.org/10.1001/jamacardio.2026.5399)
+
+**PICO-T:** Population: 206 adults with severe symptomatic aortic stenosis undergoing TAVI, mean age 79.9 years and LVEF at least 45% | Intervention: Empagliflozin 10 mg once daily for 6 months | Control: Placebo | Outcomes: Change in indexed left-ventricular mass by cardiac CT; LV strain, NT-proBNP, KCCQ-12 score, and clinical events | Trial type: Single-center double-blind placebo-controlled randomized clinical trial.
+
+**Clinical influence score: 7.2/10** — The first placebo-controlled mechanistic trial discourages off-label extrapolation after TAVI, although it was not powered for clinical events or established SGLT2 indications.  
+**Cited by: 0** (Crossref, as of December 3, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old publication.  
+**Overall rank score: 6.7/10** — 75% clinical influence and 25% citation score.
+
+## 45-DAY PIVOTAL LOOKBACK
+
+No additional nonduplicative AAFP/American Family Physician or Osteopathic Family Physician article from the preceding 45 days crossed the pivotal threshold. The new Journal of Osteopathic Medicine review is summarized in the required osteopathic section below. No qualifying ACC or AHA publication newer than the December 2 brief was identified.
+
+No new cardiovascular-surgery, vascular-surgery, endocrinology, pulmonary, thoracic-surgery, general-neurosurgery, sports-medicine, exercise-medicine, or nutritional-research publication cleared the specialty threshold beyond the items already selected above.
+
+## Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day stroke, rehabilitation, neurotrauma, neurosurgery, spine, seizure, EEG, or neurophysiology scan newly crossed the practice-changing or potentially practice-changing threshold. Previously reported trials were not repeated.
+
+## Daily Psychiatry Update
+
+No nonduplicative article in the rolling 60-day psychiatry scan newly crossed the practice-changing or potentially practice-changing threshold. The December 2 fasting experiment in healthy young men produced transient biomarker and mood changes but no practice-ready diagnostic or treatment action, so it was not promoted into this section.
+
+## Critical Care Update
+
+No additional nonduplicative critical-care guideline, consequential trial, or substantive review crossed the threshold.
+
+## Hospital Medicine Update
+
+No additional nonduplicative hospital-medicine guideline, consequential trial, or substantive review crossed the threshold. The EMPAVR trial is counted with the main list because its most immediate implication concerns medication initiation around TAVI discharge.
+
+## Osteopathic Medical Research
+
+### **Journal of Osteopathic Medicine** — Asthma: a clinical review
+
+**PRELIMINARY/INTERESTING · OUTPATIENT · Narrative clinical review**
+
+**Clinical bottom line:** This open-access review summarizes phenotype-informed diagnosis and the 2026 GINA treatment tracks, emphasizing objective confirmation, ICS-formoterol as the preferred reliever strategy for adults and adolescents, and specialist phenotype assessment before biologic therapy.
+
+**Who it applies to:** Children and adults with suspected or established asthma, especially those with frequent reliever use, exacerbations, oral-steroid exposure, or persistent symptoms despite controller therapy.
+
+**What a family physician might do differently:** Confirm variable airflow limitation whenever feasible; avoid SABA-only treatment; use an inhaled-corticosteroid-containing regimen and reassess adherence, technique, exposures, and comorbidities before escalating. Refer uncontrolled severe disease for eosinophil, IgE, FeNO, and comorbidity-informed biologic selection.
+
+**Key limitations:** Narrative review without a systematic search, formal evidence grading, or new comparative data; it partly summarizes external GINA guidance; several biologic efficacy and dosing statements are simplified and should be checked against current labels and specialist guidance; osteopathic adjuncts are discussed without outcome evidence that changes asthma standards.
+
+**Original publication date:** December 2, 2026. **Journal/source:** Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original review](https://doi.org/10.1515/jom-2026-0122)
+
+**PICO-T: Not applicable** — Narrative clinical review of asthma diagnosis, phenotyping, GINA management tracks, and biologic therapy.
+
+**Clinical influence score: 6.4/10** — It offers a timely primary-care synthesis of guideline-concordant asthma management but contributes no new comparative evidence and does not establish osteopathic-specific treatment benefit.  
+**Cited by: 0** (Crossref, as of December 3, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old publication.  
+**Overall rank score: 6.1/10** — 75% clinical influence and 25% citation score.
+
+## Audio status
+
+The natural-voice synthesis retry failed before generation: the connected Pollo AI account reports **0 available credits**, a Free plan, and no active subscription. Therefore the required MP3s for the four included research articles, their HTML audio players and direct download links, and the combined December 3 Daily Audio Brief are unavailable. The narrative review did not require a research-article MP3. The written brief and five new evidence-detail entries were published; audio will be retried on the next run.

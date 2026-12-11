@@ -1,0 +1,182 @@
+# Family Medicine Evidence Brief — November 6, 2026
+
+## Main shortlist
+
+Main-setting mix: 3 outpatient-relevance items and 0 inpatient-relevance items. This is an evidence-driven imbalance rather than padding; the strongest inpatient evidence appears below in the dedicated neurology and critical-care tracks.
+
+### 1) JAMA — Nonreceipt of newborn vitamin K and infant bleeding
+
+**PRACTICE-CHANGING · OUTPATIENT · Cohort study**
+
+**Clinical bottom line:** In 5,240,780 infants, nonreceipt of intramuscular vitamin K rose from 3.1% in 2017 to 6.8% in 2025 and was associated with more bleeding through 6 months (288.0 vs 185.9 per 10,000; adjusted RR 1.47) and more intracranial/intraventricular hemorrhage (33.0 vs 13.2 per 10,000; adjusted RR 2.43).
+
+**Who it applies to:** Expecting parents, newborns, and clinicians providing prenatal counseling, newborn care, and early infant follow-up.
+
+**What to do differently:** Recommend universal intramuscular vitamin K. If parents decline, use explicit risk counseling, document informed refusal, revisit the decision promptly, and give clear emergency precautions for bleeding, lethargy, seizures, vomiting, pallor, or other neurologic change.
+
+**Key limitations:** Observational EHR study; medication and ICD-code misclassification are possible; residual confounding remains; oral vitamin K and later rescue dosing were not captured; the broad bleeding composite is not identical to confirmed vitamin K deficiency bleeding.
+
+**Publication date:** November 5, 2026. **Source:** JAMA. [Original article](https://doi.org/10.1001/jama.2026.21764)
+
+**PICO-T:** Population: 5,240,780 infants born at 35–43 weeks in Epic Cosmos, 2017–2025 | Intervention: Nonreceipt of newborn intramuscular vitamin K | Control: Receipt of intramuscular vitamin K | Outcomes: Bleeding through 6 months; intracranial/intraventricular hemorrhage; death with concurrent bleeding | Trial type: Retrospective cohort study.
+
+**Clinical influence score: 9.0/10** — National-scale data quantify severe, preventable harm and directly strengthen prenatal and newborn counseling.  
+**Cited by: 0** (OpenAlex search, as of November 6, 2026).  
+**Citation score: 5.0/10** — Neutral age-normalized score for a one-day-old publication.  
+**Overall rank score: 8.0/10** — 75% clinical influence, 25% citation score.
+
+### 2) JAMA Ophthalmology — Electronic nudges did not meaningfully reduce low-value cataract preoperative testing
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Pragmatic randomized trial**
+
+**Clinical bottom line:** In 1,045 preoperative encounters, three interruptive EHR nudges did not significantly reduce overall laboratory or ECG testing before cataract surgery (adjusted OR 0.68; 95% CI 0.34–1.34). Sixteen percent of orders were cancelled after an alert, but favorable CBC and ECG findings for one message were secondary.
+
+**Who it applies to:** Primary-care physicians, perioperative clinicians, ophthalmologists, and health systems managing low-risk cataract-surgery clearance.
+
+**What to do differently:** Continue to avoid routine testing solely because cataract surgery is planned, but do not expect interruptive alerts alone to fix overuse. Redesign order sets and workflows, clarify accountability, and use testing only when the history, examination, or comorbidity would independently justify it.
+
+**Key limitations:** Physician-level randomization in one academic system; only 229 of 776 randomized physicians contributed eligible encounters; heterogeneous effects and wide confidence intervals; secondary findings may be false-positive.
+
+**Publication date:** November 5, 2026. **Source:** JAMA Ophthalmology. [Original article](https://doi.org/10.1001/jamaophthalmol.2026.4950)
+
+**PICO-T:** Population: 1,045 preoperative encounters for 967 older adults undergoing cataract surgery, managed by 229 physicians | Intervention: One of three EHR behavioral-nudge alerts | Control: Usual care without the alert | Outcomes: Any signed preoperative test order; order cancellation; CBC and ECG ordering | Trial type: Pragmatic physician-randomized clinical trial.
+
+**Clinical influence score: 7.0/10** — A randomized deimplementation trial gives a clear systems lesson, although it does not change the underlying no-routine-testing recommendation.  
+**Cited by: 0** (OpenAlex search, as of November 6, 2026).  
+**Citation score: 5.0/10** — Neutral age-normalized score for a one-day-old publication.  
+**Overall rank score: 6.5/10** — 75% clinical influence, 25% citation score.
+
+### 3) JAMA Network Open — Molecular testing remains underused in rural advanced non–small cell lung cancer
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Cohort study**
+
+**Clinical bottom line:** Only 35.9% of 8,259 rural Medicare beneficiaries with advanced NSCLC received molecular testing within the study window. Testing was strongly associated with oncologist plus proceduralist/surgeon involvement, identifying a practical transition-of-care failure before systemic treatment.
+
+**Who it applies to:** Older adults with newly diagnosed advanced NSCLC, especially patients in rural settings or with fragmented oncology access.
+
+**What to do differently:** At diagnosis, confirm that adequate tissue and guideline-concordant biomarker testing are underway and that oncology is involved before first-line systemic therapy. Use navigation, tele-oncology, and direct handoffs when rural access is limited.
+
+**Key limitations:** Claims-based observational data from 2014–2019; older fee-for-service Medicare population; testing definitions and standards have evolved; no causal treatment-outcome comparison.
+
+**Publication date:** November 5, 2026. **Source:** JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.42270)
+
+**PICO-T:** Population: 8,259 rural U.S. Medicare beneficiaries aged 66–95 years with advanced NSCLC, 2014–2019 | Intervention: Greater subspecialist involvement and patient/coverage characteristics | Control: Less or no subspecialist involvement and comparison strata | Outcomes: Molecular testing within 180 days; systemic and targeted therapy receipt | Trial type: Retrospective cohort study.
+
+**Clinical influence score: 7.2/10** — Molecular testing is prerequisite to modern targeted therapy, and the finding exposes an actionable rural-care gap, but the data are historical and noncausal.  
+**Cited by: 0** (OpenAlex search, as of November 6, 2026).  
+**Citation score: 5.0/10** — Neutral age-normalized score for a one-day-old publication.  
+**Overall rank score: 6.7/10** — 75% clinical influence, 25% citation score.
+
+## 45-DAY PIVOTAL LOOKBACK
+
+No nonduplicative AFP or Journal of Osteopathic Medicine article crossed the pivotal threshold. The required Osteopathic Family Physician article appears in “Osteopathic Medical Research” below and is not duplicated here.
+
+## Daily Neurology Update
+
+### NEJM — Endovascular therapy for mild stroke with anterior-circulation large-vessel occlusion
+
+**Stroke / endovascular therapy · Randomized trial · PRACTICE-CHANGING · INPATIENT**
+
+**Clinical bottom line:** Among 300 imaging-selected patients with NIHSS score below 6, endovascular therapy plus medical management increased 90-day excellent outcome (mRS 0–1) from 50.0% to 69.4% (OR 2.32; 95% CI 1.41–3.81). Symptomatic intracranial hemorrhage was not increased, but serious procedural complications occurred in 13.2%.
+
+**Who it applies to:** Patients presenting within 24 hours with mild clinical deficits, anterior-circulation large-vessel occlusion, small infarct core, and substantial perfusion mismatch.
+
+**What to do differently:** Do not let a low NIHSS score end the acute evaluation. Obtain urgent vascular/perfusion imaging when symptoms may be disabling or LVO is plausible and contact a thrombectomy-capable center immediately; continue standard thrombolysis decisions without delay.
+
+**Key limitations:** Open-label trial in China; highly selected perfusion-imaging phenotype and experienced centers; serious procedural complications were frequent; results do not justify thrombectomy for every nondisabling mild stroke.
+
+**Publication date:** October 23, 2026. **Source:** New England Journal of Medicine. [Original article](https://doi.org/10.1056/NEJMoa2609149)
+
+**PICO-T:** Population: 300 patients with NIHSS under 6, anterior-circulation LVO, small core, and large perfusion mismatch within 24 hours | Intervention: Endovascular therapy plus medical management | Control: Medical management alone | Outcomes: mRS 0–1 at 90 days; symptomatic intracranial hemorrhage; procedural complications | Trial type: Multicenter open-label randomized controlled trial.
+
+**Clinical influence score: 9.2/10** — Strong randomized evidence changes escalation and transfer decisions for a commonly underestimated stroke phenotype.  
+**Cited by: 0** (OpenAlex search, as of November 6, 2026).  
+**Citation score: 5.0/10** — Neutral age-normalized score for a two-week-old article.  
+**Overall rank score: 8.2/10** — 75% clinical influence, 25% citation score.
+
+No second nonduplicative neurology article crossed the actionability threshold.
+
+## Daily Psychiatry Update
+
+### Caring Contacts in American Indian and Alaska Native communities
+
+**Suicide prevention · Randomized trial · POTENTIALLY PRACTICE-CHANGING · CROSS-SETTING**
+
+**Clinical bottom line:** Culturally adapted Caring Contacts added to enhanced usual care did not reduce suicidal ideation, suicide attempts, suicide-related hospitalization, or composite suicide risk at 12 months among 709 adults with active suicidality.
+
+**Who it applies to:** Adults with active suicidality in American Indian and Alaska Native communities; direct generalization to other populations is uncertain.
+
+**What to do differently:** Do not use brief caring messages as a substitute for active risk assessment, collaborative safety planning, lethal-means counseling, treatment, and reliable follow-up. Contacts may remain a low-burden engagement adjunct, but the trial does not support them as an effective standalone suicide-prevention intervention.
+
+**Key limitations:** Only 64% completed 12-month follow-up; culturally and geographically specific communities; enhanced usual care was an active comparator; pandemic-period delivery and regression to the mean may have influenced outcomes.
+
+**Publication date:** November 2, 2026. **Source:** JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.39023)
+
+**PICO-T:** Population: 709 American Indian and Alaska Native adults with active suicidality across five communities | Intervention: Culturally adapted Caring Contacts plus enhanced usual care | Control: Enhanced usual care alone | Outcomes: Suicidal ideation, suicide attempts, suicide-related hospitalization, and high suicide risk at 12 months | Trial type: Multisite randomized clinical trial.
+
+**Clinical influence score: 8.0/10** — A large community-partnered trial supplies an important negative result in a high-risk population and prevents overreliance on a low-intensity intervention.  
+**Cited by: 0** (OpenAlex search, as of November 6, 2026).  
+**Citation score: 5.0/10** — Neutral age-normalized score for a four-day-old article.  
+**Overall rank score: 7.3/10** — 75% clinical influence, 25% citation score.
+
+No second nonduplicative psychiatry article crossed the actionability threshold.
+
+## Critical Care Update
+
+### Lancet Infectious Diseases — Imipenem–cilastatin–funobactam for hospital- or ventilator-associated bacterial pneumonia
+
+**POTENTIALLY PRACTICE-CHANGING · INPATIENT · Phase 3 randomized noninferiority trial**
+
+**Clinical bottom line:** In 449 adults with suspected or documented Gram-negative HABP/VABP, imipenem–cilastatin–funobactam was noninferior to imipenem–cilastatin–relebactam for 14-day mortality (3.0% vs 2.7%; difference 0.2%, 95% CI −3.5% to 4.0%). Grade 3 or higher treatment-related adverse events occurred in 7% vs 11%.
+
+**Who it applies to:** Hospitalized adults with severe hospital- or ventilator-associated bacterial pneumonia in settings where resistant Gram-negative pathogens are a concern.
+
+**What to do differently:** Do not change empiric therapy today: funobactam remains investigational or under regulatory review in many jurisdictions. If approved, use only with culture and susceptibility data, renal dose adjustment, local antibiograms, infectious-disease input, and stewardship oversight.
+
+**Key limitations:** Noninferiority margin of 10%; 58 of 62 centers were in China; very low observed mortality; missing mortality was imputed as survival; sponsor funded; comparator and pathogen susceptibility may not reflect every ICU.
+
+**Publication date:** November 4, 2026. **Source:** The Lancet Infectious Diseases. [Original article](https://doi.org/10.1016/S1473-3099(26)00520-7)
+
+**PICO-T:** Population: 449 adults with HABP/VABP due to suspected or documented Gram-negative pathogens | Intervention: Imipenem–cilastatin–funobactam 1.25 g IV every 6 hours for 7–14 days, renally adjusted | Control: Imipenem–cilastatin–relebactam on the same schedule | Outcomes: 14-day all-cause mortality; grade 3 or higher treatment-related adverse events | Trial type: Multinational double-blind phase 3 randomized noninferiority trial.
+
+**Clinical influence score: 8.1/10** — A phase 3 trial of a new beta-lactamase-inhibitor combination addresses resistant nosocomial pneumonia, but immediate practice is limited by regulatory and stewardship status.  
+**Cited by: 0** (OpenAlex search, as of November 6, 2026).  
+**Citation score: 5.0/10** — Neutral age-normalized score for a two-day-old publication.  
+**Overall rank score: 7.3/10** — 75% clinical influence, 25% citation score.
+
+No second nonduplicative critical-care article crossed the threshold.
+
+## Hospital Medicine Update
+
+No nonduplicative guideline, trial, or substantive review crossed the threshold today.
+
+## Osteopathic Medical Research
+
+### 45-DAY LOOKBACK — Risk of metastasis with manual therapy
+
+**Osteopathic Family Physician · Systematic review of observational cohorts · PRELIMINARY/INTERESTING · OUTPATIENT**
+
+**Clinical bottom line:** Of 618 records, only two studies met inclusion criteria; both were observational osteosarcoma cohorts examining massage before diagnosis. Although massage exposure was associated with more metastasis and lower survival, the evidence is too sparse and confounded to establish causation or determine the safety of other manual therapies.
+
+**Who it applies to:** Patients with active cancer considering massage, osteopathic manipulative treatment, or other manual therapy.
+
+**What to do differently:** Coordinate with oncology; avoid direct force over known tumors, fragile or metastatic bone, recent surgery, radiation injury, thrombocytopenic tissue, or indwelling lines; individualize supportive manual care through shared decision-making. Do not claim that manual therapy either causes or cannot cause metastasis.
+
+**Key limitations:** Only two heterogeneous observational studies; both involved osteosarcoma and prediagnosis massage; severe confounding by indication and symptom burden; no randomized evidence and no direct OMT evidence.
+
+**Publication date:** October 16, 2026. **Journal/source:** Osteopathic Family Physician. [Original article](https://doi.org/10.33181/18402)
+
+**PICO-T:** Population: Patients with active cancer; included evidence was limited to osteosarcoma cohorts | Intervention: Manual therapy or massage before diagnosis | Control: No documented massage/manual therapy | Outcomes: Metastasis and survival | Trial type: Systematic review of two observational cohort studies.
+
+**Clinical influence score: 5.8/10** — It addresses a long-standing safety claim but the evidence is too sparse and indirect for a firm recommendation.  
+**Cited by: 0** (OpenAlex search, as of November 6, 2026).  
+**Citation score: 4.0/10** — Age-normalized score reflects no indexed citations after three weeks, without excluding the required osteopathic evidence track.  
+**Overall rank score: 5.4/10** — 75% clinical influence, 25% citation score.
+
+## Source scan notes
+
+No new nonduplicative NEJM, ACC, or AHA guideline/official publication since the preceding brief crossed the main-shortlist threshold; the NEJM MILD-MT trial was recovered from the rolling neurology window. No additional specialty article met the “genuinely pivotal” standard.
+
+## Audio status
+
+Natural-voice MP3 synthesis is not available in the current publishing environment. To avoid the robotic narration previously rejected, no synthetic fallback MP3 was published. The complete written brief remains available for ChatGPT’s built-in Read Aloud feature. Article-level and combined daily downloadable MP3s will be retried when a natural-voice synthesis service is available.

@@ -1,0 +1,119 @@
+# Family Medicine Evidence Brief — November 17, 2026
+
+## Main shortlist
+
+Selection mix across the main and hospital-medicine tracks: two OUTPATIENT items and one INPATIENT item (2:1). The 3:1 target was not forced because no additional newly published, nonduplicative outpatient trial, guideline, or substantive review crossed the threshold. The separate neurology, psychiatry, and osteopathic tracks are excluded from this count.
+
+### 1) AAFP / AMERICAN FAMILY PHYSICIAN — 2026–2027 influenza, RSV, and COVID-19 immunization recommendations
+
+**45-DAY PIVOTAL LOOKBACK · PRACTICE-CHANGING · OUTPATIENT · Clinical guidance**
+
+**Clinical bottom line:** AAFP recommends annual influenza and updated COVID-19 vaccination for all nonpregnant, immunocompetent adults; an enhanced influenza vaccine for adults 65 years or older when available; two updated COVID-19 doses per season for adults 65 years or older, separated by six months; and one RSV dose for everyone 75 years or older and adults 50 to 74 at increased risk.
+
+**Who it applies to:** Nonpregnant, immunocompetent adults aged 19 years or older and health care personnel.
+
+**What to do differently:** Use standing orders and previsit review to close influenza, COVID-19, and RSV gaps. Give an enhanced influenza vaccine to adults 65 or older when available without delaying vaccination, schedule the second seasonal COVID-19 dose for older adults, and assess RSV eligibility beginning at age 50.
+
+**Key limitations:** This guidance does not cover pregnancy, immunocompromise, or pediatric care; those populations require other specialty guidance. AAFP recommendations may differ from other organizations and require adaptation to product availability and insurance coverage.
+
+**Original publication date:** October 16, 2026. **Source:** American Family Physician / American Academy of Family Physicians. [Official publication](https://www.aafp.org/afp/2026/1100/2026-2027-immunization-recommendations)
+
+**PICO-T: Not applicable** — Evidence type: annually updated clinical guidance synthesizing vaccine-effectiveness, safety, surveillance, and implementation evidence.
+
+**Clinical influence score: 9.0/10** — A current national family-medicine recommendation changes routine vaccine eligibility, dose scheduling, and workflow for common preventive visits. **Cited by: 0 located** (OpenAlex exact-title search, as of November 17, 2026). **Citation score: 5.0/10. Overall rank score: 8.0/10.**
+
+### 2) JAMA HIGHLIGHT — GLP-1 use after Medicaid withdrawal of weight-loss coverage
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Serial cross-sectional controlled before-after study**
+
+**Clinical bottom line:** After California, New Hampshire, Pennsylvania, and South Carolina ended Medicaid coverage for weight-loss GLP-1 drugs, quarterly prescriptions fell from 2,914 to 421 per 100,000 beneficiaries versus 3,006 to 2,758 in 10 states maintaining coverage—an approximately 84% relative fall. There was no statistically significant compensatory rise in diabetes-approved GLP-1 use.
+
+**Who it applies to:** Medicaid beneficiaries using GLP-1 medication for obesity, especially in the four withdrawal states, and clinicians managing obesity or cardiometabolic risk after coverage loss.
+
+**What to do differently:** Ask affected patients about abrupt loss of access, monitor weight and cardiometabolic risk, document the correct indication, pursue appeals or covered alternatives when appropriate, and build a safe longitudinal plan rather than allowing silent medication discontinuation.
+
+**Key limitations:** The data count aggregate prescriptions rather than individual patients; private-pay fills, adherence, clinical outcomes, and exact numbers of affected people were unavailable; only four withdrawal states were studied; concurrent prior-authorization or policy changes could contribute.
+
+**Publication date:** November 16, 2026. **Source:** JAMA. [Original article](https://doi.org/10.1001/jama.2026.22008)
+
+**PICO-T:** Population: Medicaid prescriptions from January 2022 to March 2026 in four states withdrawing weight-loss GLP-1 coverage and 10 states maintaining it | Intervention: State withdrawal of Medicaid coverage for weight-loss-approved GLP-1 drugs | Control: States maintaining coverage | Outcomes: Quarterly weight-loss GLP-1 prescriptions per 100,000 beneficiaries; diabetes-approved GLP-1 utilization | Trial type: Serial cross-sectional controlled before-after study.
+
+**Clinical influence score: 8.1/10** — The study quantifies an immediate, large medication-access disruption and gives primary care a concrete monitoring and continuity-of-care task. **Cited by: 0 located** (OpenAlex exact-title/DOI search, as of November 17, 2026). **Citation score: 5.0/10. Overall rank score: 7.3/10.**
+
+No newly published, nonduplicative NEJM, ACC, or AHA publication crossed the main-brief threshold today.
+
+## 45-DAY PIVOTAL LOOKBACK
+
+The qualifying American Family Physician guidance appears first in the main shortlist. No additional nonduplicative AFP, Journal of Osteopathic Medicine, or Osteopathic Family Physician article crossed this separate pivotal threshold. The required osteopathic lookback appears below.
+
+## Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day scan crossed the practice-changing or potentially practice-changing threshold today. Newly published plasma tau biomarker studies remain diagnostic or prognostic research without a validated primary-care action and were not included.
+
+## Daily Psychiatry Update
+
+### Child and adolescent psychiatry — Cannabidiol for severe behavioral problems in youths with intellectual disability
+
+**Randomized clinical trial · POTENTIALLY PRACTICE-CHANGING · OUTPATIENT**
+
+**Clinical bottom line:** In 131 children and adolescents with intellectual disability and severe behavioral problems, cannabidiol isolate 10 mg/kg/day for eight weeks did not improve parent-rated irritability versus placebo (ABC-I 21.7 vs 19.2; mean difference 2.4, 95% CI −1.5 to 6.3). Adverse events occurred in 63.1% versus 60.6%.
+
+**Who it applies to:** Children and adolescents aged 6 to 18 years with intellectual disability and severe behavioral problems; 84% of trial participants also had autism.
+
+**What to do differently:** Do not prescribe cannabidiol for severe behavioral problems in this population. Continue functional assessment, caregiver support, behavioral treatment, and diagnosis-specific psychiatric care, and review nonprescribed cannabinoid use and adverse effects.
+
+**Key limitations:** Eight-week treatment, parent-reported primary outcome, high prevalence of comorbid autism, three Australian children’s hospitals, CBD isolate at one dose, and no long-term efficacy or safety assessment.
+
+**Original publication date:** November 16, 2026. **Source:** JAMA Pediatrics. [Original article](https://doi.org/10.1001/jamapediatrics.2026.5152)
+
+**PICO-T:** Population: 131 youths aged 6 to 18 years with intellectual disability and severe behavioral problems | Intervention: Oral cannabidiol isolate 10 mg/kg/day for 8 weeks | Control: Placebo | Outcomes: Parent-reported Aberrant Behavior Checklist-Irritability score at 8 weeks; adverse events | Trial type: Parallel-group double-blind randomized placebo-controlled trial.
+
+**Clinical influence score: 8.2/10** — A well-designed negative trial directly discourages a popular off-label treatment in a vulnerable pediatric population. **Cited by: 0 located** (OpenAlex exact-title/DOI search, as of November 17, 2026). **Citation score: 5.0/10. Overall rank score: 7.4/10.** No second psychiatry article qualified.
+
+## Critical Care Update
+
+No nonduplicative consequential guideline, trial, or substantive review crossed the threshold today.
+
+## Hospital Medicine Update
+
+### 1) JAMA NETWORK OPEN — Low-intensity multilevel mobility intervention for older medical inpatients
+
+**POTENTIALLY PRACTICE-CHANGING · INPATIENT · Cluster randomized clinical trial**
+
+**Clinical bottom line:** Among 383 ambulatory community-dwelling adults aged 60 years or older admitted to Swiss medical wards, education, goal diaries, exercise videos, staff training, checklists, and hallway prompts did not improve 30-day life-space mobility versus usual care (adjusted difference 0.67 points, 95% CI −4.35 to 5.68) or other clinical outcomes through 180 days.
+
+**Who it applies to:** Older adults admitted to acute general medical wards who were ambulatory and living in the community before hospitalization.
+
+**What to do differently:** Do not treat booklets, videos, posters, or staff education alone as an adequate mobility program. Identify mobility risk, remove barriers, prescribe individualized supervised activity when feasible, and arrange continued postdischarge support for patients with decline.
+
+**Key limitations:** Only 28.7% of eligible patients enrolled and appeared relatively high-functioning; 14.6% had missing primary outcomes; complete blinding was impossible; contamination was possible; usual care already emphasized mobility; three Swiss hospitals; no active postdischarge support.
+
+**Publication date:** November 16, 2026. **Source:** JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.43903)
+
+**PICO-T:** Population: 383 community-dwelling, previously ambulatory adults aged 60 years or older admitted to 12 acute medical wards in three Swiss hospitals | Intervention: Patient education and exercises, mobility goals, staff training and checklists, and mobility-promoting ward cues | Control: Usual care | Outcomes: Life-space mobility at 30 days; mobility, function, falls, readmission, institutionalization, and death through 180 days | Trial type: Multicenter cluster randomized superiority trial.
+
+**Clinical influence score: 7.6/10** — The neutral trial prevents hospitals from mistaking scalable education and prompts for an effective mobility program and points toward more individualized support. **Cited by: 0 located** (OpenAlex exact-title/DOI search, as of November 17, 2026). **Citation score: 5.0/10. Overall rank score: 7.0/10.** No second hospital-medicine article qualified.
+
+## Osteopathic Medical Research
+
+### 12-MONTH LOOKBACK — Burnout and self-harm thoughts among medical students
+
+**Journal of Osteopathic Medicine · Cross-sectional survey · PRELIMINARY/INTERESTING · CROSS-SETTING**
+
+**Clinical bottom line:** In 137 medical students, mistreatment was associated with higher burnout scores (48.8 vs 38.0) and more than twice the prevalence of self-harm thoughts (19.3% vs 7.8%). Depression or hopelessness, self-funded education, longer work hours, and mistreatment were significant predictors of burnout.
+
+**Who it applies to:** Medical students, medical-school leaders, residency educators, and family physicians who supervise trainees.
+
+**What to do differently:** Use confidential, nonpunitive pathways to identify distress, respond promptly to mistreatment and self-harm disclosures, and address workload and financial strain. These associations do not prove that any single intervention prevents harm.
+
+**Key limitations:** Small self-selected sample; cross-sectional self-report; survey distributed to 35 schools in six states but only 137 respondents analyzed; no causal inference, intervention, or patient outcome; subgroup estimates are imprecise and may reflect unmeasured confounding.
+
+**Original publication date:** February 26, 2026. **Source:** Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2025-0080)
+
+**PICO-T:** Population: 137 students responding to a survey distributed across 12 osteopathic and 23 allopathic medical schools in six states | Intervention: Exposure to mistreatment, work hours, depression or hopelessness, financial strain, and demographic factors | Control: Students without each exposure or in comparison demographic groups | Outcomes: Copenhagen Burnout Inventory scores, weekly work hours, and frequency of self-harm thoughts | Trial type: Multi-institutional cross-sectional survey with multivariable regression.
+
+**Clinical influence score: 4.2/10** — The signal supports trainee-safety systems and anti-mistreatment work, but the small cross-sectional sample cannot establish causality or a clinical intervention. **Cited by: 1** (OpenAlex, as of November 17, 2026). **Citation score: 6.0/10. Overall rank score: 4.7/10.**
+
+## Audio status
+
+Natural-voice MP3 synthesis remains unavailable in the publishing environment. To avoid the robotic narration previously rejected, no synthetic fallback was posted. The written brief remains compatible with ChatGPT Read Aloud. Article-level and combined downloadable MP3s will be retried when natural-voice synthesis becomes available.

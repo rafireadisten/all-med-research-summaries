@@ -1,0 +1,44 @@
+# Family Medicine Evidence Brief — December 9, 2026
+
+> Imported from the completed ChatGPT daily brief. Original article links retained; independent clinical source verification and publication approval pending. Not approved for audio generation.
+
+Three outpatient items and one inpatient item are included in the main shortlist, meeting the 3:1 target. **JAMA/JAMA Network** items are labeled below. I did not find a nonduplicative AAFP/AFP or OFP item from the 45-day lookback that cleared the pivotal threshold.
+
+### Main shortlist
+
+**OUTPATIENT · POTENTIALLY PRACTICE-CHANGING · JAMA** — *HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial.* Published online Dec 2, 2026. In 31 pediatric practices and 62,246 patients, a policy of recommending HPV vaccination at age 9–10 led to earlier series completion and higher completion by age 13 (61.7% vs 45.1%). Consider routinely offering the first dose at age 9–10 to improve timely completion. Limitations: practice-level trial in California and Colorado; measured vaccination uptake, not cancer outcomes. [Original article](https://doi.org/10.1001/jama.2026.25893).   
+PICO-T: Population: Patients in 31 pediatric practices | Intervention: Practice policy recommending HPV vaccination at ages 9–10 | Control: Recommendation at ages 11–12 | Outcomes: Age at series completion and completion by age 13 | Trial type: Cluster-randomized clinical trial.
+
+**OUTPATIENT · POTENTIALLY PRACTICE-CHANGING · JAMA NETWORK OPEN** — *Early Childhood Vitamin D Supplementation and Long-Term Growth and Bone Development.* Published Dec 8, 2026. In follow-up of children who received 1,200 IU/day versus 400 IU/day from infancy through age 2, the higher-dose group showed a signal for slower linear growth through age 6–8, without improved bone mineral acquisition in a vitamin-D-sufficient population. This does not support routine high-dose supplementation in otherwise vitamin-D-sufficient infants; continue indicated standard-dose prevention. Limitations: follow-up subset of an earlier trial, and the finding does not establish harm from treating deficiency. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.47723).   
+PICO-T: Population: Children followed at ages 6–8 after infant supplementation | Intervention: 1,200 IU/day vitamin D3 from age 2 weeks to 2 years | Control: 400 IU/day | Outcomes: Linear growth and bone mineral acquisition | Trial type: Randomized-trial follow-up.
+
+**OUTPATIENT · PRACTICE-CHANGING · JAMA** — *Nonreceipt of Newborn Vitamin K and Risk of Bleeding.* Published in the Dec 8 issue. This US cohort study compares bleeding and mortality risks among infants who did and did not receive intramuscular vitamin K. Reinforce routine newborn prophylaxis and discuss the bleeding risk clearly when parents decline it. Limitations: observational design; exact effect estimates should be checked in the full article before counseling with numerical risks. [Original article](https://doi.org/10.1001/jama.2026.21764).   
+PICO-T: Population: US newborns | Intervention: Receipt of intramuscular vitamin K | Control: Nonreceipt | Outcomes: Infant bleeding and mortality | Trial type: Observational cohort study.
+
+**INPATIENT · POTENTIALLY PRACTICE-CHANGING · HOSPITAL MEDICINE UPDATE** — Harris et al., *Primary care follow-up after hospitalization for bronchiolitis: A sub-study of the Eliminating Monitor Overuse Trial.* Published Dec 2, 2026. Among 1,935 otherwise healthy children aged 2–23 months hospitalized with bronchiolitis, most were told to schedule routine follow-up within 7 days; the authors identify an opportunity to use as-needed follow-up for many children. Consider discharge instructions that make follow-up symptom- and risk-based, with clear return precautions. Limitations: cross-sectional analysis of recommendations and attendance, not a randomized comparison of follow-up strategies; excluded children with several high-risk features. [Original article](https://doi.org/10.1002/jhm.70551).   
+PICO-T: Population: Children aged 2–23 months discharged after bronchiolitis hospitalization | Intervention: Routine 7-day primary-care follow-up recommendation | Control: As-needed follow-up recommendation | Outcomes: Recommendation frequency and 7-day visit attendance | Trial type: Cross-sectional substudy.
+
+### Daily Neurology Update
+
+**No nonduplicative article crossed the practice-changing threshold** in the 60-day scan for this brief. JAMA published an acute ischemic stroke review in its Dec 8 issue, but it is a broad review rather than a new action-changing guideline or trial. 
+
+### Daily Psychiatry Update
+
+**No nonduplicative article crossed the threshold** in the 60-day scan.
+
+### Critical Care Update
+
+**POTENTIALLY PRACTICE-CHANGING · INPATIENT** — Casamento et al., *Ketamine for Analgosedation in Mechanically Ventilated Adults: A Double-Blind Randomized Trial.* Published Dec 1, 2026. In a two-ICU trial of 120 ventilated adults, adjunct ketamine 0.15 mg/kg/hour was associated with lower opioid requirements; most secondary outcomes, including delirium and serious adverse events, did not differ. It may be an opioid-sparing option, but the trial does not establish improvement in patient-centered outcomes. Small sample and only two Australian ICUs limit generalizability. [Original article](https://doi.org/10.1097/CCM.0000000000007341).   
+PICO-T: Population: Mechanically ventilated adults receiving opioid analgosedation | Intervention: Ketamine infusion 0.15 mg/kg/hour | Control: Placebo | Outcomes: Hourly opioid dose; delirium, ventilator/ICU/hospital-free days and adverse events | Trial type: Double-blind randomized placebo-controlled trial.  
+Clinical influence score: **6/10** — randomized evidence, but small and without demonstrated patient-centered benefit. Cited by: **0, OpenAlex, as of Dec 9, 2026**. Citation score: **5/10** — too new for meaningful age-adjusted comparison. Overall rank score: **5.8/10**.
+
+### Hospital Medicine Update
+
+One qualifying article is listed above. Clinical influence score: **6/10** — relevant discharge-care question, but observational recommendation/attendance data do not test safety or outcomes of changing follow-up. Cited by: **0, OpenAlex, as of Dec 9, 2026**. Citation score: **5/10** — too new for meaningful age-adjusted comparison. Overall rank score: **5.8/10**.
+
+### Osteopathic Medical Research
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · JOM · Original article, prospective controlled pilot study** — Patel et al., *Systemic immune biomarker responses following osteopathic lymphatic pump technique in healthy adults.* Published Nov 16, 2026. In 32 healthy adults, lymphatic pump treatment did not produce a consistent acute systemic biomarker response versus sham. This small pilot does not support claims of reliable systemic immune effects or clinical benefit; it should not change routine counseling. Limitations: small sample, alternating rather than concealed random assignment, one post-treatment sampling time, and healthy participants. [Original article](https://doi.org/10.1515/jom-2026-0115).   
+PICO-T: Population: Healthy adults aged 22–69 years | Intervention: OMT including lymphatic pump technique | Control: Sham intervention | Outcomes: Acute changes in cytokines, chemokines, immunoglobulins, and leukocyte markers | Trial type: Prospective controlled pilot study.
+
+The main-setting mix is 3 outpatient to 1 inpatient. Neurology and psychiatry had no qualifying nonduplicate items; critical-care and hospital-medicine sections each had one.

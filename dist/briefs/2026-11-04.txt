@@ -1,0 +1,53 @@
+# Family Medicine Evidence Brief — November 4, 2026
+
+## Main brief
+
+### Early transcatheter aortic-valve replacement for moderate aortic stenosis
+
+**POTENTIALLY PRACTICE-CHANGING · CROSS-SETTING · Randomized trial · NEJM / ACC (PROGRESS)**
+
+In adults with moderate aortic stenosis plus symptoms or cardiac damage, early transcatheter aortic-valve replacement reduced a hierarchical composite of death, stroke, unplanned cardiovascular hospitalization, and worsening symptoms compared with clinical surveillance. The result supports earlier specialist assessment for carefully selected patients rather than waiting automatically for severe stenosis.
+
+**Clinical action:** Confirm symptom attribution and obtain timely cardiology or valve-team review when moderate aortic stenosis coexists with cardiac damage or unexplained symptoms. Do not treat moderate disease as an automatic indication for TAVR.
+
+**Key limitations:** Composite and hierarchical outcome, specialist-selected population, procedure-related harms, and uncertain generalizability to asymptomatic or lower-risk patients.
+
+## 45-DAY PIVOTAL LOOKBACK
+
+No new nonduplicative AAFP/AFP, JOM, or OFP item crossed the pivotal threshold.
+
+## Daily Neurology Update
+
+### Thrombectomy 12 to 24 hours after large-vessel ischemic stroke
+
+**POTENTIALLY PRACTICE-CHANGING · INPATIENT · Randomized trial · JAMA (ATTENTION LATE)**
+
+In imaging-selected patients with anterior-circulation large-vessel occlusion presenting 12 to 24 hours after last known well, endovascular thrombectomy improved functional outcome versus medical treatment alone.
+
+**Clinical action:** Do not exclude a patient from thrombectomy evaluation solely because presentation is beyond 12 hours. Activate a stroke center promptly and obtain protocol-based vascular and tissue imaging.
+
+**Key limitations:** Selected population, expert centers, imaging-dependent eligibility, and results not transferable to all late-presenting strokes.
+
+## Daily Psychiatry Update
+
+No nonduplicative article crossed the inclusion threshold.
+
+## Critical Care Update
+
+No nonduplicative article crossed the inclusion threshold.
+
+## Hospital Medicine Update
+
+No nonduplicative article crossed the inclusion threshold.
+
+## Osteopathic Medical Research
+
+### Osteopathic manipulative treatment for chronic nonspecific low back pain
+
+**PRELIMINARY/INTERESTING · OUTPATIENT · Systematic review and meta-analysis · Journal of Osteopathic Medicine**
+
+The review found small average improvements in pain and function, but the clinical importance and certainty were limited by heterogeneous techniques, comparators, and study quality.
+
+**Clinical action:** OMT may be offered as an optional adjunct within an active rehabilitation plan, not as a replacement for exercise, self-management, or evaluation of red flags.
+
+**Key limitations:** Heterogeneity, small trials, risk of bias, and uncertain durability.

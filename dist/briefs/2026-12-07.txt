@@ -1,0 +1,73 @@
+# Family Medicine Evidence Brief — December 7, 2026
+
+The main selection contains **1 OUTPATIENT item and no INPATIENT items**. The 3:1 target is therefore not meaningful today; no inpatient publication since the prior brief cleared the threshold, and weaker evidence was not added. Neurology, psychiatry, critical care, hospital medicine, and osteopathic research are outside this count.
+
+## Main shortlist
+
+### 1) JAMA — corrected rifabutin doses in the 2026 IAS–USA HIV treatment recommendations
+
+**PRACTICE-CHANGING · OUTPATIENT · Official correction to consensus guidance**
+
+**Clinical bottom line:** JAMA corrected the rifabutin interaction table in the IAS–USA HIV treatment recommendations reported in the December 2 brief. The corrected dose is **rifabutin 150 mg daily** with ritonavir-boosted protease inhibitors or with maraviroc 150 mg twice daily plus a strong CYP3A4 inhibitor, and **rifabutin 450–600 mg daily** with efavirenz.
+
+**Who it applies to:** Adults with HIV who require rifabutin for treatment or prevention of a mycobacterial infection while receiving an interacting antiretroviral regimen.
+
+**What a physician might do differently:** Update drug-interaction references, order sets, and active prescriptions to the corrected doses. Reconcile the entire regimen with an HIV or infectious-disease pharmacist or specialist because rifamycin interactions are bidirectional and clinically important.
+
+**Key limitations:** This is a medication-dose correction, not new comparative evidence. It changes Table 2 dosing but does not otherwise alter the December 1 recommendations; patient-specific management still depends on the infection, antiretroviral regimen, organ function, resistance, and other interacting drugs.
+
+**Publication date/source:** Correction published December 4, 2026, *JAMA*. [Official correction](https://doi.org/10.1001/jama.2026.27662) · [Corrected original guidance](https://doi.org/10.1001/jama.2026.19722)
+
+**PICO-T: Not applicable** — evidence type: official medication-dose correction to an expert-panel evidence review and consensus guideline.
+
+**Clinical influence score: 9.0/10** — Correct dosing can prevent rifabutin toxicity, inadequate antimycobacterial exposure, and avoidable treatment failure in a high-risk interaction.  
+**Cited by: 0** (OpenAlex exact-DOI search, as of December 7, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score; a three-day-old correction has had no time to accrue citations.  
+**Overall rank score: 8.0/10** — 75% clinical influence and 25% citation score.
+
+## 45-day AAFP/JOM/OFP scan
+
+No additional nonduplicative *American Family Physician*, *Journal of Osteopathic Medicine*, or *Osteopathic Family Physician* publication in the preceding 45 days crossed the pivotal threshold. Recently issued AFP guidance and the strongest JOM evidence had already been reported; no new correction or evidence changed their interpretation.
+
+## Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day stroke, rehabilitation, neurotrauma, neurosurgery, spine, epilepsy, EEG, or clinical-neurophysiology scan crossed the practice-changing threshold today. Recent qualifying JAMA and society publications had already been reported.
+
+## Daily Psychiatry Update
+
+No nonduplicative article crossed the practice-changing threshold. The newest studies were mechanistic, descriptive, small, or neutral for a direct family-medicine action; the September ketamine trial appearing in the December print issue falls outside the 60-day window by its original publication date.
+
+## Critical Care Update
+
+No nonduplicative guideline, consequential trial, or substantive review crossed the threshold. The ADJUST ulinastatin sepsis trial had already been reported on November 18 and was not repeated.
+
+## Hospital Medicine Update
+
+No nonduplicative hospital-medicine guideline, trial, or substantive review crossed the threshold today. A small randomized evaluation of AI-assisted after-visit summaries addressed readability rather than patient outcomes and was not included as filler.
+
+## Osteopathic Medical Research
+
+### LOOKBACK — OMT vs oral ibuprofen for acute neck or low back pain in the emergency department
+
+**PRELIMINARY/INTERESTING · CROSS-SETTING · Randomized controlled trial**
+
+**Clinical bottom line:** In 35 analyzed adults, pain reduction after 5 minutes of osteopathic manipulative treatment did not differ significantly from a single 400-mg dose of oral ibuprofen at 30 minutes (median reduction 2.0 vs 1.0 points; *P*=.11) or 60 minutes (2.5 vs 2.0 points; *P*=.22). Satisfaction and adverse events also did not differ. The study was far too small to establish equivalence.
+
+**Who it applies to:** Adults presenting to an emergency department with acute neck or low back pain who had no contraindication to manipulation or ibuprofen.
+
+**What a family physician might do differently:** Do not replace evidence-based analgesia with a brief OMT session or describe the treatments as equivalent. After screening for neurologic deficit, fracture, infection, vascular disease, and other red flags, OMT may be discussed as an optional adjunct when trained clinicians are available and the patient prefers it.
+
+**Key limitations:** Only 38 randomized and 35 analyzed at one urban emergency department; unblinded; no sham; neck and low back pain pooled; outcomes measured only through 60 minutes; underpowered for clinically important differences or uncommon harms.
+
+**Original publication date:** February 25, 2026; September 2026 issue. **Journal/source:** *Journal of Osteopathic Medicine*, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2024-0183)
+
+**PICO-T:** Population: 38 adults with acute neck or low back pain presenting to one urban emergency department; 35 analyzed | Intervention: Five minutes of osteopathic manipulative treatment | Control: Oral ibuprofen 400 mg | Outcomes: Pain reduction at 30 and 60 minutes; patient satisfaction and adverse events | Trial type: Prospective single-center open-label randomized active-comparator trial.
+
+**Clinical influence score: 5.4/10** — The randomized comparison is clinically relevant, but the tiny unblinded trial cannot establish equivalence or support replacing standard analgesia.  
+**Cited by: 1** (OpenAlex, as of December 7, 2026).  
+**Citation score: 6.0/10** — Slightly above neutral among similarly recent osteopathic trials, without changing the weak clinical certainty.  
+**Overall rank score: 5.6/10** — 75% clinical influence and 25% citation score.
+
+## Audio status
+
+Natural-voice synthesis was retried after the written brief was finalized. The connected Pollo AI account reports **0 available credits**, a Free plan, and no active subscription, so generation could not start. The osteopathic research-article MP3, its HTML audio player and direct download link, and the combined December 7 Daily Audio Brief are unavailable. The written brief, one new evidence-detail entry, and the corrected IAS–USA entry were published; audio will be retried on the next run.

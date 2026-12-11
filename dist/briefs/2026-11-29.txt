@@ -1,0 +1,67 @@
+# Family Medicine Evidence Brief — November 29, 2026
+
+## Main shortlist
+
+No pivotal clinical publication appeared after the November 28 brief. One nonduplicative, clinically important exercise-medicine statement was identified during the specialty lookback and is included as a catch-up. The main list therefore contains 1 OUTPATIENT item and no INPATIENT item; the imbalance reflects the absence of a qualifying inpatient publication rather than quota filling.
+
+### 1) Exercise prescriptions for cardiovascular health in adults
+
+**ACC / JACC HIGHLIGHT · EXERCISE MEDICINE SPECIALTY CATCH-UP · PRACTICE-CHANGING · OUTPATIENT · ACC scientific statement**
+
+**Clinical bottom line:** The ACC statement replaces generic advice to “exercise more” with an individualized FITT prescription—frequency, intensity, time, type, and progression. It emphasizes resistance exercise, cardiac rehabilitation after qualifying cardiovascular events or procedures, structured exercise as first-line therapy for intermittent claudication, frailty-adapted strength and balance work, and selective rather than routine preparticipation testing.
+
+**Who it applies to:** Adults receiving cardiovascular prevention counseling and patients with stable coronary disease, peripheral artery disease, heart failure, cardiomyopathy, hypertension, obesity, congenital heart disease, or age-related functional impairment.
+
+**What to do differently:** Write a specific exercise prescription and arrange follow-up rather than giving vague activity advice. Refer eligible patients with coronary disease, stable heart failure, recent cardiac intervention, or symptomatic peripheral artery disease to cardiac or structured exercise rehabilitation. Routine stress testing is unnecessary for most asymptomatic, clinically stable adults; test or seek specialist input when symptoms, instability, higher-risk disease, or planned vigorous activity raises concern.
+
+**Key limitations:** Scientific statement rather than a new graded guideline or single systematic review; recommendations integrate heterogeneous trials and observational studies; event-outcome evidence varies across conditions; access, reimbursement, disability, frailty, and digital inequity affect implementation.
+
+**Original publication date:** October 15, 2026. **Source:** American College of Cardiology / JACC. [Official statement](https://doi.org/10.1016/j.jacc.2026.09.008)
+
+**PICO-T: Not applicable** — Evidence type: American College of Cardiology scientific statement and evidence synthesis.
+
+**Clinical influence score: 8.5/10** — It converts a ubiquitous counseling task into a specific, monitorable prescription and clarifies high-yield rehabilitation referrals and when routine testing creates an unnecessary barrier. **Cited by: 1** (Crossref, as of November 29, 2026). **Citation score: 5.5/10. Overall rank score: 7.8/10.**
+
+## 45-DAY PIVOTAL LOOKBACK
+
+No new, nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article crossed the pivotal threshold. Previously reported vaccine, aortic-dissection, asthma, lipid, falls, resistant-hypertension, and chronic-pain material was not repeated. The required osteopathic article below is a separate nonduplicative lookback and does not meet the pivotal threshold.
+
+## Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day window crossed the PRACTICE-CHANGING or POTENTIALLY PRACTICE-CHANGING threshold today. No new qualifying stroke, rehabilitation, neurotrauma, neurosurgery, epilepsy, EEG, spine, or clinical-neurophysiology publication appeared after the preceding brief.
+
+## Daily Psychiatry Update
+
+No nonduplicative article crossed the threshold. The latest actionable first-episode-psychosis article was reported previously; newer biomarker, preclinical, and viewpoint publications do not support a clinical action.
+
+## Critical Care Update
+
+No newly published, nonduplicative critical-care guideline, trial, or substantive review crossed the threshold. Previously reported pulmonary-embolism, sepsis, and ventilation trials were not repeated.
+
+## Hospital Medicine Update
+
+No newly published, nonduplicative hospital-medicine publication changed admission, inpatient management, discharge planning, or post-hospital follow-up today.
+
+## Osteopathic Medical Research
+
+### 12-MONTH LOOKBACK — Student-led osteopathic manipulative treatment program: 713 volunteer visits
+
+**Journal of Osteopathic Medicine · Retrospective chart review · PRELIMINARY/INTERESTING · OUTPATIENT**
+
+**Clinical bottom line:** A faculty-supervised student OMT clinic recorded lower immediate pain scores after treatment across 713 volunteer visits. The uncontrolled retrospective design cannot establish treatment efficacy or improved trainee competence, and most visits involved students or staff from one osteopathic school.
+
+**Who it applies to:** Osteopathic medical educators developing supervised early-clinical-exposure programs; it does not establish effectiveness for patients receiving routine musculoskeletal care.
+
+**What to do differently:** Educators may use the report as a feasibility model while adding formal competency assessment, safety monitoring, and appropriate faculty supervision. Clinicians should not cite the pre-post pain change as evidence that student-delivered OMT effectively treats musculoskeletal disease.
+
+**Key limitations:** Single-school volunteer clinic; retrospective visit-level data rather than unique-patient outcomes; no control group, standardized diagnosis, blinding, follow-up, competency outcome, or adverse-event comparison; immediate pain change is highly vulnerable to expectation and regression to the mean.
+
+**Original publication date:** October 21, 2026. **Source:** Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2026-0136)
+
+**PICO-T:** Population: 713 volunteer visits to a faculty-supervised student OMT clinic, predominantly osteopathic students and school staff | Intervention: Student-delivered OMT under faculty supervision | Control: none | Outcomes: Clinic characteristics, treated regions and techniques, and immediate pre-post numeric pain scores | Trial type: Single-center retrospective chart review.
+
+**Clinical influence score: 3.5/10** — Useful for educational-program feasibility, but incapable of establishing patient benefit or improved trainee competence. **Cited by: 0** (Crossref, as of November 29, 2026). **Citation score: 3.0/10. Overall rank score: 3.4/10.**
+
+## Audio status
+
+The natural-voice synthesis retry failed before generation: the connected Pollo AI account reports **0 available credits**, a Free plan, and no active subscription. Therefore the student-led OMT article MP3, its HTML audio player and direct download link, and the combined November 29 Daily Audio Brief remain unavailable. The ACC scientific statement does not require a research-article MP3. Audio will be retried on the next run.

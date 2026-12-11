@@ -1,0 +1,115 @@
+# Family Medicine Evidence Brief — December 6, 2026
+
+The main selection contains **2 OUTPATIENT items and 1 CROSS-SETTING item whose most immediate implication is emergency/inpatient evaluation**, a 2:1 mix. It falls short of the 3:1 outpatient target because no fourth nonduplicative outpatient publication cleared the clinical threshold. Neurology, psychiatry, critical care, hospital medicine, and osteopathic research are outside this count.
+
+## Main shortlist
+
+### 1) 45-DAY PIVOTAL LOOKBACK — AFP / VA/DoD asthma guidance
+
+**PRACTICE-CHANGING · OUTPATIENT · Guideline summary · Pulmonary medicine**
+
+**Clinical bottom line:** The updated VA/DoD guidance keeps inhaled corticosteroid therapy at the center of asthma control. For patients 12 years and older whose asthma is not controlled by ICS alone, it favors an ICS with a rapid-onset LABA such as formoterol for prevention and acute relief; it adds a LAMA when medium- or high-dose ICS/LABA remains inadequate and recommends reducing a stable ICS dose by 25% to 50% every three months when step-down is appropriate.
+
+**Who it applies to:** Patients aged 5 years and older with asthma, with the updated medication pathway chiefly framed for ages 12 years and older.
+
+**What a physician might do differently:** Confirm variable airflow obstruction when feasible, supply an action plan and inhaler teaching, avoid SABA-only escalation, use an ICS-containing reliever strategy when appropriate, add LAMA before repeated systemic-steroid exposure, and step down slowly only after sustained control.
+
+**Key limitations:** This AFP article summarizes a VA/DoD guideline rather than new trial data; some recommendations differ from other societies; formulary, device technique, adherence, phenotype, pregnancy, and severe-asthma referral still require individualization.
+
+**Publication date/source:** November 2026 issue, *American Family Physician*. [Direct source](https://www.aafp.org/afp/2026/1100/practice-guidelines-asthma-management)
+
+**PICO-T: Not applicable** — evidence type: guideline summary based on a GRADE systematic review of randomized trials and systematic reviews.
+
+**Clinical influence score: 8.8/10** — Directly changes common primary-care reliever, controller, escalation, education, and step-down decisions.  
+**Cited by: 0** (Crossref exact-title search, as of December 6, 2026; the AFP summary was not indexed as a matching Crossref record).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a new guideline summary.  
+**Overall rank score: 7.9/10** — 75% clinical influence and 25% citation score.
+
+### 2) 45-DAY PIVOTAL LOOKBACK — AFP / ACEP suspected aortic-dissection pathway
+
+**PRACTICE-CHANGING · CROSS-SETTING (counts INPATIENT) · Guideline summary · Emergency/vascular medicine**
+
+**Clinical bottom line:** In appropriately selected adults with possible acute aortic syndrome, the ACEP pathway uses the Aortic Dissection Detection Risk Score before testing. ADD-RS greater than 1 warrants definitive imaging; ADD-RS 1 or less plus D-dimer below 500 ng/mL fibrinogen-equivalent units can rule out dissection without CTA. Focused cardiac ultrasound may refine low-risk evaluation but cannot replace definitive imaging when positive or when clinical suspicion remains high.
+
+**Who it applies to:** Adults with acute symptoms raising concern for nontraumatic thoracic aortic dissection in urgent, emergency, or hospital evaluation.
+
+**What a physician might do differently:** Do not use a normal chest radiograph or absence of tearing pain to exclude dissection. Calculate ADD-RS, use a highly sensitive D-dimer only within the low-risk pathway, obtain CTA when ADD-RS is greater than 1 or D-dimer is at least 500 ng/mL, and transfer or image immediately when the patient is unstable or suspicion remains high.
+
+**Key limitations:** AFP summarizes an ACEP clinical policy; the combined rule-out evidence is not uniformly high certainty, point-of-care ultrasound is operator dependent, and the pathway must not delay definitive imaging or transfer in a high-risk patient.
+
+**Publication date/source:** November 2026 issue, *American Family Physician*. [Direct source](https://www.aafp.org/afp/2026/1100/practice-guidelines-thoracic-aortic-dissection)
+
+**PICO-T: Not applicable** — evidence type: guideline summary of an updated ACEP clinical policy.
+
+**Clinical influence score: 8.6/10** — A structured rule-out pathway can reduce unnecessary CTA while protecting against a rapidly fatal missed diagnosis.  
+**Cited by: 0** (Crossref exact-title search, as of December 6, 2026; the AFP summary was not indexed as a matching Crossref record).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a new guideline summary.  
+**Overall rank score: 7.7/10** — 75% clinical influence and 25% citation score.
+
+### 3) ACC/AHA-highlighted — PREVENT reclassification and statin recommendations in MESA
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Observational cohort analysis · Cardiovascular prevention**
+
+**Clinical bottom line:** Applying the 2026 ACC/AHA dyslipidemia guideline's PREVENT equations and revised thresholds to 6,098 MESA participants moved 16.4% to a lower and 13.1% to a higher ASCVD-risk category than the older Pooled Cohort Equations. Statin recommendations fell from 55.2% to 50.4%; 4.9% of people no longer recommended a statin experienced an ASCVD event over a median 10 years, while coronary calcium and other risk enhancers identified higher-risk subgroups.
+
+**Who it applies to:** Adults undergoing primary ASCVD-prevention risk assessment who do not already have clinical cardiovascular disease.
+
+**What a physician might do differently:** Use PREVENT and the 2026 thresholds, then review risk enhancers and coronary calcium before withholding a statin after downward reclassification. Use shared decision-making when risk, expected absolute benefit, and patient preference are close.
+
+**Key limitations:** Observational reclassification analysis rather than a randomized treatment trial; MESA began in 2000; subgroup event estimates are imprecise; a new risk label does not itself prove benefit from starting or withholding therapy.
+
+**Publication date/source:** November 19, 2026, *JACC: Advances*; highlighted by the American College of Cardiology. [Original article](https://doi.org/10.1016/j.jacadv.2026.103485) · [ACC summary](https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/11/24/14/01/ASCVD-Risk-Reclassification)
+
+**PICO-T:** Population: 6,098 MESA adults without clinical cardiovascular disease at baseline | Intervention: PREVENT equations plus 2026 ACC/AHA thresholds | Control: Pooled Cohort Equations plus 2013 thresholds | Outcomes: Risk reclassification, statin recommendations, and observed ASCVD events over a median 10 years | Trial type: Prospective cohort reclassification analysis.
+
+**Clinical influence score: 8.5/10** — Quantifies how a national prevention framework changes prescribing and where CAC or risk enhancers should temper downward reclassification.  
+**Cited by: 0** (OpenAlex, as of December 6, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score; the new study has had little time to accrue citations.  
+**Overall rank score: 7.6/10** — 75% clinical influence and 25% citation score.
+
+## 45-day AAFP/JOM/OFP scan
+
+The two AFP items above crossed the pivotal threshold. No additional nonduplicative AFP, Journal of Osteopathic Medicine, or Osteopathic Family Physician article published in the preceding 45 days warranted inclusion. The strongest recent JOM meta-analyses and trials had already been reported; no substantive update changed their interpretation.
+
+## Daily Neurology Update
+
+No newly published or previously unreported article in the rolling 60-day stroke, rehabilitation, neurotrauma, neurosurgery, spine, epilepsy, EEG, or clinical-neurophysiology scan crossed the practice-changing threshold. The recent AES/CNS epilepsy-surgery guideline and JAMA Neurology functional-seizure trial were already reported and were not repeated.
+
+## Daily Psychiatry Update
+
+No nonduplicative article crossed the practice-changing threshold. Recent JAMA Psychiatry publications were either already reported, mechanistic, preliminary, or neutral for a direct family-medicine action.
+
+## Critical Care Update
+
+No nonduplicative guideline, consequential trial, or substantive review crossed the threshold. The 36-patient REMAP-CAP cysteamine domain stopped for operational futility and is too underpowered to guide treatment of severe community-acquired pneumonia; it was not included as filler.
+
+## Hospital Medicine Update
+
+No nonduplicative hospital-medicine guideline, trial, or substantive review crossed the threshold today.
+
+## Osteopathic Medical Research
+
+### LOOKBACK — Osteopathic treatment added to conventional care for grade II whiplash
+
+**PRELIMINARY/INTERESTING · OUTPATIENT · Randomized controlled trial**
+
+**Clinical bottom line:** In 52 adults with grade II whiplash, adding individualized osteopathic treatment to the hospital's conventional protocol improved pain, number of painful sites, medication use, and Whiplash Disability Questionnaire scores at four weeks compared with conventional care alone. The small unblinded trial produced mixed disability findings at 21 days and cannot establish durable benefit.
+
+**Who it applies to:** Adults aged 18 to 55 with uncomplicated grade II whiplash-associated disorder; the study excluded pregnancy, prior whiplash or osteopathic treatment, and neurologic or rheumatic disease.
+
+**What a family physician might do differently:** OMT may be offered as an optional adjunct to active rehabilitation and usual analgesic care after appropriate screening. Do not delay reassessment, imaging, or referral for neurologic deficit, fracture concern, progressive symptoms, or failure to recover, and do not present OMT as a replacement for established rehabilitation.
+
+**Key limitations:** Only 52 participants at one Spanish center; no sham; likely expectation and therapist-contact effects; short four-week follow-up; multiple outcomes and time points; unclear primary-outcome hierarchy; mixed disability results at 21 days and four weeks.
+
+**Original publication date:** February 9, 2026; September 2026 issue. **Journal/source:** *Journal of Osteopathic Medicine*, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2025-0038)
+
+**PICO-T:** Population: 52 adults aged 18 to 55 years with grade II whiplash-associated disorder | Intervention: Conventional hospital protocol plus individualized osteopathic treatment over 21 days | Control: Conventional hospital protocol alone | Outcomes: Pain, painful sites, medication use, cervical mobility, Neck Disability Index, and Whiplash Disability Questionnaire through four weeks | Trial type: Single-center randomized controlled trial.
+
+**Clinical influence score: 5.8/10** — Randomization and patient-centered outcomes are useful, but the study is too small, brief, and unblinded to establish routine care.  
+**Cited by: 0** (OpenAlex, as of December 6, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score among recent osteopathic trials.  
+**Overall rank score: 5.6/10** — 75% clinical influence and 25% citation score.
+
+## Audio status
+
+Natural-voice synthesis was retried after the written brief was finalized. The connected Pollo AI account still reports **0 available credits**, a Free plan, and no active subscription, so generation could not start. The MESA and whiplash research-article MP3 files, their HTML audio players and direct download links, and the combined December 6 Daily Audio Brief are unavailable. The written brief and four new evidence-detail entries were published; audio will be retried on the next run.

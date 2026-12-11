@@ -1,0 +1,137 @@
+# Family Medicine Evidence Brief — November 25, 2026
+
+## Main shortlist
+
+The main evidence selection contains 2 OUTPATIENT and 2 INPATIENT items, a 1:1 mix. This falls short of the 3:1 outpatient target because the paired PITSTOP trials were the day’s most consequential new evidence and no additional nonduplicative outpatient article met the threshold. The neurology, psychiatry, and osteopathic tracks are outside this count.
+
+### 1) Hypertrophic cardiomyopathy: a review
+
+**JAMA HIGHLIGHT · PRACTICE-CHANGING · OUTPATIENT · Substantive narrative clinical review**
+
+**Clinical bottom line:** Hypertrophic cardiomyopathy affects about 0.2% of people, is obstructive in 60% to 70%, and has an annual sudden-cardiac-death risk near 0.8%. Low- to moderate-intensity exercise is generally encouraged. Symptomatic patients usually begin with a beta blocker or verapamil/diltiazem; persistent obstruction may require specialist-directed disopyramide, a cardiac-myosin inhibitor, or septal reduction.
+
+**Who it applies to:** Patients with unexplained left-ventricular wall thickness of at least 15 mm, exertional syncope, dyspnea or chest pain, a dynamic murmur, or a family history of hypertrophic cardiomyopathy or sudden cardiac death; and their first-degree relatives.
+
+**What to do differently:** Recognize the phenotype and refer for cardiology or HCM-center evaluation. Support appropriate low- to moderate-intensity exercise rather than blanket restriction, and ensure first-degree relatives receive genetic or echocardiographic screening. Leave advanced medication and procedural sequencing to clinicians experienced in HCM.
+
+**Key limitations:** Single-author narrative review without a formal systematic search or risk-of-bias assessment; treatment-effect estimates come from heterogeneous evidence; advanced therapies have access, contraindication, and monitoring constraints.
+
+**Original publication date:** November 23, 2026. **Source:** JAMA. [Original article](https://doi.org/10.1001/jama.2026.21415)
+
+**PICO-T: Not applicable** — Evidence type: substantive narrative clinical review.
+
+**Clinical influence score: 8.2/10** — It consolidates immediately actionable recognition, referral, exercise, treatment-sequencing, and family-screening decisions for a common inherited cardiomyopathy. **Cited by: 0** (Crossref, as of November 25, 2026). **Citation score: 5.0/10. Overall rank score: 7.4/10.**
+
+### 2) Fracture risk assessment in Asian adults with type 2 diabetes
+
+**JAMA NETWORK OPEN HIGHLIGHT · POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Prospective cohort study**
+
+**Clinical bottom line:** In 5,817 Hong Kong Chinese adults followed for up to 12 years, type 2 diabetes was associated with higher hip-fracture and major-osteoporotic-fracture rates. At the same observed fracture risk, women with diabetes had a femoral-neck T score 1.34 units higher than women without diabetes; the difference in men was 0.47, indicating that conventional BMD and FRAX estimates can understate risk.
+
+**Who it applies to:** Asian adults aged 40 years or older with type 2 diabetes undergoing osteoporosis risk assessment, especially women whose calculated risk appears reassuring despite long-standing or complicated diabetes.
+
+**What to do differently:** Treat diabetes as an independent fracture-risk amplifier when FRAX and BMD appear discordant with the clinical picture. Integrate diabetes duration and complications, falls, and prior fragility fracture, and consider bone-health consultation when treatment decisions remain uncertain. Do not apply a universal T-score adjustment from this single cohort.
+
+**Key limitations:** Single Hong Kong Chinese cohort with only 629 participants with diabetes; observational design and historical recruitment; diabetes recorded only at baseline; treatment changes during follow-up; no external validation of a revised threshold.
+
+**Original publication date:** November 24, 2026. **Source:** JAMA Network Open. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.45960)
+
+**PICO-T:** Population: 5,817 Hong Kong Chinese adults aged 40 years or older, including 629 with type 2 diabetes | Intervention: Baseline type 2 diabetes status with DXA BMD and FRAX assessment | Control: Adults without type 2 diabetes and lower estimated fracture risk | Outcomes: Incident hip fracture and major osteoporotic fracture; calibration and equivalent-risk femoral-neck T-score differences | Trial type: Prospective observational cohort study.
+
+**Clinical influence score: 7.5/10** — The long prospective follow-up identifies systematic underestimation in a high-risk population, but it does not validate a replacement threshold. **Cited by: 0** (Crossref, as of November 25, 2026). **Citation score: 5.0/10. Overall rank score: 6.9/10.**
+
+## 45-DAY PIVOTAL LOOKBACK
+
+No new, nonduplicative American Family Physician, Journal of Osteopathic Medicine, or Osteopathic Family Physician article in the preceding 45 days crossed the pivotal threshold. The current AAFP respiratory-vaccine guidance and acute aortic-dissection pathway were already reported and were not repeated. The required osteopathic item below is a nonduplicative 12-month lookback.
+
+## Daily Neurology Update
+
+No nonduplicative article in the rolling 60-day window crossed the PRACTICE-CHANGING or POTENTIALLY PRACTICE-CHANGING threshold today. Recent MRI, ARIA, and investigational-seizure reports did not supply a sufficiently clear practice action, and prior qualifying articles were not repeated.
+
+## Daily Psychiatry Update
+
+### 1) Pediatric emergency psychiatry — Intramuscular olanzapine versus droperidol for acute behavioral disturbance
+
+**JAMA HIGHLIGHT · POTENTIALLY PRACTICE-CHANGING · INPATIENT · Randomized clinical trial**
+
+**Clinical bottom line:** In 348 children and adolescents requiring intramuscular medication, olanzapine was not superior to droperidol for successful sedation without additional sedative medication at one hour: 53% versus 62%, adjusted risk difference −8.3 percentage points (95% CI, −18.6 to 2.1).
+
+**Who it applies to:** Patients aged 9 to 17 years in an emergency department with acute behavioral disturbance severe enough to require intramuscular medication after nonpharmacologic measures are insufficient.
+
+**What to do differently:** Use either agent within a pediatric agitation protocol when imminent harm makes intramuscular treatment necessary; do not assume olanzapine is superior. Plan cardiorespiratory monitoring and rescue because about 40% to 50% were not successfully sedated after one dose, and follow local dosing and interaction safeguards.
+
+**Key limitations:** Open-label superiority trial, so a null result does not establish equivalence; crossover and nonadministration occurred; Australian setting; mean age 14.6 years with few younger children; one-hour sedation is not a patient-centered recovery outcome; rare harms remain imprecise.
+
+**Original publication date:** November 23, 2026. **Source:** JAMA. [Original article](https://doi.org/10.1001/jama.2026.25561)
+
+**PICO-T:** Population: 348 patients aged 9 to 17 years at 10 Australian emergency departments with acute behavioral disturbance requiring intramuscular medication | Intervention: Weight-based intramuscular olanzapine, 5 mg below 40 kg or 10 mg at least 40 kg | Control: Weight-based intramuscular droperidol at the same dose tiers | Outcomes: Successful sedation without additional sedative medication at one hour; rescue medication and adverse events | Trial type: Multicenter open-label randomized superiority trial.
+
+**Clinical influence score: 8.0/10** — The direct pragmatic comparison informs emergency medication choice and monitoring, but it was not designed to establish equivalence or resolve rare safety differences. **Cited by: 0** (Crossref, as of November 25, 2026). **Citation score: 5.0/10. Overall rank score: 7.3/10.**
+
+Only one psychiatry article crossed the threshold.
+
+## Critical Care Update
+
+### 1) Prehospital ceftriaxone for suspected sepsis — PITSTOP antibiotics trial
+
+**JAMA HIGHLIGHT · PRACTICE-CHANGING · INPATIENT · Randomized clinical trial**
+
+**Clinical bottom line:** Among 2,048 adults with suspected infection, fever, and hypotension, prehospital intramuscular ceftriaxone advanced antibiotics by about three hours but did not reduce hospital mortality versus placebo: 18.0% versus 18.4%, risk ratio 0.97 (95% CI, 0.81–1.17). Adverse events were more frequent, chiefly injection-site pain.
+
+**Who it applies to:** Adults identified by paramedics as having undifferentiated suspected sepsis during ambulance transport; it does not define care for a patient with established septic shock, meningitis, or another clear bacterial emergency.
+
+**What to do differently:** Do not add routine empiric prehospital intramuscular ceftriaxone for this broad suspected-sepsis phenotype. Prioritize rapid transport, cultures when feasible without harmful delay, prompt hospital evaluation and source assessment, and timely indicated antibiotics. Do not use this result to delay antibiotics in clear bacterial shock or meningitis.
+
+**Key limitations:** Paramedic-defined syndrome without predrug cultures; most patients received hospital antibiotics; one Ontario ambulance system and one intramuscular agent; limited power for small mortality effects; possible diagnostic misclassification; no answer about in-hospital treatment of septic shock.
+
+**Original publication date:** November 24, 2026. **Source:** JAMA. [Original article](https://doi.org/10.1001/jama.2026.25627)
+
+**PICO-T:** Population: 2,048 adults transported by ambulance with suspected infection, temperature at least 38°C, and systolic blood pressure below 100 mm Hg | Intervention: One prehospital 1-g intramuscular dose of ceftriaxone | Control: Intramuscular saline placebo | Outcomes: Hospital mortality; 90-day mortality, adverse events, culture yield, and resistant organisms | Trial type: Pragmatic multicenter double-blind randomized placebo-controlled factorial trial.
+
+**Clinical influence score: 8.7/10** — A large pragmatic RCT directly argues against routine ambulance ceftriaxone for a common high-risk syndrome while preserving prompt antibiotics for clearly indicated cases. **Cited by: 0** (Crossref, as of November 25, 2026). **Citation score: 5.0/10. Overall rank score: 7.8/10.**
+
+### 2) Liberal prehospital intravenous fluid for suspected sepsis — PITSTOP fluids trial
+
+**JAMA HIGHLIGHT · PRACTICE-CHANGING · INPATIENT · Randomized clinical trial**
+
+**Clinical bottom line:** Among 1,646 adults in the primary analysis, a liberal prehospital crystalloid strategy delivered a median 1,500 mL versus 500 mL but did not reduce hospital mortality (18.0% vs 18.3%; risk ratio 0.98, 95% CI 0.80–1.20) or 90-day mortality.
+
+**Who it applies to:** Adults transported by ambulance with suspected infection, fever, and systolic blood pressure below 100 mm Hg; the trial did not establish the optimal fluid strategy after confirmed septic shock and hospital reassessment.
+
+**What to do differently:** Do not mandate a routine liberal prehospital bolus for every patient with suspected sepsis. Titrate fluid to perfusion, response, and heart or kidney comorbidity, then reassess early and use vasopressors when indicated rather than continuing nonresponsive fluid loading.
+
+**Key limitations:** Suspected sepsis rather than confirmed septic shock; usual care still received a median 500 mL and the between-group separation was about 1 L; saline only; small mortality effects could be missed; the apparent AKI reduction was a secondary post hoc administrative-data finding.
+
+**Original publication date:** November 24, 2026. **Source:** JAMA. [Original article](https://doi.org/10.1001/jama.2026.25614)
+
+**PICO-T:** Population: 1,686 adults transported by ambulance with suspected infection, fever, and systolic blood pressure below 100 mm Hg; 1,646 in the primary analysis | Intervention: Liberal prehospital normal-saline strategy up to 2 L | Control: Usual-care fluid given only for persistent hypotension | Outcomes: Hospital mortality; 90-day mortality, acute kidney injury, and pulmonary edema | Trial type: Pragmatic multicenter open-label randomized factorial trial.
+
+**Clinical influence score: 8.4/10** — The pragmatic RCT supports individualized resuscitation rather than an automatic high-volume ambulance protocol, although it does not settle fluid strategy in established septic shock. **Cited by: 0** (Crossref, as of November 25, 2026). **Citation score: 5.0/10. Overall rank score: 7.6/10.**
+
+## Hospital Medicine Update
+
+No additional newly published, nonduplicative hospital-medicine guideline, trial, or substantive review crossed the threshold today. The paired PITSTOP trials are presented once in Critical Care Update and were not duplicated here.
+
+## Osteopathic Medical Research
+
+### 12-MONTH LOOKBACK — Estimating ejection fraction and heart failure severity using cardiac apex angles
+
+**Journal of Osteopathic Medicine · Multiphase proof-of-concept cadaver experiment plus retrospective cohort · PRELIMINARY/INTERESTING · CROSS-SETTING**
+
+**Clinical bottom line:** In 15 cadaveric hearts and 583 MIMIC-IV patients with matched chest radiographs and echocardiograms, a larger cardiac apex angle correlated with lower ejection fraction (overall R = 0.84; R² = 0.70), but the study did not establish a diagnostic threshold, classification accuracy, calibration, or external validity.
+
+**Who it applies to:** The current evidence does not define a clinical-use population. It is hypothesis-generating for adults whose chest radiograph and echocardiogram are both available, particularly in acute-care datasets.
+
+**What to do differently:** Do not use apex angle to diagnose heart failure, classify reduced ejection fraction, or replace echocardiography. This result may justify prospective validation of an adjunctive radiographic flag but does not support current bedside adoption.
+
+**Key limitations:** Small cadaver phase and retrospective single-center historic ICU cohort; 66 radiographs excluded; manual measurement and unclear blinding; AP/PA and sex effects; no diagnostic thresholds, classification accuracy, calibration, external validation, or clinical outcomes.
+
+**Original publication date:** March 5, 2026. **Source:** Journal of Osteopathic Medicine, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2025-0118)
+
+**PICO-T:** Population: 15 cadaveric hearts and 583 MIMIC-IV patients with matched chest radiographs and echocardiograms | Intervention: Measured cardiac apex angle on chest radiography | Control: Echocardiographic ejection fraction as the reference | Outcomes: Correlation and variance explained between apex angle and ejection fraction | Trial type: Multiphase proof-of-concept cadaver experiment plus retrospective cohort study.
+
+**Clinical influence score: 4.2/10** — The signal is biologically plausible and potentially useful where echocardiography is delayed, but the current study supplies no validated diagnostic rule or practice-ready action. **Cited by: 0** (Crossref, as of November 25, 2026). **Citation score: 3.5/10. Overall rank score: 4.0/10.**
+
+## Audio status
+
+The natural-voice synthesis retry could not start: the connected Pollo AI account reports **0 available credits**, a Free plan, and no active subscription. Therefore the required FRAX, PITSTOP antibiotics, PITSTOP fluids, PEAChY-M, and cardiac-apex-angle research-article MP3s, their HTML audio players and direct download links, and the combined November 25 Daily Audio Brief remain unavailable. The HCM narrative review did not trigger the research-article MP3 requirement. The written brief and all six evidence-detail entries were published; audio will be retried on the next run, and no robotic fallback was substituted.

@@ -1,0 +1,157 @@
+# Family Medicine Evidence Brief — December 8, 2026
+
+The main shortlist contains **3 OUTPATIENT items and 1 INPATIENT item**, meeting the 3:1 selection target. Cross-setting neurology and the required osteopathic article are outside this count.
+
+## Main shortlist
+
+### 1) IDSA / Clinical Infectious Diseases — pediatric outpatient COVID-19 antivirals
+
+**PRACTICE-CHANGING · OUTPATIENT · Clinical practice guideline**
+
+**Clinical bottom line:** IDSA recommends nirmatrelvir/ritonavir within 5 days for adolescents aged 12 to under 18 years who weigh at least 40 kg and are at high risk for progression, and 3-day remdesivir within 7 days for high-risk infants, children, and adolescents. Most children with no risk factors or only one modest risk factor should receive supportive care rather than routine antivirals.
+
+**Who it applies to:** Infants, children, and adolescents with mild-to-moderate COVID-19, oxygen saturation above 94% on room air, and no new oxygen requirement.
+
+**What a physician might do differently:** Risk-stratify promptly; record symptom onset; screen all medications for ritonavir interactions; apply renal dosing for nirmatrelvir/ritonavir. For remdesivir, use 2.5 mg/kg day 1 then 1.25 mg/kg on days 2 and 3 at 1.5 to under 3 kg; 5 mg/kg then 2.5 mg/kg at 3 to under 40 kg; and 200 mg then 100 mg at 40 kg or more.
+
+**Key limitations:** Pediatric efficacy trials are sparse; much of the evidence is extrapolated from adults. Variant evolution, baseline immunity, infusion access, drug interactions, and organ function affect applicability.
+
+**Publication date/source:** December 7, 2026, *Clinical Infectious Diseases*. [Original guideline](https://doi.org/10.1093/cid/ciag616) · [IDSA official guidance](https://www.idsociety.org/practice-guideline/covid-19-guideline-treatment-and-management/management-of-pediatric-patients-with-mild-to-moderate-covid-19/)
+
+**PICO-T: Not applicable** — evidence type: IDSA GRADE clinical practice guideline based on a systematic literature review.
+
+**Clinical influence score: 9.0/10** — Specific pediatric antiviral selection, timing, renal dosing, and weight-based remdesivir dosing change a time-sensitive outpatient decision.  
+**Cited by: 0** (OpenAlex exact-DOI search, as of December 8, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old guideline.  
+**Overall rank score: 8.0/10** — 75% clinical influence and 25% citation score.
+
+### 2) JAMA Pediatrics — nirsevimab effectiveness over three RSV seasons
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Test-negative case-control study**
+
+**Clinical bottom line:** Across 17,755 RSV tests in children aged 36 months or younger, nirsevimab effectiveness was 66.2% against medically attended RSV, 59.2% against outpatient visits, and 88.8% against hospitalization. Hospitalization protection waned from 91.5% in month 1 to 78.2% in month 6 and 41.0% in month 12; evidence beyond 12 months was limited.
+
+**Who it applies to:** Infants and young children eligible for nirsevimab under current seasonal recommendations.
+
+**What a physician might do differently:** Continue recommending nirsevimab, time administration near expected local RSV circulation when feasible, and avoid implying that one dose protects through a second season.
+
+**Key limitations:** Single health system; observational test-negative design; residual confounding, maternal vaccination, incomplete immunization capture, and imprecise later-month estimates.
+
+**Publication date/source:** December 7, 2026, *JAMA Pediatrics*. [Original article](https://doi.org/10.1001/jamapediatrics.2026.5859)
+
+**PICO-T:** Population: Children aged 36 months or younger with 17,755 RSV tests; 2,388 cases and 15,367 controls | Intervention: Documented nirsevimab before testing | Control: No documented nirsevimab | Outcomes: Medically attended RSV, outpatient visits, hospitalization, and effectiveness by time since immunization | Trial type: Retrospective test-negative case-control effectiveness study.
+
+**Clinical influence score: 8.4/10** — Large real-world estimates support prophylaxis and add an actionable timing and waning-protection message.  
+**Cited by: 0** (OpenAlex exact-DOI search, as of December 8, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old study.  
+**Overall rank score: 7.6/10** — 75% clinical influence and 25% citation score.
+
+### 3) JAMA Network Open — Guillain-Barré syndrome after RSVpreF vaccination
+
+**POTENTIALLY PRACTICE-CHANGING · OUTPATIENT · Self-controlled risk-interval study**
+
+**Clinical bottom line:** Among 1,584,636 Medicare recipients aged 65 years or older, RSVpreF vaccination was associated with higher GBS incidence in days 1 to 21 than in a later comparison interval (adjusted IRR 2.86), corresponding to about 6.65 excess cases per million doses. The absolute excess was very small.
+
+**Who it applies to:** Adults aged 65 years or older considering or recently receiving Pfizer's RSVpreF vaccine.
+
+**What a physician might do differently:** Continue individualized vaccination based on age and RSV risk, include the rare GBS signal in shared decision-making, and urgently assess new ascending weakness, paresthesias, facial weakness, or respiratory symptoms after vaccination. This does not create a new contraindication.
+
+**Key limitations:** Claims-based ascertainment, few cases with wide confidence intervals, possible time-varying confounding, no concurrently unvaccinated comparator, and manufacturer involvement.
+
+**Publication date/source:** December 7, 2026, *JAMA Network Open*. [Original article](https://doi.org/10.1001/jamanetworkopen.2026.47924)
+
+**PICO-T:** Population: 1,584,636 Medicare fee-for-service beneficiaries aged 65 years or older receiving RSVpreF | Intervention: Days 1 to 21 or 1 to 42 after vaccination | Control: Later self-controlled interval | Outcomes: GBS incidence-rate ratio and attributable excess cases per million doses | Trial type: Retrospective self-controlled risk-interval vaccine-safety study.
+
+**Clinical influence score: 8.3/10** — The study quantifies a rare serious risk that affects counseling and follow-up without overturning vaccine benefit.  
+**Cited by: 0** (OpenAlex exact-DOI search, as of December 8, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old study.  
+**Overall rank score: 7.5/10** — 75% clinical influence and 25% citation score.
+
+### 4) JAMA Pediatrics — lateral positioning during pediatric anesthesia recovery
+
+**PRACTICE-CHANGING · INPATIENT · Randomized clinical trial**
+
+**Clinical bottom line:** In 1,264 low-risk children undergoing same-day surgery, lateral positioning reduced recovery-room hypoxemia from 13.2% to 4.1% (adjusted risk ratio 0.31; NNT about 11). Severe hypoxemia fell from 8.9% to 1.9% and airway rescue from 11.9% to 3.0%, without delaying extubation.
+
+**Who it applies to:** Children aged 1 to 12 years with ASA physical status I or II recovering from elective same-day surgery when lateral positioning is not contraindicated.
+
+**What a physician might do differently:** PACU and anesthesia teams can implement lateral recovery positioning when the surgery, airway, aspiration risk, and devices permit; maintain standard monitoring and rescue readiness.
+
+**Key limitations:** Open-label trial in China, low-risk children only, and a brief oxygen-desaturation primary endpoint; generalizability to higher-risk children or procedures requiring supine positioning is unknown.
+
+**Publication date/source:** December 7, 2026, *JAMA Pediatrics*. [Original article](https://doi.org/10.1001/jamapediatrics.2026.5869)
+
+**PICO-T:** Population: 1,264 children aged 1 to 12 years with ASA I or II status undergoing elective same-day surgery at 14 Chinese hospitals | Intervention: Lateral positioning from PACU arrival through recovery | Control: Supine positioning | Outcomes: Hypoxemia; severe hypoxemia, airway rescue, extubation time, and PACU stay | Trial type: Multicenter open-label randomized clinical trial.
+
+**Clinical influence score: 8.8/10** — A simple low-cost protocol substantially reduced a common complication and rescue interventions.  
+**Cited by: 0** (OpenAlex exact-DOI search, as of December 8, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old trial.  
+**Overall rank score: 7.9/10** — 75% clinical influence and 25% citation score.
+
+## 45-day AAFP/JOM/OFP scan
+
+No additional nonduplicative *American Family Physician*, *Journal of Osteopathic Medicine*, or *Osteopathic Family Physician* publication in the preceding 45 days crossed the pivotal threshold. Recent qualifying AFP and JOM items had already been reported, and no correction or new evidence changed their interpretation.
+
+## Daily Neurology Update
+
+### JAMA Neurology — PIPERS: early PCSK9 inhibition after stroke or TIA from symptomatic intracranial atherosclerosis
+
+**POTENTIALLY PRACTICE-CHANGING · CROSS-SETTING · Stroke · Randomized clinical trial**
+
+**Clinical bottom line:** In 1,460 adults treated within 3 days of ischemic stroke or TIA from confirmed symptomatic intracranial atherosclerotic stenosis, adding alirocumab or evolocumab to intensive statin-based therapy reduced 30-day recurrent ischemic stroke or TIA from 10.3% to 3.2% and increased excellent functional outcome from 50.1% to 58.5%.
+
+**Who it applies to:** Adults with acute ischemic stroke or TIA, angiographically confirmed symptomatic intracranial atherosclerotic stenosis, and LDL-C at least 70 mg/dL.
+
+**What a physician might do differently:** Intensify lipid lowering immediately and involve stroke specialists before discharge to consider early PCSK9 therapy. Do not generalize to all ischemic stroke or routine primary prevention.
+
+**Key limitations:** Open-label trial with blinded adjudication, China only, 30-day follow-up, two PCSK9 agents grouped, and no long-term safety, adherence, access, or cost-effectiveness assessment.
+
+**Publication date/source:** December 7, 2026, *JAMA Neurology*. [Original article](https://doi.org/10.1001/jamaneurol.2026.4436)
+
+**PICO-T:** Population: 1,460 adults within 3 days of stroke or TIA with confirmed symptomatic intracranial atherosclerotic stenosis and LDL-C at least 70 mg/dL | Intervention: Alirocumab or evolocumab plus high-intensity statin-based therapy | Control: High-intensity statin-based therapy with or without ezetimibe | Outcomes: Recurrent ischemic stroke or TIA within 30 days; excellent functional outcome and mortality | Trial type: Multicenter prospective open-label randomized clinical trial with blinded outcome adjudication.
+
+**Clinical influence score: 8.9/10** — The large absolute early-recurrence reduction could change inpatient initiation and discharge planning for a high-risk stroke mechanism, but replication is needed.  
+**Cited by: 0** (OpenAlex exact-DOI search, as of December 8, 2026).  
+**Citation score: 5.0/10** — Neutral age-adjusted score for a one-day-old trial.  
+**Overall rank score: 7.9/10** — 75% clinical influence and 25% citation score.
+
+Only one nonduplicative neurology article crossed the threshold.
+
+## Daily Psychiatry Update
+
+No nonduplicative article in the rolling 60-day scan crossed the practice-changing threshold today. The newest psychiatry publications were mechanistic, descriptive, secondary, or insufficiently actionable; none was added as filler.
+
+## Critical Care Update
+
+No nonduplicative critical-care guideline, consequential trial, or substantive review crossed the threshold today. Small or early studies without a clear family-medicine or hospitalist action were excluded.
+
+## Hospital Medicine Update
+
+No additional nonduplicative hospital-medicine article crossed the threshold. The perioperative lateral-positioning trial appears in the main shortlist and was not duplicated here.
+
+## Osteopathic Medical Research
+
+### LOOKBACK — subjective cognitive decline and mammography use
+
+**PRELIMINARY/INTERESTING · OUTPATIENT · Cross-sectional study**
+
+**Clinical bottom line:** In 22,442 women aged 50 to 74 years in the 2022 BRFSS, subjective cognitive decline alone was not associated with lower mammography use, but decline affecting activities of daily living was associated with lower odds of mammography within 2 years (adjusted OR 0.63). The study cannot determine whether reduced screening represented underuse or appropriate individualization.
+
+**Who it applies to:** Women aged 50 to 74 years reporting memory decline, especially when daily function is impaired.
+
+**What a family physician might do differently:** Do not stop or automatically continue mammography because of memory symptoms alone. Assess objective cognition, function, life expectancy, goals, caregiver support, and capacity to complete follow-up; address access barriers when screening remains appropriate.
+
+**Key limitations:** Cross-sectional self-reported survey; no objective cognitive testing, cancer outcomes, life-expectancy assessment, or informed-preference measure; residual socioeconomic confounding.
+
+**Original publication date:** July 15, 2026. **Journal/source:** *Journal of Osteopathic Medicine*, an American Osteopathic Association publication. [Original article](https://doi.org/10.1515/jom-2026-0008)
+
+**PICO-T:** Population: 22,442 US women aged 50 to 74 years responding to the 2022 BRFSS | Intervention: Subjective cognitive decline with or without impaired activities of daily living | Control: No subjective cognitive decline | Outcomes: Self-reported mammography within 2 years and sociodemographic associations | Trial type: Cross-sectional survey analysis with multivariable logistic regression.
+
+**Clinical influence score: 5.6/10** — The study flags a preventive-care disparity and need for functional assessment, but it cannot determine whether screening should increase or decrease.  
+**Cited by: 0** (OpenAlex exact-DOI search, as of December 8, 2026).  
+**Citation score: 4.0/10** — No citations after about five months, below age-matched pivotal clinical evidence.  
+**Overall rank score: 5.2/10** — 75% clinical influence and 25% citation score.
+
+## Audio status
+
+Natural-voice synthesis was retried after the written brief was finalized. The connected Pollo AI account again reports **0 available credits**, a Free plan, and no active subscription, so generation could not start. The five research-article MP3s, their HTML audio players and direct download links, and the combined December 8 Daily Audio Brief MP3 are unavailable. The written brief and evidence-library entries were published; audio will be retried on the next run.
