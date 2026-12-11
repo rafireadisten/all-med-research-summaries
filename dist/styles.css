@@ -529,7 +529,7 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 #today-audio, #today-audio a { color: var(--text); }
 #today-audio p + p { margin-top: .25rem; }
 
-.home-page main { padding-bottom: calc(12rem + env(safe-area-inset-bottom)); }
+.home-page main { padding-bottom: calc(16rem + env(safe-area-inset-bottom)); }
 .audio-readalong {
   margin-top: 0.9rem;
   padding-top: 0.9rem;
@@ -584,7 +584,7 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 .join-contact a { overflow-wrap: anywhere; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 @media (max-width: 42rem) {
-  .home-page main { padding-bottom: calc(14rem + env(safe-area-inset-bottom)); }
+  .home-page main { padding-bottom: calc(18rem + env(safe-area-inset-bottom)); }
   .join-page + .site-footer { padding-bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
   .join-page .join-board .join-link { width: 100%; }
   .join-nav { gap: .75rem; }
