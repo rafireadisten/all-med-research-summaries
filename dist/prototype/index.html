@@ -16,7 +16,7 @@
   <script src="briefs-app.js?v=today-audio-text-1" defer></script>
   <script type="module" src="artwork.js?v=hudson-rotation-2"></script>
 <style>
-.radio-prototype .radio-frame{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:calc(4.75rem + env(safe-area-inset-bottom));width:min(300px,calc(100vw - 24px));height:118px;border:0;z-index:8;background:transparent}
+.radio-prototype .radio-frame{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:calc(4.75rem + env(safe-area-inset-bottom));width:min(300px,calc(100vw - 24px));height:170px;border:0;z-index:8;background:transparent}
 .radio-prototype .radio-frame.collapsed{height:55px}
 </style></head>
 <body class="home-page radio-prototype">
@@ -36,6 +36,7 @@
     <nav aria-label="All Medicine menu">
       <a href="prototype/#top">Home</a>
       <a href="prototype/#daily-audio">Audio</a>
+    <a href="prototype/music.html">Music</a>
       <a href="archive.html#site-search">Texts</a>
       <a href="archive.html">Archive</a>
       <a href="how.html">How</a>
@@ -94,6 +95,7 @@
   <nav class="bottom-nav" aria-label="Site navigation">
     <a href="prototype/#top" aria-current="location">Home</a>
     <a href="prototype/#daily-audio">Audio</a>
+    <a href="prototype/music.html">Music</a>
     <a href="archive.html">Archive</a>
     <a href="join.html">Join</a>
     <a href="how.html">How</a>
@@ -103,6 +105,7 @@
 <script>
 const frame=document.getElementById('classical-radio');
 addEventListener('message',e=>{if(e.origin===location.origin&&e.source===frame.contentWindow&&e.data?.type==='allmed-radio-size')frame.classList.toggle('collapsed',e.data.collapsed===true)});
-document.addEventListener('play',e=>{if(e.target instanceof HTMLMediaElement)frame.contentWindow.postMessage({type:'allmed-radio-pause'},location.origin)},true);
+function syncNarration(){const active=[...document.querySelectorAll('audio,video')].some(a=>!a.paused&&!a.ended);frame.contentWindow.postMessage({type:active?'allmed-radio-pause':'allmed-radio-unlock'},location.origin)}
+for(const event of ['play','pause','ended','emptied'])document.addEventListener(event,syncNarration,true);frame.addEventListener('load',syncNarration);new MutationObserver(syncNarration).observe(document.getElementById('daily-audio'),{childList:true,subtree:true});
 </script></body>
 </html>
