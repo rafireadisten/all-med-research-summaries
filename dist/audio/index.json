@@ -209,5 +209,116 @@
         "https://doi.org/10.1515/jom-2024-0265"
       ]
     }
+  },
+  "2026-11-29": {
+    "file": "audio/2026-11-29-3cd747acd47c7643.mp3",
+    "fingerprint": "3cd747acd47c7643f6f274ca8ee3ef523c8df2d8ac7892b4d932820d8b75b40a",
+    "source_sha256": "dd9be6e1a0b1d9edbdc02dc0bf096f0999a2fb5cef3aac64acfa5cb86772c16a",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1016/j.jacc.2026.09.008",
+        "https://doi.org/10.1515/jom-2026-0136"
+      ]
+    }
+  },
+  "2026-11-28": {
+    "file": "audio/2026-11-28-6c0554f0e1e11f3f.mp3",
+    "fingerprint": "6c0554f0e1e11f3f155e6735c4f4f211652b4c97d82cfe4d14e842bd0eb826da",
+    "source_sha256": "0d196f07bb4ada33c55578bd6376e39fcf0cccaec9097fccba04214d283ff5ce",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1515/jom-2025-0264"
+      ]
+    }
+  },
+  "2026-11-27": {
+    "file": "audio/2026-11-27-f6bbac03e323ba25.mp3",
+    "fingerprint": "f6bbac03e323ba25a426daa44d43034adc6864f4df787ae15193307de46ba6ad",
+    "source_sha256": "f722687c9680f4cb8dd5217414a482f71354a70839455b1a7d9b15c0d0f443b4",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1056/NEJMoa2607848",
+        "https://doi.org/10.1056/NEJMoa2608012",
+        "https://doi.org/10.1056/NEJMoa2608510",
+        "https://doi.org/10.1056/NEJMra2605238",
+        "https://doi.org/10.1515/jom-2025-0252"
+      ]
+    }
+  },
+  "2026-11-26": {
+    "file": "audio/2026-11-26-f5a600d4f41f319f.mp3",
+    "fingerprint": "f5a600d4f41f319fb32d3953d341be3903b5edd84e5726dae148f62b2cde16ab",
+    "source_sha256": "d245fa92617d44beeaca7fca02cf2430740fa45f6c0f50f71207ed3b1c2da37d",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1001/jama.2026.25197",
+        "https://doi.org/10.1001/jamanetworkopen.2026.46318",
+        "https://doi.org/10.1001/jamapsychiatry.2026.3943",
+        "https://doi.org/10.1515/jom-2025-0228"
+      ]
+    }
+  },
+  "2026-11-25": {
+    "file": "audio/2026-11-25-8ba0462af002b981.mp3",
+    "fingerprint": "8ba0462af002b9815c9463587fe7242fa90f2c8e1e6c857eeed8ea7f7ff7d39f",
+    "source_sha256": "afe6bb6e642e238da44a25bb468526c256b561cca24710300dfbb4bb96e8d1fa",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1001/jama.2026.21415",
+        "https://doi.org/10.1001/jama.2026.25561",
+        "https://doi.org/10.1001/jama.2026.25614",
+        "https://doi.org/10.1001/jama.2026.25627",
+        "https://doi.org/10.1001/jamanetworkopen.2026.45960",
+        "https://doi.org/10.1515/jom-2025-0118"
+      ]
+    }
+  },
+  "2026-11-24": {
+    "file": "audio/2026-11-24-0b96ab4da096a5d9.mp3",
+    "fingerprint": "0b96ab4da096a5d92a2a463d39c9f832ad2aff75316d5f7fe97874b857d75381",
+    "source_sha256": "1673bc947be985f358425682c15f2c4632ab18befbf5665d89c49f22acba6fb9",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1001/jamanetworkopen.2026.44883",
+        "https://doi.org/10.1001/jamanetworkopen.2026.45624",
+        "https://doi.org/10.1515/jom-2026-0011"
+      ]
+    }
   }
 }
