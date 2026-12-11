@@ -1,0 +1,269 @@
+Family Medicine Evidence Brief — December 11, 2026
+All Medicine | Open Medicine Publication Reviews
+
+Main selection: 6 outpatient-facing and 4 inpatient-facing. The required acute-care studies accounted for most inpatient items. Neurology, psychiatry, nephrology, emergency medicine and osteopathic research are outside the tally.
+Primary discovery window: since the December 10 brief. Targeted lookbacks are marked. Candidate titles, trial names and available identifiers were checked against the 43 indexed archive files. The duplicate check covers that archive.
+Citation method: Counts as of 2026-12-11 (Eastern). OpenAlex citation percentile within the work's subfield, publication year and type is scaled to 0–10. When only a Crossref count was available, no comparable percentile or overall score was assigned. Overall score = 75% clinical influence + 25% citation score. Articles without a combined score are positioned by clinical influence.
+
+Main brief
+
+ACC / AHA / Circulation — 2026 guideline on primary prevention of cardiovascular disease
+OUTPATIENT | PRACTICE-CHANGING | Multisociety clinical practice guideline
+General specialty: Cardiology | Subspecialty: Preventive cardiology and lipid disorders
+Publication date: 2026-12-10
+Direct source: https://www.ahajournals.org/doi/10.1161/CIR.0000000000001498
+BLUF: Use the PREVENT equation that matches the decision: PREVENT-ASCVD for lipid risk discussions, PREVENT-CVD for blood-pressure decisions. The guideline also expands the risk history to include pregnancy and reproductive factors and vasculogenic erectile dysfunction.
+Applicability and action: Applies to primary prevention across the life course. For adults 30–79, incorporate the relevant 10-year estimate. In adults 30–59 with <3% 10-year ASCVD risk, consider the 30-year estimate for counseling. Consider coronary calcium selectively in adults 40–75 at borderline or intermediate ASCVD risk when the preventive-treatment decision remains uncertain.
+Limitations: The full journal text was inaccessible. The official AHA summary supports these actions. Use the full linked guideline for recommendation classes, exceptions and decisions outside the stated age ranges.
+PICO-T: Not applicable — clinical practice guideline
+Clinical influence score: 10/10 — National multisociety guidance for common prevention decisions.
+Cited by: 0 (Crossref; OpenAlex record unavailable, as of 2026-12-11).
+Citation score: unavailable.
+Overall rank score: unavailable; positioned by clinical influence.
+Verification: V1 | Source access: official AHA recommendation summary, complete; full guideline link identified; text inaccessible; citation metadata as linked | References: https://professional.heart.org/en/science-news/2026-guideline-on-the-primary-prevention-of-cardiovascular-disease/top-things-to-know; https://www.ahajournals.org/doi/10.1161/CIR.0000000000001498; https://api.crossref.org/works/10.1161/CIR.0000000000001498 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+CDC Health Alert Network — measles triage during ongoing U.S. transmission
+CROSS-SETTING (outpatient first contact) | PRACTICE-CHANGING | Official public-health advisory | Recent lookback
+General specialty: Preventive Medicine | Subspecialty: Vaccine counseling and safety
+Publication date: 2026-12-04
+Direct source: https://www.cdc.gov/han/php/notices/han00534.html
+BLUF: Move measles screening to first contact. CDC reported 6,943 confirmed U.S. cases across 47 jurisdictions as of December 3.
+Applicability and action: For patients with fever and generalized rash plus cough, coryza or conjunctivitis and relevant travel or exposure, mask and separate them immediately, institute airborne precautions, notify local public health and arrange a nasopharyngeal or throat swab for RT-PCR. Alert the receiving facility before transfer.
+Limitations: This advisory reinforces established infection-control practice during active transmission. Case totals reflect surveillance as of December 3 and vaccine actions depend on age, immunity, exposure and contraindications.
+PICO-T: Not applicable — public-health advisory
+Clinical influence score: 9/10 — Immediate infection-control action with implications for clinic and hospital exposure.
+Cited by: unavailable (no OpenAlex work record identified for this advisory as of 2026-12-11).
+Citation score: unavailable.
+Overall rank score: unavailable; positioned by clinical influence.
+Verification: V1 | Source access: full official advisory | References: https://www.cdc.gov/han/php/notices/han00534.html | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+JAMA Network Open — scan-based continuous glucose monitoring in gestational diabetes
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized clinical trial | Recent lookback
+General specialty: Obstetrics and Gynecology | Subspecialty: Maternal-fetal medicine
+Publication date: 2026-12-08
+Direct source: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857567
+BLUF: At 36 weeks, participants with well-controlled gestational diabetes spent 94.8% versus 94.4% of time at 63–140 mg/dL with scan-based CGM versus fingersticks (adjusted difference 0.70 percentage points, 95% CI −1.22 to 2.62). Monitoring frequency and satisfaction improved with CGM.
+Applicability and action: For a patient already meeting targets with fingersticks, consider the device for monitoring burden or preference. The trial supports little expectation of a meaningful time-in-range gain in this population.
+Limitations: Open-label trial at four Korean centers; 100 randomized and 93 analyzed. Baseline control was high. The findings have limited applicability to poorly controlled gestational diabetes, real-time CGM or neonatal outcomes.
+PICO-T: Population: Singleton pregnancies with gestational diabetes diagnosed at 24–28 weeks | Intervention: Intermittently scanned CGM until delivery | Control: Fingerstick self-monitoring | Outcomes: Time in 63–140 mg/dL at 36 weeks; monitoring frequency, satisfaction and perinatal outcomes | Trial type: Multicenter open-label randomized trial
+Clinical influence score: 7/10 — Randomized evidence informs a frequent monitoring choice.
+Cited by: 0 (OpenAlex, as of 2026-12-11).
+Citation score: 0.00/10.
+Overall rank score: 5.25/10.
+Verification: V1 | Source access: journal article, full-text publisher PDF; citation metadata as linked | References: https://doi.org/10.1001/jamanetworkopen.2026.48022; https://openalex.org/W7248831027 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+JAMA Oncology — glycemic trajectories and pancreatic cancer risk
+OUTPATIENT | PRELIMINARY/INTERESTING | Observational cohort
+General specialty: Oncology | Subspecialty: Pancreatic oncology
+Publication date: 2026-12-10
+Direct source: https://jamanetwork.com/journals/jamaoncology/article-abstract/2857559
+BLUF: In a cohort of more than 2.3 million people, persistent prediabetes and progression to diabetes were associated with higher pancreatic cancer risk among participants with at least three years of follow-up. Reversion to normoglycemia showed no excess risk in the published key points.
+Applicability and action: Continue usual glycemic follow-up. A rising glucose trajectory by itself does not justify pancreatic imaging. The association is a candidate for prospective risk-model validation.
+Limitations: The accessible article excerpt reports relative associations. Absolute diagnostic yield, the effect of residual confounding or reverse causation, and benefit from imaging or from changing glucose trajectory remain unresolved.
+PICO-T: Population: Large cohort with longitudinal glycemic classification | Intervention: Persistent prediabetes or progression to diabetes | Control: Normoglycemia reference groups in the cohort | Outcomes: Incident pancreatic cancer | Trial type: Observational cohort
+Clinical influence score: 6/10 — Large population and relevant diagnostic question, with no tested screening strategy.
+Cited by: 0 (Crossref; OpenAlex record unavailable, as of 2026-12-11).
+Citation score: unavailable.
+Overall rank score: unavailable; positioned by clinical influence.
+Verification: V1 | Source access: publisher abstract page and key points, limited access; citation metadata as linked | References: https://jamanetwork.com/journals/jamaoncology/article-abstract/2857559; https://api.crossref.org/works/10.1001/jamaoncol.2026.5288 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+45-day journal scan: No additional, nonduplicative pivotal AFP, JOM or OFP article met the threshold using its first publication date. The AFP measles review first appeared online October 15. Today's measles item is the separate December CDC advisory.
+
+General Surgery Update
+
+JAMA Surgery — prophylactic mesh at elective hepatobiliary or pancreatic surgery
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized clinical trial | Landmark lookback
+General specialty: General Surgery | Subspecialty: Hepatobiliary and pancreatic surgery
+Publication date: 2026-09-09
+Direct source: https://jamanetwork.com/journals/jamasurgery/fullarticle/2853952
+BLUF: In 144 patients, adding retromuscular synthetic mesh at right subcostal closure reduced radiologic incisional hernias. Among patients evaluated at 24 months, 4/49 (8.1%) in the mesh group and 18/48 (37.5%) in the no-mesh group had a hernia.
+Applicability and action: For patients with at least two hernia risk factors undergoing elective open right subcostal hepatobiliary or pancreatic surgery, discuss prophylactic mesh during surgical planning.
+Limitations: Single center, substantial loss to 24-month assessment, and a radiologic primary outcome. Applicability to other incisions or contaminated cases is uncertain.
+PICO-T: Population: Adults with at least two hernia risk factors scheduled for elective open right subcostal surgery | Intervention: Retromuscular synthetic mesh at closure | Control: Closure without mesh | Outcomes: Radiologic incisional hernia at 12–24 months; wound complications and recovery | Trial type: Randomized clinical trial
+Clinical influence score: 8/10 — Large absolute difference in a defined high-risk operative population.
+Cited by: 0 (OpenAlex, as of 2026-12-11).
+Citation score: 0.00/10.
+Overall rank score: 6.00/10.
+Verification: V1 | Source access: publisher abstract and key points; indexed abstract and issue metadata; citation metadata as linked | References: https://jamanetwork.com/journals/jamasurgery/fullarticle/2853952; https://pubmed.ncbi.nlm.nih.gov/42714891/; https://openalex.org/W7212055611 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+Critical Care Update
+
+The Lancet Respiratory Medicine — FISSH septic shock fluid trial
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Multicenter randomized trial | Recent lookback
+General specialty: Critical Care | Subspecialty: Sepsis and shock
+Publication date: 2026-11-24
+Direct source: https://doi.org/10.1016/S2213-2600(26)00347-4
+BLUF: Among 1,103 analyzed patients with septic shock, 30-day in-hospital mortality was 33.6% with lactated Ringer's and 33.0% with saline (RR 1.02, 95% CI 0.86–1.21).
+Applicability and action: For comparable ICU patients, use patient-specific indications and local protocols when selecting crystalloid. A mortality advantage for lactated Ringer's was not demonstrated in this trial.
+Limitations: The interval allows meaningful benefit or harm. Patients already receiving dialysis and several specialty ICU populations were excluded, and the trial evaluated a fluid strategy throughout the ICU stay.
+PICO-T: Population: Critically ill patients aged at least 16 with early septic shock | Intervention: Lactated Ringer's for ICU boluses and maintenance | Control: 0.9% saline | Outcomes: 30-day in-hospital mortality; serious adverse events | Trial type: Multicenter blinded randomized trial
+Clinical influence score: 8/10 — Large blinded trial addresses a frequent, high-stakes ICU decision.
+Cited by: 0 (OpenAlex, as of 2026-12-11).
+Citation score: 0.00/10.
+Overall rank score: 6.00/10.
+Verification: V1 | Source access: indexed original trial abstract; citation metadata as linked | References: https://pubmed.ncbi.nlm.nih.gov/43078115/; https://openalex.org/W7239351571 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+General Trauma Surgery Update
+
+NEJM — SWiFT prehospital transfusion for major traumatic hemorrhage
+CROSS-SETTING (prehospital and trauma admission; counted inpatient) | POTENTIALLY PRACTICE-CHANGING | Phase 3 randomized trial | Landmark lookback
+General specialty: Trauma Surgery | Subspecialty: Traumatic hemorrhage and resuscitation
+Publication date: 2026-03-17
+Direct source: https://www.nejm.org/doi/full/10.1056/NEJMoa2516043
+BLUF: In the 616-patient primary analysis, death or massive transfusion within 24 hours occurred in 48.7% with whole blood and 47.7% with components (adjusted RR 1.02, 95% CI 0.80–1.31).
+Applicability and action: Where an established prehospital component program is available, this trial gives no clinical-superiority reason to switch to up to two units of whole blood. Coordinate blood-product selection with EMS and the receiving trauma center.
+Limitations: Open-label English air-ambulance trial with exclusions from the primary analysis after randomization. The findings do not address every transport system, whole-blood preparation or in-hospital resuscitation strategy.
+PICO-T: Population: Patients with life-threatening traumatic hemorrhage attended by English air ambulance services | Intervention: Up to two units of prehospital whole blood | Control: Up to two units each of red cells and plasma | Outcomes: Death or massive transfusion by 24 hours; mortality and adverse events | Trial type: Pragmatic phase 3 superiority randomized trial
+Clinical influence score: 8/10 — Randomized mortality and transfusion data directly inform trauma system protocols.
+Cited by: 74 (OpenAlex, as of 2026-12-11).
+Citation score: 10.00/10.
+Overall rank score: 8.50/10.
+Verification: V1 | Source access: publisher abstract and date; full published article PDF via mirror; citation metadata as linked | References: https://www.nejm.org/doi/full/10.1056/NEJMoa2516043; https://broomedocs.com/wp-content/uploads/2026/05/SWIFT.pdf; https://openalex.org/W7138441520 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+Vascular Surgery Update
+
+NEJM — SirPAD sirolimus-coated balloons for infrainguinal arterial disease
+CROSS-SETTING (outpatient revascularization consultation) | POTENTIALLY PRACTICE-CHANGING | Randomized clinical trial | Landmark lookback
+General specialty: Vascular Medicine | Subspecialty: Peripheral artery disease
+Publication date: 2026-03-30
+Direct source: https://www.nejm.org/doi/10.1056/NEJMoa2600360
+BLUF: At one year, major target-limb amputation or target-lesion revascularization for critical limb ischemia occurred in 8.8% versus 15.0% (trial risk difference estimate −4.9 percentage points, 95% CI −8.5 to −1.3). One-year mortality was 11.8% versus 12.8%.
+Applicability and action: When a patient with symptomatic infrainguinal disease is already being evaluated for angioplasty, discuss device options with the vascular team. The trial informs balloon choice after selection for an endovascular procedure.
+Limitations: Open-label with blinded outcome adjudication and one-year follow-up. Comparator was an uncoated balloon. The study does not compare other drug-coated devices or bypass.
+PICO-T: Population: Adults with infrainguinal arterial disease selected for angioplasty | Intervention: Sirolimus-coated balloon | Control: Uncoated balloon | Outcomes: Major target-limb amputation or target-lesion revascularization for critical limb ischemia at one year; any amputation or revascularization and deaths | Trial type: Randomized noninferiority trial with prespecified superiority testing
+Clinical influence score: 8/10 — Large trial with clinically important limb outcomes.
+Cited by: 12 (OpenAlex, as of 2026-12-11).
+Citation score: 9.98/10.
+Overall rank score: 8.50/10.
+Verification: V1 | Source access: publisher and indexed original abstracts; indexed original abstract; citation metadata as linked | References: https://www.nejm.org/doi/10.1056/NEJMoa2600360; https://pubmed.ncbi.nlm.nih.gov/41911022/; https://openalex.org/W7143286051 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+General Pulmonology Update
+
+The Lancet Respiratory Medicine — EFZO-FIT in pulmonary sarcoidosis
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Phase 3 randomized trial | Lookback
+General specialty: Pulmonary Medicine | Subspecialty: Interstitial lung disease
+Publication date: 2026-10-26 (online date indexed by OpenAlex; December issue)
+Direct source: https://doi.org/10.1016/S2213-2600(26)00283-3
+BLUF: In 268 randomized participants, efzofitimod failed to reduce the week-48 steroid dose compared with placebo. At 5 mg/kg, the adjusted difference was −0.73 mg/day (95% CI −2.21 to 0.75).
+Applicability and action: For steroid-treated pulmonary sarcoidosis, coordinate a supervised taper and reassess disease activity and steroid toxicities with pulmonology. The trial provides no basis for adopting efzofitimod as a steroid-sparing therapy.
+Limitations: The protocol required a taper in all arms. The study does not establish whether its taper schedule is suitable for an individual patient, particularly those with organ-threatening extrapulmonary disease.
+PICO-T: Population: Adults aged 18–75 with treated pulmonary sarcoidosis | Intervention: Monthly intravenous efzofitimod at 3 or 5 mg/kg plus protocol taper | Control: Placebo plus the same taper | Outcomes: Change in daily oral steroid dose at week 48; serious and other treatment-emergent adverse events | Trial type: Multicenter double-blind phase 3 randomized trial
+Clinical influence score: 7/10 — A negative phase 3 result directly informs a steroid-sparing question.
+Cited by: 1 (OpenAlex, as of 2026-12-11).
+Citation score: 8.16/10.
+Overall rank score: 7.29/10.
+Verification: V1 | Source access: published original abstract via ScienceDirect, no full-text check; OpenAlex publication metadata; citation metadata as linked | References: https://www.sciencedirect.com/science/article/pii/S2213260026002833; https://openalex.org/W7223671023; https://openalex.org/W7223671023 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+Hospital Medicine Update
+
+Journal of Hospital Medicine — identifying nonmedical barriers to discharge
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Multicenter cross-sectional assessment | Lookback
+General specialty: Hospital Medicine | Subspecialty: Transitions of care
+Publication date: 2026-10-15
+Direct source: https://doi.org/10.1002/jhm.70511
+BLUF: Of 1,348 sampled VA inpatients, 41.9% were medically ready for discharge and 18.1% of the total sample were medically ready but had major discharge barriers. Long-term care placement accounted for just over half of the major barriers.
+Applicability and action: On rounds, identify patients likely to need long-term placement, assistance with activities of daily living or geriatric psychiatric support, and involve case management before medical readiness.
+Limitations: Cross-sectional VA sample with marked site variation. The study quantified barriers and did not test whether an intervention shortened length of stay or improved outcomes.
+PICO-T: Population: Sampled VA inpatients at multiple facilities | Intervention: Assessment of discharge readiness and placement barriers | Control: none | Outcomes: Proportion medically ready, proportion with major barriers and intended discharge setting | Trial type: Cross-sectional observational assessment
+Clinical influence score: 7/10 — Quantifies a common and actionable discharge bottleneck.
+Cited by: 0 (OpenAlex, as of 2026-12-11).
+Citation score: 0.00/10.
+Overall rank score: 5.25/10.
+Verification: V1 | Source access: journal bibliographic record and original indexed abstract; citation metadata as linked | References: https://pubmed.ncbi.nlm.nih.gov/42877989/; https://openalex.org/W7222101430 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+One hospital medicine article met the threshold. The optional specialty searches yielded no additional article with a sufficiently clear practice implication. The gestational diabetes trial addresses an endocrine monitoring decision in the main brief.
+
+Daily Neurology Update
+
+Topics in Stroke Rehabilitation — compensation-based problem-solving after stroke
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial | 60-day lookback
+General specialty: Rehabilitation Medicine | Subspecialty: Stroke rehabilitation
+Publication date: 2026-12-06
+Direct source: https://doi.org/10.1080/10749357.2026.2772987
+BLUF: In 53 participants, adding compensation-based problem-solving training to standard rehabilitation improved self-rated occupational performance by 2.96 points more than standard rehabilitation alone on the Canadian Occupational Performance Measure.
+Applicability and action: For survivors with persistent difficulty in daily tasks, ask occupational therapy whether structured goal-setting and compensatory problem-solving can be added to existing rehabilitation.
+Limitations: Small trial and unequal treatment time. Subjective outcomes and short follow-up limit confidence in durable or generalizable benefit.
+PICO-T: Population: Adults undergoing stroke rehabilitation | Intervention: Standard rehabilitation plus structured compensation-based problem-solving for four weeks | Control: Standard rehabilitation alone | Outcomes: Occupational performance and satisfaction, self-efficacy, participation and stroke-specific quality of life | Trial type: Prospective randomized trial
+Clinical influence score: 7/10 — A feasible adjunct targets everyday function, with small-trial uncertainty.
+Cited by: 0 (OpenAlex, as of 2026-12-11).
+Citation score: 0.00/10.
+Overall rank score: 5.25/10.
+Verification: V1 | Source access: indexed original trial abstract; citation metadata as linked | References: https://pubmed.ncbi.nlm.nih.gov/43145027/; https://openalex.org/W7247575507 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+One nonduplicative article crossed the threshold in the 60-day scan.
+
+Daily Psychiatry Update
+
+The Lancet Psychiatry — RAPID remote support after a suicidal crisis
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | Adaptive randomized trial | 60-day lookback
+General specialty: Psychiatry | Subspecialty: Suicide prevention
+Publication date: 2026-12-02
+Direct source: https://doi.org/10.1016/S2215-0366(26)00335-4
+BLUF: In 954 people with recent suicidal crisis, SAFETEL, PREVAIL and BrighterSide did not significantly reduce six-month psychiatric admission versus usual care. For SAFETEL, the adjusted risk difference was −3.8 percentage points (95% CI −9.4 to 1.8).
+Applicability and action: Use these findings when deciding whether to add a remote service primarily to reduce admissions. Maintain risk-based disposition and usual crisis follow-up when offering remote support.
+Limitations: UK crisis-service setting, uneven arm sizes and wide confidence intervals for some interventions. Admission is distinct from suicidal behavior, and the results concern these specific programs.
+PICO-T: Population: People in UK crisis services with serious mental health problems and a recent suicidal crisis | Intervention: SAFETEL, PREVAIL or BrighterSide over three months | Control: Usual care | Outcomes: Psychiatric hospital admission at six months; adverse events | Trial type: Single-blind adaptive multi-arm randomized trial
+Clinical influence score: 8/10 — Large randomized trial informs allocation of post-crisis support.
+Cited by: 0 (OpenAlex, as of 2026-12-11).
+Citation score: 0.00/10.
+Overall rank score: 6.00/10.
+Verification: V1 | Source access: abstract of the original article at the authors' university repository; original indexed abstract and publication date; citation metadata as linked | References: https://eprints.gla.ac.uk/398926/; https://pubmed.ncbi.nlm.nih.gov/43126172/; https://openalex.org/W7242222343 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+One nonduplicative article crossed the threshold in the 60-day scan.
+
+Daily Nephrology Update
+
+JAMA Network Open — eplerenone around expanded-criteria kidney transplantation
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | Randomized clinical trial | Recent lookback
+General specialty: Nephrology | Subspecialty: Kidney transplant follow-up
+Publication date: 2026-12-07
+Direct source: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857488
+BLUF: In 132 expanded-criteria donor kidney recipients, perioperative eplerenone did not significantly improve three-month measured GFR (median difference 1.9 mL/min/1.73 m², 95% CI −4.0 to 7.6). Delayed graft function occurred in 30% of both groups.
+Applicability and action: Avoid starting eplerenone solely to protect an expanded-criteria graft around surgery. Coordinate any separate indication, dose and potassium monitoring with the transplant team.
+Limitations: Modest sample and a four-day perioperative regimen. Findings apply to the tested graft-protection strategy, with limited information on uncommon harms or longer exposure.
+PICO-T: Population: Recipients of kidneys from expanded-criteria donors | Intervention: Eplerenone 25 mg every 12 hours for four perioperative days | Control: Matching placebo | Outcomes: Measured GFR at three months; delayed graft function, hyperkalemia and longer-term eGFR | Trial type: Multicenter double-blind randomized trial
+Clinical influence score: 7/10 — Controlled trial addresses a plausible but unproven graft-protection strategy.
+Cited by: 0 (OpenAlex, as of 2026-12-11).
+Citation score: 0.00/10.
+Overall rank score: 5.25/10.
+Verification: V1 | Source access: original journal article, full-text publisher PDF; citation metadata as linked | References: https://doi.org/10.1001/jamanetworkopen.2026.47251; https://openalex.org/W7247777354 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+Daily Emergency Medicine Case Review
+
+Clinical Practice and Cases in Emergency Medicine — aortic dissection mistaken for aspiration pneumonia
+CROSS-SETTING | PRELIMINARY/INTERESTING | Educational single-patient case report | Lookback
+General specialty: Emergency Medicine | Subspecialty: Vascular emergencies
+Publication date: 2026-09-20 (November issue)
+Direct source: https://doi.org/10.5811/cpcem.64043
+BLUF: An 85-year-old man had cough, weakness and left basal consolidation after a choking episode with earlier abrupt chest and epigastric pain. Persistent tachycardia, rising troponin and low ECG voltage prompted bedside echo showing pericardial effusion, right ventricular collapse and a dilated aortic root. CT angiography confirmed extensive type A dissection.
+Applicability and action: Consider dissection with tamponade, acute coronary syndrome and pulmonary embolism when the initial pulmonary diagnosis fails to explain the findings. The team obtained emergent cardiothoracic consultation and repaired the ascending aorta and root. He went home on postoperative day 10. For urgent care, escalate unexplained persistent vital-sign abnormalities or concerning antecedent chest pain even when the radiograph suggests infection.
+Limitations: One case illustrates when to reopen the differential. It cannot establish a diagnostic rule, define POCUS sensitivity or validate a treatment pathway.
+PICO-T: Not applicable — case report
+Clinical influence score: 6/10 — High-consequence diagnostic lesson from one patient.
+Cited by: 0 (OpenAlex, as of 2026-12-11).
+Citation score: 0.00/10.
+Overall rank score: 4.50/10.
+Verification: V1 | Source access: original journal case, full issue PDF and relevant case pages; citation metadata as linked | References: https://escholarship.org/content/qt3mr0755p/qt3mr0755p.pdf#page=118; https://openalex.org/W7213751713 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+Osteopathic Medical Research
+
+International Journal of Osteopathic Medicine — manual therapy adjuncts for shoulder impingement
+OUTPATIENT | PRELIMINARY/INTERESTING | Randomized controlled trial | 12-month lookback
+General specialty: Osteopathic Medicine | Subspecialty: Upper limb pain and manual therapy
+Publication date: 2026-09 (journal issue; OpenAlex indexes an earlier 2026-06-09 date)
+Direct source: https://www.sciencedirect.com/science/article/pii/S1746068926000441
+BLUF: In 60 adults aged 25–40, adding instrument-assisted soft tissue mobilization to scapular exercises improved short-term outcomes more than either thoracic manipulation plus exercise or exercise alone. Reported joint position error difference was 2.14° (95% CI 1.13–3.14).
+Applicability and action: Keep the exercise program central. The study offers limited support for discussing an instrument-assisted adjunct when short-term pain or disability limits participation in therapy.
+Limitations: Small, single-blind study with a narrow age range and short follow-up. Proprioception was the primary endpoint. The design provides limited evidence about durable functional benefit.
+PICO-T: Population: Adults aged 25–40 with clinical shoulder impingement | Intervention: Scapular exercises plus instrument-assisted soft tissue mobilization or thoracic manipulation | Control: Scapular exercises alone, with comparisons between active arms | Outcomes: Joint position error; pain, disability and range of motion | Trial type: Three-arm single-blind randomized controlled trial
+Clinical influence score: 5/10 — Active comparison with an exercise arm, but modest size and short follow-up.
+Cited by: 1 (OpenAlex, as of 2026-12-11).
+Citation score: 8.39/10.
+Overall rank score: 5.85/10.
+Verification: V1 | Source access: original publisher abstract and issue metadata; OpenAlex publication metadata; citation metadata as linked | References: https://www.sciencedirect.com/science/article/pii/S1746068926000441; https://openalex.org/W7164026000; https://openalex.org/W7164026000 | Review date: 2026-12-11 (Eastern) | Reviewer type: AI source reviewer
+
+Correction history: Initial edition, 2026-12-11.
+
+Verification coverage: V0 0 | V1 15 | V2 0 | V3 0 | V4 0.
+Material gaps: The full ACC/AHA guideline was inaccessible. Recommendations were checked against the official AHA summary. Several papers were available as abstracts or excerpts, as indicated per item. OpenAlex lacked records for the newest guideline and pancreatic cancer article. Crossref supplied counts without normalized scores. A citation count was unavailable for the CDC advisory.
+Publication approval: AUTO-APPROVED

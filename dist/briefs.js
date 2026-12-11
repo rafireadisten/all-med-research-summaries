@@ -451,5 +451,31 @@ window.BRIEFS = [
     topics: ["Cardiology", "Prevention", "Pulmonary medicine"],
     file: "briefs/2026-09-01.txt",
     audio: "audio/archive/family-medicine-evidence-brief-2026-09-01.mp3"
+  },
+  {
+    "id": "2026-12-11",
+    "date": "2026-12-11",
+    "type": "Daily brief",
+    "title": "Family Medicine Evidence Brief — December 11, 2026",
+    "summary": "ACC/AHA updates cardiovascular primary prevention, CDC reinforces measles triage, and JAMA reports on glucose monitoring in pregnancy and pancreatic cancer risk. Additional updates cover surgery, septic shock, trauma, vascular care, pulmonology, discharge, neurology, psychiatry, transplant nephrology, emergency medicine and osteopathic research.",
+    "topics": [
+      "Cardiology",
+      "Measles",
+      "Gestational diabetes",
+      "Pancreatic oncology",
+      "General surgery",
+      "Critical care",
+      "Trauma surgery",
+      "Vascular medicine",
+      "Pulmonary medicine",
+      "Hospital medicine",
+      "Neurology",
+      "Psychiatry",
+      "Nephrology",
+      "Emergency medicine",
+      "Osteopathic medicine"
+    ],
+    "file": "briefs/2026-12-11.txt",
+    "audio": null
   }
 ];
