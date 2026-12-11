@@ -1,0 +1,63 @@
+name: Recover NEJM batch 001 audio
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/recover-nejm-001.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: all-medicine-audio
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-audio
+          run-id: 48715215931
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: recovered-audio
+      - name: Validate and restore only batch 001
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, shutil, subprocess
+          root = pathlib.Path('.')
+          key = 'nejm-retrospective-001'
+          recovered = root/'recovered-audio'
+          source_index = json.loads((recovered/'index.json').read_text())
+          record = source_index[key]
+          expected = 'audio/nejm-retrospective-001-eb3a12354f6ccec2.mp3'
+          assert record['file'] == expected
+          assert record['provider'] == 'ElevenLabs' and record['publication_status'] == 'draft'
+          queue = json.loads((root/'audio_engine/approved.json').read_text())
+          item = next(i for i in queue if i['id'] == key)
+          assert item['approved'] is False and item['release_as_draft'] is True
+          assert item['verification'] == record['verification']
+          assert record['source_sha256'] == item['source_sha256']
+          assert hashlib.sha256((root/'dist/briefs'/item['source']).read_bytes()).hexdigest() == record['source_sha256']
+          mp3 = recovered/pathlib.Path(expected).name
+          subprocess.run(['ffmpeg','-v','error','-xerror','-i',str(mp3),'-f','null','-'],check=True)
+          target = root/'dist'/expected
+          shutil.copyfile(mp3,target)
+          index = root/'dist/audio/index.json'
+          existing = json.loads(index.read_text())
+          existing[key] = record
+          index.write_text(json.dumps(existing,indent=2)+'\n')
+          PY
+      - name: Archive recovered recording without synthesis
+        run: |
+          git config user.name "all-medicine-audio[bot]"
+          git config user.email "all-medicine-audio@users.noreply.github.com"
+          git add dist/audio/index.json dist/audio/nejm-retrospective-001-eb3a12354f6ccec2.mp3
+          if ! git diff --cached --quiet; then
+            git commit -m "Recover validated NEJM retrospective MP3 from artifact"
+            git pull --rebase origin main
+            git push origin main
+          fi
