@@ -29,7 +29,7 @@ function briefCard(brief) {
     <p>${escapeHtml(brief.summary)}</p>
     <div class="card-footer">
       <button class="card-action" type="button" data-brief="${escapeHtml(brief.id)}">Read brief</button>
-      ${audio ? `<a href="${escapeHtml(audio)}" download>Download MP3</a>` : ""}
+      ${audio ? `<a href="${escapeHtml(audio)}">Listen to audio brief (MP3)</a>` : ""}
     </div>
   </article>`;
 }
