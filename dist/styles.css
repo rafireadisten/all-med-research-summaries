@@ -519,3 +519,8 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
   .site-menu[open] { animation: am-menu-slide-in 200ms ease-out; }
   @keyframes am-menu-slide-in { from { transform: translateX(-100%); } }
 }
+
+#daily-audio { padding-inline: 0; padding-bottom: 0; border-inline: 0; background: transparent; }
+#today-audio { margin-top: .5rem; }
+#today-audio, #today-audio a { color: var(--text); }
+#today-audio p + p { margin-top: .25rem; }

@@ -150,10 +150,19 @@ currentWeek?.addEventListener("click", () => {
   renderAudioWeek();
 });
 
+function renderTodayAudio(container, date) {
+  const entry = recordingForDay(date);
+  const written = briefs.find(brief => brief.type === "Daily brief" && brief.date === date);
+  container.innerHTML = `<p><time datetime="${date}">${formatDate(date)}</time>
+    ${entry ? ` · <a href="${escapeHtml(entry.file)}">Listen to today’s brief (MP3)</a>` : " · No recording yet"}</p>
+    ${entry ? audioDraftDetails(entry) : ""}
+    ${written ? `<p><a href="${escapeHtml(written.file)}">Read today’s brief</a></p>` : ""}`;
+}
+
 function renderAudioEditions() {
   const today = easternDate();
-  const todayPlayer = document.querySelector("#today-audio");
-  if (todayPlayer) renderDayAudio(todayPlayer, today);
+  const todayBrief = document.querySelector("#today-audio");
+  if (todayBrief) renderTodayAudio(todayBrief, today);
   renderAudioWeek(today);
 
   const history = document.querySelector("#audio-editions");
