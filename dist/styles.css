@@ -471,7 +471,8 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 .hero-art img {
   aspect-ratio: 1.65;
   object-position: center;
-  mask-image: linear-gradient(to right, transparent 0, #000 clamp(1.25rem, 5vw, 4.5rem));
+  border-right: 1px solid var(--line);
+  mask-image: linear-gradient(to right, transparent 0, #000 clamp(0.75rem, 2.5vw, 1.75rem));
 }
 .hero-art figcaption {
   margin-inline-start: var(--art-bleed);
@@ -483,3 +484,7 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
   .hero-copy { padding-block-start: 0; }
   .hero-art img { aspect-ratio: 1.55; }
 }
+
+.audio-week-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0; }
+.audio-week-nav .button { min-height: 2.75rem; padding: .35rem .65rem; }
+.audio-week-nav .button:disabled { opacity: .45; cursor: default; }

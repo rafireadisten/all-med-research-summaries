@@ -80,7 +80,7 @@ function audioDraftDetails(entry) {
 }
 
 function recordingForDay(day) {
-  return Array.from(audioEntries.values()).find(entry => entry.type === "Daily brief" && entry.date === day && entry.provider === "ElevenLabs");
+  return Array.from(audioEntries.values()).find(entry => entry.type === "Daily brief" && entry.date === day);
 }
 
 function renderDayAudio(container, date) {
@@ -88,9 +88,9 @@ function renderDayAudio(container, date) {
   const written = briefs.find(brief => brief.type === "Daily brief" && brief.date === date);
   container.innerHTML = `<time class="card-meta" datetime="${date}">${formatDate(date)} · Eastern time</time>
     ${entry ? `<h3>${escapeHtml(entry.title)}</h3>
-      <p class="audio-empty">AI narration · ElevenLabs</p>
+      ${entry.provider === "ElevenLabs" ? '<p class="audio-empty">AI narration · ElevenLabs</p>' : ""}
       ${audioControls(entry.file, entry.title)}${audioDraftDetails(entry)}`
-    : `<p>No ElevenLabs recording is available for this date yet.</p>`}
+    : `<p>No audio brief is available for this date yet.</p>`}
     ${written ? `<a class="audio-source" href="${escapeHtml(written.file)}">Read the written brief and references</a>` : ""}`;
   const player = container.querySelector("audio");
   player?.addEventListener("error", () => {
@@ -107,20 +107,54 @@ function selectAudioDay(day) {
   renderDayAudio(weekPlayer, day);
 }
 
-function renderAudioEditions() {
-  const today = easternDate();
-  const week = weekOf(today);
-  const todayPlayer = document.querySelector("#today-audio");
-  if (todayPlayer) renderDayAudio(todayPlayer, today);
-  if (weekDays && weekPlayer) {
-    document.querySelector("#audio-week-range").textContent = `${formatDate(week[0])} – ${formatDate(week[6])} · Eastern time`;
-    weekDays.innerHTML = week.map(day => `<button type="button" class="audio-day" data-audio-day="${day}" aria-pressed="false" aria-label="${formatDate(day)}${day === today ? ', today' : ''}">
+let visibleAudioWeek;
+const previousWeek = document.querySelector("#audio-week-prev");
+const nextWeek = document.querySelector("#audio-week-next");
+const currentWeek = document.querySelector("#audio-week-current");
+
+function shiftAudioWeek(date, offset) {
+  const day = new Date(date + "T12:00:00Z");
+  day.setUTCDate(day.getUTCDate() + 7 * offset);
+  return day.toISOString().slice(0, 10);
+}
+
+function renderAudioWeek(today = easternDate()) {
+  if (!weekDays || !weekPlayer) return;
+  const thisMonday = weekOf(today)[0];
+  const firstRecording = Array.from(audioEntries.values())
+    .filter(entry => entry.type === "Daily brief" && entry.date <= today)
+    .map(entry => entry.date).sort()[0];
+  const earliestMonday = firstRecording ? weekOf(firstRecording)[0] : thisMonday;
+  const week = weekOf(visibleAudioWeek ?? today);
+  visibleAudioWeek = week[0];
+  previousWeek.disabled = visibleAudioWeek <= earliestMonday;
+  nextWeek.disabled = currentWeek.disabled = visibleAudioWeek >= thisMonday;
+  document.querySelector("#audio-week-range").textContent = `${formatDate(week[0])} – ${formatDate(week[6])} · Eastern time`;
+  weekDays.innerHTML = week.map(day => `<button type="button" class="audio-day" data-audio-day="${day}" aria-pressed="false" aria-label="${formatDate(day)}${day === today ? ', today' : ''}">
       <strong>${dayFormatter.format(new Date(day + "T12:00:00Z"))} <span>${monthDayFormatter.format(new Date(day + "T12:00:00Z"))}</span></strong>
       <small>${recordingForDay(day) ? "Audio ready" : "No recording"}${day === today ? " · Today" : ""}</small>
     </button>`).join("");
-    const latestOtherDay = week.filter(day => day < today && recordingForDay(day)).at(-1);
-    selectAudioDay(latestOtherDay ?? today);
-  }
+  const playableDay = week.filter(day => day <= today && recordingForDay(day)).at(-1);
+  selectAudioDay(playableDay ?? (visibleAudioWeek === thisMonday ? today : week[0]));
+}
+previousWeek?.addEventListener("click", () => {
+  visibleAudioWeek = shiftAudioWeek(visibleAudioWeek, -1);
+  renderAudioWeek();
+});
+nextWeek?.addEventListener("click", () => {
+  visibleAudioWeek = shiftAudioWeek(visibleAudioWeek, 1);
+  renderAudioWeek();
+});
+currentWeek?.addEventListener("click", () => {
+  visibleAudioWeek = undefined;
+  renderAudioWeek();
+});
+
+function renderAudioEditions() {
+  const today = easternDate();
+  const todayPlayer = document.querySelector("#today-audio");
+  if (todayPlayer) renderDayAudio(todayPlayer, today);
+  renderAudioWeek(today);
 
   const history = document.querySelector("#audio-editions");
   if (!history) return;

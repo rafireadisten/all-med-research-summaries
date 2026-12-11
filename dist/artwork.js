@@ -17,6 +17,22 @@ const shareAlike = {
 const artworks = [
   defaultArtwork,
   {
+    file: "assets/cole-catskill-creek.webp",
+    title: 'Study for "Catskill Creek"',
+    alt: "A broad Catskill landscape beneath a sky of warm orange and pink clouds",
+    credit: "Thomas Cole, c. 1844/1845 · National Gallery of Art",
+    source: "https://www.nga.gov/artworks/106485-study-catskill-creek",
+    license: publicDomain,
+  },
+  {
+    file: "assets/doughty-hudson-autumn.webp",
+    title: "View on the Hudson in Autumn",
+    alt: "Autumn trees and rolling hills beside a broad stretch of the Hudson River",
+    credit: "Thomas Doughty, 1850 · National Gallery of Art",
+    source: "https://www.nga.gov/artworks/195077-view-hudson-autumn",
+    license: publicDomain,
+  },
+  {
     file: "assets/storm-king-breakneck.webp",
     title: "Storm King Mountain from Breakneck Ridge",
     alt: "Wooded Storm King Mountain rising above the Hudson River, with another ridge in the distance",

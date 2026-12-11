@@ -8,11 +8,11 @@
   <meta property="og:description" content="Search clinical evidence briefs and publication reviews, with PICO-T summaries and original sources.">
   <meta name="theme-color" content="#101212">
   <title>All Medicine: Open Medicine Publication Reviews</title>
-  <link rel="stylesheet" href="styles.css?v=landscape-bleed-1">
+  <link rel="stylesheet" href="styles.css?v=audio-week-navigation-1">
   <script src="briefs.js?v=1861d8573f27" defer></script>
   <script src="site.js?v=74b4735a199c" defer></script>
-  <script src="briefs-app.js?v=ca3adf371f99" defer></script>
-  <script type="module" src="artwork.js?v=d8185eda4297"></script>
+  <script src="briefs-app.js?v=audio-week-navigation-1" defer></script>
+  <script type="module" src="artwork.js?v=hudson-rotation-2"></script>
 </head>
 <body>
   <a class="skip-link" href="#daily-audio">Skip to audio</a>
@@ -59,8 +59,13 @@
         </div>
       </div>
       <div class="week-audio" aria-labelledby="week-audio-title">
-        <h3 id="week-audio-title">This week’s audio briefs</h3>
-        <p id="audio-week-range" class="audio-empty"></p>
+        <h3 id="week-audio-title">Weekly audio briefs</h3>
+        <div class="audio-week-nav" role="group" aria-label="Browse audio weeks">
+          <button class="button button-secondary" id="audio-week-prev" type="button" disabled>Previous week</button>
+          <button class="button button-secondary" id="audio-week-current" type="button" disabled>This week</button>
+          <button class="button button-secondary" id="audio-week-next" type="button" disabled>Next week</button>
+        </div>
+        <p id="audio-week-range" class="audio-empty" aria-live="polite"></p>
         <div id="audio-week-days" class="audio-week-days" role="group" aria-label="Choose a day of the week"></div>
         <div id="audio-week-player" class="today-audio" aria-live="polite"></div>
       </div>
@@ -74,9 +79,6 @@
         <div><dt>Sources and limitations</dt><dd>Publication reviews link to the original research or guidance and give the limitations alongside the findings.</dd></div>
       </dl>
     </section>
-    <section class="content-section archive-entry" aria-label="Research and education archive">
-      <a class="button button-primary" href="archive.html">Archive <span aria-hidden="true">→</span></a>
-    </section>
   </main>
 
   <footer class="site-footer" id="about">
@@ -89,6 +91,7 @@
   <nav class="bottom-nav" aria-label="Site navigation">
     <a href="#top" aria-current="location">Home</a>
     <a href="#daily-audio">Audio</a>
+    <a href="archive.html">Archive</a>
     <a href="#method">How we review</a>
   </nav>
 </body>
