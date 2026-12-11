@@ -89,5 +89,125 @@
         "https://doi.org/10.1515/jom-2025-0076"
       ]
     }
+  },
+  "2026-12-06": {
+    "file": "audio/2026-12-06-4a3a5e7169cad141.mp3",
+    "fingerprint": "4a3a5e7169cad141ace9a13bd336f6440f8f61b1f8e241b7007d7617ef4147f0",
+    "source_sha256": "41657ce3308705ba219fe407b14782f88ecccdd4b364223263a726e2297c2abc",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1016/j.jacadv.2026.103485",
+        "https://doi.org/10.1515/jom-2025-0038",
+        "https://www.aafp.org/afp/2026/1100/practice-guidelines-asthma-management",
+        "https://www.aafp.org/afp/2026/1100/practice-guidelines-thoracic-aortic-dissection",
+        "https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/11/24/14/01/ASCVD-Risk-Reclassification"
+      ]
+    }
+  },
+  "2026-12-04": {
+    "file": "audio/2026-12-04-f7b000001377cad7.mp3",
+    "fingerprint": "f7b000001377cad776646ddf6bc1e34853624f106881b1ea2e3a092d85e12327",
+    "source_sha256": "0c4f5a3c387ec92d12c260649daa8af319d4978ae4182c14a480003358b5cd15",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1001/jama.2026.23893",
+        "https://doi.org/10.1001/jamaoncol.2026.5003",
+        "https://doi.org/10.1001/jamaoncol.2026.5015",
+        "https://doi.org/10.1056/NEJMoa2506756",
+        "https://doi.org/10.1056/NEJMoa2608533",
+        "https://doi.org/10.1515/jom-2026-0020"
+      ]
+    }
+  },
+  "2026-12-03": {
+    "file": "audio/2026-12-03-e75730dcdef491b4.mp3",
+    "fingerprint": "e75730dcdef491b48d9bd93eb9edcc5cb1bd4ebaada3ba3b13c1cac6dd37b409",
+    "source_sha256": "d2b359ac00cf3418b5618e137e74125ff02447178de497305b76e387a193f34c",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1001/jama.2026.22376",
+        "https://doi.org/10.1001/jama.2026.25893",
+        "https://doi.org/10.1001/jamacardio.2026.5399",
+        "https://doi.org/10.1056/AIoa2600112",
+        "https://doi.org/10.1515/jom-2026-0122"
+      ]
+    }
+  },
+  "2026-12-02": {
+    "file": "audio/2026-12-02-0458a92d1ffb013e.mp3",
+    "fingerprint": "0458a92d1ffb013e533c311be417b61c6c3397af4cc18ac3f564bbe21de4754f",
+    "source_sha256": "4f66d4b64ddb131cb484b9d30fe1ebc2aa67814e753f3063d0ce2b1e624dbd42",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1001/jama.2026.19722",
+        "https://doi.org/10.1001/jama.2026.19750",
+        "https://doi.org/10.1016/j.jacc.2026.08.028",
+        "https://doi.org/10.1515/jom-2025-0239"
+      ]
+    }
+  },
+  "2026-12-01": {
+    "file": "audio/2026-12-01-a2af756a2b4b7adc.mp3",
+    "fingerprint": "a2af756a2b4b7adc19ea07038358e1f2795592461a9bb442496095891a705492",
+    "source_sha256": "3693505b25e1ad9ac4a84aa97f680980bc3e280e346d62ce8f9707dec0256e86",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1001/jama.2026.22301",
+        "https://doi.org/10.1001/jamainternmed.2026.6202",
+        "https://doi.org/10.1001/jamainternmed.2026.6220",
+        "https://doi.org/10.1001/jamanetworkopen.2026.44110",
+        "https://doi.org/10.1001/jamaneurol.2026.4535",
+        "https://doi.org/10.1001/jamaneurol.2026.4573",
+        "https://doi.org/10.1161/CIR.0000000000001494",
+        "https://doi.org/10.1515/jom-2025-0231"
+      ]
+    }
+  },
+  "2026-11-30": {
+    "file": "audio/2026-11-30-80a50925bcd59de3.mp3",
+    "fingerprint": "80a50925bcd59de3b6618d42bab9507f93d983da9cdfcfd971faa6a4823428bb",
+    "source_sha256": "77b297a7529b743384e7edc6420f8c469eb011e205ceb50e01f8ca3485b68824",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1001/jamanetworkopen.2026.45941",
+        "https://doi.org/10.1515/jom-2024-0265"
+      ]
+    }
   }
 }
