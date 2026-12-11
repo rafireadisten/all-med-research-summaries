@@ -320,5 +320,22 @@
         "https://doi.org/10.1515/jom-2026-0011"
       ]
     }
+  },
+  "2026-11-23": {
+    "file": "audio/2026-11-23-944d601c36d7d08b.mp3",
+    "fingerprint": "944d601c36d7d08bd47b1b1fb5e4e3a6aafdb56a2c4bb136685dbd082d15423a",
+    "source_sha256": "783e3ea30ebfd9ae325ceed032f315ca468c4cadc09c6448a7d37dfdb6c4549a",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V0",
+      "review_date": "2026-12-10",
+      "reviewer": "AI adaptation; no independent clinician review",
+      "source_access": "Archived text only. References copied from the brief were not verified for this narration.",
+      "references": [
+        "https://doi.org/10.1038/s41467-026-79177-2",
+        "https://doi.org/10.1515/jom-2026-0155"
+      ]
+    }
   }
 }
