@@ -535,3 +535,20 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
   text-decoration: underline;
 }
 .hero-brief-link:hover { text-decoration-thickness: 2px; }
+
+.join-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+.join-page { padding-bottom: 3rem; }
+.join-intro { max-width: 50rem; }
+.join-boards { margin-top: 1.5rem; }
+.join-board { gap: 1rem; }
+.join-board p { color: var(--muted); }
+.join-board .button { margin-top: auto; text-align: center; }
+.join-contact { max-width: 48rem; }
+.join-contact > * + * { margin-top: 1rem; }
+.join-contact a { overflow-wrap: anywhere; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 42rem) {
+  .join-page + .site-footer { padding-bottom: 2rem; }
+  .join-page .join-board .button { width: 100%; }
+  .join-nav { gap: .75rem; }
+}
