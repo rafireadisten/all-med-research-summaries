@@ -1,5 +1,31 @@
 window.BRIEFS = [
   {
+  "id": "nejm-retrospective-001",
+  "date": "2026-12-10",
+  "type": "Retrospective research",
+  "title": "NEJM Retrospective Research Series 001 — 50 candidate articles",
+  "summary": "Preliminary, source-limited educational review of 50 research records across specialties, September–December 2026. Includes verification disclosures and one combined audio draft.",
+  "topics": [
+    "Oncology",
+    "Cardiology",
+    "Nephrology",
+    "Rheumatology",
+    "Emergency medicine",
+    "Infectious disease",
+    "Endocrinology",
+    "Pulmonary medicine",
+    "Neurology",
+    "Hematology",
+    "Allergy/immunology",
+    "Gastroenterology",
+    "Critical care",
+    "Ophthalmology",
+    "Geriatrics"
+  ],
+  "file": "briefs/nejm-retrospective-001.md",
+  "audio": null
+},
+  {
     "id": "2026-12-10",
     "date": "2026-12-10",
     "type": "Daily brief",
