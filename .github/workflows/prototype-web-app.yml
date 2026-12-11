@@ -45,45 +45,45 @@ jobs:
           console.log('Validated '+Object.keys(index).length+' indexed narrations');
           JS
   music-radio:
-    name: "Engine 2 - Musopen classical radio"
+    name: "Engine 2 - Synthetic classical playlist"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate radio module and priority integration
+      - name: Validate playlist, navigation and generated audio
         run: |
+          node --check dist/prototype/playlist.js
           node --input-type=module <<'JS'
           import assert from 'node:assert/strict';
           import {readFileSync} from 'node:fs';
           import vm from 'node:vm';
-          const home=readFileSync('dist/prototype/index.html','utf8');
-          const radio=readFileSync('dist/prototype/radio.html','utf8');
-          for(const html of [home,radio]){
-            for(const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(match[1]);
+          const dir='dist/prototype/';
+          const home=readFileSync(dir+'index.html','utf8');
+          const player=readFileSync(dir+'radio.html','utf8');
+          const page=readFileSync(dir+'music.html','utf8');
+          for(const html of [home,player,page]){
+            for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(m[1]);
           }
-          assert.match(home,/src="prototype\/radio.html"/);
+          assert.equal((home.match(/href="prototype\/music.html"/g)||[]).length,2);
           assert.match(home,/allmed-radio-pause/);
-          assert.match(radio,/allmed-radio-pause/);
-          assert.match(radio,/https:\/\/live\.musopen\.org:8085\/streamvbr0/);
-          assert.match(radio,/preload="none"/);
-          assert.doesNotMatch(radio,/<audio[^>]*\bautoplay\b/);
-          assert.match(radio,/id="play"/);
-          assert.match(radio,/id="pause"/);
-          console.log('Static checks passed; browser playback remains separate.');
+          assert.match(player,/allmed-radio-pause/);
+          assert.match(player,/allmed-radio-unlock/);
+          assert.match(player,/id="next"/);
+          assert.match(player,/preload="none"/);
+          assert.doesNotMatch(player,/<audio[^>]*\bautoplay\b/);
+          let blob;
+          const context={window:{},Blob,URL:{createObjectURL(b){blob=b;return 'blob:test'}}};
+          vm.runInNewContext(readFileSync(dir+'playlist.js','utf8'),context);
+          assert.ok(context.window.ALLMED_PLAYLIST.length>=3);
+          for(const track of context.window.ALLMED_PLAYLIST){
+            context.window.makeAllMedDemo(track);
+            const bytes=Buffer.from(await blob.arrayBuffer());
+            assert.equal(bytes.toString('ascii',0,4),'RIFF');
+            assert.equal(bytes.toString('ascii',8,12),'WAVE');
+            assert.equal(bytes.readUInt32LE(40),bytes.length-44);
+            assert.ok(bytes.subarray(44).some(n=>n!==0));
+            console.log(track.title+': '+bytes.length+' WAV bytes');
+          }
           JS
-      - name: Probe external stream (diagnostic only)
-        continue-on-error: true
-        run: |
-          set +e
-          curl --location --connect-timeout 8 --max-time 15 --max-filesize 2097152 --dump-header /tmp/radio-headers --output /tmp/radio-sample 'https://live.musopen.org:8085/streamvbr0'
-          result=$?
-          set -e
-          cat /tmp/radio-headers || true
-          if test -s /tmp/radio-sample; then
-            file /tmp/radio-sample
-          else
-            echo "::warning::No stream bytes received; curl exit $result"
-            exit 1
-          fi
   prototype:
     name: Dual audio integration checks
     needs: [brief-audio, music-radio]
