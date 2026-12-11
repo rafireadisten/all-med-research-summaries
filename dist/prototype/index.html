@@ -101,7 +101,7 @@
     <a href="how.html">How</a>
     <a href="about.html">About</a>
   </nav>
-<iframe class="radio-frame" id="classical-radio" src="prototype/radio.html?v=genre-1" title="All Medicine classical radio" allow="autoplay"></iframe>
+<iframe class="radio-frame" id="classical-radio" src="prototype/radio.html?v=genre-1" title="AM Music Player" allow="autoplay"></iframe>
 <script>
 const frame=document.getElementById('classical-radio');
 addEventListener('message',e=>{if(e.origin===location.origin&&e.source===frame.contentWindow&&e.data?.type==='allmed-radio-size')frame.classList.toggle('collapsed',e.data.collapsed===true)});
