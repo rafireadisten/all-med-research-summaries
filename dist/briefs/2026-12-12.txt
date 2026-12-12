@@ -1,0 +1,239 @@
+Family Medicine Evidence Brief — December 12, 2026
+All Medicine | Open Medicine Publication Reviews
+
+The main brief contains five outpatient-facing and four inpatient-facing items, below the outpatient selection target because the required surgery, trauma and intensive care coverage is primarily inpatient. Separate daily tracks are outside this count.
+The primary search covered publications since the December 11 edition. Lookbacks retain original publication dates or explain discrepancies in source dating. Candidate titles, trial names and available identifiers were checked against 44 indexed archive files.
+Citation counts are from OpenAlex as of December 12, 2026. The OpenAlex subfield, publication year and type-normalized citation percentile is scaled to 0–10. Overall score is 75% clinical influence plus 25% citation score. FDA announcements without indexed citation data are positioned by clinical influence. Zero counts reflect database records and may lag for recent papers.
+
+Main brief
+
+FDA | Foundayo adds an oral GLP-1 option for type 2 diabetes
+OUTPATIENT | PRACTICE-CHANGING | FDA regulatory approval
+General specialty: Endocrinology | Subspecialty: Diabetes management
+Publication date: 2026-12-11
+Direct source: https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus
+BLUF: The FDA expanded orforglipron's indication to improve glycemic control in adults with type 2 diabetes. The once-daily tablet can be taken with or without food. The weight-management indication was approved earlier.
+Applicability and action: Consider it when a GLP-1 agent fits the care plan and a patient prefers an oral option. Start 0.8 mg once daily and increase to 2.5 mg after at least 30 days. Further increases are at least 30 days apart according to response and tolerance, up to 17.2 mg daily under the standard regimen. Check the label for interactions and reassess insulin or sulfonylurea dosing when appropriate.
+Limitations: The diabetes indication concerns glycemic control. The cardiovascular safety trial does not establish cardiovascular risk reduction. The label has a boxed warning for thyroid C-cell tumors and contraindicates use with a personal or family history of medullary thyroid carcinoma or MEN2. GI effects and drug interactions matter.
+PICO-T: Not applicable — regulatory approval
+Clinical influence score: 9.5/10 — New approved option for a common condition with immediate prescribing implications.
+Cited by: unavailable (FDA notice has no indexed DOI in this lookup, as of 2026-12-12).
+Citation score: unavailable.
+Overall rank score: unavailable; positioned by clinical influence.
+Verification: V1 | Source access: full FDA approval notice; December prescribing information, indication, dosing and warnings sections; FDA approval-date table | References: https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus; https://pi.lilly.com/us/foundayo-uspi.pdf?s=#page=1; https://www.fda.gov/drugs/news-events-human-drugs/notable-approvals-drugs | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+FDA | First treatment for primary pyruvate dehydrogenase complex deficiency
+OUTPATIENT | PRACTICE-CHANGING | FDA regulatory approval
+General specialty: Pediatrics | Subspecialty: Inherited metabolic disease
+Publication date: 2026-12-11
+Direct source: https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency
+BLUF: Sodium dichloroacetate is the first FDA-approved treatment for primary pyruvate dehydrogenase complex deficiency. The FDA reports an approximately 83% lower mortality risk in a matched survival analysis over 3.5 years.
+Applicability and action: For patients with confirmed primary PDCD, reconnect the family with metabolic genetics promptly to review eligibility, pharmacogenetic testing before treatment and specialist monitoring.
+Limitations: The survival estimate came from a matched comparison using trial and observational sources rather than a randomized survival endpoint. The FDA identifies peripheral neuropathy and ketoacidosis as serious risks.
+PICO-T: Not applicable — regulatory approval
+Clinical influence score: 8/10 — First disease-directed treatment for a life-threatening condition, with narrow applicability.
+Cited by: unavailable (FDA notice has no indexed DOI in this lookup, as of 2026-12-12).
+Citation score: unavailable.
+Overall rank score: unavailable; positioned by clinical influence.
+Verification: V1 | Source access: full FDA announcement | References: https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+Annals of Internal Medicine | Supervised rehabilitation for persistent symptoms after ACL reconstruction
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Sports medicine | Randomized trial | Lookback
+General specialty: Sports and Exercise Medicine | Subspecialty: Knee rehabilitation
+Publication date: 2026-09-29 (PubMed electronic publication)
+Direct source: https://doi.org/10.7326/ANNALS-26-02460
+BLUF: In 184 adults with persistent knee symptoms 9–36 months after reconstruction, four months of supervised exercise and education improved the 0–100 KOOS composite by an adjusted 4.8 points more than a single education visit with self-directed exercises (95% CI 1.4–8.2).
+Applicability and action: Offer targeted physiotherapy reassessment to symptomatic adults aged 18–40 years, particularly when recovery has plateaued after self-directed rehabilitation.
+Limitations: Participants knew the assignment. The mean benefit was modest, the between-group difference narrowed at 12 months, and MRI cartilage measures showed no between-group difference.
+PICO-T: Population: Adults aged 18–40 with persistent knee problems 9–36 months after ACL reconstruction | Intervention: Four months of supervised exercise and education | Control: One education visit and self-directed exercise | Outcomes: Four-month change in KOOS composite; 12-month KOOS, strength and MRI cartilage measures | Trial type: Parallel-group randomized trial
+Clinical influence score: 7.5/10 — Patient-important function and a feasible referral, with modest effect size.
+Cited by: 4 (OpenAlex, as of 2026-12-12).
+Citation score: 9.82/10.
+Overall rank score: 8.08/10.
+Verification: V1 | Source access: indexed original abstract and electronic date; OpenAlex citation and bibliographic metadata | References: https://pubmed.ncbi.nlm.nih.gov/42804769/; https://openalex.org/W7214636303 | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+AAFP/AFP, JAOA/JOM and OFP 45-day scan (October 28–December 12): No additional nonduplicative item crossed the pivotal threshold.
+
+General Trauma Surgery Update
+
+Journal of Trauma and Acute Care Surgery | TAP trial of empiric 4-factor PCC
+INPATIENT | PRACTICE-CHANGING | Double-blind randomized trial | Recent lookback
+General specialty: Trauma Surgery | Subspecialty: Traumatic hemorrhage and resuscitation
+Publication date: 2026-12-09
+Direct source: https://doi.org/10.1097/TA.0000000000005259
+BLUF: In 868 trauma patients predicted to need large-volume transfusion, six-hour mortality was 7.2% with empiric 4-factor prothrombin complex concentrate and 4.1% with placebo. Acute kidney injury requiring renal replacement therapy was more frequent with PCC (RR 1.82, 95% CI 1.17–2.83).
+Applicability and action: Trauma teams should avoid routinely adding empiric 4-factor PCC solely because a large-volume transfusion is predicted. Apply the local hemorrhage protocol and separately assess established reversal indications.
+Limitations: Enrollment stopped early, and the Bayesian 95% credible interval for the six-hour mortality contrast included no difference. This study addressed empiric use in traumatic bleeding.
+PICO-T: Population: Bleeding trauma patients predicted to need large-volume transfusion | Intervention: Early empiric intravenous 4-factor PCC | Control: Placebo | Outcomes: Six-hour mortality; later mortality, bleeding-control procedures and adverse events including renal replacement therapy | Trial type: Multicenter double-blind randomized trial
+Clinical influence score: 9/10 — Direct randomized evidence of possible mortality harm and a renal safety signal.
+Cited by: 0 (OpenAlex, as of 2026-12-12).
+Citation score: 0.00/10.
+Overall rank score: 6.75/10.
+Verification: V1 | Source access: original journal abstract reproduced in an indexed bibliographic record; ClinicalTrials.gov trial registry excerpt; OpenAlex citation and bibliographic metadata | References: https://www.lifescience.net/publications/2345702/early-empiric-4-factor-prothrombin-complex-concent/; https://clinicaltrials.gov/study/NCT05568888; https://openalex.org/W7249917762 | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+General Surgery Update
+
+BJS Open | Umbilical trocar location and hernia after elective cholecystectomy
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized clinical trial | Recent lookback
+General specialty: General Surgery | Subspecialty: Hepatobiliary and pancreatic surgery
+Publication date: 2026-11-03 (indexed electronic record; publisher labels the issue article December 3)
+Direct source: https://academic.oup.com/bjsopen/article/10/6/zrag164/9186039
+BLUF: In higher-risk patients, trocar-site hernia at 12 months occurred in 8% after infraumbilical access and 21% after supraumbilical access (absolute difference 12.9 percentage points, 95% CI 0.6–25.2).
+Applicability and action: For higher-risk adults undergoing elective laparoscopic cholecystectomy, discuss infraumbilical Hasson entry when technically suitable. In follow-up, consider port-site hernia in patients with a corresponding bulge or discomfort.
+Limitations: The trial was open label, including outcome assessment. It analyzed 122 of 132 randomized patients across three Spanish hospitals. The primary outcome included ultrasound-detected hernias.
+PICO-T: Population: Higher-risk adults undergoing elective laparoscopic cholecystectomy | Intervention: Open infraumbilical trocar entry | Control: Open supraumbilical trocar entry | Outcomes: Trocar-site hernia at 12 months; postoperative complications, pain and quality of life | Trial type: Multicenter open-label randomized trial
+Clinical influence score: 7.5/10 — Potentially meaningful operative benefit in a defined group, with a small sample.
+Cited by: 1 (OpenAlex, as of 2026-12-12).
+Citation score: 8.36/10.
+Overall rank score: 7.72/10.
+Verification: V1 | Source access: publisher full text, methods and results; indexed abstract and alternative publication date; OpenAlex citation and bibliographic metadata | References: https://academic.oup.com/bjsopen/article/10/6/zrag164/9186039; https://pubmed.ncbi.nlm.nih.gov/43131446/; https://openalex.org/W7242433150 | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+Critical Care Update
+
+Critical Care Medicine | SLOWH high-flow nasal cannula weaning trial
+INPATIENT | PRELIMINARY/INTERESTING | Randomized trial | Nonpivotal lookback
+General specialty: Critical Care | Subspecialty: Acute respiratory support
+Publication date: 2026-10-15 (online; December issue)
+Direct source: https://doi.org/10.1097/CCM.0000000000007379
+BLUF: Among 87 analyzed ICU patients, 24-hour weaning success was 94% with flow-first, 81% with oxygen-first and 77% with simultaneous reduction (P = .15). Weaning duration was similar.
+Applicability and action: Continue a monitored local approach and use clinical readiness to guide timing. The trial leaves uncertainty about which sequence is best.
+Limitations: Small three-center trial with post-randomization exclusions. The point estimates differ and the study did not establish equivalence.
+PICO-T: Population: ICU adults meeting high-flow nasal cannula weaning criteria | Intervention: Flow-first or simultaneous flow and oxygen reduction | Control: Oxygen-first reduction, with three active groups | Outcomes: Successful transition to conventional oxygen without escalation for 24 hours; weaning duration | Trial type: Multicenter randomized trial
+Clinical influence score: 6/10 — Direct bedside question, with imprecise comparative evidence.
+Cited by: 0 (OpenAlex, as of 2026-12-12).
+Citation score: 0.00/10.
+Overall rank score: 4.50/10.
+Verification: V1 | Source access: original indexed abstract and online date; OpenAlex citation and bibliographic metadata | References: https://pubmed.ncbi.nlm.nih.gov/42878628/; https://openalex.org/W7221999964 | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+Vascular Surgery Update
+
+JAMA Surgery | Stroke after three carotid revascularization approaches
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | Retrospective cohort | Recent lookback | Outpatient referral implication
+General specialty: Vascular Medicine | Subspecialty: Carotid artery disease
+Publication date: 2026-12-09
+Direct source: https://jamanetwork.com/journals/jamasurgery/article-abstract/2857789
+BLUF: Among Medicare beneficiaries already selected for revascularization of asymptomatic stenosis, six-year estimated stroke risks were 10.4% after endarterectomy, 16.3% after transfemoral stenting and 10.6% after transcarotid revascularization.
+Applicability and action: When an asymptomatic patient is already referred for procedural evaluation, ask the vascular team to explain comparative stroke risk, individual anatomy and why they favor a given approach.
+Limitations: Registry and claims data can be confounded by indication and patient selection. The study had no medical-therapy-only arm and cannot establish when intervention is warranted.
+PICO-T: Population: Medicare-linked registry patients treated for asymptomatic carotid stenosis | Intervention: Transfemoral carotid stenting or transcarotid revascularization | Control: Carotid endarterectomy | Outcomes: Long-term stroke after revascularization | Trial type: Retrospective registry and claims cohort
+Clinical influence score: 8/10 — Large contemporary study informs procedural counseling, with residual confounding.
+Cited by: 0 (OpenAlex, as of 2026-12-12).
+Citation score: 0.00/10.
+Overall rank score: 6.00/10.
+Verification: V1 | Source access: original publisher abstract and reported six-year estimates; copy of the original abstract and publication metadata; OpenAlex citation and bibliographic metadata | References: https://jamanetwork.com/journals/jamasurgery/article-abstract/2857789; https://www.lifescience.net/publications/2345593/carotid-endarterectomy-vs-transfemoral-stenting-vs/; https://openalex.org/W7250013412 | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+General Pulmonology Update
+
+Advances in Therapy | PERFORM analysis of asthma step-up from ICS/LABA
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Subgroup analysis of a pragmatic randomized trial | Lookback
+General specialty: Pulmonary Medicine | Subspecialty: Asthma
+Publication date: 2026-11-16
+Direct source: https://link.springer.com/article/10.1007/s12325-026-03860-5
+BLUF: In 783 participants already receiving ICS/LABA, switching to fluticasone furoate/umeclidinium/vilanterol increased the odds of a clinically meaningful ACQ-7 response at 24 weeks (adjusted OR 1.54, 95% CI 1.12–2.12). The adjusted mean between-group ACQ-7 difference was 0.20 points in favor of triple therapy.
+Applicability and action: When asthma remains symptomatic despite ICS/LABA, verify inhaler technique, adherence and contributors to symptoms, then consider whether adding a LAMA is appropriate for the individual patient.
+Limitations: This analysis used the randomized trial's pretreated subgroup and reported multiple outcomes without multiplicity adjustment. The 52-week ACQ-7 responder difference was inconclusive and the average score difference was small.
+PICO-T: Population: Patients with uncontrolled, infrequently exacerbating asthma previously on ICS/LABA | Intervention: Single-inhaler fluticasone furoate/umeclidinium/vilanterol | Control: Usual-care ICS/LABA | Outcomes: Week-24 change in FEV1 in parent trial; subgroup symptom control, remission and safety | Trial type: Subgroup analysis of a pragmatic randomized trial
+Clinical influence score: 7.5/10 — A common step-up choice, with moderate certainty about subgroup-level symptom benefit.
+Cited by: 0 (OpenAlex, as of 2026-12-12).
+Citation score: 0.00/10.
+Overall rank score: 5.63/10.
+Verification: V1 | Source access: publisher full text, subgroup methods, response and limitations; OpenAlex citation and bibliographic metadata | References: https://link.springer.com/article/10.1007/s12325-026-03860-5; https://openalex.org/W7233903928 | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+Hospital Medicine Update
+
+JAMA Network Open | PHARM-DC pharmacist-led discharge care
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | Pragmatic randomized trial | Lookback | Inpatient discharge-planning implication
+General specialty: Hospital Medicine | Subspecialty: Transitions of care
+Publication date: 2026-03-17
+Direct source: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2846563
+BLUF: In the prespecified Medicare claims analysis, 30-day unplanned hospital or ED use was 25.6% with pharmacist-led care versus 26.4% with usual care. A subgroup with low medication adherence and literacy showed lower same-hospital use.
+Applicability and action: If staffing is constrained, prioritize pharmacist involvement when medication literacy or adherence is a major barrier. Continue routine reconciliation and avoid projecting an overall readmission reduction from this specific program.
+Limitations: The primary endpoint depended on fee-for-service Medicare claims. The subgroup result concerned same-hospital utilization and needs confirmation. Sites were two urban US teaching hospitals.
+PICO-T: Population: Hospitalized adults aged at least 55 with high medication burden or high-risk medicines | Intervention: Pharmacist-led medication management around and after discharge | Control: Usual care with admission medication reconciliation | Outcomes: All-hospital unplanned inpatient or ED use within 30 days; same-hospital use | Trial type: Pragmatic randomized trial
+Clinical influence score: 8/10 — Large pragmatic study with implications for discharge resource allocation.
+Cited by: 9 (OpenAlex, as of 2026-12-12).
+Citation score: 9.94/10.
+Overall rank score: 8.49/10.
+Verification: V1 | Source access: full original article in PubMed Central, methods and results; publisher abstract and article metadata; OpenAlex citation and bibliographic metadata | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13446754/; https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2846563; https://openalex.org/W7138143017 | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+One hospital medicine article qualified. No additional pivotal, nonduplicative item was selected in cardiovascular surgery, thoracic surgery, general neurosurgery, exercise medicine or nutritional research. Sports medicine and endocrinology are represented in the main brief.
+
+Daily Neurology Update
+
+JAMA | Cooled saline during thrombectomy for acute large-vessel stroke
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Multicenter randomized trial
+General specialty: Neurology | Subspecialty: Stroke and cerebrovascular disease
+Publication date: 2026-12-11
+Direct source: https://jamanetwork.com/journals/jama/fullarticle/2858158
+BLUF: In 262 randomized patients, 90-day functional independence was 54.7% with cooled intra-arterial saline versus 39.8% with room-temperature saline (adjusted RR 1.36, 95% CI 1.05–1.76).
+Applicability and action: For adults with eligible anterior-circulation large-vessel occlusion, maintain rapid transfer and standard thrombectomy pathways. Stroke centers can evaluate the adjunct within trials or protocol review ahead of broader adoption.
+Limitations: The trial was conducted in China, and safety and mortality estimates were imprecise. A separate same-day FOCUS comparison against thrombectomy alone did not improve the primary 90-day disability distribution. The protocols, controls and primary outcomes differed.
+PICO-T: Population: Adults with anterior-circulation large-vessel occlusion eligible for thrombectomy | Intervention: Intra-arterial cooled saline during thrombectomy | Control: Room-temperature saline during thrombectomy | Outcomes: 90-day modified Rankin Scale 0–2; symptomatic intracranial hemorrhage and mortality | Trial type: Multicenter randomized clinical trial
+Clinical influence score: 8.5/10 — Large functional signal with discordant contemporaneous evidence and limited external validation.
+Cited by: 0 (OpenAlex, as of 2026-12-12).
+Citation score: 0.00/10.
+Overall rank score: 6.38/10.
+Verification: V1 | Source access: publisher full text extract, methods, outcome table and limitations; companion FOCUS primary result and design for interpretation; OpenAlex citation and bibliographic metadata | References: https://jamanetwork.com/journals/jama/fullarticle/2858158; https://jamanetwork.com/journals/jama/fullarticle/2858159; https://openalex.org/W7250401433 | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+One article selected in the 60-day scan. FOCUS appears as a supporting reference because its differing result informs interpretation.
+
+Daily Psychiatry Update
+
+No nonduplicative article crossed the practice-change threshold in the 60-day scan. The December 9 pregnenolone trial was an early dose-finding study and did not warrant a change to routine alcohol use disorder treatment.
+
+Daily Nephrology Update
+
+NEJM | MAJESTY obinutuzumab for primary membranous nephropathy
+OUTPATIENT | PRACTICE-CHANGING | Phase 3 randomized trial | Glomerular disease lookback
+General specialty: Nephrology | Subspecialty: Glomerular disease
+Publication date: 2026-06-05
+Direct source: https://www.nejm.org/doi/10.1056/NEJMoa2602678
+BLUF: In 142 adults, complete proteinuria remission at 104 weeks occurred in 36.1% with intravenous obinutuzumab and 5.7% with tacrolimus. The FDA subsequently approved obinutuzumab for primary membranous nephropathy at risk of progression.
+Applicability and action: Expedite nephrology reassessment for patients with known disease and persistent heavy proteinuria or declining kidney function. Coordinate monitoring for infection, neutropenia and infusion reactions when specialist therapy is started.
+Limitations: Open-label trial with a proteinuria remission endpoint. Tacrolimus was the comparator; there was no head-to-head comparison with rituximab. Hard kidney outcomes remain uncertain.
+PICO-T: Population: Adults with primary membranous nephropathy | Intervention: Intravenous obinutuzumab | Control: Oral tacrolimus | Outcomes: Complete proteinuria remission with stable eGFR at week 104; adverse events including infections and neutropenia | Trial type: Multicenter open-label phase 3 randomized trial
+Clinical influence score: 9/10 — Large remission difference in a controlled trial and a now-approved specialist therapy.
+Cited by: 19 (OpenAlex, as of 2026-12-12).
+Citation score: 9.99/10.
+Overall rank score: 9.25/10.
+Verification: V1 | Source access: NEJM abstract and selected publisher results, limited access; full FDA approval summary and trial endpoint; OpenAlex citation and bibliographic metadata | References: https://www.nejm.org/doi/10.1056/NEJMoa2602678; https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-treat-adults-primary-membranous-nephropathy; https://openalex.org/W7163703945 | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+Daily Emergency Medicine Case Review
+
+Journal of Emergency Medicine | Recurrent transient asystole after TAVR
+CROSS-SETTING | PRELIMINARY/INTERESTING | Educational single-patient case with literature discussion | Lookback
+General specialty: Emergency Medicine | Subspecialty: Bradyarrhythmia and syncope
+Publication date: 2026-11-26
+Direct source: https://doi.org/10.1016/j.jemermed.2026.11.003
+BLUF: An 84-year-old man developed repeated transient asystole with loss of consciousness and hypoperfusion after transcatheter aortic valve replacement. The treating team used transcutaneous pacing as a bridge to definitive pacing.
+Applicability and action: For new syncope after TAVR, consider high-grade conduction block alongside ventricular arrhythmia, ischemia and other causes of hemodynamic collapse. Arrange emergency transfer for monitored assessment. The reported decision was immediate pacing support during recurrent, documented conduction-related events.
+Limitations: The original abstract describes one patient. It cannot establish efficacy or be generalized to persistent asystolic cardiac arrest or to undifferentiated syncope.
+PICO-T: Not applicable — case report
+Clinical influence score: 6.5/10 — A high-consequence red flag and practical escalation cue from one case.
+Cited by: 0 (OpenAlex, as of 2026-12-12).
+Citation score: 0.00/10.
+Overall rank score: 4.88/10.
+Verification: V1 | Source access: original report abstract and publication metadata in the authors' institution repository; full text unavailable for this review; OpenAlex citation and bibliographic metadata | References: https://digitalcommons.kansascity.edu/gmepub/195/; https://openalex.org/W7240083595 | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+Osteopathic Medical Research
+
+International Journal of Osteopathic Medicine | OMT feasibility in collegiate swimmers
+OUTPATIENT | PRELIMINARY/INTERESTING | Randomized pilot feasibility trial | 12-month lookback
+General specialty: Osteopathic Medicine | Subspecialty: Upper limb pain and manual therapy
+Publication date: 2026-07-06 (OpenAlex online metadata; September journal issue)
+Direct source: https://www.sciencedirect.com/science/article/abs/pii/S1746068926000477
+BLUF: In 20 Division III collegiate swimmers, individualized OMT was feasible and acceptable. Shoulder pain or function and shoulder or thoracic range of motion did not differ significantly between groups.
+Applicability and action: For collegiate swimmers, continue usual clinical evaluation and rehabilitation for shoulder symptoms. If discussing OMT, explain that this pilot evaluated feasibility and leaves incremental clinical benefit uncertain.
+Limitations: Small exploratory sample, single-blind design, and a narrow athletic population. The study was designed to test feasibility and estimate effects for future research.
+PICO-T: Population: Division III collegiate swimmers | Intervention: Individualized OMT over 12 scheduled visits | Control: Assessment sessions without OMT | Outcomes: Retention, adherence and acceptability; pain and function, shoulder and thoracic motion | Trial type: Randomized pilot feasibility trial
+Clinical influence score: 4.5/10 — Randomization improves the feasibility comparison, but the sample cannot establish efficacy.
+Cited by: 0 (OpenAlex, as of 2026-12-12).
+Citation score: 0.00/10.
+Overall rank score: 3.38/10.
+Verification: V1 | Source access: publisher abstract and available methods/results excerpts; OpenAlex citation and bibliographic metadata | References: https://www.sciencedirect.com/science/article/abs/pii/S1746068926000477; https://openalex.org/W7167500498 | Review date: 2026-12-12 (Eastern) | Reviewer type: AI source reviewer
+
+Correction history: Initial edition, 2026-12-12.
+
+Verification coverage: V0 0 | V1 13 | V2 0 | V3 0 | V4 0.
+Material access gaps: Article footers identify abstracts, excerpts and full-text sections checked. The trauma trial abstract was checked via a bibliographic copy. The emergency case was checked via the author institution's abstract. Citation counts and normalized scores were unavailable for the two FDA announcements.
+Publication approval: AUTO-APPROVED

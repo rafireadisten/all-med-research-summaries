@@ -477,5 +477,29 @@ window.BRIEFS = [
     ],
     "file": "briefs/2026-12-11.txt",
     "audio": null
+  },
+  {
+    "id": "2026-12-12",
+    "date": "2026-12-12",
+    "type": "Daily brief",
+    "title": "Family Medicine Evidence Brief — December 12, 2026",
+    "summary": "FDA expands orforglipron to type 2 diabetes and approves a first treatment for primary PDCD. Stroke and trauma trials assess cooled saline during thrombectomy and empiric 4-factor PCC. Additional updates cover ACL rehabilitation, surgery, ICU weaning, carotid procedures, asthma, hospital discharge, membranous nephropathy, emergency medicine and osteopathic research.",
+    "topics": [
+      "Endocrinology",
+      "Inherited metabolic disease",
+      "Sports medicine",
+      "Trauma surgery",
+      "General surgery",
+      "Critical care",
+      "Vascular surgery",
+      "Pulmonary medicine",
+      "Hospital medicine",
+      "Neurology",
+      "Nephrology",
+      "Emergency medicine",
+      "Osteopathic medicine"
+    ],
+    "file": "briefs/2026-12-12.txt",
+    "audio": null
   }
 ];
