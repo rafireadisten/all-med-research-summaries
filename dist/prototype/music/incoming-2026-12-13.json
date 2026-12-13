@@ -5,7 +5,8 @@
     "file": "./music/media/winter-by-the-fire-01.mp3",
     "duration": 180,
     "source": "Imported MP3",
-    "style": "User-supplied recording"
+    "style": "User-supplied recording",
+    "sha256": "23ca85306235d9b50690e0d35c7b44594b2e8229086e0fd3f22e165e5aafee2b"
   },
   {
     "title": "Winter by the Fire — Version II",
@@ -13,7 +14,8 @@
     "file": "./music/media/winter-by-the-fire-02.mp3",
     "duration": 180,
     "source": "Imported MP3",
-    "style": "User-supplied recording"
+    "style": "User-supplied recording",
+    "sha256": "e74505dffd987daa3ccaeb80459427edcd24bc01c88433756bda0cedf04b79fe"
   },
   {
     "title": "Winter Waltz in Blue",
@@ -21,7 +23,8 @@
     "file": "./music/media/winter-waltz-in-blue.mp3",
     "duration": 180,
     "source": "Imported MP3",
-    "style": "User-supplied recording"
+    "style": "User-supplied recording",
+    "sha256": "db4cb785ce3badf254dff6ca14688209717b2d84e652aa6b9af25f0451deb92f"
   },
   {
     "title": "The Greatest Journey — Alternate",
@@ -29,7 +32,8 @@
     "file": "./music/media/the-greatest-journey-alternate.mp3",
     "duration": 120,
     "source": "Imported MP3",
-    "style": "User-supplied recording"
+    "style": "User-supplied recording",
+    "sha256": "5be9b856109e95a583f89dac7dc503cac9133e4f6bff75a75f4d364a6009a8ea"
   },
   {
     "title": "Make It Beautiful — Alternate",
@@ -37,7 +41,8 @@
     "file": "./music/media/make-it-beautiful-alternate.mp3",
     "duration": 60,
     "source": "Imported MP3",
-    "style": "User-supplied recording"
+    "style": "User-supplied recording",
+    "sha256": "0a39d114dbcdf8de377bed8a095be016de7a2d3ea78180a187e915bf3e30ac6b"
   },
   {
     "title": "Make It Slowly",
@@ -45,6 +50,7 @@
     "file": "./music/media/make-it-slowly.mp3",
     "duration": 70,
     "source": "Imported MP3",
-    "style": "User-supplied recording"
+    "style": "User-supplied recording",
+    "sha256": "ea7675d8eb6f0239141476571492974c0873ea8ce1c666b0046615edf62ccc16"
   }
 ]
