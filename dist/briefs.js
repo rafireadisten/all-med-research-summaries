@@ -525,5 +525,25 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-13.txt",
   "audio": null
+},
+{
+  "id": "monthly-2026-11",
+  "date": "2026-11-30",
+  "type": "Monthly composite review",
+  "title": "November 2026 Monthly Composite Review — Deprecated",
+  "summary": "Deprecated retrospective edition covering nine clinical fields.",
+  "topics": [
+    "Outpatient Family Medicine",
+    "Hospital Medicine",
+    "Neurology and Neurosurgery",
+    "Cardiology",
+    "Diabetes Mellitus",
+    "Oncology",
+    "Hematology",
+    "Variety · Pulmonology",
+    "Osteopathic Medicine"
+  ],
+  "file": "briefs/monthly-2026-11.txt",
+  "audio": null
 }
 ];
