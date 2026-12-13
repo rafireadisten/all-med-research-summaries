@@ -257,6 +257,4 @@ if (slide.video) {
       showStill();
     }
   });
-
-  if (!reducedMotion.matches) playVideo();
 }
