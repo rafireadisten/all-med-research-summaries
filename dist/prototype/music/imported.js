@@ -26,6 +26,20 @@ window.ALLMED_IMPORTED_TRACKS = [
     "version": "v01"
   },
   {
+    "title": "Beauty in Motion",
+    "group": "Cinematic / Inspirational",
+    "file": "./music/media/cinematic/am-009-make-it-beautiful-v02.mp3",
+    "duration": 60,
+    "source": "Imported MP3",
+    "style": "User-supplied recording",
+    "sha256": "0a39d114dbcdf8de377bed8a095be016de7a2d3ea78180a187e915bf3e30ac6b",
+    "id": "AM-009",
+    "originalTitle": "Make It Beautiful — Alternate",
+    "version": "v02",
+    "originalFile": "./music/media/Make_It_Beautiful (1).mp3",
+    "gitBlobSha": "a1c043b6b95b939189ed63d1924d0966f77a4557"
+  },
+  {
     "title": "The Greatest Journey",
     "group": "Cinematic / Inspirational",
     "style": "User-supplied recording",
@@ -37,6 +51,20 @@ window.ALLMED_IMPORTED_TRACKS = [
     "originalFile": "./The_Greatest_Journey_Epic_Inspirational_Travel_Life_Story.mp3",
     "gitBlobSha": "82cae43df6db4a3580c21d2224e8f1a347ba7e1c",
     "version": "v01"
+  },
+  {
+    "title": "The Road Beyond",
+    "group": "Cinematic / Inspirational",
+    "file": "./music/media/cinematic/am-011-greatest-journey-v02.mp3",
+    "duration": 120,
+    "source": "Imported MP3",
+    "style": "User-supplied recording",
+    "sha256": "5be9b856109e95a583f89dac7dc503cac9133e4f6bff75a75f4d364a6009a8ea",
+    "id": "AM-011",
+    "originalTitle": "The Greatest Journey — Alternate",
+    "version": "v02",
+    "originalFile": "./music/media/The_Greatest_Journey_Epic_Inspirational_Travel_Life_Story (1).mp3",
+    "gitBlobSha": "27751efe55226ba872c8b8e5a81b17736a3a0bf5"
   },
   {
     "title": "Path to Wonder",
@@ -87,5 +115,64 @@ window.ALLMED_IMPORTED_TRACKS = [
     "originalFile": "./background-music-01%20(1).mp3",
     "gitBlobSha": "da431d9ec54d663bc50bc5a86e6398cf14ad58a7",
     "version": "v02"
+  },
+  {
+    "title": "Make It Slowly",
+    "group": "Background / Ambient",
+    "file": "./music/media/background/am-018-make-it-slowly.mp3",
+    "duration": 70,
+    "source": "Imported MP3",
+    "style": "User-supplied recording",
+    "sha256": "ea7675d8eb6f0239141476571492974c0873ea8ce1c666b0046615edf62ccc16",
+    "id": "AM-018",
+    "originalTitle": "Make It Slowly",
+    "version": null,
+    "originalFile": "./music/media/Makeitslowly.mp3",
+    "gitBlobSha": "37fffb0dff7c7199bcb11e0f8b68f4084b53aab5"
+  },
+  {
+    "title": "Winter by the Fire",
+    "group": "Winter Holiday Jazz",
+    "file": "./music/media/winter-holiday-jazz/am-019-winter-by-the-fire-v01.mp3",
+    "duration": 180,
+    "source": "Imported MP3",
+    "style": "User-supplied recording",
+    "sha256": "23ca85306235d9b50690e0d35c7b44594b2e8229086e0fd3f22e165e5aafee2b",
+    "id": "AM-019",
+    "originalTitle": "Winter by the Fire — Version I",
+    "version": "v01",
+    "originalFile": "./music/media/Winter_By_The_Fire_2026-12-13T090043.mp3",
+    "gitBlobSha": "a322909ed0ba7e3af900b0cce5dde5c2a53993fd"
+  },
+  {
+    "title": "Fireside Reverie",
+    "group": "Winter Holiday Jazz",
+    "file": "./music/media/winter-holiday-jazz/am-020-winter-by-the-fire-v02.mp3",
+    "duration": 180,
+    "source": "Imported MP3",
+    "style": "User-supplied recording",
+    "sha256": "e74505dffd987daa3ccaeb80459427edcd24bc01c88433756bda0cedf04b79fe",
+    "id": "AM-020",
+    "originalTitle": "Winter by the Fire — Version II",
+    "version": "v02",
+    "originalFile": "./music/media/Winter_By_The_Fire_2026-12-13T085343.mp3",
+    "gitBlobSha": "2b290bf168a0ee9a9383b4189ef7dbffe9ac1ee2",
+    "duplicateArchive": "./music/media/Winter_By_The_Fire_2026-12-13T085343 (1).mp3",
+    "duplicateArchiveGitBlobSha": "cfc503acdf57c17d02a8a92e0039ff28515739f0",
+    "decodedAudioSha256": "3324b48c74d960a6afe469d7036aff16fb8ef44c99a0a223b5d5ab83c3490175"
+  },
+  {
+    "title": "Winter Waltz in Blue",
+    "group": "Winter Holiday Jazz",
+    "file": "./music/media/winter-holiday-jazz/am-021-winter-waltz-in-blue.mp3",
+    "duration": 180,
+    "source": "Imported MP3",
+    "style": "User-supplied recording",
+    "sha256": "db4cb785ce3badf254dff6ca14688209717b2d84e652aa6b9af25f0451deb92f",
+    "id": "AM-021",
+    "originalTitle": "Winter Waltz in Blue",
+    "version": null,
+    "originalFile": "./music/media/Winter_Waltz_In_Blue_2026-12-13T091212.mp3",
+    "gitBlobSha": "829f6ba17b6977f5c3837953964f21977b5e6be5"
   }
 ];
