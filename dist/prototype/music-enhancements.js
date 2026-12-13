@@ -44,7 +44,7 @@
     <p>Uploaded files play directly in this browser session and are not written to this static site.</p>
     <form>
       <label class="field" for="prototype-music-files"><span>Music files</span><input id="prototype-music-files" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac" multiple required></label>
-      <label class="field" for="prototype-music-category"><span>Playlist category</span><select id="prototype-music-category"><option value="Uploaded">Uploaded</option><option value="Community">Community</option><option value="Meditation">Meditation</option><option value="Classical">Classical</option><option value="Jazz">Jazz</option></select></label>
+      <label class="field" for="prototype-music-category"><span>Playlist category</span><select id="prototype-music-category"><option value="Uploaded">Uploaded</option><option value="Community">Community</option><option value="Meditation">Meditation</option><option value="Classical">Classical</option><option value="Jazz">Jazz</option><option value="Winter Holiday Jazz">Winter Holiday Jazz</option></select></label>
       <button class="button button-primary" type="submit">Add to player</button>
     </form>
     <p class="music-upload-status" role="status" aria-live="polite"></p>
