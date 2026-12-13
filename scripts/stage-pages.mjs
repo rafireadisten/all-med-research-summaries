@@ -72,7 +72,7 @@ if (existsSync(incomingMusic)) {
   const manifest = path.join(prototypeDir, "music", "imported.js");
   const updated = readFileSync(manifest, "utf8") + "\nwindow.ALLMED_IMPORTED_TRACKS.push(..." + JSON.stringify(ready.map(({sha256,...t})=>t)) + ");\n";
   writeFileSync(manifest, updated);
-  const musicVersion = createHash("sha256").update(updated).digest("hex").slice(0,12);
+  const musicVersion = createHash("sha256").update(updated).update(readFileSync(path.join(prototypeDir,"radio.html"))).update(readFileSync(path.join(prototypeDir,"music/catalog.js"))).digest("hex").slice(0,12);
   for (const page of ["radio.html","music.html"]) {
     const file=path.join(prototypeDir,page);
     writeFileSync(file,readFileSync(file,"utf8").replace(/src="music\/imported\.js(?:\?[^"]*)?"/, 'src="music/imported.js?v='+musicVersion+'"').replace(/src="music\/catalog\.js(?:\?[^"]*)?"/,'src="music/catalog.js?v='+musicVersion+'"'));

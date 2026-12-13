@@ -66,6 +66,7 @@
 
   function applyCategory(category) {
     activeCategory = category;
+    radioFrame.contentWindow?.postMessage({type:"allmed-music-genre",genre:category},location.origin);
     categoryBar.querySelectorAll("button").forEach(button => {
       button.setAttribute("aria-selected", String(button.dataset.category === category));
       button.tabIndex = button.dataset.category === category ? 0 : -1;
@@ -95,6 +96,7 @@
   });
 
   renderCategories();
+  radioFrame.addEventListener('load',()=>radioFrame.contentWindow?.postMessage({type:'allmed-music-genre',genre:activeCategory},location.origin));
 
   uploadPanel.querySelector("form").addEventListener("submit", event => {
     event.preventEvent?.();
