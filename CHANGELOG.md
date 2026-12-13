@@ -12,3 +12,10 @@ Status: **Pending confirmation of corrective changes**.
 - No further corrective code changes requested at this time. Keep open until confirmation.
 
 Deployment: https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49171317610
+
+## 2026-12-13 — November Monthly Composite Review (retrospective)
+
+- Published the deprecated November edition covering nine fields and queued narration (`ae6191b`).
+- Added the verified 4-minute 34-second narration and download link (`73274c8`).
+- Added accessible quantitative charts for the three highest-scoring monthly selections and publisher figure links (`0fc2bcb`).
+- Confirmed all three source commits appear in the QA audit ledger. Public rendering was unconfirmed at the time of the graphics update.
