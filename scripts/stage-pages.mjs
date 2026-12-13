@@ -58,3 +58,28 @@ for (const page of ["index.html", "archive.html", "prototype/index.html"].filter
   writeFileSync(htmlFile, readFileSync(htmlFile, "utf8").replace(/src="briefs\.js(?:\?v=[\w-]+)?"/, `src="briefs.js?v=${fingerprint}"`));
 }
 console.log(`Prepared ${published.length} public briefs and ${Object.keys(releaseAudio).length} matching generated recordings.`);
+
+// Activate registered music only when the exact supplied MP3 exists in the release.
+const prototypeDir = path.join(releaseDir, "prototype");
+const incomingMusic = path.join(prototypeDir, "music", "incoming-2026-12-13.json");
+if (existsSync(incomingMusic)) {
+  const tracks = JSON.parse(readFileSync(incomingMusic, "utf8"));
+  const ready = tracks.filter(t => {
+    if (!/^\.\/music\/media\/[a-z0-9-]+\.mp3$/.test(t.file)) throw new Error("Invalid music media path");
+    const asset = path.join(prototypeDir, t.file);
+    return existsSync(asset) && createHash("sha256").update(readFileSync(asset)).digest("hex") === t.sha256;
+  });
+  const manifest = path.join(prototypeDir, "music", "imported.js");
+  const updated = readFileSync(manifest, "utf8") + "\nwindow.ALLMED_IMPORTED_TRACKS.push(..." + JSON.stringify(ready.map(({sha256,...t})=>t)) + ");\n";
+  writeFileSync(manifest, updated);
+  const musicVersion = createHash("sha256").update(updated).digest("hex").slice(0,12);
+  for (const page of ["radio.html","music.html"]) {
+    const file=path.join(prototypeDir,page);
+    writeFileSync(file,readFileSync(file,"utf8").replace(/src="music\/imported\.js(?:\?[^"]*)?"/, 'src="music/imported.js?v='+musicVersion+'"').replace(/src="music\/catalog\.js(?:\?[^"]*)?"/,'src="music/catalog.js?v='+musicVersion+'"'));
+  }
+  for (const page of ["index.html","music.html"]) {
+    const file=path.join(prototypeDir,page);
+    writeFileSync(file,readFileSync(file,"utf8").replace(/radio\.html\?v=[\w-]+/g,"radio.html?v=layout-2-"+musicVersion));
+  }
+  console.log("Verified new music tracks: "+ready.length+"/"+tracks.length);
+}
