@@ -192,116 +192,71 @@ const slides = artworks.flatMap((artwork, index) => {
   return [artwork, ...videos.slice(start, end)];
 });
 
-const slideDuration = 10_000;
 const storageKey = "all-medicine.homepage-artwork";
-const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
-let enabled = !reducedMotion.matches;
-let currentSlide = defaultArtwork;
-let index = 0;
-let timer;
 
-function previousSlide() {
+function selectBanner() {
   try {
-    const key = sessionStorage.getItem(storageKey);
-    return slides.findIndex(slide => (slide.video || slide.file) === key);
-  } catch {
-    return -1;
-  }
-}
-
-function resetTimer() {
-  clearTimeout(timer);
-  if (enabled && !document.hidden) timer = setTimeout(advance, slideDuration);
-}
-
-function hideVideo() {
-  video.pause();
-  video.hidden = true;
-  image.hidden = false;
-}
-
-function playVideo() {
-  if (!enabled || document.hidden || !currentSlide.video) return;
-  const slide = currentSlide;
-  // Expose the poster before requesting playback so the video is on-screen.
-  video.hidden = false;
-  image.hidden = true;
-  video.play().catch(() => {
-    if (currentSlide === slide) hideVideo();
-  });
-}
-
-function showSlide(slide) {
-  currentSlide = slide;
-  hideVideo();
-  video.removeAttribute("src");
-  video.load();
-
-  image.src = slide.file;
-  image.alt = slide.alt;
-  source.href = slide.source;
-  source.textContent = slide.title;
-  credit.textContent = slide.credit;
-  license.href = slide.license.href;
-  license.textContent = slide.license.label;
-  changes.hidden = slide === defaultArtwork;
-  changes.textContent = slide.video
-    ? ` · Animated adaptation${slide.illustrative ? " (illustrative motion)" : ""}`
-    : " · Resized and cropped for display";
-
-  if (slide.video) {
-    video.poster = slide.file;
-    video.setAttribute("aria-label", slide.alt);
-    video.src = slide.video;
-    playVideo();
-  }
-  try {
+    const previous = sessionStorage.getItem(storageKey);
+    const previousIndex = slides.findIndex(slide => (slide.video || slide.file) === previous);
+    const slide = slides[(previousIndex + 1) % slides.length];
     sessionStorage.setItem(storageKey, slide.video || slide.file);
+    return slide;
   } catch {
-    // Playback remains available without session storage.
+    return slides[Math.floor(Math.random() * slides.length)];
   }
-  resetTimer();
 }
 
-function advance() {
-  if (!enabled || document.hidden) return;
-  if (source === document.activeElement || license === document.activeElement) {
-    resetTimer();
-    return;
-  }
-  index = (index + 1) % slides.length;
-  showSlide(slides[index]);
-}
+const slide = selectBanner();
+image.src = slide.file;
+image.alt = slide.alt;
+source.href = slide.source;
+source.textContent = slide.title;
+credit.textContent = slide.credit;
+license.href = slide.license.href;
+license.textContent = slide.license.label;
+changes.hidden = slide === defaultArtwork;
+changes.textContent = slide.video
+  ? ` · Animated adaptation${slide.illustrative ? " (illustrative motion)" : ""}`
+  : " · Resized and cropped for display";
 
-function updatePlayback() {
-  toggle.textContent = enabled ? "Pause slideshow" : "Play slideshow";
-  if (!enabled || document.hidden) video.pause();
-  else playVideo();
-  resetTimer();
-}
+if (slide.video) {
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  video.poster = slide.file;
+  video.setAttribute("aria-label", slide.alt);
+  toggle.hidden = false;
 
-video.addEventListener("playing", () => {
-  if (!enabled || document.hidden || !currentSlide.video) return;
-  video.hidden = false;
-  image.hidden = true;
-  resetTimer();
-});
-video.addEventListener("ended", advance);
-video.addEventListener("error", hideVideo);
-toggle.addEventListener("click", () => {
-  enabled = !enabled;
-  updatePlayback();
-});
-reducedMotion.addEventListener("change", () => {
-  enabled = !reducedMotion.matches;
-  if (!enabled) hideVideo();
-  updatePlayback();
-});
-document.addEventListener("visibilitychange", updatePlayback);
+  const showStill = () => {
+    video.hidden = true;
+    image.hidden = false;
+  };
 
-toggle.hidden = false;
-toggle.textContent = enabled ? "Pause slideshow" : "Play slideshow";
-if (enabled) {
-  index = (previousSlide() + 1) % slides.length;
-  showSlide(slides[index]);
+  const playVideo = () => {
+    if (!video.hasAttribute("src")) video.src = slide.video;
+    video.hidden = false;
+    image.hidden = true;
+    video.play().catch(showStill);
+  };
+
+  video.addEventListener("playing", () => {
+    toggle.textContent = "Pause banner video";
+  });
+  video.addEventListener("pause", () => {
+    toggle.textContent = "Play banner video";
+  });
+  video.addEventListener("error", () => {
+    showStill();
+    toggle.hidden = true;
+  });
+  toggle.addEventListener("click", () => {
+    if (video.paused) playVideo();
+    else video.pause();
+  });
+  reducedMotion.addEventListener("change", () => {
+    if (reducedMotion.matches) {
+      video.pause();
+      showStill();
+    }
+  });
+
+  if (!reducedMotion.matches) playVideo();
 }
