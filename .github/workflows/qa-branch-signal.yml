@@ -1,0 +1,16 @@
+name: QA Branch Push Signal
+
+on:
+  push:
+    branches-ignore: [main, qa-ledger]
+
+permissions: {}
+
+jobs:
+  signal:
+    if: github.event.deleted == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Signal repository commit audit
+        run: echo 'Branch push received. The default-branch audit will verify its Git objects.'
