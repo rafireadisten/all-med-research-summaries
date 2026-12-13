@@ -501,5 +501,29 @@ window.BRIEFS = [
     ],
     "file": "briefs/2026-12-12.txt",
     "audio": null
-  }
+  },
+{
+  "id": "2026-12-13",
+  "date": "2026-12-13",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 13, 2026",
+  "summary": "Pragmatic CGM trial in insulin-treated diabetes, MASTERPLAN pancreatic cancer radiotherapy, and long-term APPAC outcomes, with surgical, acute-care and daily specialty reviews.",
+  "topics": [
+    "Diabetes",
+    "Pancreatic oncology",
+    "General surgery",
+    "Trauma surgery",
+    "Vascular surgery",
+    "COPD",
+    "Critical care",
+    "Hospital medicine",
+    "Neurology",
+    "Psychiatry",
+    "Nephrology",
+    "Emergency medicine",
+    "Osteopathic medicine"
+  ],
+  "file": "briefs/2026-12-13.txt",
+  "audio": null
+}
 ];

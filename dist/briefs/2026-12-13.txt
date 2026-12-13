@@ -1,0 +1,267 @@
+Family Medicine Evidence Brief — December 13, 2026
+All Medicine | Open Medicine Publication Reviews
+
+Clinical priorities: Use CGM selectively in insulin-treated type 2 diabetes above target, discuss the long-term trade-offs of antibiotic management for CT-confirmed uncomplicated appendicitis, and refer high-risk localized pancreatic cancer for multidisciplinary review of local-control options.
+
+Main tally: Four outpatient-facing and four inpatient-facing items. The required surgical and acute-care updates account for the imbalance. Neurology, psychiatry, nephrology, emergency medicine and osteopathic research are outside the main tally.
+Discovery: New publications since December 12 were sought first. Recent nonduplicative lookbacks and selected landmark exceptions supply actionable evidence where the newest window was quiet. Checked 45 indexed archive files for duplicate coverage. The AFP, JOM and OFP 45-day scan yielded no additional pivotal item. The OFP narrative review appears in the separate osteopathic research track. One hospital medicine, one neurology and one psychiatry item qualified. No additional pivotal cardiovascular surgery, thoracic surgery, sports medicine, exercise or nutrition article was selected. The neurosurgery finding appears in the neurology track.
+Citation scores use the OpenAlex age-, subfield- and publication-type-normalized percentile, scaled to 10. Overall rank score weights clinical influence 75% and citation impact 25%. Crossref counts without comparable normalization and items without citation data have no derived citation or overall score.
+
+Sunday Pancreas Update
+
+The Lancet Oncology | MASTERPLAN pancreatic cancer radiotherapy trial
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Oncology | Subspecialty: Pancreatic oncology
+Publication date: 2026-10-23
+Direct source: https://www.sciencedirect.com/science/article/abs/pii/S1470204526005322
+BLUF: Adding stereotactic body radiotherapy reduced local or regional recurrence in high-risk localized PDAC. Refer eligible patients to multidisciplinary pancreas oncology for individualized discussion.
+PICO-T: Population: Adults with previously untreated high-risk localized PDAC and ECOG 0–1 | Intervention: Chemotherapy plus SBRT | Control: Chemotherapy alone | Outcomes: 12-month locoregional recurrence and adverse events | Trial type: Open-label randomized phase 2 trial
+Exact quantitative data: 74 randomized (49 vs 25). Twelve-month recurrence 20.2% vs 52.0%, subdistribution HR 0.44 (95% CI 0.22–0.88), P=.022. Grade ≥3 adverse events 33/47 (70%) vs 16/25 (64%).
+Approximate quantitative data: About one in five vs one in two had locoregional recurrence at one year.
+Quantitative clinical recall: The trial supports discussing local control; survival benefit remains unestablished here.
+Limitations: Slow accrual stopped recruitment early; heterogeneous resectability, small sample and open-label design.
+Clinical influence score: 7.5/10 — Large local-control signal with limited precision and applicability.
+Cited by: 1 (OpenAlex, as of 2026-12-13).
+Citation score: 7.76/10.
+Overall rank score: 7.56/10.
+Verification: V1 | Source access: original publisher abstract and indexed trial results; electronic date checked against trial group bibliography; citation metadata | References: https://www.sciencedirect.com/science/article/abs/pii/S1470204526005322; https://pubmed.ncbi.nlm.nih.gov/42914998/; https://trog.com.au/publications/; https://openalex.org/W7223381825 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+General Surgery Update
+
+JAMA | APPAC ten-year follow-up after antibiotics for uncomplicated appendicitis
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: General Surgery | Subspecialty: Acute abdominal surgery
+Publication date: 2026-01-21 | Landmark lookback
+Direct source: https://doi.org/10.1001/jama.2025.25921
+BLUF: Antibiotics remained a durable option for many selected adults with uncomplicated appendicitis. Discuss long-term recurrence and the possibility of later surgery with the surgical team.
+PICO-T: Population: Adults aged 18–60 with CT-confirmed uncomplicated appendicitis | Intervention: Initial antibiotics | Control: Appendectomy in original trial | Outcomes: Ten-year recurrence, appendectomy and complications | Trial type: Observational follow-up of a randomized trial
+Exact quantitative data: 530 originally randomized. True recurrence 37.8% (87/230; 95% CI 31.6–44.1%); cumulative appendectomy 44.3% (112/253; 95% CI 38.2–50.4%).
+Approximate quantitative data: Roughly four in ten had confirmed recurrence and just under half had surgery by ten years.
+Quantitative clinical recall: More than half initially assigned antibiotics avoided appendectomy through ten years.
+Limitations: Selected Finnish adults and historical regimens; findings do not establish the same trade-off for complicated disease.
+Clinical influence score: 8.5/10 — Long-term estimates support shared decisions.
+Cited by: 31 (Crossref, as of 2026-12-13).
+Citation score: unavailable.
+Overall rank score: unavailable.
+Verification: V1 | Source access: original journal abstract and key results; citation metadata | References: https://doi.org/10.1001/jama.2025.25921; https://api.crossref.org/works/10.1001/jama.2025.25921 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+General Trauma Surgery Update
+
+NEJM | TOWAR prehospital whole blood versus components
+CROSS-SETTING (counted inpatient-facing for acute trauma systems) | POTENTIALLY PRACTICE-CHANGING
+General specialty: Trauma Surgery | Subspecialty: Traumatic hemorrhage and resuscitation
+Publication date: 2026-05-18 | Landmark lookback
+Direct source: https://www.nejm.org/doi/full/10.1056/NEJMoa2602167
+BLUF: Prehospital whole blood did not improve 30-day mortality over components in this air-transport trial. Base protocol choices on logistics and established access to blood products.
+PICO-T: Population: Trauma patients eligible for prehospital transfusion | Intervention: Low-titer type O whole blood | Control: Blood components as indicated | Outcomes: 30-day mortality and adverse events | Trial type: Cluster randomized phase 3 trial
+Exact quantitative data: 44 bases. Primary analysis 695 vs 298. Mortality 25.9% vs 20.5%; adjusted OR 1.24 (95% CI 0.87–1.76), P=.24.
+Approximate quantitative data: Approximately one in four vs one in five died within 30 days; estimates were imprecise.
+Quantitative clinical recall: The trial does not demonstrate a survival advantage from switching to whole blood.
+Limitations: Air transport setting, cluster design and wide interval; no equivalence claim.
+Clinical influence score: 8/10 — Large pragmatic emergency resuscitation comparison.
+Cited by: 47 (Crossref, as of 2026-12-13).
+Citation score: unavailable.
+Overall rank score: unavailable.
+Verification: V1 | Source access: published full article PDF from trauma advisory council, design and results; citation metadata | References: https://www.nejm.org/doi/full/10.1056/NEJMoa2602167; https://rtac.gtcnc.org/wp-content/uploads/2026/08/Prehospital-Resuscitation-with-Type-O-Whole-Blood-for-Trauma-and-Hemorrhage.pdf#page=1; https://api.crossref.org/works/10.1056/NEJMoa2602167 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+Vascular Surgery Update
+
+Journal of Vascular Surgery | IVUS guidance for lower-extremity PAD
+CROSS-SETTING (outpatient referral) | POTENTIALLY PRACTICE-CHANGING
+General specialty: Vascular Medicine | Subspecialty: Peripheral artery disease
+Publication date: 2026-08-03 | December issue; lookback
+Direct source: https://www.sciencedirect.com/science/article/pii/S0741521426015417
+BLUF: IVUS-guided revascularization probably reduces restenosis. Discuss the evidence with vascular specialists when counseling patients already being evaluated for an endovascular procedure.
+PICO-T: Population: Adults undergoing lower-extremity PAD endovascular revascularization | Intervention: IVUS guidance | Control: Angiography guidance | Outcomes: Restenosis, reintervention, major amputation and mortality | Trial type: Systematic review and meta-analysis
+Exact quantitative data: Two randomized trials (387), 19 observational studies. Trial restenosis RR 0.59 (95% CI 0.42–0.83); reintervention RR 0.68 (0.44–1.08); amputation RR 0.97 (0.14–6.73).
+Approximate quantitative data: About 40% relative reduction in restenosis in the randomized evidence.
+Quantitative clinical recall: Restenosis benefit is better supported than prevention of reintervention, amputation or death.
+Limitations: Only two randomized trials; observational effects may reflect confounding.
+Clinical influence score: 7.5/10 — Moderate-certainty restenosis estimate and limited hard outcomes.
+Cited by: 2 (OpenAlex, as of 2026-12-13).
+Citation score: 8.02/10.
+Overall rank score: 7.63/10.
+Verification: V1 | Source access: publisher and indexed original abstracts; citation metadata | References: https://www.sciencedirect.com/science/article/pii/S0741521426015417; https://pubmed.ncbi.nlm.nih.gov/42546858/; https://openalex.org/W7172310237 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+Chapter 5 — Daily Diabetes Research
+
+Annals of Internal Medicine | CGM for insulin-treated type 2 diabetes in primary care
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Diabetes management
+Publication date: 2026-12-01
+Direct source: https://pubmed.ncbi.nlm.nih.gov/43112592/
+BLUF: CGM modestly improved HbA1c over 12 months in primary care. Offer it to insulin-treated adults above glycemic targets when they can use and act on the readings.
+PICO-T: Population: Insulin-treated adults with type 2 diabetes in primary care | Intervention: CGM | Control: Fingerstick monitoring | Outcomes: HbA1c and diabetes distress at 12 months | Trial type: Cluster randomized trial
+Exact quantitative data: 360 adults, 192 vs 168. HbA1c changed by −0.80 vs −0.47 percentage points. Adjusted difference −0.33 points (95% CI −0.59 to −0.07). No meaningful diabetes distress difference.
+Approximate quantitative data: About one-third of an A1c point better with CGM at one year.
+Quantitative clinical recall: Expect a modest average incremental A1c benefit and use the readings to guide specific decisions.
+Limitations: Open management and limited geographic setting. The comparison does not establish benefit across all insulin-treated populations.
+Clinical influence score: 8.5/10 — Direct evidence in the primary-care setting.
+Cited by: 0 (OpenAlex, as of 2026-12-13).
+Citation score: 0.00/10.
+Overall rank score: 6.38/10.
+Verification: V1 | Source access: indexed original abstract retrieved through PubMed search display; citation metadata | References: https://pubmed.ncbi.nlm.nih.gov/43112592/; https://openalex.org/W7241612605 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+General Pulmonology Update
+
+Respiratory Medicine | LAMA/LABA devices in two COPD trials
+OUTPATIENT | PRELIMINARY/INTERESTING
+General specialty: Pulmonary Medicine | Subspecialty: COPD
+Publication date: 2026-11-14
+Direct source: https://www.resmedjournal.com/article/S0954-6111%2826%2900668-2/abstract
+BLUF: Population: Indian adults with moderate to severe or very severe COPD | Intervention: Locally manufactured vilanterol/umeclidinium MDI or DPI | Control: Reference vilanterol/glycopyrronium regimen in each trial | Outcomes: 12-week trough FEV1, secondary clinical endpoints and adverse events | Trial type: Two phase 3 noninferiority trials
+PICO-T: Population: Indian adults with moderate to severe or very severe COPD | Intervention: Vilanterol/umeclidinium or vilanterol/glycopyrronium test inhaler | Control: Matched reference combination within each trial | Outcomes: 12-week trough FEV1 and secondary clinical endpoints | Trial type: Two phase 3 noninferiority trials
+Exact quantitative data: 226 and 230 participants. Test-reference FEV1 differences 49.18 mL (95% CI −24.08 to 122.43) and 6.1 mL (−47.32 to 59.46); margin −100 mL.
+Approximate quantitative data: About 50 and 6 mL difference across the two comparisons.
+Quantitative clinical recall: These data inform 12-week airflow comparisons, while exacerbation superiority remains unestablished.
+Limitations: Per-protocol estimates, short follow-up, one open-label trial and country-specific availability.
+Clinical influence score: 6/10 — Specific device comparisons with a surrogate endpoint.
+Cited by: 0 (OpenAlex, as of 2026-12-13).
+Citation score: 0.00/10.
+Overall rank score: 4.50/10.
+Verification: V1 | Source access: original indexed abstract and publisher date; citation metadata | References: https://www.resmedjournal.com/article/S0954-6111%2826%2900668-2/abstract; https://pubmed.ncbi.nlm.nih.gov/43034001/; https://www.resmedjournal.com/article/S0954-6111%2826%2900668-2/fulltext; https://openalex.org/W7221545215 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+Critical Care Update
+
+Intensive Care Medicine | EVER early ICU mobilization
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Mechanical ventilation
+Publication date: 2026-08-26 | Lookback
+Direct source: https://doi.org/10.1007/s00134-026-08598-w
+BLUF: An intensified six-step mobilization protocol did not improve functional status at ICU discharge or at 12 months. Continue individualized, safe mobilization without assuming that this protocol improves functional recovery.
+PICO-T: Population: Adults expected to need invasive ventilation for at least 48 hours with sepsis or acute respiratory failure | Intervention: Structured early mobilization | Control: Usual care | Outcomes: Functional Status Score for ICU at discharge and longer-term function | Trial type: Multicenter randomized trial
+Exact quantitative data: 169 participants (93 vs 76). Mean discharge scores 23.6 vs 22.2, P=.44. First mobilization median 30.0 vs 45.9 hours.
+Approximate quantitative data: Mobilization started about 16 hours earlier, with no clear discharge function benefit.
+Quantitative clinical recall: More therapy exposure did not improve the measured discharge outcome in this trial.
+Limitations: Open-label study in five South Korean hospitals with modest enrollment.
+Clinical influence score: 7.5/10 — Randomized evidence on intensity and timing of a common ICU intervention.
+Cited by: 4 (OpenAlex, as of 2026-12-13).
+Citation score: 9.74/10.
+Overall rank score: 8.06/10.
+Verification: V1 | Source access: original indexed abstract, methods and results; citation metadata | References: https://doi.org/10.1007/s00134-026-08598-w; https://pubmed.ncbi.nlm.nih.gov/42645557/; https://openalex.org/W7204223212 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+Hospital Medicine Update
+
+Open Forum Infectious Diseases | Identifying oral step-down candidates after bloodstream infection
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hospital Medicine | Subspecialty: Transitions of care
+Publication date: 2026-10-19 | Lookback
+Direct source: https://academic.oup.com/ofid/advance-article/doi/10.1093/ofid/ofag666/8935425
+BLUF: A defined subset of adults had a feasible oral antibiotic option. Review stability, source control, susceptibilities and an appropriate oral agent before choosing discharge IV therapy.
+PICO-T: Population: Hospitalized adults with bloodstream infection | Intervention: Observed intravenous-to-oral switch when feasible | Control: Continued IV treatment | Outcomes: Rate of feasible and completed switch and clinical outcomes | Trial type: Secondary multicenter cohort analysis
+Exact quantitative data: 821/3824 (21.5%) passed clinical criteria; 742/3824 (19.4%) also had a microbiologically feasible oral option.
+Approximate quantitative data: About one in five met the study's clinical and microbiologic criteria.
+Quantitative clinical recall: Build an eligibility check into discharge planning for selected bloodstream infections.
+Limitations: Observational selection and confounding; the eligibility rate is not a causal safety estimate.
+Clinical influence score: 7/10 — Actionable stewardship process without randomized causal evidence.
+Cited by: 0 (OpenAlex, as of 2026-12-13).
+Citation score: 0.00/10.
+Overall rank score: 5.25/10.
+Verification: V1 | Source access: publisher full-text excerpt, eligibility methods and flow data; indexed date; citation metadata | References: https://academic.oup.com/ofid/advance-article/doi/10.1093/ofid/ofag666/8935425; https://pubmed.ncbi.nlm.nih.gov/43011710/; https://openalex.org/W7222888089 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+Daily Neurology Update
+
+Journal of Clinical Neuroscience | Dural technique after decompressive craniectomy
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Neurology | Subspecialty: Neurotrauma and neurosurgery
+Publication date: 2026-11-18
+Direct source: https://www.jocn-journal.com/article/S0967-5868%2826%2900542-4/fulltext
+BLUF: Surgiceloplasty met the trial's noninferiority criterion for a postoperative complication composite and shortened operative time. The result informs specialist protocol review.
+PICO-T: Population: Patients younger than 60 undergoing decompressive craniectomy for TBI | Intervention: Surgiceloplasty | Control: Watertight duraplasty | Outcomes: Index-admission complications, operative time and three-month functional outcome | Trial type: Randomized noninferiority trial
+Exact quantitative data: 248 randomized. Complications 18.9% vs 17.5%; difference +1.4 percentage points (95% CI −8.3 to +11.2), margin +15. Adjusted operative time −40.4 minutes (P<.001).
+Approximate quantitative data: About one in five had a complication and surgery was roughly 40 minutes shorter.
+Quantitative clinical recall: The result is relevant to a surgical protocol review, with no proven functional advantage.
+Limitations: Single trauma center and a wide noninferiority margin; estimates allow clinically meaningful complication differences.
+Clinical influence score: 7.5/10 — Randomized evidence for a specialist neurotrauma decision.
+Cited by: 0 (OpenAlex, as of 2026-12-13).
+Citation score: 0.00/10.
+Overall rank score: 5.63/10.
+Verification: V1 | Source access: publisher results excerpt and indexed original abstract; citation metadata | References: https://www.jocn-journal.com/article/S0967-5868%2826%2900542-4/fulltext; https://pubmed.ncbi.nlm.nih.gov/43050915/; https://openalex.org/W7235955686 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+Daily Psychiatry Update
+
+Journal of Medical Internet Research | Digital interventions for depression and anxiety
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Psychiatry | Subspecialty: Psychotherapy and counseling
+Publication date: 2026-12-09
+Direct source: https://www.jmir.org/2026/1/e93424/
+BLUF: Digital mental health interventions showed small average symptom improvements. Discuss suitable tools as adjuncts when therapy access is limited, with scheduled follow-up and a clinical escalation plan.
+PICO-T: Population: Participants in randomized digital mental health trials | Intervention: Digital interventions targeting depression or anxiety | Control: Trial-specific comparison conditions | Outcomes: Depressive and anxiety symptom severity | Trial type: Systematic review and randomized-trial meta-analysis
+Exact quantitative data: 30 independent comparisons; depression SMD −0.35 (95% CI −0.50 to −0.20), anxiety −0.28 (−0.43 to −0.13). Both prediction intervals crossed zero.
+Approximate quantitative data: Average improvement was about one-third of a standard deviation; effects varied substantially.
+Quantitative clinical recall: Offer structured digital support as an adjunct and reassess symptoms rather than expecting the average pooled effect.
+Limitations: Very-low certainty for depression, low for anxiety, high heterogeneity and limited long-term evidence.
+Clinical influence score: 7/10 — Actionable stepped-care option with low certainty.
+Cited by: 0 (OpenAlex, as of 2026-12-13).
+Citation score: 0.00/10.
+Overall rank score: 5.25/10.
+Verification: V1 | Source access: publisher full text, synthesis and GRADE assessment; citation metadata | References: https://www.jmir.org/2026/1/e93424/; https://openalex.org/W7213981719 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+Daily Nephrology Update
+
+NEJM | FIND-CKD finerenone in albuminuric CKD without diabetes
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Nephrology | Subspecialty: CKD and albuminuria
+Publication date: 2026-06-04 | Landmark lookback
+Direct source: https://www.nejm.org/doi/full/10.1056/NEJMoa2604625
+BLUF: Finerenone slowed eGFR decline in albuminuric CKD without diabetes. Consider nephrology discussion for a patient resembling the trial population and weigh potassium risk before any change.
+PICO-T: Population: Adults without diabetes, eGFR 25 to <90 and UACR 200–3500 mg/g on a renin–angiotensin system inhibitor | Intervention: Finerenone | Control: Placebo | Outcomes: 32-month total eGFR slope, kidney and cardiovascular events, hyperkalemia | Trial type: Randomized placebo-controlled trial
+Exact quantitative data: 1584 randomized. Annual eGFR decline −3.3 vs −4.0 mL/min/1.73 m²; difference 0.7 (95% CI 0.3–1.1), P<.001. Hyperkalemia 17.0% vs 13.3%.
+Approximate quantitative data: About 0.7 eGFR units per year preserved, with roughly four extra hyperkalemia events per 100 participants (calculated).
+Quantitative clinical recall: Renal slope improved while potassium monitoring remains central to risk assessment.
+Limitations: Primary endpoint was eGFR slope; individual kidney-only and cardiovascular-only composite intervals crossed 1. Applicability outside eligibility is uncertain.
+Clinical influence score: 8.5/10 — Large randomized trial with a relevant renal signal and safety trade-off.
+Cited by: 100 (OpenAlex, as of 2026-12-13).
+Citation score: 10.00/10.
+Overall rank score: 8.87/10.
+Verification: V1 | Source access: publisher trial results and indexed abstract; citation metadata | References: https://www.nejm.org/doi/full/10.1056/NEJMoa2604625; https://pubmed.ncbi.nlm.nih.gov/42246672/; https://openalex.org/W7163516819 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+Daily Emergency Medicine Case Review
+
+Clinical Practice and Cases in Emergency Medicine | POCUS and perforation after arrest
+CROSS-SETTING | PRELIMINARY/INTERESTING
+General specialty: Emergency Medicine | Subspecialty: Acute abdominal emergencies
+Publication date: 2026-08-11 | November issue; educational lookback
+Direct source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754470/pdf/
+BLUF: A 40-year-old with preceding epigastric pain and distension after resuscitation had ultrasound findings of free intraperitoneal air. Feculent drainage and radiography supported perforation. He was too unstable for operative transfer and died despite temporizing care.
+PICO-T: Not applicable — case report
+Exact quantitative data: One case; return of circulation reported after 10 minutes. No diagnostic performance estimates.
+Approximate quantitative data: The report describes a single unstable patient.
+Quantitative clinical recall: With severe abdominal pain, shock or peritonism, activate emergency transfer and surgical evaluation. Consider perforation, ischemia and other causes of abdominal catastrophe.
+Clinical takeaway: The bedside intervention was case-specific. This report cannot validate a diagnostic rule or replace definitive imaging when feasible.
+Clinical influence score: 6/10 — Illustrates a high-risk escalation cue.
+Cited by: 0 (OpenAlex, as of 2026-12-13).
+Citation score: 0.00/10.
+Overall rank score: 4.50/10.
+Verification: V1 | Source access: original case report full-text PDF; citation metadata | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754470/pdf/; https://openalex.org/W7202174947 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+Osteopathic Medical Research
+
+Osteopathic Family Physician | Osteopathic manual treatment in knee osteoarthritis
+OUTPATIENT | PRELIMINARY/INTERESTING
+General specialty: Osteopathic Medicine | Subspecialty: Knee osteoarthritis
+Publication date: Fall 2026 issue | Lookback; original day unavailable
+Direct source: https://acofp.org/docs/default-source/ofp/ofp-newsletter-fall-2026---final---vol-18-issue-4.pdf#page=31
+BLUF: Exercise remains central. This narrative review describes manual therapy as a possible adjunct, with limited evidence isolating the contribution of osteopathic treatment.
+PICO-T: Not applicable — narrative review
+Exact quantitative data: No pooled OMT-specific effect was reported.
+Approximate quantitative data: An OMT-specific benefit beyond exercise remains uncertain.
+Quantitative clinical recall: If manual therapy is discussed, keep supervised exercise and functional goals central.
+Clinical takeaway: Heterogeneous underlying studies, short follow-up and limited standardized OMT protocols.
+Clinical influence score: 5/10 — Useful counseling distinction with limited evidence for a practice change.
+Cited by: unavailable (no verified database count as of 2026-12-13).
+Citation score: unavailable.
+Overall rank score: unavailable.
+Verification: V1 | Source access: official journal narrative review, pp. 31–42 | References: https://acofp.org/docs/default-source/ofp/ofp-newsletter-fall-2026---final---vol-18-issue-4.pdf#page=31 | Review date: 2026-12-13 (Eastern) | Reviewer type: AI source reviewer
+
+Key clinical takeaways
+• At one year, CGM improved A1c by about 0.3 percentage points more than fingerstick monitoring in the pragmatic primary-care trial.
+• At ten years, just under half of the patients originally assigned antibiotics for uncomplicated appendicitis underwent appendectomy.
+• The pancreatic trial observed a local-control benefit from adding stereotactic radiotherapy. Its small phase 2 design limits treatment generalization.
+• The outpatient COPD comparisons primarily measured lung function. The ICU trial examined function at discharge and did not establish a benefit from the more intensive mobility protocol.
+
+Correction history: Initial edition, 2026-12-13.
+
+Verification coverage: V0 0 | V1 13 | V2 0 | V3 0 | V4 0.
+Material gaps: Some studies were checked at abstract or excerpt level, as labeled. Citation metrics were unavailable for the OFP narrative review, and two Crossref counts lacked directly comparable normalization. Approximate data are rounded and calculated values are labeled.
+Publication approval: AUTO-APPROVED
