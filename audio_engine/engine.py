@@ -4,6 +4,27 @@ from pathlib import Path
 from full_text import eligible_dates, speech_text, split_speech, record_full_text, write_validated_audio
 
 ROOT = Path(__file__).resolve().parents[1]
+MAX_CHUNK_CHARS = 5_000
+MAX_RUN_CHARS = 50_000
+
+
+def narration_limits():
+    # Preserve the legacy chunk boundary: it is part of each audio fingerprint.
+    chunk_limit = min(MAX_CHUNK_CHARS, int(os.getenv('AUDIO_MAX_CHARS', str(MAX_CHUNK_CHARS))))
+    if chunk_limit < 1:
+        raise ValueError('AUDIO_MAX_CHARS must be positive')
+    # GitHub Actions passes an empty string when its repository variable is unset.
+    configured = os.getenv('AUDIO_RUN_MAX_CHARS')
+    if not configured:
+        return chunk_limit, chunk_limit
+    try:
+        budget = int(configured)
+    except ValueError:
+        raise ValueError('AUDIO_RUN_MAX_CHARS must be an integer') from None
+    if not chunk_limit <= budget <= MAX_RUN_CHARS:
+        raise ValueError(f'AUDIO_RUN_MAX_CHARS must be between {chunk_limit} and {MAX_RUN_CHARS}')
+    return chunk_limit, budget
+
 def digest(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -30,10 +51,7 @@ def run(root=ROOT, synth=None):
     records = json.loads(index.read_text())
     voice = os.getenv('ELEVENLABS_VOICE_ID', '')
     model = 'eleven_flash_v2_5'
-    budget = min(5000, int(os.getenv('AUDIO_MAX_CHARS', '5000')))
-    chunk_limit = budget
-    if budget < 1:
-        raise ValueError('AUDIO_MAX_CHARS must be positive')
+    chunk_limit, budget = narration_limits()
     # Validate all eligible records before making any billable requests.
     dates = eligible_dates(root)
     full_items = []
@@ -113,7 +131,7 @@ def run(root=ROOT, synth=None):
                 records[ident] = record
                 write_index(index, records)
             continue
-        if len(script) > budget:
+        if len(script) > chunk_limit or len(script) > budget:
             print('Deferred:', ident)
             continue
         budget -= len(script)

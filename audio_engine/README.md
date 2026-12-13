@@ -21,11 +21,22 @@ Its 5,000-character script limit and existing approval rules still apply.
 
 ## Generation and delivery
 
-The engine uses ElevenLabs Flash v2.5. The **project budget** is 5,000
-characters per run across all pending scripts. Long daily briefs resume in
-later runs without sending previously validated chunks back to ElevenLabs.
+The engine uses ElevenLabs Flash v2.5. The default **project budget** is
+5,000 new characters per run across all pending scripts. To opt into a higher
+budget, set the GitHub Actions repository variable `AUDIO_RUN_MAX_CHARS` to an
+integer from 5,000 to 50,000 with the default chunk size. Unset the variable to
+restore the original budget. This is a per-run cap, not a monthly credit cap.
+
+The per-request chunk size stays at 5,000 characters by default and remains
+part of each full-text recording fingerprint. Do not change the legacy
+`AUDIO_MAX_CHARS` setting to raise the run budget: that setting affects chunk
+boundaries and the fingerprint. Changing only the run budget reuses both
+completed recordings and already validated chunks. A manual-queue script
+remains subject to the per-request limit.
+
 The workflow checks every four hours and supports manual dispatch. No synthesis
-request occurs with an empty queue.
+request occurs with an empty queue. The workflow timeout is unchanged; check
+runtime and remaining provider credits before raising the run budget.
 
 MP3s are validated with ffmpeg and enter `dist/audio/index.json` only after
 every part is complete. Existing recordings are reused when the source,

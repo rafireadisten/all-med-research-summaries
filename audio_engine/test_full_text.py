@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from engine import run
+from engine import digest, run
 from full_text import eligible_dates, speech_text, split_speech
 
 
@@ -48,7 +48,8 @@ class TestFullText(unittest.TestCase):
     @unittest.skipUnless(shutil.which('ffmpeg'), 'ffmpeg is required to assemble audio')
     def test_resumes_and_only_indexes_complete_mp3(self):
         with tempfile.TemporaryDirectory() as d, patch.dict(
-            os.environ, {'ELEVENLABS_VOICE_ID': 'fixture', 'AUDIO_MAX_CHARS': '500'},
+            os.environ, {'ELEVENLABS_VOICE_ID': 'fixture', 'AUDIO_MAX_CHARS': '500',
+                         'AUDIO_RUN_MAX_CHARS': ''},
         ):
             root = Path(d)
             self.fixture(root)
@@ -78,3 +79,65 @@ class TestFullText(unittest.TestCase):
             self.assertEqual(calls, split_speech(speech_text(brief), 500))
             run(root, synth)
             self.assertEqual(len(calls), 2)
+
+
+    @unittest.skipUnless(shutil.which('ffmpeg'), 'ffmpeg is required to assemble audio')
+    def test_higher_run_budget_reuses_legacy_parts_and_completed_mp3(self):
+        with tempfile.TemporaryDirectory() as d, patch.dict(
+            os.environ, {'ELEVENLABS_VOICE_ID': 'fixture', 'AUDIO_MAX_CHARS': '5000',
+                         'AUDIO_RUN_MAX_CHARS': ''},
+        ):
+            root = Path(d)
+            self.fixture(root)
+            day = '2026-12-12'
+            brief = ('BLUF: Synthetic fixture.\n\n' +
+                     '\n\n'.join(f'Finding {i}: ' + 'a' * 80 for i in range(145)) +
+                     '\n\nPublication approval: AUTO-APPROVED')
+            self.set_index(root, [self.add_brief(root, day, brief)])
+            script = speech_text(brief)
+            chunks = split_speech(script, 5_000)
+            self.assertEqual(len(chunks), 3)
+            mp3 = subprocess.check_output([
+                'ffmpeg', '-v', 'error', '-f', 'lavfi', '-i',
+                'anullsrc=r=44100:cl=mono', '-t', '0.1', '-f', 'mp3', '-',
+            ])
+            calls = []
+
+            def synth(text, *_):
+                calls.append(text)
+                return mp3
+
+            source_hash = digest((root / f'dist/briefs/{day}.txt').read_bytes())
+            legacy = digest(json.dumps(
+                ['full-text-v1', source_hash, script, 'fixture', 'eleven_flash_v2_5', 5_000],
+                ensure_ascii=False,
+            ).encode())
+            out = root / 'dist/audio'
+            index = out / 'index.json'
+            progress = out / '.narration-progress' / legacy
+
+            # The unset/empty new setting preserves the legacy one-run behavior.
+            run(root, synth)
+            self.assertEqual(json.loads(index.read_text()), {})
+            self.assertEqual(calls, chunks[:1])
+            self.assertEqual((progress / '00000.mp3').read_bytes(), mp3)
+
+            # Raise only the run budget. The two missing parts fit in one run.
+            with patch.dict(os.environ, {'AUDIO_RUN_MAX_CHARS': '10000'}):
+                run(root, synth)
+            self.assertEqual(calls, chunks)
+            entry = json.loads(index.read_text())[day]
+            self.assertEqual(entry['fingerprint'], legacy)
+            self.assertEqual(entry['source_sha256'], source_hash)
+            final = root / 'dist' / entry['file']
+            self.assertTrue(final.is_file())
+            self.assertFalse(progress.exists())
+            self.assertEqual(final.name, f'{day}-{legacy[:16]}.mp3')
+            previous = final.read_bytes()
+
+            # Another budget change neither regenerates nor renames the output.
+            with patch.dict(os.environ, {'AUDIO_RUN_MAX_CHARS': '15000'}):
+                run(root, synth)
+            self.assertEqual(calls, chunks)
+            self.assertEqual(entry, json.loads(index.read_text())[day])
+            self.assertEqual(final.read_bytes(), previous)
