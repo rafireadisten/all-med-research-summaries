@@ -1,7 +1,9 @@
 """Verify Git objects and record repository activity for human review."""
 
 import argparse
+from datetime import datetime, timezone
 import hashlib
+import html
 import json
 import os
 from pathlib import Path
@@ -154,8 +156,16 @@ def workflow_record(run):
 def update_runs(records):
     known = {(run['id'], run['run_attempt']): run for run in records}
     current_id = int(os.environ['GITHUB_RUN_ID'])
-    recent = api('/actions/runs?per_page=100')['workflow_runs']
-    for run in recent:
+    visible = {}
+    page = 1
+    while True:
+        batch = api(f'/actions/runs?per_page=100&page={page}')['workflow_runs']
+        for run in batch:
+            visible.setdefault(run['id'], run)
+        if len(batch) < 100:
+            break
+        page += 1
+    for run in visible.values():
         run_id = run['id']
         if run_id == current_id:
             continue
@@ -166,9 +176,9 @@ def update_runs(records):
             earlier = api(f'/actions/runs/{run_id}/attempts/{attempt}')
             known[run_id, attempt] = workflow_record(earlier)
         known[run_id, run['run_attempt']] = workflow_record(run)
-    recent_ids = {run['id'] for run in recent} | {current_id}
+    visible_ids = visible.keys() | {current_id}
     for key, run in list(known.items()):
-        if run['id'] not in recent_ids and run['status'] != 'completed':
+        if run['id'] not in visible_ids and run['status'] != 'completed':
             updated = api(f"/actions/runs/{run['id']}/attempts/{run['run_attempt']}")
             known[key] = workflow_record(updated)
     return sorted(known.values(), key=lambda run: (
@@ -220,6 +230,10 @@ def publish(head):
                 f"{os.environ['GITHUB_REPOSITORY']}/tree/qa-ledger).\n")
 
 
+def table_cell(value):
+    return html.escape(' '.join((value or '').split())).replace('|', '&#124;')
+
+
 def ledger_readme(manifest):
     repo = os.environ['GITHUB_SERVER_URL'] + '/' + os.environ['GITHUB_REPOSITORY']
     lines = [
@@ -228,19 +242,22 @@ def ledger_readme(manifest):
         'See [audit.json](audit.json) for complete commit, file and workflow records. '
         'Run `sha256sum -c audit.sha256` to check the manifest.', '',
         '## Recent commits in parent-before-child order', '',
-        '| Commit | Changed paths |', '| --- | ---: |',
+        '| Committed UTC | Commit | Author | Changed paths |', '| --- | --- | --- | ---: |',
     ]
     reachable = set(manifest['reachable_commits'][-15:])
     records = {record['commit']: record for record in manifest['commits'] if record['commit'] in reachable}
     for oid in manifest['reachable_commits'][-15:]:
-        lines.append(f'| [{oid[:12]}]({repo}/commit/{oid}) | {len(records[oid]["files"])} |')
+        record = records[oid]
+        committed = datetime.fromtimestamp(record['committed_unix'], timezone.utc).isoformat()
+        lines.append(f'| {committed} | [{oid[:12]}]({repo}/commit/{oid}) | '
+                     f'{table_cell(record["author"])} | {len(record["files"])} |')
     lines += ['', '## Recent workflow attempts in UTC', '',
-              '| Started | Run | Commit | State |', '| --- | --- | --- | --- |']
+              '| Started | Workflow | Run | Commit | State |', '| --- | --- | --- | --- | --- |']
     for run in manifest['workflow_runs'][-25:]:
         started = run['run_started_at'] or run['created_at']
         oid = run['head_sha']
         state = run['conclusion'] or run['status']
-        lines.append(f"| {started} | [#{run['id']} attempt {run['run_attempt']}]"
+        lines.append(f"| {started} | {table_cell(run['name'])} | [#{run['id']} attempt {run['run_attempt']}]"
                      f"({repo}/actions/runs/{run['id']}/attempts/{run['run_attempt']}) | "
                      f"[{oid[:12]}]({repo}/commit/{oid}) | {state} |")
     return '\n'.join(lines) + '\n'
