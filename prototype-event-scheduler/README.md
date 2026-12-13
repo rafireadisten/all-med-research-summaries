@@ -35,3 +35,7 @@ Replace the demo command after `--` with your trusted handler. `--prompt-file /p
 To receive events from a managed scheduler, pass its original event timestamp via `--scheduled-at`, including the UTC offset. For example, pass the value of `<aws.scheduler.scheduled-time>` from an EventBridge Scheduler message through your queue consumer. For the local timer, keep `OnCalendar` and the runner's `--timezone` and `--local-time` in sync if changing the defaults.
 
 Keep one persistent local state directory per job, on a filesystem that supports file locks and hard links. The runner serializes attempts for each date and installs completed output atomically; failures or partial stdout do not create a completed result. If a process dies abruptly, it can leave a hidden temporary file, which the runner ignores on retry. These are single-host safeguards. A setup that must keep working after losing a host needs a durable queue, shared idempotency state, and replaceable workers. The prototype does not schedule the existing ChatGPT task, write to GitHub, publish summaries, or generate audio.
+
+## Future development
+
+See the [Future System Pipeline](../docs/future-system-pipeline.md) for the Server Workflow Planner/Scheduler backlog and AI agent audit requirements.
