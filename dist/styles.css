@@ -105,7 +105,7 @@ img { display: block; max-width: 100%; }
   overflow: hidden;
   background: var(--surface);
 }
-.hero-art img {
+.hero-art :is(img, video) {
   width: 100%;
   height: auto;
   aspect-ratio: 1400 / 772;
@@ -456,7 +456,7 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
   border: 0;
   background: transparent;
 }
-.hero-art img {
+.hero-art :is(img, video) {
   aspect-ratio: 1.65;
   object-position: center;
   height: clamp(13rem, 30vw, 29rem);
@@ -470,7 +470,7 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 @media (max-width: 42rem) {
   .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "landscape" "introduction"; gap: 1rem; }
   .hero-copy { padding-block-start: 0; }
-  .hero-art img { aspect-ratio: 1.55; }
+  .hero-art :is(img, video) { aspect-ratio: 1.55; }
 }
 
 .audio-week-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0; }
@@ -588,4 +588,17 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
   .join-page + .site-footer { padding-bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
   .join-page .join-board .join-link { width: 100%; }
   .join-nav { gap: .75rem; }
+}
+
+.hero-art > :is(img, video) { display: block; }
+.hero-art [hidden] { display: none; }
+.artwork-toggle {
+  border: 0;
+  padding: .375rem 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+  cursor: pointer;
 }

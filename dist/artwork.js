@@ -1,11 +1,20 @@
 const figure = document.querySelector(".hero-art");
 const image = figure.querySelector("img");
+const video = figure.querySelector("video");
+const toggle = figure.querySelector("[data-artwork-toggle]");
 const source = figure.querySelector("[data-artwork-source]");
 const credit = figure.querySelector("[data-artwork-credit]");
 const license = figure.querySelector("[data-artwork-license]");
 const changes = figure.querySelector("[data-artwork-changes]");
 
-const defaultArtwork = { file: image.getAttribute("src") };
+const defaultArtwork = {
+  file: image.getAttribute("src"),
+  alt: image.alt,
+  title: source.textContent,
+  credit: credit.textContent,
+  source: source.href,
+  license: { href: license.href, label: license.textContent },
+};
 const publicDomain = {
   label: "Public domain",
   href: "https://creativecommons.org/publicdomain/mark/1.0/",
@@ -167,36 +176,132 @@ const artworks = [
   },
 ];
 
-function nextArtwork() {
-  const storageKey = "all-medicine.homepage-artwork";
+const videoNames = [
+  "cold-spring-waterfront", "cole-early-autumn", "hunza-valley",
+  "kensett-hudson-river", "lauterbrunnen-valley", "mars-valles-marineris",
+  "wadi-rum", "douro-valley", "peru-sacred-valley", "webb-tarantula-nebula",
+];
+const videos = videoNames.map(name => ({
+  ...artworks.find(artwork => artwork.file === `assets/${name}.webp`),
+  video: `assets/banner-video/${name}-10s.mp4`,
+  illustrative: name === "mars-valles-marineris" || name === "webb-tarantula-nebula",
+}));
+const slides = artworks.flatMap((artwork, index) => {
+  const start = Math.ceil(index * videos.length / artworks.length);
+  const end = Math.ceil((index + 1) * videos.length / artworks.length);
+  return [artwork, ...videos.slice(start, end)];
+});
+
+const slideDuration = 10_000;
+const storageKey = "all-medicine.homepage-artwork";
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+let enabled = !reducedMotion.matches;
+let currentSlide = defaultArtwork;
+let index = 0;
+let timer;
+
+function previousSlide() {
   try {
-    const lastFile = sessionStorage.getItem(storageKey);
-    const lastIndex = artworks.findIndex(artwork => artwork.file === lastFile);
-    const next = artworks[(lastIndex + 1) % artworks.length];
-    sessionStorage.setItem(storageKey, next.file);
-    return next;
+    const key = sessionStorage.getItem(storageKey);
+    return slides.findIndex(slide => (slide.video || slide.file) === key);
   } catch {
-    return artworks[Math.floor(Math.random() * artworks.length)];
+    return -1;
   }
 }
 
-async function showArtwork(artwork) {
-  const replacement = new Image();
-  replacement.src = artwork.file;
-  try {
-    await replacement.decode();
-  } catch {
-    return; // Keep the credited fallback when the next image cannot load.
-  }
-  image.src = artwork.file;
-  image.alt = artwork.alt;
-  source.href = artwork.source;
-  source.textContent = artwork.title;
-  credit.textContent = artwork.credit;
-  license.href = artwork.license.href;
-  license.textContent = artwork.license.label;
-  changes.hidden = false;
+function resetTimer() {
+  clearTimeout(timer);
+  if (enabled && !document.hidden) timer = setTimeout(advance, slideDuration);
 }
 
-const artwork = nextArtwork();
-if (artwork !== defaultArtwork) showArtwork(artwork);
+function hideVideo() {
+  video.pause();
+  video.hidden = true;
+  image.hidden = false;
+}
+
+function playVideo() {
+  if (!enabled || document.hidden || !currentSlide.video) return;
+  const slide = currentSlide;
+  // Expose the poster before requesting playback so the video is on-screen.
+  video.hidden = false;
+  image.hidden = true;
+  video.play().catch(() => {
+    if (currentSlide === slide) hideVideo();
+  });
+}
+
+function showSlide(slide) {
+  currentSlide = slide;
+  hideVideo();
+  video.removeAttribute("src");
+  video.load();
+
+  image.src = slide.file;
+  image.alt = slide.alt;
+  source.href = slide.source;
+  source.textContent = slide.title;
+  credit.textContent = slide.credit;
+  license.href = slide.license.href;
+  license.textContent = slide.license.label;
+  changes.hidden = slide === defaultArtwork;
+  changes.textContent = slide.video
+    ? ` · Animated adaptation${slide.illustrative ? " (illustrative motion)" : ""}`
+    : " · Resized and cropped for display";
+
+  if (slide.video) {
+    video.poster = slide.file;
+    video.setAttribute("aria-label", slide.alt);
+    video.src = slide.video;
+    playVideo();
+  }
+  try {
+    sessionStorage.setItem(storageKey, slide.video || slide.file);
+  } catch {
+    // Playback remains available without session storage.
+  }
+  resetTimer();
+}
+
+function advance() {
+  if (!enabled || document.hidden) return;
+  if (source === document.activeElement || license === document.activeElement) {
+    resetTimer();
+    return;
+  }
+  index = (index + 1) % slides.length;
+  showSlide(slides[index]);
+}
+
+function updatePlayback() {
+  toggle.textContent = enabled ? "Pause slideshow" : "Play slideshow";
+  if (!enabled || document.hidden) video.pause();
+  else playVideo();
+  resetTimer();
+}
+
+video.addEventListener("playing", () => {
+  if (!enabled || document.hidden || !currentSlide.video) return;
+  video.hidden = false;
+  image.hidden = true;
+  resetTimer();
+});
+video.addEventListener("ended", advance);
+video.addEventListener("error", hideVideo);
+toggle.addEventListener("click", () => {
+  enabled = !enabled;
+  updatePlayback();
+});
+reducedMotion.addEventListener("change", () => {
+  enabled = !reducedMotion.matches;
+  if (!enabled) hideVideo();
+  updatePlayback();
+});
+document.addEventListener("visibilitychange", updatePlayback);
+
+toggle.hidden = false;
+toggle.textContent = enabled ? "Pause slideshow" : "Play slideshow";
+if (enabled) {
+  index = (previousSlide() + 1) % slides.length;
+  showSlide(slides[index]);
+}
