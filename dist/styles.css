@@ -355,7 +355,7 @@ audio { width: min(100%, 28rem); height: 2.625rem; }
   text-decoration: none;
 }
 .bottom-nav a:hover { color: var(--text); background: var(--elevated); }
-.bottom-nav a[aria-current] { background: #283b35; color: var(--accent); }
+.bottom-nav a[aria-current] { background: transparent; color: var(--accent); }
 
 dialog {
   width: min(46rem, calc(100% - 2rem));
