@@ -1,56 +1,91 @@
 window.ALLMED_IMPORTED_TRACKS = [
   {
-    "title": "Crown of Nations — The Main Theme",
-    "group": "Cinematic",
+    "title": "Crown of Nations",
+    "group": "Cinematic / Inspirational",
     "style": "User-supplied recording",
-    "file": "./Crown_of_Nations_The_Main_Theme.mp3",
+    "file": "./music/media/cinematic/am-007-crown-of-nations.mp3",
     "duration": 60,
-    "source": "Imported MP3"
+    "source": "Imported MP3",
+    "id": "AM-007",
+    "originalTitle": "Crown of Nations — The Main Theme",
+    "originalFile": "./Crown_of_Nations_The_Main_Theme.mp3",
+    "gitBlobSha": "1affa86bec9c523a64093a802adfbf18fb71bb86",
+    "version": null
   },
   {
     "title": "Make It Beautiful",
-    "group": "Cinematic",
+    "group": "Cinematic / Inspirational",
     "style": "User-supplied recording",
-    "file": "./Make_It_Beautiful.mp3",
+    "file": "./music/media/cinematic/am-008-make-it-beautiful-v01.mp3",
     "duration": 60,
-    "source": "Imported MP3"
+    "source": "Imported MP3",
+    "id": "AM-008",
+    "originalTitle": "Make It Beautiful",
+    "originalFile": "./Make_It_Beautiful.mp3",
+    "gitBlobSha": "ab47caa1de7fc8371e12218fba2c93637543c23b",
+    "version": "v01"
   },
   {
-    "title": "The Greatest Journey — Epic Inspirational Travel Life Story",
-    "group": "Cinematic",
+    "title": "The Greatest Journey",
+    "group": "Cinematic / Inspirational",
     "style": "User-supplied recording",
-    "file": "./The_Greatest_Journey_Epic_Inspirational_Travel_Life_Story.mp3",
+    "file": "./music/media/cinematic/am-010-greatest-journey-v01.mp3",
     "duration": 120,
-    "source": "Imported MP3"
+    "source": "Imported MP3",
+    "id": "AM-010",
+    "originalTitle": "The Greatest Journey — Epic Inspirational Travel Life Story",
+    "originalFile": "./The_Greatest_Journey_Epic_Inspirational_Travel_Life_Story.mp3",
+    "gitBlobSha": "82cae43df6db4a3580c21d2224e8f1a347ba7e1c",
+    "version": "v01"
   },
   {
     "title": "Path to Wonder",
-    "group": "Cinematic",
+    "group": "Cinematic / Inspirational",
     "style": "User-supplied recording",
-    "file": "./Path_to_Wonder.mp3",
+    "file": "./music/media/cinematic/am-012-path-to-wonder.mp3",
     "duration": 60,
-    "source": "Imported MP3"
+    "source": "Imported MP3",
+    "id": "AM-012",
+    "originalTitle": "Path to Wonder",
+    "originalFile": "./Path_to_Wonder.mp3",
+    "gitBlobSha": "f390a576c91cbff0b49dce61a129f000f6ff7d5d",
+    "version": null
   },
   {
     "title": "Violin’s Ascent",
     "group": "Classical",
     "style": "User-supplied recording",
-    "file": "./Violins_Ascent.mp3",
+    "file": "./music/media/classical/am-015-violins-ascent.mp3",
     "duration": 210,
-    "source": "Imported MP3"
+    "source": "Imported MP3",
+    "id": "AM-015",
+    "originalTitle": "Violin’s Ascent",
+    "originalFile": "./Violins_Ascent.mp3",
+    "gitBlobSha": "4d96fbf598e86ead80254fc5cffbcbf9a3ff99e6",
+    "version": null
   },
   {
-    "title": "Background Music 01",
-    "group": "Background",
+    "title": "Quiet Reflections",
+    "group": "Background / Ambient",
     "style": "User-supplied recording",
-    "file": "./background-music-01.mp3",
-    "source": "Imported MP3"
+    "file": "./music/media/background/am-016-background-v01.mp3",
+    "source": "Imported MP3",
+    "id": "AM-016",
+    "originalTitle": "Background Music 01",
+    "originalFile": "./background-music-01.mp3",
+    "gitBlobSha": "42e7a51a4685d582c221f572b98fdacc22348fb6",
+    "version": "v01"
   },
   {
-    "title": "Background Music 01 — Alternate",
-    "group": "Background",
+    "title": "Still Waters",
+    "group": "Background / Ambient",
     "style": "User-supplied recording",
-    "file": "./background-music-01%20(1).mp3",
-    "source": "Imported MP3"
+    "file": "./music/media/background/am-017-background-v02.mp3",
+    "source": "Imported MP3",
+    "id": "AM-017",
+    "originalTitle": "Background Music 01 — Alternate",
+    "originalFile": "./background-music-01%20(1).mp3",
+    "gitBlobSha": "da431d9ec54d663bc50bc5a86e6398cf14ad58a7",
+    "version": "v02"
   }
 ];

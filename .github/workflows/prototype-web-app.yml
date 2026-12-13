@@ -84,8 +84,14 @@ jobs:
           vm.runInNewContext(readFileSync(dir+'music/imported.js','utf8'),context);
           vm.runInNewContext(readFileSync(dir+'music/catalog.js','utf8'),context);
           assert.equal(context.window.ALLMED_CATALOG.length,15);
-          for(const [group,count] of [['Lo-fi',4],['Cinematic',6],['Jazz Orchestra',2],['Classical',1],['Background',2]])assert.equal(context.window.ALLMED_CATALOG.filter(t=>t.group===group).length,count);
-          for(const t of context.window.ALLMED_IMPORTED_TRACKS)assert.ok(existsSync(dir+decodeURIComponent(t.file)),t.file);
+          const all=[...context.window.ALLMED_CATALOG,...JSON.parse(readFileSync(dir+'music/incoming-2026-12-13.json','utf8'))];
+          assert.equal(new Set(all.map(t=>t.id)).size,21);
+          assert.equal(new Set(all.map(t=>t.title.trim().toLowerCase())).size,21);
+          for(const [group,count] of [['GPT Synthesized MIDI Instrumentals',8],['Cinematic / Inspirational',4],['Classical',1],['Background / Ambient',2]])assert.equal(context.window.ALLMED_CATALOG.filter(t=>t.group===group).length,count);
+          for(const t of context.window.ALLMED_IMPORTED_TRACKS){
+            assert.ok(existsSync(dir+decodeURIComponent(t.file)),t.file);
+            assert.deepEqual(readFileSync(dir+decodeURIComponent(t.file)),readFileSync(dir+decodeURIComponent(t.originalFile)));
+          }
           assert.match(home,/radio\.html\?v=layout-2/);
           assert.match(player,/ALLMED_CATALOG/);
           assert.match(page,/ALLMED_CATALOG/);

@@ -1,3 +1,4 @@
-// Shared ordered catalog: identical indices in the full page and compact player.
-window.ALLMED_GROUPS=["Lo-fi","Cinematic","Jazz Orchestra","Classical","Background","Winter Holiday Jazz"];
-window.ALLMED_CATALOG=[...window.ALLMED_PLAYLIST,...(window.ALLMED_IMPORTED_TRACKS||[])].map(t=>({...t,source:t.source||"Original synthesis"})).sort((a,b)=>window.ALLMED_GROUPS.indexOf(a.group)-window.ALLMED_GROUPS.indexOf(b.group));
+// Shared catalog. Keep synthesis group intact for sound generation; display group is independent.
+window.ALLMED_GROUPS=["GPT Synthesized MIDI Instrumentals","Lo-fi","Cinematic / Inspirational","Jazz Orchestra","Smooth Jazz","Classical","Background / Ambient","Winter Holiday Jazz","Piano","Meditation"];
+const synthIds=["001","002","003","004","005","006","013","014"];
+window.ALLMED_CATALOG=[...window.ALLMED_PLAYLIST.map((t,i)=>({...t,id:"AM-"+synthIds[i],musicalStyle:t.group,group:"GPT Synthesized MIDI Instrumentals",source:"Original synthesis"})),...(window.ALLMED_IMPORTED_TRACKS||[])].sort((a,b)=>window.ALLMED_GROUPS.indexOf(a.group)-window.ALLMED_GROUPS.indexOf(b.group)||a.id.localeCompare(b.id));
