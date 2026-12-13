@@ -1,8 +1,5 @@
-const briefs = (window.BRIEFS ?? []).slice().sort((a, b) => b.date.localeCompare(a.date));
-const briefSearchIndex = new Map(briefs.map(brief => [
-  brief.id,
-  searchText(JSON.stringify(brief) + " " + formatDate(brief.date)),
-]));
+const briefs = [];
+const briefSearchIndex = new Map();
 const briefFilter = document.querySelector("#brief-type");
 const briefGrid = document.querySelector("#brief-grid");
 const moreBriefs = document.querySelector("#more-briefs");
@@ -20,6 +17,42 @@ let currentBriefRequest;
 if (briefFilter) addFilterOptions(briefFilter, briefs.map(brief => brief.type));
 if (briefDialog) linkDialog(briefDialog);
 
+function setBriefs(nextBriefs) {
+  briefs.splice(0, briefs.length, ...nextBriefs.slice().sort((a, b) => b.date.localeCompare(a.date)));
+  briefSearchIndex.clear();
+  for (const brief of briefs) {
+    briefSearchIndex.set(brief.id, searchText(JSON.stringify(brief) + " " + formatDate(brief.date)));
+  }
+  if (briefFilter) {
+    briefFilter.length = 1;
+    addFilterOptions(briefFilter, briefs.map(brief => brief.type));
+  }
+}
+
+function parseBriefsScript(payload) {
+  const match = payload.match(/window\.BRIEFS\s*=\s*(\[[\s\S]*\])\s*;?\s*$/);
+  if (!match) return null;
+  try {
+    const parsed = JSON.parse(match[1]);
+    return Array.isArray(parsed) ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+async function loadBriefsData() {
+  const fallback = Array.isArray(window.BRIEFS) ? window.BRIEFS : [];
+  if (!isLocalPreview) return fallback;
+  try {
+    const response = await fetch(resolveContentUrl("briefs.js"), { cache: "no-cache" });
+    if (!response.ok) return fallback;
+    const parsed = parseBriefsScript(await response.text());
+    return parsed ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
+
 function briefCard(brief) {
   const audio = recordingPaths.get(brief.id);
   return `<article class="card brief-card">
@@ -29,7 +62,7 @@ function briefCard(brief) {
     <p>${escapeHtml(brief.summary)}</p>
     <div class="card-footer">
       <button class="card-action" type="button" data-brief="${escapeHtml(brief.id)}">Read brief</button>
-      ${audio ? `<a href="${escapeHtml(audio)}">Listen to audio brief (MP3)</a>` : ""}
+      ${audio ? `<a href="${escapeHtml(resolveContentUrl(audio))}">Listen to audio brief (MP3)</a>` : ""}
     </div>
   </article>`;
 }
@@ -94,7 +127,7 @@ function renderDayAudio(container, date) {
     ${written ? `<div class="audio-readalong">
       <h4>Highlighted date brief</h4>
       <p>${escapeHtml(written.summary)}</p>
-      <a class="audio-source" href="${escapeHtml(written.file)}" target="_blank" rel="noopener">Read the written brief and references</a>
+      <a class="audio-source" href="${escapeHtml(resolveContentUrl(written.file))}" target="_blank" rel="noopener">Read the written brief and references</a>
     </div>` : ""}`;
   const player = container.querySelector("audio");
   player?.addEventListener("error", () => {
@@ -158,9 +191,9 @@ function renderTodayAudio(container, date) {
   const entry = recordingForDay(date);
   const written = briefs.find(brief => brief.type === "Daily brief" && brief.date === date);
   container.innerHTML = `<p><time datetime="${date}">${formatDate(date)}</time>
-    ${entry ? ` · <a href="${escapeHtml(entry.file)}">Listen to today’s brief (MP3)</a>` : " · No recording yet"}</p>
+    ${entry ? ` · <a href="${escapeHtml(resolveContentUrl(entry.file))}">Listen to today’s brief (MP3)</a>` : " · No recording yet"}</p>
     ${entry ? audioDraftDetails(entry) : ""}
-    ${written ? `<p><a href="${escapeHtml(written.file)}">Read today’s brief</a></p>` : ""}`;
+    ${written ? `<p><a href="${escapeHtml(resolveContentUrl(written.file))}">Read today’s brief</a></p>` : ""}`;
 }
 
 function renderAudioEditions() {
@@ -178,7 +211,7 @@ function renderAudioEditions() {
       <h3>${escapeHtml(entry.title)}</h3>
       ${entry.provider === "ElevenLabs" ? '<p>AI narration · ElevenLabs</p>' : ''}
       ${audioControls(entry.file, entry.title)}${audioDraftDetails(entry)}
-      ${entry.written ? `<a href="${escapeHtml(entry.written)}">Read matching brief and references</a>` : ""}
+      ${entry.written ? `<a href="${escapeHtml(resolveContentUrl(entry.written))}">Read matching brief and references</a>` : ""}
     </article>`).join("");
   document.querySelector("#audio-empty").hidden = available.length > 0;
 }
@@ -191,7 +224,7 @@ weekDays?.addEventListener("click", event => {
 async function openBrief(brief) {
   const request = new AbortController();
   currentBriefRequest = request;
-  const address = escapeHtml(brief.file);
+  const address = escapeHtml(resolveContentUrl(brief.file));
   const audio = recordingPaths.get(brief.id);
   briefContent.innerHTML = `<article class="dialog-body brief-dialog-body">
     <p class="card-meta"><time datetime="${escapeHtml(brief.date)}">${formatDate(brief.date)}</time>
@@ -206,7 +239,7 @@ async function openBrief(brief) {
   briefDialog.showModal();
   briefContent.scrollTop = 0;
   try {
-    const response = await fetch(brief.file, { signal: request.signal });
+    const response = await fetch(resolveContentUrl(brief.file), { signal: request.signal });
     if (!response.ok) throw new Error("Brief unavailable");
     text.textContent = await response.text();
   } catch {
@@ -236,8 +269,11 @@ moreBriefs?.addEventListener("click", () => {
   briefGrid.children[previousCount]?.querySelector("button").focus();
 });
 
-renderBriefs();
-Promise.all([audioFiles, generatedBriefAudio]).then(([archivedAudio, generatedAudio]) => {
+loadBriefsData().then(loadedBriefs => {
+  setBriefs(loadedBriefs);
+  renderBriefs();
+  return Promise.all([audioFiles, generatedBriefAudio]);
+}).then(([archivedAudio, generatedAudio]) => {
   const written = new Map(briefs.map(brief => [brief.id, brief]));
   for (const [id, entry] of Object.entries(generatedAudio ?? {})) {
     const brief = written.get(id);

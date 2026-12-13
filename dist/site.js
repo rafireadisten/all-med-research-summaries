@@ -1,4 +1,11 @@
 const archiveSearch = document.querySelector("#archive-search");
+const isLocalPreview = ["localhost", "127.0.0.1", "::1"].includes(window.location.hostname);
+const githubMainBase = "https://raw.githubusercontent.com/rafireadisten/all-med-research-summaries/main/dist/";
+
+function resolveContentUrl(path) {
+  if (!path || !isLocalPreview || /^[a-z]+:/i.test(path)) return path;
+  return githubMainBase + String(path).replace(/^\/+/, "");
+}
 
 function escapeHtml(value) {
   const entities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" };
@@ -51,7 +58,7 @@ function linkDialog(dialog) {
 
 async function readJson(path) {
   try {
-    const response = await fetch(path, { cache: "no-cache" });
+    const response = await fetch(resolveContentUrl(path), { cache: "no-cache" });
     return response.ok ? await response.json() : null;
   } catch {
     return null;
@@ -65,9 +72,10 @@ const generatedBriefAudio = audioCatalog.then(catalog => {
 });
 
 function audioControls(path, label) {
+  const resolvedPath = resolveContentUrl(path);
   return `<div class="audio-controls">
-    <audio controls preload="none" src="${escapeHtml(path)}" aria-label="${escapeHtml(label)}"></audio>
-    <a href="${escapeHtml(path)}" download>Download MP3</a>
+    <audio controls preload="none" src="${escapeHtml(resolvedPath)}" aria-label="${escapeHtml(label)}"></audio>
+    <a href="${escapeHtml(resolvedPath)}" download>Download MP3</a>
   </div>`;
 }
 
