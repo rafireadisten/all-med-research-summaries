@@ -60,7 +60,7 @@ jobs:
           const home=readFileSync(dir+'index.html','utf8');
           const player=readFileSync(dir+'radio.html','utf8');
           const page=readFileSync(dir+'music.html','utf8');
-          assert.match(home,/src="prototype\/radio\.html\?v=group-1"/);
+          assert.match(home,/src="prototype\/radio\.html\?v=layout-2"/);
           for(const html of [home,player,page]){
             for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(m[1]);
           }
@@ -69,6 +69,11 @@ jobs:
           assert.doesNotMatch(player,/allmed-radio-pause|Narration playing/);
           assert.doesNotMatch(player,/allmed-radio-unlock|locked/);
           assert.match(player,/id="next"/);
+          assert.match(player,/id="toggle"/);
+          assert.match(player,/ResizeObserver\(reportSize\)/);
+          assert.match(home,/--music-footer-height/);
+          assert.match(home,/e\.data\.height/);
+          assert.match(page,/e\.data\.height/);
           assert.match(player,/preload="none"/);
           assert.doesNotMatch(player,/<audio[^>]*\bautoplay\b/);
           let blob;
@@ -81,7 +86,7 @@ jobs:
           assert.equal(context.window.ALLMED_CATALOG.length,15);
           for(const [group,count] of [['Lo-fi',4],['Cinematic',6],['Jazz Orchestra',2],['Classical',1],['Background',2]])assert.equal(context.window.ALLMED_CATALOG.filter(t=>t.group===group).length,count);
           for(const t of context.window.ALLMED_IMPORTED_TRACKS)assert.ok(existsSync(dir+decodeURIComponent(t.file)),t.file);
-          assert.match(home,/radio\.html\?v=group-1/);
+          assert.match(home,/radio\.html\?v=layout-2/);
           assert.match(player,/ALLMED_CATALOG/);
           assert.match(page,/ALLMED_CATALOG/);
           for(const track of context.window.ALLMED_PLAYLIST){
