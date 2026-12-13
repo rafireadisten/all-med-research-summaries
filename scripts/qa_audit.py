@@ -7,6 +7,7 @@ import html
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import tempfile
 from urllib import request
@@ -148,6 +149,7 @@ def workflow_record(run):
         'id', 'run_attempt', 'name', 'event', 'head_sha', 'head_branch', 'status',
         'conclusion', 'created_at', 'run_started_at', 'updated_at', 'html_url',
     )}
+    record['head_repository'] = (run.get('head_repository') or {}).get('full_name')
     record['actor'] = (run.get('actor') or {}).get('login')
     record['triggering_actor'] = (run.get('triggering_actor') or {}).get('login')
     return record
@@ -194,8 +196,54 @@ def summary(text):
     print(text)
 
 
+def repository_tips():
+    refs = git('for-each-ref', '--format=%(refname)%09%(objectname)', 'refs/remotes/origin/')
+    branches = {}
+    for line in refs.splitlines():
+        ref, oid = line.split(b'\t')
+        branch = os.fsdecode(ref).removeprefix('refs/remotes/origin/')
+        if branch not in {'HEAD', 'qa-ledger'}:
+            branches[branch] = oid.decode()
+    return branches
+
+
+def signal_heads(runs):
+    repo = os.environ['GITHUB_REPOSITORY'].casefold()
+    heads = {
+        run['head_sha'] for run in runs
+        if run['name'] in {'QA Branch Push Signal', 'Quality Assurance Audit'}
+        and run['event'] == 'push' and (run['head_repository'] or '').casefold() == repo
+    }
+    if os.environ.get('GITHUB_EVENT_NAME') == 'push':
+        payload = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_bytes())
+        heads.add(payload.get('after'))
+    return sorted(oid for oid in heads if isinstance(oid, str) and re.fullmatch(r'[0-9a-f]{40}', oid)
+                  and oid != '0' * 40)
+
+
+def observed_history(head, branches, runs, known):
+    tips = set(branches.values()) | {head}
+    missing = []
+    for oid in signal_heads(runs):
+        if oid in known or oid in tips:
+            continue
+        exists = subprocess.run(
+            ['git', 'cat-file', '-e', f'{oid}^{{commit}}'], stderr=subprocess.DEVNULL,
+        ).returncode == 0
+        if not exists:
+            exists = subprocess.run(
+                ['git', 'fetch', '--no-tags', 'origin', oid], stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            ).returncode == 0
+        if exists:
+            tips.add(oid)
+        else:
+            missing.append(oid)
+    commits = git('rev-list', '--reverse', '--date-order', *sorted(tips)).decode().splitlines()
+    return commits, missing
+
+
 def publish(head):
-    git('fsck', '--full', '--no-dangling', head)
     remote = git('ls-remote', '--refs', 'origin', LEDGER_REF).split()
     previous = remote[0].decode() if remote else None
     with tempfile.TemporaryDirectory(prefix='qa-audit-') as tmp:
@@ -208,16 +256,20 @@ def publish(head):
             manifest = read_manifest(directory)
         old_manifest = encode(manifest)
         known = {record['commit']: record for record in manifest['commits']}
+        branches = repository_tips()
+        runs = update_runs(manifest['workflow_runs'])
+        observed, missing = observed_history(head, branches, runs, known)
+        git('fsck', '--full', '--no-dangling', head)
         cache = {}
-        ordered = history(head)
-        for oid in ordered:
+        for oid in observed:
             if oid not in known:
                 known[oid] = commit_record(oid, cache)
-        # Retain observations from earlier default-branch histories after rewrites.
-        manifest['commits'] = list(known.values())
+        manifest['commits'] = sorted(known.values(), key=lambda item: item['committed_unix'])
         manifest['head'] = head
-        manifest['reachable_commits'] = ordered
-        manifest['workflow_runs'] = update_runs(manifest['workflow_runs'])
+        manifest['reachable_commits'] = history(head)
+        manifest['branch_heads'] = branches
+        manifest['unavailable_push_commits'] = missing
+        manifest['workflow_runs'] = runs
         if encode(manifest) == old_manifest:
             summary('### QA ledger is current\n')
             return
@@ -241,16 +293,16 @@ def ledger_readme(manifest):
         f"Verified default-branch tip [{manifest['head'][:12]}]({repo}/commit/{manifest['head']}).", '',
         'See [audit.json](audit.json) for complete commit, file and workflow records. '
         'Run `sha256sum -c audit.sha256` to check the manifest.', '',
-        '## Recent commits in parent-before-child order', '',
+        '## Recent commits across branches by commit time', '',
         '| Committed UTC | Commit | Author | Changed paths |', '| --- | --- | --- | ---: |',
     ]
-    reachable = set(manifest['reachable_commits'][-15:])
-    records = {record['commit']: record for record in manifest['commits'] if record['commit'] in reachable}
-    for oid in manifest['reachable_commits'][-15:]:
-        record = records[oid]
+    for record in manifest['commits'][-15:]:
+        oid = record['commit']
         committed = datetime.fromtimestamp(record['committed_unix'], timezone.utc).isoformat()
         lines.append(f'| {committed} | [{oid[:12]}]({repo}/commit/{oid}) | '
                      f'{table_cell(record["author"])} | {len(record["files"])} |')
+    if manifest.get('unavailable_push_commits'):
+        lines += ['', f"{len(manifest['unavailable_push_commits'])} observed push tips are unavailable from GitHub."]
     lines += ['', '## Recent workflow attempts in UTC', '',
               '| Started | Workflow | Run | Commit | State |', '| --- | --- | --- | --- | --- |']
     for run in manifest['workflow_runs'][-25:]:
