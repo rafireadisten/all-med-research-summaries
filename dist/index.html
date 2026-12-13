@@ -13,6 +13,10 @@
   <script src="site.js?v=title-menu-1" defer></script>
   <script src="briefs-app.js?v=written-brief-new-tab-1" defer></script>
   <script type="module" src="artwork.js?v=banner-click-to-play-1"></script>
+  <style>
+    /* Homepage-only breathing room above the fixed footer navigation. */
+    .home-page main { padding-bottom: calc(clamp(24rem, 55vh, 40rem) + env(safe-area-inset-bottom)); }
+  </style>
 </head>
 <body class="home-page">
   <a class="skip-link" href="#daily-audio">Skip to audio</a>
@@ -88,18 +92,6 @@
       </div>
     </section>
 
-    <section class="content-section" id="prototype" aria-labelledby="prototype-title">
-      <h2 id="prototype-title">Prototype</h2>
-      <p style="margin-top:.75rem;color:var(--muted)">Experimental All Medicine web applications. The published research and narration archive remains separate from prototype features.</p>
-      <details style="margin-top:1rem;padding:1rem;border:1px solid var(--line);background:var(--surface)">
-        <summary style="cursor:pointer;font-weight:700;color:var(--accent)">Explore prototype pages</summary>
-        <div style="display:grid;gap:1rem;margin-top:1rem">
-          <div><a href="prototype/index.html"><strong>Dual audio web app</strong></a><p>Front-page research briefs and a lower-right classical music widget.</p></div>
-          <div><a href="prototype/music.html"><strong>AM Music Player</strong></a><p>Experimental music playback and track selection.</p></div>
-          <div><a href="prototype/music-about.html"><strong>Music sources and credits</strong></a><p>Playback methods, recording sources and attribution.</p></div>
-        </div>
-      </details>
-    </section>
   </main>
 
   <nav class="bottom-nav" aria-label="Site navigation">
