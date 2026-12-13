@@ -94,7 +94,7 @@ function renderDayAudio(container, date) {
     ${written ? `<div class="audio-readalong">
       <h4>Highlighted date brief</h4>
       <p>${escapeHtml(written.summary)}</p>
-      <a class="audio-source" href="${escapeHtml(written.file)}">Read the written brief and references</a>
+      <a class="audio-source" href="${escapeHtml(written.file)}" target="_blank" rel="noopener">Read the written brief and references</a>
     </div>` : ""}`;
   const player = container.querySelector("audio");
   player?.addEventListener("error", () => {
