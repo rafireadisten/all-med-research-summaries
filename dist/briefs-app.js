@@ -10,6 +10,7 @@ const elevenLabsRecordings = new Set();
 const audioEntries = new Map();
 const weekDays = document.querySelector("#audio-week-days");
 const weekPlayer = document.querySelector("#audio-week-player");
+const textsOnly = document.body.classList.contains("texts-page");
 const briefPageSize = 6;
 let visibleBriefs = briefPageSize;
 let currentBriefRequest;
@@ -272,6 +273,7 @@ moreBriefs?.addEventListener("click", () => {
 loadBriefsData().then(loadedBriefs => {
   setBriefs(loadedBriefs);
   renderBriefs();
+  if (textsOnly) return [new Set(), null];
   return Promise.all([audioFiles, generatedBriefAudio]);
 }).then(([archivedAudio, generatedAudio]) => {
   const written = new Map(briefs.map(brief => [brief.id, brief]));

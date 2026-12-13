@@ -82,7 +82,7 @@ function audioControls(path, label) {
 document.querySelector("#search-form")?.addEventListener("submit", event => {
   event.preventDefault();
   const briefsFound = Number(document.querySelector("#brief-count").dataset.count);
-  const publicationsFound = Number(document.querySelector("#result-count").dataset.count);
+  const publicationsFound = Number(document.querySelector("#result-count")?.dataset.count);
   const showPublications = !briefsFound && publicationsFound;
   window.location.hash = showPublications ? "#evidence" : "#briefs";
   document.querySelector(showPublications ? "#publication-title" : "#brief-archive-title")

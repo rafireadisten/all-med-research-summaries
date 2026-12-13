@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read published All Medicine written evidence briefs and references.">
+  <meta property="og:title" content="Texts | All Medicine">
+  <meta property="og:description" content="Find written evidence briefs by date, topic, or edition.">
+  <meta name="theme-color" content="#101212">
+  <title>Texts | All Medicine</title>
+  <link rel="stylesheet" href="styles.css?v=join-1">
+  <script src="briefs.js?v=1861d8573f27" defer></script>
+  <script src="site.js?v=texts-1" defer></script>
+  <script src="briefs-app.js?v=texts-1" defer></script>
+</head>
+<body class="texts-page">
+  <a class="skip-link" href="#briefs">Skip to briefs</a>
+  <header class="site-header" id="top">
+    <div class="page-width header-inner">
+      <button class="brand" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-menu">All Medicine</button>
+      <a class="header-link" href="how.html">How</a>
+    </div>
+  </header>
+
+  <dialog id="site-menu" class="site-menu" aria-labelledby="site-menu-title">
+    <div class="site-menu-heading">
+      <h2 id="site-menu-title">All Medicine</h2>
+      <button class="dialog-close" type="button" aria-label="Close menu" autofocus>Close</button>
+    </div>
+    <nav aria-label="All Medicine menu">
+      <a href="./">Home</a>
+      <a href="./#daily-audio">Audio</a>
+      <a href="prototype/">Prototype</a>
+      <a href="texts.html" aria-current="page">Texts</a>
+      <a href="archive.html">Archive</a>
+      <a href="how.html">How</a>
+      <a href="join.html">Join</a>
+      <a href="join.html#contact">Contact</a>
+      <a href="about.html">About</a>
+    </nav>
+  </dialog>
+
+  <main class="page-width">
+    <header class="archive-intro">
+      <h1>Texts</h1>
+      <p>Read All Medicine evidence briefs and their references.</p>
+    </header>
+
+    <section class="search-panel" id="site-search" aria-labelledby="search-label">
+      <form id="search-form" role="search" aria-labelledby="search-label">
+        <label id="search-label" for="archive-search">Search written briefs</label>
+        <div class="search-control">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input id="archive-search" type="search" name="q" placeholder="Search by topic, date, or specialty" autocomplete="off">
+          <button class="button button-primary search-submit" type="submit">Search</button>
+        </div>
+      </form>
+      <div class="search-results" id="search-results" aria-live="polite" hidden>
+        <a id="search-brief-count" href="#briefs"></a>
+        <button class="text-button" id="clear-search" type="button">Clear search</button>
+      </div>
+    </section>
+
+    <noscript><p class="empty">Enable JavaScript to browse written briefs.</p></noscript>
+
+    <section class="content-section" id="briefs" aria-labelledby="brief-archive-title">
+      <header class="section-header">
+        <div>
+          <h2 id="brief-archive-title" tabindex="-1">Written briefs</h2>
+          <p>Browse by date or edition, or search for a topic.</p>
+        </div>
+        <label class="field" for="brief-type">
+          <span>Edition</span>
+          <select id="brief-type"><option value="">All editions</option></select>
+        </label>
+      </header>
+      <p id="brief-count" class="result-count"></p>
+      <div id="brief-grid" class="card-grid"></div>
+      <p id="brief-empty" class="empty" hidden>No matching briefs. Try another search or edition.</p>
+      <button id="more-briefs" class="button button-secondary more-button" type="button" hidden>Show more briefs</button>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="about">
+    <div class="page-width">
+      <strong>All Medicine</strong>
+      <p><a href="join.html">Join</a> · <a href="how.html">How</a> · <a href="about.html">About</a> · <a href="mailto:rafi@readisten.com">Contact: rafi@readisten.com</a></p>
+      <p>Educational evidence synthesis for clinicians and interested readers. Clinical decisions require the original sources and individual clinical judgment.</p>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Site navigation">
+    <a href="./">Home</a>
+    <a href="texts.html" aria-current="page">Texts</a>
+    <a href="archive.html">Archive</a>
+    <a href="about.html">About</a>
+    <a href="prototype/">Prototype</a>
+  </nav>
+
+  <dialog id="brief-dialog" aria-labelledby="brief-dialog-title">
+    <div class="dialog-bar"><button class="dialog-close" type="button" aria-label="Close brief">×</button></div>
+    <div id="brief-dialog-content" class="dialog-scroll"></div>
+  </dialog>
+</body>
+</html>
