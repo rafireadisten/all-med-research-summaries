@@ -719,5 +719,29 @@
     "provider": "ElevenLabs",
     "publication_status": "approved",
     "narration_mode": "full-text"
+  },
+  "monthly-2026-11": {
+    "file": "audio/monthly-2026-11-ace9b36462b9ea3b.mp3",
+    "fingerprint": "ace9b36462b9ea3b16c7c31886d4f7cffdccb9964aa5c2556cd25d2f1a14a352",
+    "source_sha256": "827f30471f86e6c9c5cc135dba1a2c1696b2707c1ce5bdf126df5a2c7e8de235",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "Article abstracts and official society summaries",
+      "review_date": "2026-12-13",
+      "reviewer": "AI source check",
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/43000001/",
+        "https://pubmed.ncbi.nlm.nih.gov/43082011/",
+        "https://pubmed.ncbi.nlm.nih.gov/41985132/",
+        "https://pubmed.ncbi.nlm.nih.gov/42998244/",
+        "https://newsroom.heart.org/news/intensive-blood-pressure-therapy-did-not-cut-cardiovascular-events-in-adults-with-diabetes",
+        "https://www.nejm.org/doi/10.1056/NEJMoa2609762",
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2608012",
+        "https://ginasthma.org/2026-gina-strategy-report/",
+        "https://pubmed.ncbi.nlm.nih.gov/41568624/"
+      ]
+    }
   }
 }
