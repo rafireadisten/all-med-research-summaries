@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Winter by the Fire — Version I",
+    "group": "Winter Holiday Jazz",
+    "file": "./music/media/winter-by-the-fire-01.mp3",
+    "duration": 180,
+    "source": "Imported MP3",
+    "style": "User-supplied recording"
+  },
+  {
+    "title": "Winter by the Fire — Version II",
+    "group": "Winter Holiday Jazz",
+    "file": "./music/media/winter-by-the-fire-02.mp3",
+    "duration": 180,
+    "source": "Imported MP3",
+    "style": "User-supplied recording"
+  },
+  {
+    "title": "Winter Waltz in Blue",
+    "group": "Winter Holiday Jazz",
+    "file": "./music/media/winter-waltz-in-blue.mp3",
+    "duration": 180,
+    "source": "Imported MP3",
+    "style": "User-supplied recording"
+  },
+  {
+    "title": "The Greatest Journey — Alternate",
+    "group": "Cinematic",
+    "file": "./music/media/the-greatest-journey-alternate.mp3",
+    "duration": 120,
+    "source": "Imported MP3",
+    "style": "User-supplied recording"
+  },
+  {
+    "title": "Make It Beautiful — Alternate",
+    "group": "Cinematic",
+    "file": "./music/media/make-it-beautiful-alternate.mp3",
+    "duration": 60,
+    "source": "Imported MP3",
+    "style": "User-supplied recording"
+  },
+  {
+    "title": "Make It Slowly",
+    "group": "Background",
+    "file": "./music/media/make-it-slowly.mp3",
+    "duration": 70,
+    "source": "Imported MP3",
+    "style": "User-supplied recording"
+  }
+]
