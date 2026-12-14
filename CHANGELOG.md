@@ -19,3 +19,7 @@ Deployment: https://github.com/rafireadisten/all-med-research-summaries/actions/
 - Added the verified 4-minute 34-second narration and download link (`73274c8`).
 - Added accessible quantitative charts for the three highest-scoring monthly selections and publisher figure links (`0fc2bcb`).
 - Confirmed all three source commits appear in the QA audit ledger. Public rendering was unconfirmed at the time of the graphics update.
+
+## 2026-12-13 — Regional homepage scenery
+
+Added 39 credited Wikimedia Commons landscape and townscape photographs across 19 Mid-Atlantic locations. The homepage selects a banner on reload.

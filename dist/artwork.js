@@ -1,3 +1,5 @@
+import { regionalScenery } from "./regional-scenery.js";
+
 const figure = document.querySelector(".hero-art");
 const image = figure.querySelector("img");
 const video = figure.querySelector("video");
@@ -25,6 +27,7 @@ const shareAlike = {
 };
 const artworks = [
   defaultArtwork,
+  ...regionalScenery,
   {
     file: "assets/cole-catskill-creek.webp",
     title: 'Study for "Catskill Creek"',
@@ -207,6 +210,7 @@ function selectBanner() {
 }
 
 const slide = selectBanner();
+if (slide.original) image.addEventListener("error", () => { image.src = slide.original; }, { once: true });
 image.src = slide.file;
 image.alt = slide.alt;
 source.href = slide.source;

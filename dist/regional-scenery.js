@@ -1,0 +1,470 @@
+export const regionalScenery = [
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Maryland_-_Great_Falls_-_NARA_-_23941085_%28cropped%29.jpg/960px-Maryland_-_Great_Falls_-_NARA_-_23941085_%28cropped%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/41/Maryland_-_Great_Falls_-_NARA_-_23941085_%28cropped%29.jpg",
+    "title": "Maryland Potomac · Great Falls from above",
+    "credit": "Unknown photographer · National Archives",
+    "source": "https://commons.wikimedia.org/wiki/File:Maryland_-_Great_Falls_-_NARA_-_23941085_%28cropped%29.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Great Falls from above, Maryland Potomac"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/ViewfromOlmstedIslandSouthFootBridge.jpg/960px-ViewfromOlmstedIslandSouthFootBridge.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/ViewfromOlmstedIslandSouthFootBridge.jpg",
+    "title": "Maryland Potomac · Potomac rapids at Olmsted Island",
+    "credit": "Tangy-Finance12",
+    "source": "https://commons.wikimedia.org/wiki/File:ViewfromOlmstedIslandSouthFootBridge.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "alt": "Potomac rapids at Olmsted Island, Maryland Potomac"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Potomac_Great_Falls_panorama_%28from_Maryland%29.jpg/960px-Potomac_Great_Falls_panorama_%28from_Maryland%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/70/Potomac_Great_Falls_panorama_%28from_Maryland%29.jpg",
+    "title": "Maryland Potomac · Great Falls panorama",
+    "credit": "Wiki.edoardo",
+    "source": "https://commons.wikimedia.org/wiki/File:Potomac_Great_Falls_panorama_%28from_Maryland%29.jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alt": "Great Falls panorama, Maryland Potomac"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Hains_Point_seen_from_across_the_Channel.jpg/960px-Hains_Point_seen_from_across_the_Channel.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Hains_Point_seen_from_across_the_Channel.jpg",
+    "title": "Washington DC Potomac · Hains Point across the channel",
+    "credit": "Ser Amantio di Nicolao",
+    "source": "https://commons.wikimedia.org/wiki/File:Hains_Point_seen_from_across_the_Channel.jpg",
+    "license": {
+      "label": "CC BY 3.0",
+      "href": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "alt": "Hains Point across the channel, Washington DC Potomac"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/EastPotomacParkAerial1935.jpg/960px-EastPotomacParkAerial1935.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/EastPotomacParkAerial1935.jpg",
+    "title": "Washington DC Potomac · East Potomac Park from the air, 1935",
+    "credit": "Photo Section, Bolling Field [Air Force base]",
+    "source": "https://commons.wikimedia.org/wiki/File:EastPotomacParkAerial1935.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "East Potomac Park from the air, 1935, Washington DC Potomac"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Falls_timelapse.jpg/960px-Falls_timelapse.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/Falls_timelapse.jpg",
+    "title": "Virginia Potomac · Cascades at Great Falls",
+    "credit": "Cfschris",
+    "source": "https://commons.wikimedia.org/wiki/File:Falls_timelapse.jpg",
+    "license": {
+      "label": "CC BY 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "alt": "Cascades at Great Falls, Virginia Potomac"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Great_falls_wide.jpg/960px-Great_falls_wide.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/Great_falls_wide.jpg",
+    "title": "Virginia Potomac · Rock ledges and rapids at Great Falls",
+    "credit": "Bpiereck at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_falls_wide.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Rock ledges and rapids at Great Falls, Virginia Potomac"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Boathouse_Row-wide.JPG/960px-Boathouse_Row-wide.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Boathouse_Row-wide.JPG",
+    "title": "Philadelphia · Boathouse Row along the Schuylkill",
+    "credit": "Jeffrey M. Vinocur",
+    "source": "https://commons.wikimedia.org/wiki/File:Boathouse_Row-wide.JPG",
+    "license": {
+      "label": "CC BY 2.5",
+      "href": "https://creativecommons.org/licenses/by/2.5"
+    },
+    "alt": "Boathouse Row along the Schuylkill, Philadelphia"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/A358%2C_Philadelphia%2C_Pennsylvania%2C_USA%2C_Boathouse_Row_at_night%2C_2009.JPG/960px-A358%2C_Philadelphia%2C_Pennsylvania%2C_USA%2C_Boathouse_Row_at_night%2C_2009.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/A358%2C_Philadelphia%2C_Pennsylvania%2C_USA%2C_Boathouse_Row_at_night%2C_2009.JPG",
+    "title": "Philadelphia · Boathouse Row after dark",
+    "credit": "Brian W. Schaller",
+    "source": "https://commons.wikimedia.org/wiki/File:A358%2C_Philadelphia%2C_Pennsylvania%2C_USA%2C_Boathouse_Row_at_night%2C_2009.JPG",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Boathouse Row after dark, Philadelphia"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Carnegie_Lake_filtered.jpg/960px-Carnegie_Lake_filtered.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Carnegie_Lake_filtered.jpg",
+    "title": "Princeton NJ · Lake Carnegie and Cleveland Tower",
+    "credit": "Cholmes75",
+    "source": "https://commons.wikimedia.org/wiki/File:Carnegie_Lake_filtered.jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "alt": "Lake Carnegie and Cleveland Tower, Princeton NJ"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Princeton_Battlefield_State_Park_%28Princeton%2C_NJ%29.JPG/960px-Princeton_Battlefield_State_Park_%28Princeton%2C_NJ%29.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/36/Princeton_Battlefield_State_Park_%28Princeton%2C_NJ%29.JPG",
+    "title": "Princeton NJ · Colonnade at Princeton Battlefield",
+    "credit": "Daderot",
+    "source": "https://commons.wikimedia.org/wiki/File:Princeton_Battlefield_State_Park_%28Princeton%2C_NJ%29.JPG",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "alt": "Colonnade at Princeton Battlefield, Princeton NJ"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Wrightstown%2C_NJ_%283%29.jpg/960px-Wrightstown%2C_NJ_%283%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Wrightstown%2C_NJ_%283%29.jpg",
+    "title": "Wrightstown NJ · Downtown Wrightstown",
+    "credit": "Mr. Matté",
+    "source": "https://commons.wikimedia.org/wiki/File:Wrightstown%2C_NJ_%283%29.jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alt": "Downtown Wrightstown, Wrightstown NJ"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/2018-05-23_12_05_11_View_north_along_New_Jersey_State_Route_68_between_Juliustown_Road_and_Technology_Drive_in_Wrightstown%2C_Burlington_County%2C_New_Jersey.jpg/960px-2018-05-23_12_05_11_View_north_along_New_Jersey_State_Route_68_between_Juliustown_Road_and_Technology_Drive_in_Wrightstown%2C_Burlington_County%2C_New_Jersey.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/2018-05-23_12_05_11_View_north_along_New_Jersey_State_Route_68_between_Juliustown_Road_and_Technology_Drive_in_Wrightstown%2C_Burlington_County%2C_New_Jersey.jpg",
+    "title": "Wrightstown NJ · Fields along Route 68",
+    "credit": "Famartin",
+    "source": "https://commons.wikimedia.org/wiki/File:2018-05-23_12_05_11_View_north_along_New_Jersey_State_Route_68_between_Juliustown_Road_and_Technology_Drive_in_Wrightstown%2C_Burlington_County%2C_New_Jersey.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "alt": "Fields along Route 68, Wrightstown NJ"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Georgetown_Waterfront_Park_-_Washington%2C_D.C..jpg/960px-Georgetown_Waterfront_Park_-_Washington%2C_D.C..jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Georgetown_Waterfront_Park_-_Washington%2C_D.C..jpg",
+    "title": "Georgetown DC · Georgetown Waterfront Park",
+    "credit": "AgnosticPreachersKid",
+    "source": "https://commons.wikimedia.org/wiki/File:Georgetown_Waterfront_Park_-_Washington%2C_D.C..jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alt": "Georgetown Waterfront Park, Georgetown DC"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Washington_Harbour_view_%28cropped%29.JPG/960px-Washington_Harbour_view_%28cropped%29.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Washington_Harbour_view_%28cropped%29.JPG",
+    "title": "Georgetown DC · Washington Harbour along the Potomac",
+    "credit": "AgnosticPreachersKid",
+    "source": "https://commons.wikimedia.org/wiki/File:Washington_Harbour_view_%28cropped%29.JPG",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alt": "Washington Harbour along the Potomac, Georgetown DC"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/New_Croton_Dam_from_below.jpg/960px-New_Croton_Dam_from_below.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/91/New_Croton_Dam_from_below.jpg",
+    "title": "Westchester NY · New Croton Dam",
+    "credit": "Kherde56",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Croton_Dam_from_below.jpg",
+    "license": {
+      "label": "CC BY-SA 2.5",
+      "href": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    "alt": "New Croton Dam, Westchester NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pocantico_River_with_stone_bridge_in_Rockefeller_State_Park_Preserve%2C_Sleepy_Hollow%2C_NY.jpg/960px-Pocantico_River_with_stone_bridge_in_Rockefeller_State_Park_Preserve%2C_Sleepy_Hollow%2C_NY.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/51/Pocantico_River_with_stone_bridge_in_Rockefeller_State_Park_Preserve%2C_Sleepy_Hollow%2C_NY.jpg",
+    "title": "Westchester NY · Stone bridge on the Pocantico River",
+    "credit": "Daniel Case",
+    "source": "https://commons.wikimedia.org/wiki/File:Pocantico_River_with_stone_bridge_in_Rockefeller_State_Park_Preserve%2C_Sleepy_Hollow%2C_NY.jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alt": "Stone bridge on the Pocantico River, Westchester NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Mohonk_Mountain_House_2011_View_of_Mohonk_Lake_from_One_Hiking_Trail_FRD_3247.jpg/960px-Mohonk_Mountain_House_2011_View_of_Mohonk_Lake_from_One_Hiking_Trail_FRD_3247.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Mohonk_Mountain_House_2011_View_of_Mohonk_Lake_from_One_Hiking_Trail_FRD_3247.jpg",
+    "title": "Ulster County NY · Lake Mohonk from the hillside",
+    "credit": "Fred Hsu on en.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Mohonk_Mountain_House_2011_View_of_Mohonk_Lake_from_One_Hiking_Trail_FRD_3247.jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alt": "Lake Mohonk from the hillside, Ulster County NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Ashokan_Reservoir_and_Burroughs_Range.jpg/960px-Ashokan_Reservoir_and_Burroughs_Range.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ashokan_Reservoir_and_Burroughs_Range.jpg",
+    "title": "Ulster County NY · Ashokan Reservoir and the Burroughs Range",
+    "credit": "Daniel Case",
+    "source": "https://commons.wikimedia.org/wiki/File:Ashokan_Reservoir_and_Burroughs_Range.jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alt": "Ashokan Reservoir and the Burroughs Range, Ulster County NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Gantry_Plaza_State_Park_Long_Island_City_01_%289431668991%29.jpg/960px-Gantry_Plaza_State_Park_Long_Island_City_01_%289431668991%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Gantry_Plaza_State_Park_Long_Island_City_01_%289431668991%29.jpg",
+    "title": "Queens NY · Gantry Plaza waterfront",
+    "credit": "Joe Mabel from Seattle, US",
+    "source": "https://commons.wikimedia.org/wiki/File:Gantry_Plaza_State_Park_Long_Island_City_01_%289431668991%29.jpg",
+    "license": {
+      "label": "CC BY-SA 2.0",
+      "href": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "alt": "Gantry Plaza waterfront, Queens NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Flushing_Meadows%E2%80%93Corona_Park.jpg/960px-Flushing_Meadows%E2%80%93Corona_Park.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Flushing_Meadows%E2%80%93Corona_Park.jpg",
+    "title": "Queens NY · Flushing Meadows–Corona Park",
+    "credit": "Patrick Stahl",
+    "source": "https://commons.wikimedia.org/wiki/File:Flushing_Meadows%E2%80%93Corona_Park.jpg",
+    "license": {
+      "label": "CC BY-SA 2.0",
+      "href": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "alt": "Flushing Meadows–Corona Park, Queens NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/View_of_Brooklyn_Bridge_Park_from_Manhattan_Bridge.jpg/960px-View_of_Brooklyn_Bridge_Park_from_Manhattan_Bridge.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/View_of_Brooklyn_Bridge_Park_from_Manhattan_Bridge.jpg",
+    "title": "Brooklyn NY · Brooklyn Bridge Park from the Manhattan Bridge",
+    "credit": "Wgreaves",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Brooklyn_Bridge_Park_from_Manhattan_Bridge.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "alt": "Brooklyn Bridge Park from the Manhattan Bridge, Brooklyn NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Prospect_Park_New_York_October_2015_003.jpg/960px-Prospect_Park_New_York_October_2015_003.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Prospect_Park_New_York_October_2015_003.jpg",
+    "title": "Brooklyn NY · Autumn at Prospect Park",
+    "credit": "King of Hearts",
+    "source": "https://commons.wikimedia.org/wiki/File:Prospect_Park_New_York_October_2015_003.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "alt": "Autumn at Prospect Park, Brooklyn NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Central_Park_-_The_Pond_%2848377220157%29.jpg/960px-Central_Park_-_The_Pond_%2848377220157%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/Central_Park_-_The_Pond_%2848377220157%29.jpg",
+    "title": "Manhattan NY · The Pond in Central Park",
+    "credit": "Ajay Suresh from New York, NY, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_Park_-_The_Pond_%2848377220157%29.jpg",
+    "license": {
+      "label": "CC BY 2.0",
+      "href": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "alt": "The Pond in Central Park, Manhattan NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bow_Bridge_in_Central_Park_on_Thanksgiving_2010.jpg/960px-Bow_Bridge_in_Central_Park_on_Thanksgiving_2010.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bow_Bridge_in_Central_Park_on_Thanksgiving_2010.jpg",
+    "title": "Manhattan NY · Bow Bridge in autumn",
+    "credit": "Bryan Schorn",
+    "source": "https://commons.wikimedia.org/wiki/File:Bow_Bridge_in_Central_Park_on_Thanksgiving_2010.jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alt": "Bow Bridge in autumn, Manhattan NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Peninsula_Blvd_in_Hempstead_Lake_State_Park.jpg/960px-Peninsula_Blvd_in_Hempstead_Lake_State_Park.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Peninsula_Blvd_in_Hempstead_Lake_State_Park.jpg",
+    "title": "Nassau County NY · Peninsula Boulevard at Hempstead Lake State Park",
+    "credit": "Cubsguy1969",
+    "source": "https://commons.wikimedia.org/wiki/File:Peninsula_Blvd_in_Hempstead_Lake_State_Park.jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alt": "Peninsula Boulevard at Hempstead Lake State Park, Nassau County NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TownOfHempsteadHall.jpg/960px-TownOfHempsteadHall.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/TownOfHempsteadHall.jpg",
+    "title": "Nassau County NY · Hempstead Town Hall",
+    "credit": "Meadowbrook at en.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:TownOfHempsteadHall.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Hempstead Town Hall, Nassau County NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Old_Westbury_Gardens_in_winter_2025.jpg/960px-Old_Westbury_Gardens_in_winter_2025.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/Old_Westbury_Gardens_in_winter_2025.jpg",
+    "title": "Gold Coast NY · Old Westbury Gardens in winter",
+    "credit": "Hayden Soloviev",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Westbury_Gardens_in_winter_2025.jpg",
+    "license": {
+      "label": "CC BY 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "alt": "Old Westbury Gardens in winter, Gold Coast NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/CoeHall5579.JPG/960px-CoeHall5579.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/CoeHall5579.JPG",
+    "title": "Gold Coast NY · Coe Hall at Planting Fields",
+    "credit": "GK tramrunner229",
+    "source": "https://commons.wikimedia.org/wiki/File:CoeHall5579.JPG",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "alt": "Coe Hall at Planting Fields, Gold Coast NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Patchogue_River.jpg/960px-Patchogue_River.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Patchogue_River.jpg",
+    "title": "Patchogue NY · Boats on the Patchogue River",
+    "credit": "Praiseandworship at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Patchogue_River.jpg",
+    "license": {
+      "label": "CC BY 3.0",
+      "href": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "alt": "Boats on the Patchogue River, Patchogue NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Fishing_on_Patchogue_River.JPG/960px-Fishing_on_Patchogue_River.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Fishing_on_Patchogue_River.JPG",
+    "title": "Patchogue NY · Fishing on the Patchogue River",
+    "credit": "Praiseandworship at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Fishing_on_Patchogue_River.JPG",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Fishing on the Patchogue River, Patchogue NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Montauk_Lighthouse%2C_New_York.png/960px-Montauk_Lighthouse%2C_New_York.png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Montauk_Lighthouse%2C_New_York.png",
+    "title": "Hamptons NY · Montauk Point Lighthouse",
+    "credit": "Hayden Soloviev",
+    "source": "https://commons.wikimedia.org/wiki/File:Montauk_Lighthouse%2C_New_York.png",
+    "license": {
+      "label": "CC BY 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "alt": "Montauk Point Lighthouse, Hamptons NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Old_Hook_Mill_in_East_Hampton_1.jpg/960px-Old_Hook_Mill_in_East_Hampton_1.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Old_Hook_Mill_in_East_Hampton_1.jpg",
+    "title": "Hamptons NY · Hook Windmill in East Hampton",
+    "credit": "Rhododendrites",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Hook_Mill_in_East_Hampton_1.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "alt": "Hook Windmill in East Hampton, Hamptons NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Stony_Brook_Grist_Mill.jpg/960px-Stony_Brook_Grist_Mill.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Stony_Brook_Grist_Mill.jpg",
+    "title": "Stony Brook NY · Stony Brook Grist Mill",
+    "credit": "Traitor",
+    "source": "https://commons.wikimedia.org/wiki/File:Stony_Brook_Grist_Mill.jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alt": "Stony Brook Grist Mill, Stony Brook NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/WestMeadowBeach_02.jpg/960px-WestMeadowBeach_02.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/WestMeadowBeach_02.jpg",
+    "title": "Stony Brook NY · West Meadow Beach",
+    "credit": "CWii",
+    "source": "https://commons.wikimedia.org/wiki/File:WestMeadowBeach_02.jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "alt": "West Meadow Beach, Stony Brook NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Aerial_photograph_of_Long_Beach%2C_NY_and_environs_from_the_WSW.jpg/960px-Aerial_photograph_of_Long_Beach%2C_NY_and_environs_from_the_WSW.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Aerial_photograph_of_Long_Beach%2C_NY_and_environs_from_the_WSW.jpg",
+    "title": "Long Beach NY · Long Beach from above",
+    "credit": "Christopher Michel",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Long_Beach%2C_NY_and_environs_from_the_WSW.jpg",
+    "license": {
+      "label": "CC BY 2.0",
+      "href": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "alt": "Long Beach from above, Long Beach NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Long_Beach%2C_NY_boardwalk_at_sunset.jpg/960px-Long_Beach%2C_NY_boardwalk_at_sunset.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Long_Beach%2C_NY_boardwalk_at_sunset.jpg",
+    "title": "Long Beach NY · Boardwalk at sunset",
+    "credit": "kolikzuz",
+    "source": "https://commons.wikimedia.org/wiki/File:Long_Beach%2C_NY_boardwalk_at_sunset.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "alt": "Boardwalk at sunset, Long Beach NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Rooftop_view_of_Far_Rockaway.jpg/960px-Rooftop_view_of_Far_Rockaway.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Rooftop_view_of_Far_Rockaway.jpg",
+    "title": "Far Rockaway NY · Far Rockaway from the rooftops",
+    "credit": "Arachniphobe",
+    "source": "https://commons.wikimedia.org/wiki/File:Rooftop_view_of_Far_Rockaway.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "alt": "Far Rockaway from the rooftops, Far Rockaway NY"
+  },
+  {
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Bayswater_Point_State_Park.jpg/960px-Bayswater_Point_State_Park.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/41/Bayswater_Point_State_Park.jpg",
+    "title": "Far Rockaway NY · Bayswater Point State Park",
+    "credit": "Rublov",
+    "source": "https://commons.wikimedia.org/wiki/File:Bayswater_Point_State_Park.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "alt": "Bayswater Point State Park, Far Rockaway NY"
+  }
+];
