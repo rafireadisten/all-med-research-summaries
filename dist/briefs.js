@@ -545,5 +545,24 @@ window.BRIEFS = [
   ],
   "file": "briefs/monthly-2026-11.txt",
   "audio": null
+},
+{
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 14, 2026",
+  "summary": "Integrating BP care into HIV visits, automated insulin delivery for older adults with type 1 diabetes, ulcerative colitis treatment targets, red-cell exchange in high-risk sickle cell disease, and U.S. influenza surveillance.",
+  "topics": [
+    "Primary care",
+    "Diabetes",
+    "Cardiology",
+    "Critical care",
+    "Gastroenterology",
+    "Nephrology",
+    "Hematology",
+    "Influenza"
+  ],
+  "file": "briefs/2026-12-14.txt",
+  "audio": null
 }
 ];

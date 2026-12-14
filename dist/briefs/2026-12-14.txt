@@ -1,0 +1,267 @@
+Family Medicine Evidence Brief — Monday, December 14, 2026
+All Medicine | Open Medicine Publication Reviews
+
+This edition was reviewed using AI against accessible original-study abstracts, selected full-text material and official CDC reports. Article footers specify the material actually checked. Archive screening covered all 47 files listed in the public GitHub index at review time, including older editions and compilations. Candidate checks used DOI, PMID, title, source links and related reports where available. Unindexed chat editions could not be checked. The first-publication window began August 16, 2026. Within general medicine, two selections were outpatient and one inpatient. Citation impact could not be verified comparably across this edition, so its single article score uses the documented clinical rubric. No study was included to fill a time target.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+JAMA Network Open — MAP-IT hypertension care in HIV clinics
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Primary Care | Subspecialty: Hypertension and HIV care
+First publication or bulletin date: 2026-12-11
+BLUF: A nurse-led hypertension protocol was widely adopted during routine HIV care. External coaching added a modest reduction in systolic pressure.
+PICO-T: Population: Adults with HIV and uncontrolled hypertension at 30 Nigerian primary care centers | Intervention: Nurse-led protocol with practice facilitation | Control: The same protocol implemented without external coaching | Outcomes: Protocol adoption and BP at 12 months | Trial type: Stepped-wedge cluster randomized trial
+Exact quantitative data: 954 adults. Adoption 98.8% without coaching vs 99.6% with it (adjusted difference +0.8 percentage points, 95% CI −1.57 to 3.13). Mean systolic BP 127.4 vs 124.7 mm Hg, adjusted difference −2.84 mm Hg (95% CI −4.68 to −1.00). BP control 85.3% vs 90.6%. The authors reported no adverse effect on HIV viral suppression.
+Approximate quantitative data: Nearly every eligible patient received the protocol in either approach. Coaching added about 3 mm Hg of systolic BP lowering.
+Quantitative clinical recall: Train and equip the clinic team to act on elevated BP during the HIV visit, and consider where extra coaching could address a measurable gap.
+Practice implications and limitations: Both groups implemented an active program, so the randomized contrast chiefly informs the decision to add facilitation. Check local prescribing authority, access to medicines and follow-up capacity before adapting the program. The setting was primary care in Nigeria.
+All Med Influence Score: 7.7/10
+Direct references: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857920
+Verification: V1 | Source access: publisher methods and results excerpts | References: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857920 | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+JAMA Network Open — BETTER education and telecare for acute musculoskeletal pain
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Primary Care | Subspecialty: Musculoskeletal pain
+First publication or bulletin date: 2026-12-01
+BLUF: Video education, with or without added telecare, did not clearly reduce pain over six months in adults aged at least 50 after emergency or urgent care evaluation.
+PICO-T: Population: Adults aged ≥50 with acute musculoskeletal pain | Intervention: Interactive video alone or video plus nurse telecare and primary care communication | Control: Usual care | Outcomes: Brief Pain Inventory scores over 6 months | Trial type: Three-arm randomized trial
+Exact quantitative data: 330 patients: 111 usual care, 107 video, 112 full intervention. The primary comparison was nonsignificant. Mean six-month total scores were 2.84, 2.35 and 2.22, respectively. Adjusted differences vs usual care −0.55 (95% CI −1.14 to 0.04) and −0.58 (−1.17 to 0.00). Arm-level harms not verified.
+Approximate quantitative data: Differences at six months were about half a point and compatible with little or no benefit.
+Quantitative clinical recall: Provide education as an adjunct and give the patient a clear route to reassessment for persistent or worsening symptoms.
+Practice implications and limitations: The analysis combining both interventions was post hoc. Different telecare models and higher-risk injuries were outside the inference from this trial.
+All Med Influence Score: 7.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43117733/ | https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857181
+Verification: V1 | Source access: original indexed abstract and publisher summary | References: https://pubmed.ncbi.nlm.nih.gov/43117733/ | https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857181 | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+Hospital Medicine
+
+Frontiers in Public Health — Functional assessment at discharge for older inpatients
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hospital Medicine | Subspecialty: Geriatric transitions of care
+First publication or bulletin date: 2026-10-16
+BLUF: A structured discharge assessment reduced measured functional decline at three months in one small trial.
+PICO-T: Population: Geriatric inpatients | Intervention: WHO Integrated Care for Older People-based discharge planning plus routine care | Control: Routine care | Outcomes: Intrinsic capacity at 3 months | Trial type: Randomized trial
+Exact quantitative data: 112 randomized, 108 completed follow-up. Mean decline was 1.2 vs 3.1 on the study composite (difference −1.9, 95% CI −2.5 to −1.3; P<.001). Sensory function did not differ (P=.267). Comparative harms and readmission estimates were not verified.
+Approximate quantitative data: Decline on the study composite was about 2 points less with structured discharge planning.
+Quantitative clinical recall: For vulnerable older adults, use the discharge handoff to name who will address mobility, nutrition, cognition and mood needs.
+Practice implications and limitations: Small single-center study with a composite functional measure. The evidence does not establish an effect on readmissions or institutionalization.
+All Med Influence Score: 7.0/10
+Direct references: https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1838558/full | https://pubmed.ncbi.nlm.nih.gov/42964026/
+Verification: V1 | Source access: publisher methods and results excerpts and indexed abstract | References: https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1838558/full | https://pubmed.ncbi.nlm.nih.gov/42964026/ | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+2. Emergency Medicine
+
+Clinical Practice and Cases in Emergency Medicine — A retrocaval ureter behind unexplained hydronephrosis
+CROSS-SETTING | EDUCATIONAL CASE
+General specialty: Emergency Medicine | Subspecialty: Abdominal and urologic emergencies
+First publication or bulletin date: 2026-10-27
+BLUF: Point-of-care ultrasound showed hydronephrosis in a patient with abdominal pain and a normal urinalysis. Follow-up imaging uncovered a structural obstruction.
+PICO-T: Not applicable — case report
+Exact quantitative data: One 30-year-old patient with 2 days of pain, normal vital signs and creatinine 66 µmol/L. Formal ultrasound at 2 weeks showed right hydronephrosis and hydroureter. The renal pelvis measured 2.2 cm on CT. No diagnostic accuracy or comparative outcome estimate is possible.
+Approximate quantitative data: A stable patient with a short history of pain still had an anatomic obstruction.
+Quantitative clinical recall: Document and track the plan for unexplained hydronephrosis when discharging a stable patient.
+Practice implications and limitations: The ED arranged outpatient imaging. CT identified a retrocaval ureter, and renography showed preserved function with delayed drainage. Urology repaired the ureter and placed a stent. A single case cannot establish disposition criteria. Infection with obstruction, acute kidney injury and uncontrolled symptoms require distinct evaluation.
+All Med Influence Score: 5.6/10
+Direct references: https://escholarship.org/content/qt7xd4v36t/qt7xd4v36t.pdf | https://pubmed.ncbi.nlm.nih.gov/43014355/
+Verification: V1 | Source access: full-text case report and electronic publication metadata | References: https://escholarship.org/content/qt7xd4v36t/qt7xd4v36t.pdf | https://pubmed.ncbi.nlm.nih.gov/43014355/ | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+3. Cardiology Research
+
+Nature Medicine — EPIDAURUS antiplatelet escalation with a DOAC after ACS
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Acute coronary syndrome and antithrombotic therapy
+First publication or bulletin date: 2026-08-29
+BLUF: In patients with atrial fibrillation after acute coronary syndrome, routine prasugrel or ticagrelor plus a DOAC showed no clear ischemic benefit and produced a bleeding signal.
+PICO-T: Population: Patients with atrial fibrillation and ACS | Intervention: DOAC plus prasugrel or ticagrelor for one month | Control: DOAC plus clopidogrel and in-hospital aspirin | Outcomes: Hierarchical ischemic efficacy and bleeding or death at 6 weeks | Trial type: Open-label randomized trial
+Exact quantitative data: 602 of 1,474 planned participants were enrolled before stopping. Six-week efficacy win-loss ratio 1.19 (95% CI 0.61–2.32; P=.610). Safety win-loss ratio 0.66 (95% CI 0.39–1.11; reported P for noninferiority .713). Exploratory bleeding endpoints favored the comparator.
+Approximate quantitative data: The trial stopped after enrollment reached about two-fifths of target. The ischemic result was imprecise and bleeding was concerning.
+Quantitative clinical recall: Reconcile the indication and intended stop date of each antithrombotic with cardiology before changing a post-ACS regimen.
+Practice implications and limitations: Early termination, few events and a modified analysis plan limit inference. Aspirin use differed by strategy, and the primary testing hierarchy makes subsequent safety analyses exploratory.
+All Med Influence Score: 8.3/10
+Direct references: https://www.nature.com/articles/s41591-026-04629-7.pdf | https://pubmed.ncbi.nlm.nih.gov/42668287/
+Verification: V1 | Source access: publisher full-text primary analyses and indexed publication date | References: https://www.nature.com/articles/s41591-026-04629-7.pdf | https://pubmed.ncbi.nlm.nih.gov/42668287/ | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+4. Intensive Care Research
+
+CHEST — Oxygen support immediately after extubation in trauma patients
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Extubation and respiratory support
+First publication or bulletin date: 2026-12-04
+BLUF: After a successful spontaneous breathing trial, routine CPAP or high-flow nasal oxygen did not clearly reduce 72-hour reintubation vs facemask oxygen in this trauma ICU.
+PICO-T: Population: Mechanically ventilated adults with trauma ready for extubation | Intervention: Immediate CPAP or high-flow nasal cannula | Control: Conventional facemask oxygen | Outcomes: Reintubation within 72 hours | Trial type: Single-center pragmatic randomized trial
+Exact quantitative data: 453 randomized. Reintubation was 10/149 (6.7%) with conventional oxygen, 10/153 (6.5%) with CPAP and 15/151 (9.9%) with high flow (P=.46). Differences vs conventional oxygen −0.2 percentage points (95% CI −5.8 to 5.4) and +3.2 points (−3.0 to 9.5), respectively.
+Approximate quantitative data: About 7 in 100 were reintubated with conventional oxygen or CPAP and 10 in 100 with high flow. The estimates allow benefit or harm.
+Quantitative clinical recall: Choose oxygen support by post-extubation risk and response, with a clear monitoring and escalation plan.
+Practice implications and limitations: The single-center trial had few events and cannot establish equivalence. The findings cannot replace evidence for other ICU populations or specific indications for noninvasive ventilation.
+All Med Influence Score: 7.2/10
+Direct references: https://journal.chestnet.org/article/S0012-3692%2826%2907113-8/fulltext | https://pubmed.ncbi.nlm.nih.gov/43139269/
+Verification: V1 | Source access: publisher and indexed original trial abstracts | References: https://journal.chestnet.org/article/S0012-3692%2826%2907113-8/fulltext | https://pubmed.ncbi.nlm.nih.gov/43139269/ | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+5. Diabetes Research
+
+Diabetes Technology & Therapeutics — Automated insulin delivery in older adults with type 1 diabetes
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Diabetes management
+First publication or bulletin date: 2026-11-27
+BLUF: Hybrid closed-loop insulin delivery increased time in tight glucose range without worsening sensor-detected hypoglycemia in a pooled analysis of older pump users.
+PICO-T: Population: Adults aged ≥60 with type 1 diabetes | Intervention: Hybrid closed-loop delivery | Control: Sensor-augmented pump | Outcomes: Time in tight range (70–140 mg/dL) and hypoglycemia for 12–16 weeks per treatment | Trial type: Participant-level analysis of three randomized crossover trials
+Exact quantitative data: 149 adults. Mean time in tight range 50% vs 42%, estimated difference 7.1 percentage points (95% CI 6.0–8.3; P<.001). Sensor-detected hypo- and hyperglycemia both decreased. Severe event counts were not verified in the visible abstract.
+Approximate quantitative data: Approximately 100 additional minutes per day in range, calculated from the adjusted estimate.
+Quantitative clinical recall: Offer a diabetes technology review to older adults using pumps who have recurrent lows or substantial glucose excursions.
+Practice implications and limitations: Pump-capable participants and short treatment periods limit generalizability. Discuss device training, caregiver preferences and individualized glycemic targets. The analysis does not establish long-term severe event rates.
+All Med Influence Score: 8.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43104671/
+Verification: V1 | Source access: indexed original abstract and methods | References: https://pubmed.ncbi.nlm.nih.gov/43104671/ | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+Vascular Surgery Research
+
+Journal of Vascular Surgery — Antiplatelet regimens around carotid endarterectomy
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Vascular Medicine | Subspecialty: Carotid revascularization
+First publication or bulletin date: 2026-11-25
+BLUF: Registry data found fewer in-hospital strokes or deaths with clopidogrel-containing regimens, with a bleeding trade-off for dual therapy.
+PICO-T: Population: Patients undergoing carotid endarterectomy in the Vascular Quality Initiative | Intervention: Clopidogrel alone or dual antiplatelet therapy among preoperative exposures | Control: Aspirin alone | Outcomes: In-hospital stroke or death and bleeding | Trial type: Retrospective weighted registry cohort
+Exact quantitative data: 195,619 operations. Unadjusted stroke/death 1.3% with aspirin, 1.2% clopidogrel alone and 1.2% dual therapy. Adjusted RR vs aspirin 0.81 (95% CI 0.67–0.97) and 0.79 (0.72–0.87), respectively. Adjusted bleeding RR 1.22 (1.00–1.48) and 1.49 (1.35–1.66), respectively.
+Approximate quantitative data: About 1 in 100 had an in-hospital stroke or died across common regimens. Dual therapy had about 50% greater adjusted relative bleeding risk.
+Quantitative clinical recall: Document symptom status and ask the surgeon to reconcile the existing antiplatelet indication with the perioperative plan.
+Practice implications and limitations: Assignment was nonrandom. Treatment indications and practice changes over the registry period may confound results. Absolute drug effects and NNT cannot be derived from these associations.
+All Med Influence Score: 7.1/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43085635/
+Verification: V1 | Source access: indexed original abstract, registry methods and adjusted results | References: https://pubmed.ncbi.nlm.nih.gov/43085635/ | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+Pulmonary Research
+
+Evidence gap: No pivotal nonduplicative eligible study was verified in the sources checked. PERFORM appeared December 12, pulmonary sarcoidosis December 11, and tozorakimab in the retrospective archive. The December pulmonary rehabilitation paper was first published July 30, outside the window.
+
+Neurology Research
+
+The Lancet — REMODEL-1 and REMODEL-2 in relapsing multiple sclerosis
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Neurology | Subspecialty: Multiple sclerosis
+First publication or bulletin date: 2026-10-23
+BLUF: Remibrutinib reduced relapses versus teriflunomide in two phase 3 trials, informing specialist discussions about oral treatment options.
+PICO-T: Population: Adults aged 18–55 with active relapsing MS and EDSS 0–5.5 | Intervention: Oral remibrutinib | Control: Oral teriflunomide | Outcomes: Annualized confirmed relapse rate and harms through up to 30 months | Trial type: Two identical double-blind randomized phase 3 trials
+Exact quantitative data: 2,007 randomized. REMODEL-1 rates 0.073 vs 0.112 relapses per patient-year (RR 0.648, 95% CI 0.453–0.927; P=.018). REMODEL-2 rates 0.080 vs 0.116 (RR 0.688, 0.487–0.972; P=.034). Adverse events caused discontinuation in 31/1,006 (3.1%) vs 58/1,001 (5.8%).
+Approximate quantitative data: About a one-third relative reduction or 4 fewer relapses per 100 patient-years in each trial (calculated).
+Quantitative clinical recall: Use the replicated relapse result in a specialist discussion and ask separately about disability outcomes and monitoring.
+Practice implications and limitations: The active comparator was teriflunomide. Results do not establish comparative effectiveness against other high-efficacy treatments. Regulatory status and local access require separate confirmation.
+All Med Influence Score: 8.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42915009/
+Verification: V1 | Source access: indexed original abstract with electronic date and trial outcomes | References: https://pubmed.ncbi.nlm.nih.gov/42915009/ | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+Gastroenterology Research
+
+The Lancet — VERDICT ulcerative colitis treatment targets
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Gastroenterology | Subspecialty: Inflammatory bowel disease
+First publication or bulletin date: 2026-11-30
+BLUF: A target incorporating endoscopic and histologic remission was associated with fewer complications among participants who reached their assigned target. Confirm the objective follow-up plan when symptoms improve.
+PICO-T: Population: Adults with Mayo rectal bleeding subscore ≥1 and endoscopic score ≥2 | Intervention: Corticosteroid-free symptomatic, endoscopic and histologic remission target | Control: Corticosteroid-free symptomatic remission target | Outcomes: Time to UC complication up to 80 weeks after reaching target | Trial type: Randomized phase 4 trial, primary analysis among target achievers
+Exact quantitative data: 672 randomized, 400 met their target by week 48. Hazard ratio 0.33 (95% CI 0.17–0.67; P=.0014) for the most stringent target vs symptom-only target. Serious adverse events: 23/184 (13%) symptom-only, 23/220 (11%) symptoms plus endoscopy, 32/261 (12%) all three targets. Verified absolute primary event risks were unavailable in the abstract.
+Approximate quantitative data: The complication hazard among target achievers was about one-third as high with the strictest target. About 6 in 10 randomized patients reached their target by week 48 (calculated).
+Quantitative clinical recall: When a patient feels better, confirm whether the gastroenterology team plans objective reassessment before withdrawing treatment.
+Practice implications and limitations: The primary comparison conditions on postrandomization target attainment. This can select different patients across arms. The protocol was vedolizumab-based and the primary contrast does not isolate the incremental effect of adding histology to endoscopy.
+All Med Influence Score: 8.2/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43112882/
+Verification: V1 | Source access: indexed original abstract, trial design and outcome estimates | References: https://pubmed.ncbi.nlm.nih.gov/43112882/ | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+Nephrology Research
+
+NEJM — I CAN interim analysis of ravulizumab in IgA nephropathy
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Nephrology | Subspecialty: Glomerular disease
+First publication or bulletin date: 2026-10-23
+BLUF: Ravulizumab reduced proteinuria at week 34 in adults with persistent proteinuric IgA nephropathy. The result informs specialist evaluation while kidney outcomes mature.
+PICO-T: Population: Adults with IgA nephropathy, eGFR ≥30 mL/min/1.73 m² and 24-hour UPCR ≥0.75 g/g or protein excretion ≥1.0 g/day despite standard therapy | Intervention: IV ravulizumab every 8 weeks | Control: Placebo | Outcomes: 24-hour UPCR at 34 weeks and adverse events | Trial type: Prespecified interim analysis of a randomized phase 3 trial
+Exact quantitative data: 485 randomized (240 vs 245); 352 interim participants (176 per arm). UPCR 1.56 to 0.83 vs 1.60 to 1.48. Adjusted UPCR was 43.4% lower with treatment (99% CI 30.1–54.2; P<.001). Serious adverse events 4.6% vs 9.0%. No meningococcal infection or death reported in the interim analysis.
+Approximate quantitative data: Proteinuria was about two-fifths lower than placebo at week 34.
+Quantitative clinical recall: Bring serial proteinuria, eGFR and present treatment to nephrology review for persistent high-risk disease.
+Practice implications and limitations: Proteinuria is a surrogate. The interim comparison does not establish long-term kidney benefit or exclude rare infection. Confirm product-specific safety precautions and regulatory status before any therapeutic decision.
+All Med Influence Score: 7.6/10
+Direct references: https://www.nejm.org/doi/full/10.1056/NEJMoa2607544 | https://pubmed.ncbi.nlm.nih.gov/42912700/
+Verification: V1 | Source access: publisher electronic date and indexed original abstract with numerical results | References: https://www.nejm.org/doi/full/10.1056/NEJMoa2607544 | https://pubmed.ncbi.nlm.nih.gov/42912700/ | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+Endocrinology Research
+
+Evidence gap: No distinct pivotal non-diabetes article was verified for inclusion. Diabetes technology is covered in Chapter 5.
+
+Hematology Research
+
+NEJM — SCD-CARRE monthly red-cell exchange in high-risk sickle cell disease
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hematology | Subspecialty: Sickle cell disease
+First publication or bulletin date: 2026-12-12
+BLUF: Monthly red-cell exchange reduced a composite rate of urgent sickle cell-related visits or death in a high-risk adult population.
+PICO-T: Population: High-risk adults with sickle cell disease, including pulmonary hypertension or chronic kidney disease | Intervention: Monthly exchange plus standard care | Control: Standard care | Outcomes: Annualized emergency clinical visits or death, and ordinal global outcome over 13 months | Trial type: Randomized trial
+Exact quantitative data: 173 randomized. Annualized primary event rates 2.09 vs 3.45 (rate ratio 0.66, 95% CI 0.44–1.00; P=.049). Calculated rate difference −1.36 events per person-year. Odds ratio for a worse ordinal outcome 0.49 (95% CI 0.28–0.87). Comparative harms not verified from the available abstract.
+Approximate quantitative data: About one-third lower relative event rate, or about one fewer composite event per person-year.
+Quantitative clinical recall: Discuss scheduled exchange with hematology for patients who resemble the trial population and have high acute-care use.
+Practice implications and limitations: The composite includes recurrent visits and cannot be converted to a mortality benefit or NNT. Review access, transfusion history, matching needs and monthly treatment burden with the sickle cell team.
+All Med Influence Score: 8.3/10
+Direct references: https://www.nejm.org/doi/full/10.1056/NEJMoa2606549
+Verification: V1 | Source access: publisher original abstract and electronic publication date | References: https://www.nejm.org/doi/full/10.1056/NEJMoa2606549 | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+Orthopedic Trauma Surgery Research
+
+Orthopaedics & Traumatology: Surgery & Research — Fragility ankle fractures in older adults
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Orthopedics | Subspecialty: Fragility fractures and ankle trauma
+First publication or bulletin date: 2026-11-03
+BLUF: Hindfoot nail fusion allowed earlier weight bearing and improved 12-month measured function in a small trial, at the cost of permanent loss of ankle and subtalar motion.
+PICO-T: Population: Adults aged ≥65 with fragility ankle fractures | Intervention: Tibiotalocalcaneal fusion using a hindfoot nail | Control: Open reduction and internal fixation | Outcomes: Ankle function at 12 months, weight bearing, union and complications | Trial type: Single-center randomized trial
+Exact quantitative data: 60 randomized, 30 per arm. Mean ankle score 75.77 vs 65.57 (P<.001). Mean time to weight bearing 2.1 vs 9.2 weeks (P<.001). Radiographic union 28/30 vs 26/30 (P=.67). Individual complication differences were nonsignificant. Primary confidence intervals not available in the abstract.
+Approximate quantitative data: About 7 weeks earlier weight bearing and a 10-point higher mean ankle score (calculated).
+Quantitative clinical recall: Document baseline mobility and ability to protect weight bearing in the orthopedic handoff.
+Practice implications and limitations: Small single-center study. Fracture pattern, baseline mobility and the patient's goals will influence whether early weight bearing is worth the permanent trade-off.
+All Med Influence Score: 6.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42977155/
+Verification: V1 | Source access: indexed original abstract including functional results | References: https://pubmed.ncbi.nlm.nih.gov/42977155/ | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+General Psychiatry Research
+
+JAMA Psychiatry — Ket-BD adjunctive IV ketamine for resistant bipolar depression
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Psychiatry | Subspecialty: Bipolar depression
+First publication or bulletin date: 2026-09-02
+BLUF: Adjunctive IV ketamine improved short-term depressive symptoms in a small trial of adults with resistant bipolar depression on stable mood-stabilizing therapy.
+PICO-T: Population: Adults aged 21–65 with bipolar I or II depression, MADRS ≥21 and at least two failed evidence-based medication trials | Intervention: Four adjunctive ketamine infusions over 2 weeks | Control: Four adjunctive midazolam infusions | Outcomes: MADRS at day 14 and psychiatric harms | Trial type: Double-blind randomized trial
+Exact quantitative data: 68 randomized, 63 in efficacy analysis. Adjusted MADRS difference −7.3 points (95% CI −12.0 to −2.5; P=.003). No mania, hypomania, psychosis or suicide attempts observed. One patient in each arm had mixed features.
+Approximate quantitative data: About 7 points separated groups on a depression scale after 2 weeks.
+Quantitative clinical recall: Discuss specialty referral when severe bipolar depression persists after adequate treatment.
+Practice implications and limitations: Small sample, short primary follow-up and potential unblinding limit estimates of sustained benefit and rare adverse events. Acute safety assessment and longitudinal psychiatric management remain necessary.
+All Med Influence Score: 7.3/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42684694/ | https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2853662
+Verification: V1 | Source access: indexed original abstract and publisher electronic publication date | References: https://pubmed.ncbi.nlm.nih.gov/42684694/ | https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2853662 | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+Public Health Surveillance — U.S. CDC
+
+CDC FluView Week 48 — Influenza remains elevated nationally
+CROSS-SETTING | OFFICIAL SURVEILLANCE
+General specialty: Public Health | Subspecialty: Influenza
+First publication or bulletin date: 2026-12-11
+BLUF: CDC reported five additional pediatric influenza deaths for the 2026–27 season, bringing the national season-to-date count from 10 to 15. Newly reported deaths can have occurred in earlier weeks.
+PICO-T: Not applicable — national surveillance bulletin
+Exact quantitative data: Week ending December 5. Clinical laboratory influenza test positivity 16.1%. CDC classified severity as moderate among adults aged ≥65 and low overall to date. Estimated season-to-date U.S. hospitalizations at least 110,000.
+Approximate quantitative data: About one in six clinical lab tests was positive. The pediatric reports increased by five nationally.
+Quantitative clinical recall: Review vaccination and a prompt assessment pathway for high-risk patients with influenza-like illness.
+Practice implications and limitations: Figures are preliminary and national. Clinical testing is not a random sample, and local activity can differ substantially.
+Direct references: https://www.cdc.gov/fluview/surveillance/2026-week-48.html | https://www.cdc.gov/fluview/surveillance/2026-week-47.html
+Verification: V1 | Source access: official surveillance reports for current and preceding weeks | References: https://www.cdc.gov/fluview/surveillance/2026-week-48.html | https://www.cdc.gov/fluview/surveillance/2026-week-47.html | Review date: 2026-12-14 (Eastern) | Reviewer type: AI source reviewer
+
+Key Takeaways Review
+
+Blood pressure in HIV care. In the MAP-IT trial, both clinic strategies achieved high adoption when nurses were supported to evaluate and treat hypertension during regular HIV care. In practice, identify where elevated readings disappear from the workflow. If repeat measurements, medication access or a follow-up appointment are missing, those are decisions the clinic can address. The additional benefit of outside coaching was modest in the study setting. Measure the local gap before choosing how to use those resources.
+
+Diabetes technology in older adults. The analysis enrolled 149 participants already able to use pump technology. Automated delivery increased time in the tight glucose range and reduced measured lows in the study. Ask about recurring hypoglycemia, alarm burden, confidence with the equipment, and who can help when the device fails. A referral to the diabetes technology team can also address what to do if the pump or sensor is unavailable. Use these results to inform the conversation alongside the patient's individualized glucose targets.
+
+Ulcerative colitis monitoring. The VERDICT trial compared management targets. Its favorable result applied to people who met the assigned target, with the most stringent group achieving symptom, endoscopic and histologic remission. In a patient who feels well, ask the specialist what objective information is still needed to guide the next treatment decision. Likewise, a patient who has not responded to the initial strategy should not be assigned the complication estimate from the target achievers.
+
+Sickle cell disease. The red-cell exchange trial included 173 high-risk adults and found fewer composite events counted as urgent sickle cell visits or death. That result is relevant when a patient with organ complications is repeatedly seeking emergency care. A hematology appointment can weigh ongoing urgent care use against the practical burden of monthly exchange. Bring the transfusion and antibody history, prior access difficulties and a summary of relevant kidney and cardiopulmonary disease.
+
+Antithrombotic decisions. The cardiology trial examined patients receiving anticoagulation for atrial fibrillation after acute coronary syndrome. The carotid registry addressed a different procedure and a different decision. For both, the most reliable immediate action is medication reconciliation with the treating team. At transition, list what each anticoagulant or antiplatelet is for, what should be held, when it should resume and who will update the medication list. Review the plan with the patient as well as the procedural team.
+
+Today's action: At your next transition visit with an anticoagulant or antiplatelet on the list, verify its indication and intended stop date with the treating team.
+
+Correction history: Initial edition, 2026-12-14.
+Verification coverage: V0 0 | V1 15 | V2 0 | V3 0 | V4 0. Material limits include abstract or excerpt access for some items, no verified comparable citation data and partial coverage of unindexed prior editions.
+Publication approval: AUTO-APPROVED
