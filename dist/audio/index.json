@@ -743,5 +743,13 @@
         "https://pubmed.ncbi.nlm.nih.gov/41568624/"
       ]
     }
+  },
+  "2026-12-14": {
+    "file": "audio/2026-12-14-04ed38ef0aefb90d.mp3",
+    "fingerprint": "04ed38ef0aefb90d7cdd73119a358a7fdf8195e8290f1f5ced4d297dcc5fd810",
+    "source_sha256": "b3e6cb6a89ea3c5ba82f74f21d1489e5e182cc70b2538bd3cafd374b2ed48529",
+    "provider": "ElevenLabs",
+    "publication_status": "approved",
+    "narration_mode": "full-text"
   }
 }
