@@ -1,4 +1,4 @@
-"""Generate an offline fallback for released daily brief text; never overwrite a valid premium recording."""
+"""Always archive offline audio independently; prefer a matching premium recording on the main site."""
 import hashlib
 import json
 import re
@@ -49,39 +49,68 @@ def synthesize(script, target):
         mp3.replace(target)
         return duration
 
+def valid_record(root, record, source_hash):
+    filename = record.get("file", "")
+    if (record.get("source_sha256") != source_hash
+        or record.get("publication_status") != "approved"
+        or not re.fullmatch(r"audio/[\w-]+-[a-f0-9]{16}\.mp3", filename)):
+        return False
+    path = root/"dist"/filename
+    if not path.is_file() or not path.stat().st_size:
+        return False
+    checksum = record.get("audio_sha256")
+    return not checksum or digest(path.read_bytes()) == checksum
+
 def run(root=ROOT, generator=synthesize):
     out = root/"dist/audio"
     out.mkdir(parents=True, exist_ok=True)
     index = out/"index.json"
+    backup_index = out/"backup-index.json"
     records = json.loads(index.read_text(encoding="utf-8"))
+    backups = json.loads(backup_index.read_text(encoding="utf-8")) if backup_index.exists() else {}
+    errors = []
     for day in sorted(eligible_dates(root), reverse=True):
         blob = (root/"dist/briefs"/f"{day}.txt").read_bytes()
         source_hash = digest(blob)
         current = records.get(day, {})
-        filename = current.get("file", "")
-        if (current.get("source_sha256") == source_hash
-            and current.get("publication_status") == "approved"
-            and re.fullmatch(r"audio/[\w-]+-[a-f0-9]{16}\.mp3", filename)
-            and (root/"dist"/filename).is_file()
-            and (root/"dist"/filename).stat().st_size > 0):
-            print("Matching approved audio already available:", day, current.get("provider"))
-            continue
-        script = (narration_for_day(day, blob.decode("utf-8")) if day >= HUMANIZED_START else speech(blob.decode("utf-8")))
-        fingerprint = digest(json.dumps([VERSION, source_hash, script, VOICE, RATE], ensure_ascii=False).encode())
-        target = out/f"{day}-fallback-{fingerprint[:16]}.mp3"
-        duration = generator(script, target)
-        records[day] = {
-            "file": "audio/"+target.name,
-            "fingerprint": fingerprint,
-            "source_sha256": source_hash,
-            "audio_sha256": digest(target.read_bytes()),
-            "provider": PROVIDER,
-            "publication_status": "approved",
-            "narration_mode": ("offline-fallback-humanized" if day >= HUMANIZED_START else "offline-fallback-full-text"),
-            "duration_seconds": round(duration, 2)
-        }
-        write_index(index, records)
-        print("Generated offline fallback:", day, target.name, round(duration, 2), "seconds")
+        backup = backups.get(day, {})
+        try:
+            script = (narration_for_day(day, blob.decode("utf-8")) if day >= HUMANIZED_START else speech(blob.decode("utf-8")))
+            fingerprint = digest(json.dumps([VERSION, source_hash, script, VOICE, RATE], ensure_ascii=False).encode())
+            target = out/f"{day}-fallback-{fingerprint[:16]}.mp3"
+            if not (backup.get("provider") == PROVIDER and backup.get("fingerprint") == fingerprint
+                    and valid_record(root, backup, source_hash)):
+                if (current.get("provider") == PROVIDER and current.get("fingerprint") == fingerprint
+                        and valid_record(root, current, source_hash)):
+                    backup = dict(current)
+                    validate_mp3(root/"dist"/backup["file"])
+                    backup["audio_sha256"] = digest((root/"dist"/backup["file"]).read_bytes())
+                else:
+                    duration = generator(script, target)
+                    backup = {
+                        "file": "audio/"+target.name,
+                        "fingerprint": fingerprint,
+                        "source_sha256": source_hash,
+                        "audio_sha256": digest(target.read_bytes()),
+                        "provider": PROVIDER,
+                        "publication_status": "approved",
+                        "narration_mode": ("offline-fallback-humanized" if day >= HUMANIZED_START else "offline-fallback-full-text"),
+                        "duration_seconds": round(duration, 2)
+                    }
+                backups[day] = backup
+                write_index(backup_index, backups)
+                print("Archived independent offline backup:", day, backup["file"])
+            else:
+                print("Backup already available:", day)
+            if not valid_record(root, current, source_hash) or current.get("provider") == PROVIDER:
+                if current != backup:
+                    records[day] = backup
+                    write_index(index, records)
+        except Exception as exc:
+            errors.append(day)
+            print(f"Backup failed for {day}: {type(exc).__name__}: {exc}", file=sys.stderr)
+    if errors:
+        raise RuntimeError("Backup incomplete for: " + ", ".join(errors))
 
 if __name__ == "__main__":
     run()
