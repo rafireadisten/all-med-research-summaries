@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'audio_engine/**'
+      - 'scripts/fallback-audio.py'
       - 'dist/briefs/**'
       - 'dist/briefs.js'
       - 'scripts/brief-release.mjs'
@@ -18,9 +19,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   generate:
-    if: vars.AUDIO_ENABLED == 'true'
+    if: vars.AUDIO_ENABLED == 'true' || vars.FALLBACK_AUDIO_ENABLED != 'false'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,13 +29,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
       - run: python -m unittest discover -s audio_engine -p 'test_*.py'
-      - run: python audio_engine/engine.py
+      - name: Try primary ElevenLabs narration
+        id: premium
+        if: vars.AUDIO_ENABLED == 'true'
+        continue-on-error: true
+        timeout-minutes: 12
+        run: python audio_engine/engine.py
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
           AUDIO_RUN_MAX_CHARS: ${{ vars.AUDIO_RUN_MAX_CHARS || '50000' }}
+      - name: Generate offline backup for any missing approved daily recording
+        if: vars.FALLBACK_AUDIO_ENABLED != 'false'
+        run: python scripts/fallback-audio.py
       - name: Preserve generated recordings before archival
         uses: actions/upload-artifact@v4
         with:
