@@ -1,0 +1,42 @@
+{
+  "2026-12-14": {
+    "file": "audio/2026-12-14-fallback-1c3fed3ae92727f0.mp3",
+    "fingerprint": "1c3fed3ae92727f0034977f1b43fb5fc78ab65b1043142af8ec9f4a130ba9e66",
+    "source_sha256": "b3e6cb6a89ea3c5ba82f74f21d1489e5e182cc70b2538bd3cafd374b2ed48529",
+    "audio_sha256": "64889c1b5792627c4a047a5ba45877bc2d793ba446d9ca6bd87690f84c94cf2e",
+    "provider": "eSpeak NG (offline fallback)",
+    "publication_status": "approved",
+    "narration_mode": "offline-fallback-full-text",
+    "duration_seconds": 2488.55
+  },
+  "2026-12-13": {
+    "file": "audio/2026-12-13-fallback-4f2d47406b26a66a.mp3",
+    "fingerprint": "4f2d47406b26a66a0616a2bd82805d40c92df345342635506412fd688b3b2f51",
+    "source_sha256": "f5e6f92fe94ffb33e56a286e80e1b56c520785d7f227581730e86a16f4adc8c3",
+    "audio_sha256": "2647512c145398570b6eda941b2a96351ea5eb841665ab5a4a2923465183bf98",
+    "provider": "eSpeak NG (offline fallback)",
+    "publication_status": "approved",
+    "narration_mode": "offline-fallback-full-text",
+    "duration_seconds": 2018.3
+  },
+  "2026-12-12": {
+    "file": "audio/2026-12-12-fallback-4a55dcc6d2f08f41.mp3",
+    "fingerprint": "4a55dcc6d2f08f4165d876360aa27bc1aa248b7fbdbeb605441ba58f652a43f7",
+    "source_sha256": "e869c718ac145bc501ea96598c044195125f0bf41fb300e416f3c655080de23f",
+    "audio_sha256": "c9b9ec4d7d153f9ca56f7d2c5f193c0801c5c0f85e383c1edc12fbc3c4fafbe4",
+    "provider": "eSpeak NG (offline fallback)",
+    "publication_status": "approved",
+    "narration_mode": "offline-fallback-full-text",
+    "duration_seconds": 1992.09
+  },
+  "2026-12-11": {
+    "file": "audio/2026-12-11-fallback-e44be4e7240a55b9.mp3",
+    "fingerprint": "e44be4e7240a55b9038579644037370eaa409990af2d8981809fcfdfce47de75",
+    "source_sha256": "2abc328902686fb3240e9df5678a5938b19a043e7ef777e31284d4087b7ee73b",
+    "audio_sha256": "7a83bbbb6426e03a4e117a45151f6430218e7ac71acd264331628c0a1acdc8e5",
+    "provider": "eSpeak NG (offline fallback)",
+    "publication_status": "approved",
+    "narration_mode": "offline-fallback-full-text",
+    "duration_seconds": 2247.27
+  }
+}
