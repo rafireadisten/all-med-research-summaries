@@ -43,7 +43,21 @@ const releaseAudio = Object.fromEntries(Object.entries(recorded).flatMap(([id, i
   const { date, type, title } = source.brief;
   return [[id, { ...item, date, type, title }]];
 }));
-const releasedPaths = new Set(Object.values(releaseAudio).map(item => item.file));
+const backupIndexPath = path.join(releaseDir, "audio", "backup-index.json");
+const backups = existsSync(backupIndexPath) ? JSON.parse(readFileSync(backupIndexPath, "utf8")) : {};
+const releaseBackups = Object.fromEntries(Object.entries(backups).flatMap(([id, item]) => {
+  const source = sourceBriefs.get(id);
+  if (!source || !writtenIds.has(id) || source.brief.type !== "Daily brief" ||
+      source.brief.id !== source.brief.date || item.provider !== "eSpeak NG (offline fallback)" ||
+      item.publication_status !== "approved" || item.source_sha256 !== source.hash ||
+      !/^audio\/[\w-]+-fallback-[a-f0-9]{16}\.mp3$/.test(item.file) ||
+      !existsSync(path.join(releaseDir, item.file)) ||
+      createHash("sha256").update(readFileSync(path.join(releaseDir, item.file))).digest("hex") !== item.audio_sha256) return [];
+  const { date, title, file: written } = source.brief;
+  return [[id, { ...item, date, title, written }]];
+}));
+writeFileSync(backupIndexPath, JSON.stringify(releaseBackups, null, 2) + "\n");
+const releasedPaths = new Set([...Object.values(releaseAudio), ...Object.values(releaseBackups)].map(item => item.file));
 for (const name of readdirSync(path.join(releaseDir, "audio"))) {
   const file = `audio/${name}`;
   if (generatedPath.test(file) && !releasedPaths.has(file)) unlinkSync(path.join(releaseDir, file));
