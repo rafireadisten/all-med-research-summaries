@@ -1,7 +1,7 @@
 """Generate reviewed recordings or explicitly labeled audio drafts."""
 import hashlib, json, os, re, shutil, urllib.request, urllib.error
 from pathlib import Path
-from full_text import eligible_dates, speech_text, split_speech, record_full_text, write_validated_audio
+from full_text import eligible_dates, narration_for_day, HUMANIZED_START, split_speech, record_full_text, write_validated_audio
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_CHUNK_CHARS = 5_000
@@ -57,7 +57,7 @@ def run(root=ROOT, synth=None):
     full_items = []
     for day in dates:
         blob = (root/'dist/briefs'/f'{day}.txt').read_bytes()
-        full_items.append((day, digest(blob), speech_text(blob.decode('utf-8'))))
+        full_items.append((day, digest(blob), narration_for_day(day, blob.decode('utf-8'))))
     pending_items = []
     for item in queue:
         status = publication_status(item)
@@ -83,7 +83,7 @@ def run(root=ROOT, synth=None):
     generated = 0
     for ident, source_hash, script in full_items:
         fingerprint = digest(json.dumps(
-            ['full-text-v1', source_hash, script, voice, model, chunk_limit],
+            [('humanized-v1' if ident >= HUMANIZED_START else 'full-text-v1'), source_hash, script, voice, model, chunk_limit],
             ensure_ascii=False,
         ).encode())
         filename = ident+'-'+fingerprint[:16]+'.mp3'
@@ -91,7 +91,7 @@ def run(root=ROOT, synth=None):
         progress = out/'.narration-progress'/fingerprint
         record = {'file':'audio/'+filename, 'fingerprint':fingerprint,
                   'source_sha256':source_hash, 'provider':'ElevenLabs',
-                  'publication_status':'approved', 'narration_mode':'full-text'}
+                  'publication_status':'approved', 'narration_mode':('humanized-summary' if ident >= HUMANIZED_START else 'full-text')}
         if records.get(ident) == record and target.is_file():
             print('Already generated:', ident)
             continue
