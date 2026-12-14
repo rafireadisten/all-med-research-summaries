@@ -1,6 +1,6 @@
 # All Medicine QA ledger
 
-Verified default-branch tip [5effbd88f948](https://github.com/rafireadisten/all-med-research-summaries/commit/5effbd88f9484fc8c10d48b9b2f89dc100b9ee85).
+Verified default-branch tip [8e81b680db13](https://github.com/rafireadisten/all-med-research-summaries/commit/8e81b680db13acab38c3b7b00d5433dbf3611a86).
 
 See [audit.json](audit.json) for complete commit, file and workflow records. Run `sha256sum -c audit.sha256` to check the manifest.
 
@@ -8,8 +8,6 @@ See [audit.json](audit.json) for complete commit, file and workflow records. Run
 
 | Committed UTC | Commit | Author | Changed paths |
 | --- | --- | --- | ---: |
-| 2026-12-13T21:45:42+00:00 | [73274c8ec75f](https://github.com/rafireadisten/all-med-research-summaries/commit/73274c8ec75f273a1d1699b35cda1ad24f00713d) | rafireadisten | 1 |
-| 2026-12-13T21:46:42+00:00 | [0fc2bcba9120](https://github.com/rafireadisten/all-med-research-summaries/commit/0fc2bcba9120b9b9f1f3949ae2f69e9611d963a3) | rafireadisten | 1 |
 | 2026-12-13T22:08:32+00:00 | [3e87f41c26e2](https://github.com/rafireadisten/all-med-research-summaries/commit/3e87f41c26e27b7c75c88960ca60acf12b5edcd0) | rafireadisten | 1 |
 | 2026-12-13T22:11:54+00:00 | [cff461db8982](https://github.com/rafireadisten/all-med-research-summaries/commit/cff461db8982dbbb602969b51e17ada3a1a53110) | rafireadisten | 1 |
 | 2026-12-13T22:16:07+00:00 | [f9902e06f4c0](https://github.com/rafireadisten/all-med-research-summaries/commit/f9902e06f4c0e97d7f3310b79e82814408d993ee) | rafireadisten | 1 |
@@ -23,15 +21,13 @@ See [audit.json](audit.json) for complete commit, file and workflow records. Run
 | 2026-12-14T04:30:28+00:00 | [0fadcb764461](https://github.com/rafireadisten/all-med-research-summaries/commit/0fadcb7644610dfa7464d14f1c7a1ecafd8b6868) | rafireadisten | 1 |
 | 2026-12-14T04:30:53+00:00 | [5effbd88f948](https://github.com/rafireadisten/all-med-research-summaries/commit/5effbd88f9484fc8c10d48b9b2f89dc100b9ee85) | rafireadisten | 1 |
 | 2026-12-14T04:31:04+00:00 | [0f3757922fcd](https://github.com/rafireadisten/all-med-research-summaries/commit/0f3757922fcdd0a89e27b2929eab050c047e563b) | rafireadisten | 1 |
+| 2026-12-14T04:31:19+00:00 | [addaf3d47f74](https://github.com/rafireadisten/all-med-research-summaries/commit/addaf3d47f749a3eb8c52ca5fea230055578ddea) | rafireadisten | 1 |
+| 2026-12-14T04:31:27+00:00 | [8e81b680db13](https://github.com/rafireadisten/all-med-research-summaries/commit/8e81b680db13acab38c3b7b00d5433dbf3611a86) | rafireadisten | 1 |
 
 ## Recent workflow attempts in UTC
 
 | Started | Workflow | Run | Commit | State |
 | --- | --- | --- | --- | --- |
-| 2026-12-13T22:19:24Z | Quality Assurance Audit | [#49171656447 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49171656447/attempts/1) | [b6bcc550f438](https://github.com/rafireadisten/all-med-research-summaries/commit/b6bcc550f438d58f9c96b58b3944cc6eb8b1458e) | success |
-| 2026-12-13T22:26:07Z | Quality Assurance Audit | [#49172376291 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49172376291/attempts/1) | [fe221729f83b](https://github.com/rafireadisten/all-med-research-summaries/commit/fe221729f83bd9a9c24cd89a878d0896936ddd45) | success |
-| 2026-12-13T22:26:07Z | Deploy static content to Pages | [#49172376296 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49172376296/attempts/1) | [fe221729f83b](https://github.com/rafireadisten/all-med-research-summaries/commit/fe221729f83bd9a9c24cd89a878d0896936ddd45) | success |
-| 2026-12-14T00:48:37Z | All Medicine audio | [#49187471838 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49187471838/attempts/1) | [fe221729f83b](https://github.com/rafireadisten/all-med-research-summaries/commit/fe221729f83bd9a9c24cd89a878d0896936ddd45) | success |
 | 2026-12-14T00:49:18Z | Deploy static content to Pages | [#49187541869 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49187541869/attempts/1) | [fe221729f83b](https://github.com/rafireadisten/all-med-research-summaries/commit/fe221729f83bd9a9c24cd89a878d0896936ddd45) | success |
 | 2026-12-14T00:49:18Z | Quality Assurance Audit | [#49187541958 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49187541958/attempts/1) | [fe221729f83b](https://github.com/rafireadisten/all-med-research-summaries/commit/fe221729f83bd9a9c24cd89a878d0896936ddd45) | success |
 | 2026-12-14T01:12:41Z | Quality Assurance Audit | [#49190159740 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49190159740/attempts/1) | [c86f39c8d895](https://github.com/rafireadisten/all-med-research-summaries/commit/c86f39c8d8951e4d8064def9d25a790fb18fa450) | success |
@@ -49,7 +45,11 @@ See [audit.json](audit.json) for complete commit, file and workflow records. Run
 | 2026-12-14T04:30:13Z | Quality Assurance Audit | [#49212741849 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212741849/attempts/1) | [682ae3e66b5b](https://github.com/rafireadisten/all-med-research-summaries/commit/682ae3e66b5beb22ecd5c4fc532abf409b1ef8ac) | success |
 | 2026-12-14T04:30:13Z | Deploy static content to Pages | [#49212741922 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212741922/attempts/1) | [682ae3e66b5b](https://github.com/rafireadisten/all-med-research-summaries/commit/682ae3e66b5beb22ecd5c4fc532abf409b1ef8ac) | cancelled |
 | 2026-12-14T04:30:31Z | Quality Assurance Audit | [#49212781247 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212781247/attempts/1) | [0fadcb764461](https://github.com/rafireadisten/all-med-research-summaries/commit/0fadcb7644610dfa7464d14f1c7a1ecafd8b6868) | cancelled |
-| 2026-12-14T04:30:31Z | Deploy static content to Pages | [#49212781297 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212781297/attempts/1) | [0fadcb764461](https://github.com/rafireadisten/all-med-research-summaries/commit/0fadcb7644610dfa7464d14f1c7a1ecafd8b6868) | in_progress |
+| 2026-12-14T04:30:31Z | Deploy static content to Pages | [#49212781297 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212781297/attempts/1) | [0fadcb764461](https://github.com/rafireadisten/all-med-research-summaries/commit/0fadcb7644610dfa7464d14f1c7a1ecafd8b6868) | success |
 | 2026-12-14T04:30:56Z | Deploy static content to Pages | [#49212835785 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212835785/attempts/1) | [5effbd88f948](https://github.com/rafireadisten/all-med-research-summaries/commit/5effbd88f9484fc8c10d48b9b2f89dc100b9ee85) | cancelled |
-| 2026-12-14T04:31:07Z | Deploy static content to Pages | [#49212859192 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212859192/attempts/1) | [0f3757922fcd](https://github.com/rafireadisten/all-med-research-summaries/commit/0f3757922fcdd0a89e27b2929eab050c047e563b) | pending |
-| 2026-12-14T04:31:07Z | Quality Assurance Audit | [#49212859197 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212859197/attempts/1) | [0f3757922fcd](https://github.com/rafireadisten/all-med-research-summaries/commit/0f3757922fcdd0a89e27b2929eab050c047e563b) | pending |
+| 2026-12-14T04:30:56Z | Quality Assurance Audit | [#49212835817 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212835817/attempts/1) | [5effbd88f948](https://github.com/rafireadisten/all-med-research-summaries/commit/5effbd88f9484fc8c10d48b9b2f89dc100b9ee85) | success |
+| 2026-12-14T04:31:07Z | Deploy static content to Pages | [#49212859192 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212859192/attempts/1) | [0f3757922fcd](https://github.com/rafireadisten/all-med-research-summaries/commit/0f3757922fcdd0a89e27b2929eab050c047e563b) | cancelled |
+| 2026-12-14T04:31:07Z | Quality Assurance Audit | [#49212859197 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212859197/attempts/1) | [0f3757922fcd](https://github.com/rafireadisten/all-med-research-summaries/commit/0f3757922fcdd0a89e27b2929eab050c047e563b) | cancelled |
+| 2026-12-14T04:31:21Z | Deploy static content to Pages | [#49212888504 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212888504/attempts/1) | [addaf3d47f74](https://github.com/rafireadisten/all-med-research-summaries/commit/addaf3d47f749a3eb8c52ca5fea230055578ddea) | in_progress |
+| 2026-12-14T04:31:30Z | Deploy static content to Pages | [#49212904741 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212904741/attempts/1) | [8e81b680db13](https://github.com/rafireadisten/all-med-research-summaries/commit/8e81b680db13acab38c3b7b00d5433dbf3611a86) | pending |
+| 2026-12-14T04:31:30Z | Quality Assurance Audit | [#49212904841 attempt 1](https://github.com/rafireadisten/all-med-research-summaries/actions/runs/49212904841/attempts/1) | [8e81b680db13](https://github.com/rafireadisten/all-med-research-summaries/commit/8e81b680db13acab38c3b7b00d5433dbf3611a86) | pending |
