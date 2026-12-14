@@ -23,3 +23,7 @@ Deployment: https://github.com/rafireadisten/all-med-research-summaries/actions/
 ## 2026-12-13 — Regional homepage scenery
 
 Added 39 credited Wikimedia Commons landscape and townscape photographs across 19 Mid-Atlantic locations. The homepage selects a banner on reload.
+
+## 2026-12-14 — In-Depth editorial standard
+
+Added open research, claim-level citations, and proportionate review of applicable guidelines to the instructions for new and revised In-Depth chapters.
