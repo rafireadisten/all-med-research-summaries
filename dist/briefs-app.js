@@ -128,7 +128,7 @@ function renderDayAudio(container, date) {
   const written = briefs.find(brief => brief.type === "Daily brief" && brief.date === date);
   container.innerHTML = `<time class="card-meta" datetime="${date}">${formatDate(date)} · Eastern time</time>
     ${entry ? `<h3>${escapeHtml(entry.title)}</h3>
-      ${entry.provider === "ElevenLabs" ? '<p class="audio-empty">AI narration · ElevenLabs</p>' : ""}
+      ${entry.provider === "ElevenLabs" ? '<p class="audio-empty">AI narration · ElevenLabs</p>' : entry.narration_mode === "offline-fallback-full-text" ? '<p class="audio-empty">Backup narration · offline synthetic voice</p>' : ""}
       ${audioControls(entry.file, entry.title)}${audioDraftDetails(entry)}`
     : `<p>No audio brief is available for this date yet.</p>`}
     ${written ? `<div class="audio-readalong">
@@ -200,6 +200,7 @@ function renderTodayAudio(container, date) {
   const written = briefs.find(brief => brief.type === "Daily brief" && brief.date === date);
   container.innerHTML = `<p><time datetime="${date}">${formatDate(date)}</time>
     ${entry ? ` · <a href="${escapeHtml(resolveContentUrl(entry.file))}">Listen to today’s brief (MP3)</a>` : " · No recording yet"}</p>
+    ${entry?.narration_mode === "offline-fallback-full-text" ? '<p>Backup narration · offline synthetic voice</p>' : ""}
     ${entry ? audioDraftDetails(entry) : ""}
     ${written ? `<p><a href="${escapeHtml(resolveContentUrl(written.file))}">Read today’s brief</a> · ${inDepthLink(written)}</p>` : ""}`;
 }
@@ -217,7 +218,7 @@ function renderAudioEditions() {
     <article class="audio-entry">
       <time datetime="${escapeHtml(entry.date)}">${formatDate(entry.date)}</time>
       <h3>${escapeHtml(entry.title)}</h3>
-      ${entry.provider === "ElevenLabs" ? '<p>AI narration · ElevenLabs</p>' : ''}
+      ${entry.provider === "ElevenLabs" ? '<p>AI narration · ElevenLabs</p>' : entry.narration_mode === "offline-fallback-full-text" ? '<p>Backup narration · offline synthetic voice</p>' : ''}
       ${audioControls(entry.file, entry.title)}${audioDraftDetails(entry)}
       ${entry.written ? `<a href="${escapeHtml(resolveContentUrl(entry.written))}">Read matching brief and references</a>` : ""}
     </article>`).join("");
@@ -239,7 +240,7 @@ async function openBrief(brief) {
       <span>${escapeHtml(brief.type)}</span></p>
     <h2 id="brief-dialog-title">${escapeHtml(brief.title)}</h2>
     ${audio ? audioControls(audio, brief.title) + audioDraftDetails(audioEntries.get(brief.id) ?? {}) : ""}
-    ${elevenLabsRecordings.has(brief.id) ? '<p>AI narration generated with ElevenLabs. Consult the written brief for references and review disclosures.</p>' : ''}
+    ${elevenLabsRecordings.has(brief.id) ? '<p>AI narration generated with ElevenLabs. Consult the written brief for references and review disclosures.</p>' : audioEntries.get(brief.id)?.narration_mode === "offline-fallback-full-text" ? '<p>Backup narration generated locally from the approved AI-written brief. Consult the written brief for references and review disclosures.</p>' : ''}
     <pre class="brief-full-text" aria-busy="true">Loading brief…</pre>
     <a class="source-link" href="${address}" target="_blank" rel="noopener">Open original brief</a>
     ${inDepthLink(brief)}
