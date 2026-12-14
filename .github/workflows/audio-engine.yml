@@ -32,11 +32,13 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
       - run: python -m unittest discover -s audio_engine -p 'test_*.py'
       - name: Always record independent offline backups first
+        id: backup
         if: vars.FALLBACK_AUDIO_ENABLED != 'false'
+        continue-on-error: true
         run: python scripts/fallback-audio.py
       - name: Try primary ElevenLabs narration
         id: premium
-        if: ${{ !cancelled() && vars.AUDIO_ENABLED == 'true' }}
+        if: ${{ success() && vars.AUDIO_ENABLED == 'true' }}
         continue-on-error: true
         timeout-minutes: 12
         run: python audio_engine/engine.py
@@ -62,3 +64,6 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+      - name: Report incomplete backup generation
+        if: steps.backup.outcome == 'failure'
+        run: echo '::warning::One or more backup recordings are incomplete; see synthesis logs.'
