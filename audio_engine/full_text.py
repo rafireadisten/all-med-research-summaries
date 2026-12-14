@@ -33,6 +33,35 @@ def speech_text(source):
     return INTRO + '\n\n' + source.replace('**', '').strip()
 
 
+
+# New editions carry an editorially checked, listener-friendly script in the
+# approved TXT itself. Do not infer significance or round clinical data in code.
+HUMANIZED_START = '2026-12-15'
+AUDIO_BEGIN = 'BEGIN AUDIO NARRATION'
+AUDIO_END = 'END AUDIO NARRATION'
+REFERENCE_CLOSE = 'Reference source links for all cited and reviewed articles are available in the AI-written brief text.'
+
+def narration_for_day(day, source):
+    if day < HUMANIZED_START:
+        return speech_text(source)
+    lines = source.splitlines()
+    if lines.count(AUDIO_BEGIN) != 1 or lines.count(AUDIO_END) != 1:
+        raise ValueError(f'{day}: missing or duplicate approved audio narration block')
+    begin, end = lines.index(AUDIO_BEGIN), lines.index(AUDIO_END)
+    if begin >= end:
+        raise ValueError(f'{day}: malformed audio narration block')
+    body = '\n'.join(lines[begin+1:end]).strip()
+    if not body:
+        raise ValueError(f'{day}: empty audio narration block')
+    if re.search(r'https?://|www\.|10\.\d{4,9}/|(?im:^\s*(?:Direct references|Verification|Exact quantitative data|All Med Influence Score|PICO-T)\s*:)', body, re.I):
+        raise ValueError(f'{day}: written-only fields or URLs in audio narration')
+    if re.search(r'\b(?:p\s*(?:value\s*)?[<>=≤≥]|confidence intervals?|(?:90|95|99)\s*%\s*CI|(?:adjusted\s+)?(?:HR|OR|RR)\s*[=:])', body, re.I):
+        raise ValueError(f'{day}: detailed statistical notation in audio narration')
+    if re.search(r'(?:references?|source links?|sources?)\s+(?:are available|can be found|can be reviewed|are listed)|(?:refer to|consult|see)\s+(?:the\s+)?(?:written|text)\s+brief\s+for\s+(?:the\s+)?(?:references|sources)', body, re.I):
+        raise ValueError(f'{day}: repeated reference announcement in audio narration')
+    return body + '\n\n' + REFERENCE_CLOSE
+
+
 def split_speech(script, limit):
     if not script or limit < 1:
         raise ValueError('Expected narration and a positive character limit')

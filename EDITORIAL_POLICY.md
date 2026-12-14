@@ -42,3 +42,32 @@ Clean formatting for speech and keep direct source URLs in the written brief.
 Tie the recording to the exact archived source hash. Written publication
 approval does not confer independent clinical review. The existing manual
 narration and audio draft rules still apply to separately scripted recordings.
+
+
+## Listener-friendly daily narration — effective December 15, 2026
+
+This section supersedes verbatim reading of the written daily brief. Both the
+primary ElevenLabs engine and offline fallback use the same approved narration
+block in the dated TXT, delimited by standalone BEGIN AUDIO NARRATION and
+END AUDIO NARRATION lines. The written edition retains complete EQD, AQD, QCR,
+PICOT, exact sample sizes, confidence intervals, p values, references and
+verification disclosures. Validate the spoken adaptation against those fields
+before automatic approval. Do not silently generate audio if the block is absent
+or fails validation. Existing recordings remain unchanged.
+
+Use natural clinical language, approximate sample sizes and memorable rounded
+outcomes, such as about 700 participants, one in ten, or roughly half. Preserve
+comparators, units, time horizons, effect direction, absolute versus relative
+effects, and clinically consequential safety findings. State whether the main
+result was statistically significant, not statistically significant, or whether
+significance was not established/reported, as actually supported by the source
+and analysis. Never equate nonsignificance with equivalence, infer significance
+from rounding, or describe an exploratory result as definitive. Preserve exact
+safety-critical thresholds when needed rather than rounding them misleadingly.
+Avoid speaking exact statistical strings, confidence intervals, p values,
+influence scores, bibliographic identifiers and repeated source notices. Give
+one edition-level AI review disclosure, with actual limitations. The narration
+block must not contain a reference announcement: the shared audio engine appends
+one at the very end: "Reference source links for all cited and reviewed articles
+are available in the AI-written brief text." Maintain the written publication
+gate and exact source hash; no new clinical review is implied.

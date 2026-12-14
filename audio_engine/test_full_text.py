@@ -8,10 +8,26 @@ from pathlib import Path
 from unittest.mock import patch
 
 from engine import digest, run
-from full_text import eligible_dates, speech_text, split_speech
+from full_text import eligible_dates, speech_text, split_speech, narration_for_day, REFERENCE_CLOSE
 
 
 class TestFullText(unittest.TestCase):
+    def test_humanized_narration(self):
+        body = 'About 700 adults participated. About five in ten improved. The difference was statistically significant.'
+        source = ('Exact quantitative data: 672 participants; P=.0014.\n'
+                  'Direct references: https://example.com\n'
+                  'BEGIN AUDIO NARRATION\n' + body + '\nEND AUDIO NARRATION\n'
+                  'Publication approval: AUTO-APPROVED')
+        actual = narration_for_day('2026-12-15', source)
+        self.assertEqual(actual, body + '\n\n' + REFERENCE_CLOSE)
+        self.assertEqual(actual.count(REFERENCE_CLOSE), 1)
+        for bad in ('P=.001', '95% CI', 'https://example.com', 'References are available in the written brief.'):
+            with self.assertRaises(ValueError):
+                narration_for_day('2026-12-15', source.replace(body, bad))
+        with self.assertRaises(ValueError):
+            narration_for_day('2026-12-15', 'No approved narration')
+        self.assertEqual(narration_for_day('2026-12-14', source), speech_text(source))
+
     def fixture(self, root):
         for folder in ('audio_engine', 'dist/briefs', 'dist/audio'):
             (root / folder).mkdir(parents=True, exist_ok=True)

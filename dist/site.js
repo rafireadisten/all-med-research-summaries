@@ -144,3 +144,13 @@ if (menuButton && siteMenu) {
     menuButton.focus({ preventScroll: true });
   });
 }
+
+/* Backup archive is available from every page using the shared site navigation. */
+for (const nav of document.querySelectorAll('nav[aria-label="All Medicine menu"], nav[aria-label="Site navigation"]')) {
+  if (Array.from(nav.querySelectorAll("a")).some(a => a.textContent.trim() === "Backup")) continue;
+  const audio = Array.from(nav.querySelectorAll("a")).find(a => a.textContent.trim() === "Audio");
+  const anchor = document.createElement("a");
+  anchor.href = new URL("backup.html", document.currentScript.src).href;
+  anchor.textContent = "Backup";
+  if (audio) audio.after(anchor); else nav.append(anchor);
+}
