@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "audio_engine"))
-from full_text import eligible_dates, validate_mp3
+from full_text import eligible_dates, validate_mp3, narration_for_day, HUMANIZED_START
 from engine import write_index
 
 PROVIDER = "eSpeak NG (offline fallback)"
@@ -66,7 +66,7 @@ def run(root=ROOT, generator=synthesize):
             and (root/"dist"/filename).stat().st_size > 0):
             print("Matching approved audio already available:", day, current.get("provider"))
             continue
-        script = speech(blob.decode("utf-8"))
+        script = (narration_for_day(day, blob.decode("utf-8")) if day >= HUMANIZED_START else speech(blob.decode("utf-8")))
         fingerprint = digest(json.dumps([VERSION, source_hash, script, VOICE, RATE], ensure_ascii=False).encode())
         target = out/f"{day}-fallback-{fingerprint[:16]}.mp3"
         duration = generator(script, target)
@@ -77,7 +77,7 @@ def run(root=ROOT, generator=synthesize):
             "audio_sha256": digest(target.read_bytes()),
             "provider": PROVIDER,
             "publication_status": "approved",
-            "narration_mode": "offline-fallback-full-text",
+            "narration_mode": ("offline-fallback-humanized" if day >= HUMANIZED_START else "offline-fallback-full-text"),
             "duration_seconds": round(duration, 2)
         }
         write_index(index, records)
