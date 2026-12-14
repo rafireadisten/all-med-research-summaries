@@ -71,3 +71,9 @@ block must not contain a reference announcement: the shared audio engine appends
 one at the very end: "Reference source links for all cited and reviewed articles
 are available in the AI-written brief text." Maintain the written publication
 gate and exact source hash; no new clinical review is implied.
+
+## In-Depth chapters: research, citations and guidelines
+
+For each new or substantively revised chapter, prioritize relevant open-access primary medical research. Explain the study population, comparison, clinically important outcomes and limitations. Cite material findings where discussed and give a chapter bibliography with author, title, journal or issuing body, year, and DOI, PMID or official link. Link directly to freely accessible full text when available and identify abstract-only review.
+
+Where a current guideline addresses the clinical question, consult the issuing organization’s recommendation and cite its version, date and relevant section. Summarize the applicable population, recommendation and reported strength or certainty. Explain whether the reviewed research supports the guidance, raises an unresolved question, or appeared after the guideline. Keep review depth proportional to relevance and source access. If a relevant guideline could not be verified, say so briefly.
