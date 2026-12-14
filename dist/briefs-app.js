@@ -54,6 +54,11 @@ async function loadBriefsData() {
   }
 }
 
+function inDepthLink(brief) {
+  if (!brief || brief.type !== "Daily brief" || !/^\d{4}-\d{2}-\d{2}$/.test(brief.date) || brief.date < "2026-11-30" || brief.date > "2026-12-13") return "";
+  return `<a class="source-link" href="in-depth/#${brief.date}">Read In Depth</a>`;
+}
+
 function briefCard(brief) {
   const audio = recordingPaths.get(brief.id);
   return `<article class="card brief-card">
@@ -63,6 +68,7 @@ function briefCard(brief) {
     <p>${escapeHtml(brief.summary)}</p>
     <div class="card-footer">
       <button class="card-action" type="button" data-brief="${escapeHtml(brief.id)}">Read brief</button>
+      ${inDepthLink(brief)}
       ${audio ? `<a href="${escapeHtml(resolveContentUrl(audio))}">Listen to audio brief (MP3)</a>` : ""}
     </div>
   </article>`;
@@ -129,6 +135,7 @@ function renderDayAudio(container, date) {
       <h4>Highlighted date brief</h4>
       <p>${escapeHtml(written.summary)}</p>
       <a class="audio-source" href="${escapeHtml(resolveContentUrl(written.file))}" target="_blank" rel="noopener">Read the written brief and references</a>
+      ${inDepthLink(written)}
     </div>` : ""}`;
   const player = container.querySelector("audio");
   player?.addEventListener("error", () => {
@@ -194,7 +201,7 @@ function renderTodayAudio(container, date) {
   container.innerHTML = `<p><time datetime="${date}">${formatDate(date)}</time>
     ${entry ? ` · <a href="${escapeHtml(resolveContentUrl(entry.file))}">Listen to today’s brief (MP3)</a>` : " · No recording yet"}</p>
     ${entry ? audioDraftDetails(entry) : ""}
-    ${written ? `<p><a href="${escapeHtml(resolveContentUrl(written.file))}">Read today’s brief</a></p>` : ""}`;
+    ${written ? `<p><a href="${escapeHtml(resolveContentUrl(written.file))}">Read today’s brief</a> · ${inDepthLink(written)}</p>` : ""}`;
 }
 
 function renderAudioEditions() {
@@ -235,6 +242,7 @@ async function openBrief(brief) {
     ${elevenLabsRecordings.has(brief.id) ? '<p>AI narration generated with ElevenLabs. Consult the written brief for references and review disclosures.</p>' : ''}
     <pre class="brief-full-text" aria-busy="true">Loading brief…</pre>
     <a class="source-link" href="${address}" target="_blank" rel="noopener">Open original brief</a>
+    ${inDepthLink(brief)}
   </article>`;
   const text = briefContent.querySelector(".brief-full-text");
   briefDialog.showModal();
