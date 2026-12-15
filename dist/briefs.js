@@ -564,5 +564,29 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-14.txt",
   "audio": null
+},
+{
+  "id": "2026-12-15",
+  "date": "2026-12-15",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 15, 2026",
+  "summary": "Mailed colorectal screening, heart failure discharge titration, cardiac bypass pressure targets, bladder cancer BCG strains, mantle-cell lymphoma and Tuesday specialty updates.",
+  "topics": [
+    "Primary care",
+    "Hospital medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Cardiovascular surgery",
+    "Thoracic surgery",
+    "Neurosurgery",
+    "General surgery",
+    "Urology",
+    "Oncology",
+    "Orthopedics",
+    "Addiction medicine"
+  ],
+  "file": "briefs/2026-12-15.txt",
+  "audio": null
 }
 ];

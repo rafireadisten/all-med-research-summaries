@@ -1,0 +1,372 @@
+Family Medicine Evidence Brief — Tuesday, December 15, 2026
+All Medicine | Open Medicine Publication Reviews
+
+AI reviewed original study abstracts, selected publisher full-text material, one case report and an official CDC bulletin. The item footers identify the sources and access used. The first-publication window was August 17 through December 15, 2026. Searches prioritized recent publications, primary sources and society guidance, with targeted searches of leading clinical journals and selected specialty sources. Archive screening covered all 48 files indexed in the public GitHub brief catalogue, including the prior daily editions and compilations. Candidates were compared using available DOI, PMID, normalized titles, source URLs and related finding searches. Unindexed chat editions and material outside the public index could not be screened. General medicine had two outpatient items and one inpatient item. Comparable age-normalized citation data were unavailable for this edition, so the All Med Influence Score uses its clinical components only. The edition and recap are shorter than the planning targets.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+JAMA Network Open — Mailed FIT outreach in community health centers
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Preventive Medicine | Subspecialty: Colorectal cancer screening
+First publication or bulletin date: 2026-10-01
+BLUF: Centralized mailed fecal immunochemical test (FIT) outreach improved screening at year two, but the primary year-three comparison was inconclusive. Track whether gains persist after the initial campaign.
+PICO-T: Population: Patients aged 50–75 overdue for screening in 16 Southern California community health center clinics | Intervention: Annual mailed FIT kits, education and telephone reminders | Control: Usual care | Outcomes: Up-to-date screening at 3 years, with year 2 secondary | Trial type: Cluster randomized trial
+Exact quantitative data: The analysis included 20,250 patients at baseline (8,334 intervention, 11,916 usual care). At year 3, 39.4% vs 36.5% were up to date, a difference of 2.9 percentage points (95% CI −3.2 to 9.0). At year 2, 37.8% vs 27.0% were up to date, a difference of 10.8 points (95% CI 4.9 to 16.7).
+Approximate quantitative data: About 11 more per 100 were up to date at year 2, a statistically significant secondary result. The primary result was about 3 more per 100 and was not statistically significant.
+Quantitative clinical recall: At year 2, about 38 vs 27 in 100 were current, so track annual repeat testing as well as initial kit returns.
+Practice implications and limitations: Keep separate lists for overdue patients and positive FIT results awaiting colonoscopy. Year-three outreach was moved earlier, when some year-two completers were not yet due. Two health centers were lost after randomization. The study measured screening completion rather than cancer outcomes. Comparative harms were not verified.
+All Med Influence Score: 8.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42905707/ | https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855574
+Verification: V1 | Source access: PubMed original abstract and electronic date, plus publisher methods excerpt | References: https://pubmed.ncbi.nlm.nih.gov/42905707/ | https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855574 | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Patient Education and Counseling — Numbers in a colorectal screening decision aid
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Preventive Medicine | Subspecialty: Colorectal cancer screening
+First publication or bulletin date: 2026-12-08
+BLUF: Adding numerical estimates and icon arrays to a verbally equivalent aid did not reliably improve informed choice. Give patients a clear choice and tailor numerical detail to their preferences.
+PICO-T: Population: Average-risk adults aged 50–75 overdue for screening in 24 Indiana practices | Intervention: Numerical decision aid with icon arrays | Control: Verbally equivalent aid | Outcomes: Immediate knowledge and agreement between preference and behavior at 6 months | Trial type: Randomized trial
+Exact quantitative data: 728 randomized, 364 per arm. 688 viewed the aid, 344 per arm. With numbers vs words, adequate knowledge was 85.0% vs 84.0% (P=.71). Direct preference matched behavior in 46% vs 46% (P=.88), and direct informed concordance was 40% vs 40% (P=.98). Score-based informed concordance was 25.0% vs 22.0% (P=.38). Comparative harms and confidence intervals were not verified in the abstract.
+Approximate quantitative data: About 4 in 10 made an informed choice that matched subsequent behavior by the direct measure, whichever aid they viewed.
+Quantitative clinical recall: About 4 in 10 followed through on an informed preference at six months, so confirm the preferred test and remove one practical barrier before ending the visit.
+Practice implications and limitations: This was a comparison of two educational aids. It does not measure the value of offering an aid versus no aid or establish equivalence across health literacy groups. The intervention addressed a different decision from the mailed FIT outreach study above.
+All Med Influence Score: 6.9/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43166426/
+Verification: V1 | Source access: PubMed original abstract and electronic date | References: https://pubmed.ncbi.nlm.nih.gov/43166426/ | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Hospital Medicine
+
+AHA / Circulation: Heart Failure — OPT-HF discharge transitions
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hospital Medicine | Subspecialty: Transitions of care
+First publication or bulletin date: 2026-11-06
+BLUF: Organizing medication titration with nurse monitoring and cardiologist teleconsultations improved use of guideline-directed treatment at 90 days after a heart failure admission.
+PICO-T: Population: Adults hospitalized with heart failure, ejection fraction <50%, and treatment gaps across 5 Brazilian public hospitals | Intervention: App, nurse monitoring and cardiologist teleconsultations | Control: Usual care | Outcomes: Guideline-directed treatment score at 90 days, hospitalizations and mortality | Trial type: Randomized trial
+Exact quantitative data: 154 randomized (87 intervention, 67 control); 141 had primary outcome data. The 0–12 treatment score rose from 7.2 in both groups to 10.5 vs 7.5 (adjusted difference 3.01, 95% CI 2.30–3.73; P<.001). Hospitalization was 9/87 (10.3%) vs 15/67 (22.4%), RR 0.46 (95% CI 0.21–0.99; P=.048). Deaths did not differ significantly. Exact comparative adverse event counts were not verified.
+Approximate quantitative data: About 3 more treatment-score points and 12 fewer hospitalizations per 100 (calculated raw difference). Treat the latter as a secondary estimate.
+Quantitative clinical recall: In roughly 150 patients, a named team and remote follow-up added about 3 points on the 12-point treatment score by three months.
+Practice implications and limitations: At discharge document medication gaps, lab and blood pressure monitoring, the titration owner and the next contact date. The bundle prevents isolation of the app’s effect. The primary outcome was a treatment score, the trial was small, and the hospitalization finding needs confirmation. One Hospital Medicine article qualified.
+All Med Influence Score: 8.2/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42993694/
+Verification: V1 | Source access: PubMed original abstract and online-first metadata | References: https://pubmed.ncbi.nlm.nih.gov/42993694/ | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+2. Emergency Medicine
+
+Journal of Medical Cases — Cerebellar infarction and left atrial myxoma
+INPATIENT | EDUCATIONAL CASE
+General specialty: Emergency Medicine | Subspecialty: Vascular emergencies
+First publication or bulletin date: 2026-11-09
+BLUF: A patient with abrupt dizziness, vomiting and inability to walk had a stroke scale score of zero. Bedside echo disclosed a mobile left atrial mass, and MRI confirmed acute cerebellar infarcts.
+PICO-T: Not applicable — case report
+Exact quantitative data: One 72-year-old woman had newly recognized atrial fibrillation and an NIH Stroke Scale score of 0. Cardiac point-of-care ultrasound was performed 28 minutes after ED arrival. MRI showed multiple acute cerebellar infarcts without large vessel occlusion. The report describes no alteplase, initiation of IV unfractionated heparin, hemorrhagic transformation on day 14, tumor resection on day 41 and discharge on day 54. Histopathology confirmed myxoma.
+Approximate quantitative data: The mass was detected about half an hour after arrival. Resection came about six weeks into admission.
+Quantitative clinical recall: A score of 0 did not exclude a disabling posterior circulation stroke in this patient, who could not walk without support.
+Practice implications and limitations: Abrupt inability to walk warrants urgent assessment for a central cause, including posterior circulation ischemia. The bedside study prompted cardiac evaluation while the stroke workup proceeded. Neither the imaging sequence nor the reported thrombolysis and anticoagulation choices are a standard derived from this case.
+All Med Influence Score: 5.8/10
+Direct references: https://pmc.ncbi.nlm.nih.gov/articles/PMC13773645/pdf/ | https://pubmed.ncbi.nlm.nih.gov/43042193/
+Verification: V1 | Source access: Original case report PDF excerpts covering presentation, treatment and disposition, plus PubMed electronic date | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13773645/pdf/ | https://pubmed.ncbi.nlm.nih.gov/43042193/ | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+3. Cardiology Research
+
+JAMA — IDEAL-AF, mapping-guided ablation for persistent atrial fibrillation
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Electrophysiology
+First publication or bulletin date: 2026-08-30
+BLUF: A distinct randomized trial directly tested targeting substantial mapped low-voltage substrate. It adds randomized evidence in this selected population to the broader neutral trial and subgroup discussion in the November 9 All Medicine edition.
+PICO-T: Population: Adults undergoing first ablation for persistent atrial fibrillation with a mapped low-voltage area ≥3.0 cm² | Intervention: Pulmonary vein isolation plus directed low-voltage ablation | Control: Pulmonary vein isolation alone | Outcomes: Arrhythmia freedom off antiarrhythmic drugs at 12 months and serious adverse events | Trial type: Multicenter randomized trial
+Exact quantitative data: 209 randomized from 936 mapped patients. At 12 months, the primary outcome after up to two procedures was achieved in 69/102 (67.6%) vs 40/107 (37.4%), reported difference 30.3 points (95% CI 17.4–43.2), OR 3.5 (95% CI 2.0–6.2; P<.001). First recurrence after one procedure favored added ablation, HR 0.4 (95% CI 0.3–0.6; P<.001). Serious adverse event rates were described as similar; arm counts were not verified.
+Approximate quantitative data: About 30 more in 100 reached the rhythm endpoint at one year. Calculated, the absolute difference corresponds to one additional responder per roughly 4 treated under the trial conditions (ceiling of 1/0.303).
+Quantitative clinical recall: Among about 200 patients with substantial low-voltage substrate, roughly two-thirds vs just over one-third were arrhythmia free off rhythm drugs at one year.
+Practice implications and limitations: Discuss whether mapped substrate should change ablation strategy with electrophysiology. The result applies to first procedures in the specified population, does not establish stroke benefit and does not guide anticoagulation cessation. Prior brief: https://rafireadisten.github.io/all-med-research-summaries/briefs/2026-11-09.md
+All Med Influence Score: 8.2/10
+Direct references: https://jamanetwork.com/journals/jama/article-abstract/2853398
+Verification: V1 | Source access: Publisher original abstract excerpts and online-first date | References: https://jamanetwork.com/journals/jama/article-abstract/2853398 | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+4. Intensive Care Research
+
+Critical Care — PRiVENT structured weaning program
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Mechanical ventilation
+First publication or bulletin date: 2026-09-30
+BLUF: The primary adjusted analysis did not establish that a specialist-led program increased successful weaning. The study informs whether high-risk transfer and weaning pathways need local evaluation before broad adoption.
+PICO-T: Population: Adults on invasive ventilation identified as high risk for weaning failure 96 hours to 11 days after intubation | Intervention: Specialist-led interprofessional weaning program | Control: Parallel claims-derived comparison cohort | Outcomes: Successful weaning by ICU discharge and transfer to specialist weaning | Trial type: Prospective multicenter nonrandomized intervention study
+Exact quantitative data: 349 intervention patients and 1,768 controls in the primary analysis. Successful weaning was 58.3% vs 51.7%; adjusted OR 1.46 (95% CI 0.99–2.17; P=.057). In the prespecified matched analysis, 58.3% vs 46.4% weaned successfully, OR 2.90 (95% CI 1.61–5.24; P<.001). Specialty weaning transfer occurred in 16.3% of program patients. Comparative procedural harms were not verified.
+Approximate quantitative data: About 6 in 10 vs 5 in 10 were weaned by ICU discharge. The primary adjusted comparison was not statistically significant.
+Quantitative clinical recall: Among over 2,100 patients in the primary analysis, the raw weaning gap was about 7 in 100, with an inconclusive primary adjusted result.
+Practice implications and limitations: Use prospective local measures of ventilation days, successful liberation and transfers if changing staffing or referral pathways. Claims comparisons and differing estimates across analyses limit causal interpretation.
+All Med Influence Score: 6.3/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42823746/
+Verification: V1 | Source access: PubMed original abstract and electronic date | References: https://pubmed.ncbi.nlm.nih.gov/42823746/ | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+5. Diabetes Research
+
+Diabetologia — Intermittent glucose monitoring with personalized coaching
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Diabetes management
+First publication or bulletin date: 2026-10-01
+BLUF: For adults with non-insulin-treated type 2 diabetes and excess weight, a specific coaching app added a modest HbA1c benefit to intermittent continuous glucose monitoring (CGM).
+PICO-T: Population: Adults with non-insulin-treated type 2 diabetes, HbA1c 7.0–11.0% and BMI ≥25 kg/m² at 24 German sites | Intervention: Intermittent CGM, standard care and personalized coaching app | Control: Same CGM and standard care with a control app | Outcomes: HbA1c and weight at 6 months | Trial type: Open-label randomized trial
+Exact quantitative data: 327 randomized (165 vs 162); 320 analyzed. HbA1c fell 0.80 vs 0.30 percentage points (8.7 vs 3.3 mmol/mol). Adjusted difference −0.46 points (−5 mmol/mol; reported 95% CI −7 to −3 mmol/mol; P=.00003). Weight fell 4.11% vs 1.79% (P<.0001). No device-related serious adverse events were observed. Dropout was 57/320 (17.8%).
+Approximate quantitative data: Coaching produced about half a percentage point more HbA1c lowering at six months and about 2 percentage points more weight loss (calculated difference 2.32 points).
+Quantitative clinical recall: At six months, about 0.5 percentage points of additional HbA1c improvement came from a structured coaching program alongside CGM.
+Practice implications and limitations: If offering intermittent CGM for behavior change, agree on a specific feedback and follow-up plan. This open-label, industry-funded trial tested one app. It does not establish a class effect for apps, durable effects beyond six months, or fewer long-term complications.
+All Med Influence Score: 7.8/10
+Direct references: https://link.springer.com/article/10.1007/s00125-026-06880-6
+Verification: V1 | Source access: Publisher online date, abstract and selected full-text methods and results | References: https://link.springer.com/article/10.1007/s00125-026-06880-6 | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Cardiovascular Surgery Research
+
+Anesthesiology — OPTIPAM blood pressure targets during cardiac surgery
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiovascular Surgery | Subspecialty: Cardiopulmonary bypass
+First publication or bulletin date: 2026-12-14
+BLUF: Targeting pressure close to preoperative baseline did not demonstrate better outcomes, and a bleeding signal stopped the trial early.
+PICO-T: Population: Adults having elective cardiac surgery with cardiopulmonary bypass at 10 French centers | Intervention: MAP within ±10% of baseline during surgery and for 24 hours afterward | Control: MAP ≥65 mm Hg | Outcomes: Death, acute kidney injury or neurologic complications through day 7; hemorrhagic complications | Trial type: Single-blind randomized trial
+Exact quantitative data: 172 enrolled before early termination. Intraoperative MAP was 80.6 vs 75.6 mm Hg (P<.001). The composite occurred in 27/85 (32%) vs 25/87 (29%), RR 1.1 (95% CI 0.7–1.8; P=.76). Hemorrhagic complications were 18% vs 3% (P=.003). The individualized group achieved its target 33% of intraoperative time and used more vasopressors.
+Approximate quantitative data: About 5 mm Hg higher intraoperative MAP, with about 15 more bleeding complications per 100 (calculated using rounded rates).
+Quantitative clinical recall: In about 170 cardiac surgery patients, the strategy increased bleeding from about 3 to 18 in 100 without a proven improvement in day-seven outcomes.
+Practice implications and limitations: Do not use this trial to justify raising routine bypass pressure targets toward preoperative levels. In cardiac anesthesia protocols, review bleeding and vasopressor use alongside perfusion outcomes. Early stopping, low target adherence and imprecision preclude a universal target inference.
+All Med Influence Score: 8.3/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42993977/
+Verification: V1 | Source access: PubMed original abstract and online-first metadata | References: https://pubmed.ncbi.nlm.nih.gov/42993977/ | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Thoracic Surgery Research
+
+Surgical Endoscopy — Pulmonary vagal branch preservation during lobectomy
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Thoracic Surgery | Subspecialty: Lung cancer surgery
+First publication or bulletin date: 2026-12-03
+BLUF: A nerve-preserving technique reduced cough after video-assisted lobectomy, with a modestly lower hilar and peribronchial node yield. Cancer control remains uncertain.
+PICO-T: Population: Adults with clinical T1–3/N0–1/M0 non-small cell lung cancer undergoing thoracoscopic lobectomy and mediastinal node dissection | Intervention: Intentional preservation of pulmonary vagal branches | Control: Conventional dissection | Outcomes: Cough severity and cough-related quality of life through 12 months; nodal yield and complications | Trial type: Single-center randomized trial
+Exact quantitative data: 214 randomized, 192 analyzed (93 vs 99). Cough on a 0–10 scale was 2.00 vs 2.90 at 1 month (P=.001), 1.40 vs 2.40 at 3 months and 0.60 vs 1.30 at 12 months (both P<.01). Mean N1 nodal yield was 7.91 vs 9.23 (P=.025). Pulmonary function and perioperative complications did not differ significantly. Recurrence was not significantly different during observed follow-up (P=.247).
+Approximate quantitative data: About one point less cough on a ten-point scale early after surgery, with roughly one fewer N1 node retrieved on average.
+Quantitative clinical recall: Expect about a one-point average early cough difference in this study, and ask what the nerve-preserving technique means for node dissection.
+Practice implications and limitations: For eligible patients ask the thoracic surgeon whether the technique is feasible while preserving staging quality. The available-case analysis excluded 22 patients; one-center expertise, multiple comparisons and limited oncologic follow-up constrain adoption.
+All Med Influence Score: 6.7/10
+Direct references: https://link.springer.com/article/10.1007/s00464-026-13507-9
+Verification: V1 | Source access: Publisher online date, full-text methods and selected results | References: https://link.springer.com/article/10.1007/s00464-026-13507-9 | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Neurosurgery Research
+
+Annals of Internal Medicine — Decompression with or without fusion in degenerative lumbar spondylolisthesis
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Neurosurgery | Subspecialty: Degenerative lumbar spine
+First publication or bulletin date: 2026-11-03
+BLUF: A Norwegian target trial emulation did not identify a credible patient subgroup with a clear disability benefit from adding fusion to decompression at 12 months.
+PICO-T: Population: Patients with degenerative lumbar spondylolisthesis in the Norwegian spine registry and nested NORDSTEN-DS trial | Intervention: Decompression plus fusion | Control: Decompression alone | Outcomes: Oswestry Disability Index and reoperation at 12 months | Trial type: Observational target trial emulation with nested randomized cohort
+Exact quantitative data: 2,252 included, of whom 236 were in the nested trial; 806 had fusion and 1,446 decompression alone. Twelve-month disability scores were 20.0 (95% CI 13.9–26.2) with fusion vs 22.3 (95% CI 15.5–29.1) without. Reported adjusted difference, decompression alone minus fusion, 2.2 points (95% CI −1.6 to 6.1). Reoperation risk did not differ at 12 months; arm-level rates and adverse events were not verified. Men with BMI ≥30 kg/m² had worse disability after fusion in an exploratory comparison.
+Approximate quantitative data: About a 2-point difference on a 100-point disability scale at one year, with uncertainty around both direction and size.
+Quantitative clinical recall: Across about 2,250 patients, average disability differed by around 2 of 100 points at one year; ask for a patient-specific reason to add fusion.
+Practice implications and limitations: For surgical counseling, ask which anatomic or stability findings drive the recommendation for fusion. Residual confounding and 12-month follow-up limit subgroup conclusions. The exploratory BMI finding should not determine treatment.
+All Med Influence Score: 7.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42970804/
+Verification: V1 | Source access: PubMed original abstract and online-first metadata | References: https://pubmed.ncbi.nlm.nih.gov/42970804/ | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+General Surgery Research
+
+Anaesthesia — Opioid-free anesthesia for elective laparoscopic cholecystectomy
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: General Surgery | Subspecialty: Perioperative care
+First publication or bulletin date: 2026-11-20
+BLUF: An opioid-free regimen did not reach the prespecified meaningful improvement in overall analgesia. Fewer episodes of hypotension and postoperative nausea or vomiting may inform individualized perioperative planning.
+PICO-T: Population: Adults having elective laparoscopic cholecystectomy | Intervention: Dexmedetomidine, esketamine and sevoflurane without intraoperative opioids | Control: Sufentanil and sevoflurane | Outcomes: Overall benefit of analgesia at 24 hours; hypotension, nausea and 90-day pain | Trial type: Multicenter randomized trial
+Exact quantitative data: 315 completed (158 vs 157). Mean analgesia-benefit scores were 2.2 vs 3.4 on a 0–28 scale (lower better), adjusted difference −1.3 (95% CI −1.8 to −0.8; P<.001), below the 3-point meaningful threshold. Intraoperative hypotension was 19.6% vs 35.7%, RR 0.55 (95% CI 0.37–0.80). Nausea or vomiting was 23.4% vs 33.8%, RR 0.69 (95% CI 0.48–0.98). Chronic pain at 90 days was 16.1% vs 15.5%, adjusted RR 1.03 (95% CI 0.55–1.91).
+Approximate quantitative data: Roughly 1 point better on the analgesia score, with 16 fewer episodes of hypotension and 10 fewer episodes of nausea or vomiting per 100 (calculated raw differences).
+Quantitative clinical recall: For about 315 cholecystectomy patients, the primary score improved by roughly 1 point, short of the 3-point threshold.
+Practice implications and limitations: Discuss options with anesthesia for a patient with severe prior postoperative nausea, considering local regimens and individual risks. The trial compared specific packages of medicines, and the safety comparisons were secondary.
+All Med Influence Score: 7.4/10
+Direct references: https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/10.1111/anae.70462
+Verification: V1 | Source access: Publisher online date and original abstract with primary threshold and adverse events | References: https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/10.1111/anae.70462 | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Urology Research
+
+JAMA — S1602 bladder cancer BCG strain and priming
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Urology | Subspecialty: Bladder cancer
+First publication or bulletin date: 2026-12-14
+BLUF: Tokyo-strain intravesical BCG met the trial’s noninferiority criterion versus BCG live, with more grade 3–4 adverse events. Intradermal priming did not improve outcomes.
+PICO-T: Population: BCG-naive patients with high-grade non–muscle-invasive bladder cancer and negative purified protein derivative reactivity at 70 US sites | Intervention: Intravesical Tokyo BCG with or without intradermal priming | Control: Intravesical BCG live for strain comparison; Tokyo without priming for priming comparison | Outcomes: High-grade recurrence-free survival and adverse events, median 4.6 years | Trial type: Open-label phase 3 randomized noninferiority trial
+Exact quantitative data: 1,000 enrolled, 984 eligible. High-grade recurrence or death: 108/327 (33%) priming, 104/327 (32%) Tokyo, 130/330 (39%) BCG live. Tokyo vs live HR 0.82 (95.8% CI 0.63–1.08), noninferiority margin 1.34. Priming HR 1.00 (95.8% CI 0.76–1.33). Grade 3–4 adverse events: 35/325 (10.8%) with Tokyo without priming vs 21/327 (6.4%) with BCG live.
+Approximate quantitative data: About one-third vs four in ten had high-grade recurrence or died over roughly five years. Severe adverse events were about 4 more per 100 with Tokyo (calculated raw difference 4.4 points).
+Quantitative clinical recall: In about 1,000 patients, Tokyo BCG met the noninferiority margin over a median 4.6 years, with about 11 vs 6 severe adverse events per 100.
+Practice implications and limitations: During supply constraints discuss whether the strain is an available option with urology and pharmacy, and explain the adverse event trade-off. Verify regulatory and local availability separately. The study does not establish superiority or lower toxicity.
+All Med Influence Score: 8.6/10
+Direct references: https://jamanetwork.com/journals/jama/article-abstract/2858037
+Verification: V1 | Source access: Publisher original trial abstract and online-first date | References: https://jamanetwork.com/journals/jama/article-abstract/2858037 | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Oncology Research
+
+NEJM — MANGROVE first-line treatment for older adults with mantle-cell lymphoma
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Oncology | Subspecialty: Hematologic malignancies
+First publication or bulletin date: 2026-12-12
+BLUF: Zanubrutinib plus rituximab followed by zanubrutinib prolonged progression-free survival compared with bendamustine plus rituximab followed by observation. Overall survival benefit was not established at the interim analysis.
+PICO-T: Population: Previously untreated patients aged ≥70, or 60–69 and unsuitable for autologous stem-cell transplant | Intervention: Zanubrutinib plus rituximab then zanubrutinib alone | Control: Bendamustine plus rituximab then observation | Outcomes: Independently assessed progression-free survival, overall survival and adverse events | Trial type: Phase 3 randomized trial
+Exact quantitative data: 510 randomized (257 vs 253); median follow-up 44.1 months. Estimated 48-month progression-free survival was 62.4% vs 46.2%, HR for progression or death 0.57 (95% CI 0.43–0.76; P<.001). Overall survival was 75.1% vs 67.6% at 48 months and did not meet the prespecified interim significance criterion. Grade ≥3 adverse events were 75.0% vs 73.6%; serious adverse events were 56.6% vs 46.0% across unequal safety observation periods.
+Approximate quantitative data: About 16 more in 100 were estimated to be alive without progression at four years (calculated absolute difference 16.2 points), while the hazard of progression or death was about 43% lower.
+Quantitative clinical recall: In about 510 patients, roughly 6 in 10 vs just under 5 in 10 were progression-free at four years; serious adverse events were common.
+Practice implications and limitations: Discuss the first-line options with hematology for older patients who fit the trial. Continuous therapy changes exposure, monitoring and access. The trial compared treatment strategies of different durations and was industry funded. The interim survival result and differences in observed adverse event time limit interpretation.
+All Med Influence Score: 8.8/10
+Direct references: https://www.nejm.org/doi/full/10.1056/NEJMoa2610754?rss=searchAndBrowse
+Verification: V1 | Source access: Publisher original abstract and online publication date | References: https://www.nejm.org/doi/full/10.1056/NEJMoa2610754?rss=searchAndBrowse | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Orthopedic Sports Medicine Research
+
+Journal of ISAKOS — ACL graft trade-offs at ten years
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Orthopedics | Subspecialty: Sports injuries and ACL reconstruction
+First publication or bulletin date: 2026-09-22
+BLUF: Long-term knee-specific quality of life did not significantly differ across three grafts. Patellar tendon grafts had fewer traumatic reinjuries and more lateral radiographic osteoarthritis in secondary comparisons.
+PICO-T: Population: Patients aged 14–50 with ACL deficiency | Intervention: Patellar tendon or double-bundle hamstring graft | Control: Single-bundle hamstring graft | Outcomes: ACL quality of life, traumatic reinjury and radiographic arthritis at 10 years | Trial type: Three-arm randomized trial
+Exact quantitative data: 330 randomized, 110 per group; 287 (87%) completed follow-up. Patellar, single-bundle and double-bundle quality-of-life means were 76.4 (95% CI 72.1–80.7), 77.7 (73.4–81.9) and 77.3 (73.0–81.7), respectively (P=.912). Traumatic reinjury rates were 8%, 22% and 21% (P=.023 across groups). Lateral radiographic arthritis rates were 42%, 23% and 23% (P=.010 across groups). Kneeling pain was 6%, 4% and 7% (P=.637).
+Approximate quantitative data: About 8 vs 22 traumatic reinjuries per 100 accompanied about 42 vs 23 cases of lateral radiographic arthritis per 100 for patellar vs single-bundle hamstring.
+Quantitative clinical recall: At a decade the primary scores clustered around 77, so discuss reinjury risk and radiographic arthritis separately when choosing a graft.
+Practice implications and limitations: Use the secondary trade-offs in sports surgery counseling, alongside sport, anatomy and patient preferences. Multiple secondary comparisons, loss to follow-up and radiographic rather than symptomatic arthritis limit certainty.
+All Med Influence Score: 7.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42762953/ | https://www.sciencedirect.com/science/article/pii/S2059775426001562
+Verification: V1 | Source access: PubMed original abstract and publisher online-first date | References: https://pubmed.ncbi.nlm.nih.gov/42762953/ | https://www.sciencedirect.com/science/article/pii/S2059775426001562 | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Addiction Psychiatry Research
+
+JAMA Network Open — Care navigation after a methamphetamine-related acute care visit
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Psychiatry | Subspecialty: Substance use disorders
+First publication or bulletin date: 2026-09-02
+BLUF: A dedicated navigation intervention incorporating contingency management principles did not significantly improve connection to treatment. Measure completed intake when deciding whether to expand navigation services.
+PICO-T: Population: Adults with a methamphetamine-related acute care encounter in an integrated Denver safety-net system | Intervention: Dedicated navigation with contingency management principles and social needs support | Control: Usual care | Outcomes: Treatment linkage at 30 and 90 days | Trial type: Randomized trial
+Exact quantitative data: 192 enrolled (96 per arm); 163 (84.9%) were unstably housed. Linkage at 30 days was 24/96 (25.0%) in each arm, RR 1.00 (95% CI 0.61–1.63). At 90 days it was 32/96 (33.3%) vs 24/96 (25.0%), RR 1.33 (95% CI 0.85–2.09). In the active arm, 60/96 (62.5%) completed at least two navigation sessions. Comparative harms were not verified.
+Approximate quantitative data: About a quarter linked to treatment by one month in either group. The roughly 8-point gap at 90 days was not statistically significant.
+Quantitative clinical recall: Only about one in four linked to treatment at one month despite the navigation offer; track linkage separately from navigation contacts.
+Practice implications and limitations: Arrange a concrete handoff and account for transportation, phone access and housing barriers. This single-system study tested a navigation bundle, so its result should not be generalized to all contingency management approaches.
+All Med Influence Score: 7.7/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42684700/ | https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2853514
+Verification: V1 | Source access: PubMed original abstract and publisher online-first citation and selected excerpts | References: https://pubmed.ncbi.nlm.nih.gov/42684700/ | https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2853514 | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Public Health Surveillance
+
+CDC — Multistate Salmonella outbreak linked to raw oysters
+CROSS-SETTING | PUBLIC HEALTH SURVEILLANCE
+General specialty: Public Health | Subspecialty: Foodborne illness surveillance
+First publication or bulletin date: 2026-12-07 update
+BLUF: CDC reported nine additional cases across three additional states in an investigation linked to raw oysters from a Virginia harvest area.
+PICO-T: Not applicable — public health surveillance bulletin
+Exact quantitative data: 37 cases across 16 states; 9 of 30 patients with available information were hospitalized. Of 20 patients interviewed, 17 (85%) reported eating raw oysters. The December 7 update added 9 cases and 3 affected states. The illness onset range was May 29 through November 3, 2026.
+Approximate quantitative data: About 3 in 10 patients with known hospitalization status were hospitalized, and about 9 in 10 interviewed had eaten raw oysters.
+Quantitative clinical recall: With about 9 in 10 interviewed patients reporting raw oysters, ask about raw shellfish and harvest or purchase details when assessing compatible illness.
+Practice implications and limitations: CDC reported that the recalled product was past shelf life and that harvesting was paused in the implicated Little Wicomico River area at the time of the update. Record suspected exposure details for public health follow-up and check current local advisories. Case detection, interview and outcome reporting were incomplete.
+Direct references: https://www.cdc.gov/salmonella/outbreaks/oysters-10-26/investigation.html
+Verification: V1 | Source access: Official CDC December 7 investigation update, counts and exposure investigation | References: https://www.cdc.gov/salmonella/outbreaks/oysters-10-26/investigation.html | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Medical Humanities
+
+JAMA — Make It Beautiful, by Megan Brandeland
+CROSS-SETTING | NARRATIVE MEDICINE
+General specialty: Medical Humanities | Subspecialty: Clinician well-being
+First publication or bulletin date: 2026-11-19
+BLUF: A palliative care physician’s essay describes how stigma can keep clinicians from speaking about their own mental health challenges. It raises a practical choice about how a team responds to disclosure.
+PICO-T: Not applicable — first-person narrative essay
+Exact quantitative data: No study population, comparison, quantitative outcome or effect estimate.
+Approximate quantitative data: No numerical result to round.
+Quantitative clinical recall: No quantitative recall applies to this essay; the practical decision is how to respond when a colleague asks for support.
+Practice implications and limitations: Listen privately and offer a concrete route to confidential help. The essay provides a professional reflection and does not evaluate outcomes of a peer-support program.
+Direct references: https://jamanetwork.com/journals/jama/article-abstract/2857038
+Verification: V1 | Source access: Publisher narrative excerpt and publication metadata | References: https://jamanetwork.com/journals/jama/article-abstract/2857038 | Review date: 2026-12-15 (Eastern) | Reviewer type: AI source reviewer
+
+Key Takeaways Review
+
+Keep prevention outreach and shared decisions connected. In the mailed FIT study, about 11 more people per 100 were up to date at two years, but the primary three-year comparison was inconclusive after outreach timing changed. In a separate study of decision aids, about 4 in 10 acted on an informed preference with either format. A practical combination is to document the screening option the patient chose, identify which patients need the next kit, and flag positive tests until colonoscopy is completed.
+
+Give heart failure titration an owner. In OPT-HF, a nurse and cardiologist follow-up service improved the medication treatment score by about 3 points out of 12 at 90 days. The secondary hospitalization finding is encouraging and imprecise. At the next admission, write one discharge line with the drug or dose that needs reassessment, the monitoring plan and the clinician who will act on it.
+
+Read perioperative benefit together with harm. In the cardiac surgery pressure trial, the desired pressure was reached for only about one-third of intraoperative time, and bleeding was reported in about 18 in 100 with individualized targets versus 3 in 100 with standard management. In the bladder cancer trial, Tokyo BCG met the noninferiority criterion, while grade 3–4 events were approximately 11 versus 6 in 100. Both are reasons to put safety outcomes in the discussion before adopting a different protocol.
+
+In mantle-cell lymphoma, about 62 versus 46 in 100 were alive without progression at four years with the zanubrutinib and bendamustine strategies, respectively. The interim overall survival comparison was inconclusive. Before an older patient starts treatment, ask the treating team to explain expected time on therapy, adverse effects and which symptoms should trigger a call.
+
+Closing action: Before today’s next heart failure discharge, name the clinician who will review the first safety labs and adjust therapy, and record the follow-up date.
+
+BEGIN AUDIO NARRATION
+All Medicine Daily Brief for Tuesday, December fifteenth, twenty twenty-six.
+
+This edition used A I to review original abstracts, selected full text, one published case and an official surveillance bulletin. Independent clinical review was not performed.
+
+Family Medicine, General Internal Medicine and Hospital Medicine.
+
+A trial in community health centers followed about twenty thousand adults who were overdue for colorectal cancer screening. After two years, about thirty-eight in a hundred were up to date with mailed stool tests and follow-up calls, compared with twenty-seven in a hundred with usual care. That secondary difference was statistically significant. At year three the difference was about three in a hundred and was not statistically significant. Outreach timing changed in the third year. When you build a mailing program, keep a separate list for positive tests awaiting colonoscopy and track who comes due again next year.
+
+In about seven hundred and thirty adults overdue for colorectal cancer screening, adding numbers and pictures to a verbal decision aid did not significantly improve knowledge or how often people followed through on an informed preference at six months. Roughly four in ten did so with either aid. Ask which screening test the patient prefers and address one barrier to getting it done.
+
+Hospital Medicine.
+
+A Brazilian trial randomized about one hundred and fifty patients leaving hospital with heart failure and gaps in their medication regimens. A program combining nurse monitoring, an app and cardiologist calls improved the medication score by about three points on a twelve-point scale over three months. The primary result was statistically significant. Around one in ten in the program returned to hospital compared with about two in ten in usual care. That was a secondary result in a small trial. Put the titration owner and the lab plan in the discharge handoff.
+
+Emergency Medicine.
+
+A woman in her early seventies arrived with sudden dizziness and vomiting. She could not walk independently, even though her stroke scale score was zero. Bedside ultrasound within about half an hour revealed a mobile left atrial mass. Brain imaging confirmed several cerebellar infarcts. Hemorrhagic transformation delayed surgery, and pathology later confirmed a myxoma. This is one educational case. Abrupt inability to walk should keep posterior circulation stroke in the differential, and bedside cardiac imaging should not delay the acute stroke evaluation.
+
+Cardiology Research.
+
+In a distinct study of about two hundred patients having their first ablation for persistent atrial fibrillation, all had substantial low-voltage areas on mapping. At a year, about two-thirds were free of documented arrhythmia off rhythm drugs after targeted ablation plus pulmonary vein isolation, compared with a little over one-third after isolation alone. The result was statistically significant and serious adverse event rates were described as similar. Ask electrophysiology how the mapping findings affect the plan. The rhythm result does not establish stroke prevention or justify stopping anticoagulation.
+
+Intensive Care Research.
+
+The PRiVENT study compared a specialist-led weaning service with a comparison group drawn from claims, covering more than two thousand high-risk patients. Around six in ten in the program were weaned by ICU discharge versus about five in ten in the comparison group. The primary adjusted result was not statistically significant. A matched analysis showed a larger difference, but treatment was not randomly assigned. If you change a weaning service, measure successful liberation, time on the ventilator and transfers together.
+
+Diabetes Research.
+
+About three hundred and thirty adults with type two diabetes who were not using insulin tried intermittent glucose monitoring. The group that also received personalized coaching lowered average blood sugar, measured by A one C, by about half a percentage point more than the control app group after six months. The difference was statistically significant. No serious events attributed to the device were observed. This was one app in an open-label study. If you offer a sensor for behavior change, arrange a visit to discuss what the patient learned and what they want to change.
+
+Cardiovascular Surgery Research.
+
+In about one hundred and seventy adults having cardiac surgery with a heart-lung bypass machine, aiming close to each patient's preoperative pressure raised average intraoperative pressure by about five millimeters of mercury. It did not significantly improve the composite of death, kidney injury or neurologic complications over seven days. Bleeding was significantly more frequent, about eighteen in a hundred compared with three in a hundred, and the trial stopped early. Bring this safety signal to the cardiac anesthesia team before increasing routine pressure goals.
+
+Thoracic Surgery Research.
+
+About two hundred and ten adults having keyhole lung cancer surgery were randomized to preserve small branches of the vagus nerve or have conventional node dissection. Cough scores were significantly lower by about one point out of ten in the first few months. Surgeons retrieved about one fewer nearby lymph node on average with the nerve-preserving technique. The study did not establish long-term cancer control. Ask how the team protects staging quality if it offers this technique.
+
+Neurosurgery Research.
+
+A Norwegian analysis of about twenty-two hundred and fifty patients compared decompression alone with decompression plus fusion for degenerative lumbar slippage. Disability differed by about two points on a hundred-point scale at one year, and the difference was not statistically significant. The analysis did not find a convincing subgroup benefit from fusion. Ask the surgeon what specific anatomy or instability drives that recommendation for the individual patient.
+
+General Surgery Research.
+
+About three hundred and fifteen patients completed a trial of opioid-free versus opioid-inclusive anesthesia for elective gallbladder surgery. The primary score was statistically better by about one point, short of the three points considered clinically meaningful. Low blood pressure and postoperative nausea or vomiting were less frequent with the opioid-free regimen. For someone with severe prior nausea, discuss an individualized plan with anesthesia.
+
+Urology Research.
+
+About a thousand patients in a United States trial had high-grade bladder cancer that had not invaded muscle and had not previously received B C G. Over a median of nearly five years, the Tokyo strain met the prespecified statistical criterion for noninferiority to B C G live for high-grade recurrence-free survival. Severe adverse events occurred in about eleven in a hundred with Tokyo and six in a hundred with B C G live. Priming with an injection into the skin did not significantly improve recurrence outcomes. Urology and pharmacy can clarify whether the alternative is available and what the difference in adverse events means for the patient.
+
+Oncology Research.
+
+About five hundred and ten older adults with untreated mantle-cell lymphoma were randomized to a zanubrutinib-based regimen or a bendamustine-based regimen, both starting with rituximab. At four years about sixty-two in a hundred versus forty-six in a hundred were alive without progression. The progression-free survival advantage was statistically significant. Overall survival had not met the trial’s interim significance criterion. Serious adverse events were reported in about fifty-seven versus forty-six in a hundred, with different observation periods. Discuss that trade-off and the monitoring burden of continued therapy when hematology reviews first-line options.
+
+Orthopedic Sports Medicine Research.
+
+Three hundred and thirty patients were assigned to one of three grafts for A C L reconstruction. Ten years later, knee-specific quality of life was similar, with no statistically significant difference. In secondary comparisons, about eight in a hundred with a patellar tendon graft had a traumatic reinjury versus about twenty-one or twenty-two in a hundred with the hamstring grafts. Lateral arthritis on X-rays went in the other direction. Ask the patient how they weigh reinjury risk and long-term joint changes.
+
+Addiction Psychiatry Research.
+
+About one hundred and ninety adults were enrolled after a methamphetamine-related acute care visit. At one month, about one in four had connected with treatment in either group. At three months the navigation group was ahead numerically, but the difference was not statistically significant. Ask whether a patient actually reached the first appointment and whether phone access, transport or another barrier is getting in the way.
+
+Public Health Surveillance.
+
+The CDC reported nine additional Salmonella cases and three additional affected states in an outbreak linked to raw oysters from a Virginia harvest area. Roughly forty people across sixteen states had been identified. About three in ten with known hospitalization status were hospitalized, and most people interviewed reported raw oysters. These counts can lag. Ask patients with compatible illness about raw shellfish and where and when it was bought or served.
+
+Medical Humanities.
+
+A palliative care physician wrote about the difficulty of speaking openly about mental health challenges in medicine. If a colleague shares a concern, make time for a private conversation and offer a concrete confidential resource. This is a professional reflection.
+
+Key Takeaways Review
+
+First, make the follow-through visible. Mailing stool tests helped more people stay up to date at two years, but the advantage was not statistically significant at year three. A separate study found that adding numbers to an aid did not significantly improve whether people carried out an informed choice. Ask the patient which test they can complete, and give the team a way to track both repeat testing and colonoscopy after a positive result.
+
+Second, hand off heart failure titration explicitly. In about one hundred and fifty hospitalized patients, a nurse and cardiologist program improved the medication score by about three points on a twelve-point scale in three months. The improvement was statistically significant. Hospitalizations were lower in a secondary analysis, which needs confirmation. Make sure somebody owns the first lab review and knows which medication to reassess.
+
+Third, keep safety outcomes in view when a treatment strategy changes. Individualized bypass pressure goals did not significantly improve the main outcome and increased bleeding in the cardiac surgery trial. The Tokyo bladder cancer B C G strain met the statistical test for noninferiority, while severe reactions were reported more often. Ask who is a candidate, what safety outcome matters for that patient and how the team will monitor it.
+
+Finally, in mantle-cell lymphoma, more people were alive without progression at four years on the zanubrutinib strategy. That improvement was statistically significant. An overall survival benefit had not been established, and serious adverse events were common. Include duration of therapy and a clear plan for reporting symptoms in the treatment discussion.
+
+Before today’s next heart failure discharge, name the clinician who will review the first safety labs and adjust therapy, and record the follow-up date.
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 17 | V2 0 | V3 0 | V4 0. Most research was verified from original abstracts or selected article excerpts. Several comparative safety measures, supplements and definitive long-term outcomes were not verified. Citation data were not available on a comparable basis. No independent clinical review was documented.
+Correction history: Original issue. No corrections recorded.
+Publication approval: AUTO-APPROVED
