@@ -1,0 +1,8 @@
+Family Medicine Evidence Brief | 2026-10-28
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-10-28T08:36:20Z
+Indexed topics: Infertility, prostate cancer radiotherapy, IUD placement, stroke and critical care.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+# Family Medicine Evidence Brief — October 28, 2026 / Today’s qualifying evidence yields the intended **3 outpatient : 1 inpatient** balance. Neurology and psychiatry are excluded from that count. Citation scores are age-normalized; zero citations is treated neutrally for work released only days ago.

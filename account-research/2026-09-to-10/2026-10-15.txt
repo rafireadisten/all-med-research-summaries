@@ -1,0 +1,17 @@
+Family Medicine Evidence Brief | 2026-10-15
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-10-15T08:37:53Z
+Indexed topics: Vasopressors and inotropes in septic shock.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+# Family Medicine Evidence Brief — October 15, 2026
+Today’s consequential evidence was concentrated in inpatient critical care. No standalone outpatient item crossed the threshold, so the 3:1 target was not forced.
+
+Dated section from the archived October 13–17 audio recap:
+
+First, septic shock. Starting vasopressin earlier did not improve the major clinical outcome compared with usual timing. Norepinephrine remains the default first-line vasopressor. Add vasopressin when needed to reduce catecholamine exposure or for refractory hypotension, but do not assume that very early routine use improves survival.
+
+Second, surgical septic shock. Intraoperative dobutamine plus norepinephrine reduced acute kidney injury in the reported trial. This is potentially important but not yet a blanket protocol. Consider the patient's perfusion phenotype and cardiac output, and recognize that dobutamine can cause tachyarrhythmia and increase myocardial oxygen demand. Replication and details of the enrolled surgical population matter.
+
+Third, suicide prevention after crisis-line contact. Caring letters did not reduce suicide mortality in the study. Continue compassionate follow-up, but do not rely on low-intensity messaging alone. Use active safety planning, rapid clinical follow-up, lethal-means counseling, treatment of underlying illness, and escalation when risk remains high.

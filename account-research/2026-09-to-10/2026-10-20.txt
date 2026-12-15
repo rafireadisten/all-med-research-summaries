@@ -1,0 +1,15 @@
+Family Medicine Evidence Brief | 2026-10-20
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-10-20T08:30:42Z
+Indexed topics: Complicated urinary infection, acute back pain, specialty tracks.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+# Family Medicine Evidence Brief — October 20, 2026
+
+## Main shortlist
+### 1. Shorter, oral therapy is appropriate for many complicated UTIs
+**JAMA / IDSA — GUIDELINE SYNOPSIS — PRACTICE-CHANGING — CROSS-SETTING**
+
+### 2. Initial opioid and gabapentinoid treatment for acute low-back pain was associated with later OUD or overdose
+**JAMA NETWORK OPEN — COHORT STUDY — POTENTIALLY PRACTICE-CHANGING — OUTPATIENT**

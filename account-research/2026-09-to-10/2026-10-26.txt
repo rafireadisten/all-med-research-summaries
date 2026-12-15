@@ -1,0 +1,16 @@
+Family Medicine Evidence Brief | 2026-10-26
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-10-26T08:50:23Z
+Indexed topics: Finerenone in type 1 diabetes and CKD.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+# Family Medicine Evidence Brief — October 26, 2026
+
+No pivotal publication dated October 25 crossed the threshold. One nonduplicative FDA practice change from the recent lookback warrants coverage. Main selection: **1 outpatient, 0 inpatient**; no weak inpatient item was added.
+
+### FDA expands finerenone to adults with type 1 diabetes and CKD
+
+Finerenone is now FDA-approved for adults with CKD associated with type 1 diabetes—to reduce albuminuria…
+
+Consider adding finerenone when eGFR is at least 25 mL/min/1.73 m² and potassium permits…

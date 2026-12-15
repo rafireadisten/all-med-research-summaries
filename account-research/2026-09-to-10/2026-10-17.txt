@@ -1,0 +1,20 @@
+Family Medicine Evidence Brief | 2026-10-17
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-10-17T08:32:22Z
+Indexed topics: Basal insulin, resistant hypertension, falls, exercise.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+Family Medicine Evidence Brief — October 17, 2026
+
+Four outpatient items qualified; no new inpatient study crossed the threshold. The setting imbalance reflects the available evidence rather than quota filling.
+
+Dated section from the archived October 13–17 audio recap:
+
+First, diabetes. The F-D-A approved once-weekly insulin efsitora alfa-gobe for adults with type two diabetes. For patients who need basal insulin but face injection burden or adherence problems, a weekly option may help. The safety discipline changes: dose conversion must be exact, hypoglycemia can persist longer, and missed-dose instructions must be explicit. Early prescribing should follow the official label and local formulary guidance.
+
+Second, resistant hypertension. A new A-C-C pathway emphasizes confirming true resistance before adding drugs. Verify standardized blood-pressure technique and home readings, assess adherence, remove medications that raise pressure, screen for secondary causes, and optimize a core regimen that generally includes a renin-angiotensin system blocker, a long-acting calcium-channel blocker, and an effective diuretic. Mineralocorticoid-receptor antagonists remain a common next step when appropriate, with potassium and kidney-function monitoring.
+
+Third, fall prevention. The eSTEPS clinical decision-support intervention improved delivery of evidence-based fall-risk care. In primary care, embed screening and action prompts into workflow: medication review, orthostatic vital signs when indicated, gait and balance assessment, vision and footwear review, exercise or physical-therapy referral, and home-safety interventions.
+
+Fourth, exercise prescription. An A-C-C statement supports treating physical activity as a vital sign and prescribing it concretely. Ask about weekly aerobic and strength activity, document it, and give a specific, progressive plan rather than generic advice. Tailor intensity for cardiovascular disease, frailty, symptoms, and functional limitations.

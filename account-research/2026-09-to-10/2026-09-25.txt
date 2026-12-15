@@ -1,0 +1,12 @@
+Family Medicine Evidence Brief | 2026-09-25
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-09-25T10:37:04Z
+Indexed topics: S. aureus bacteremia, adult type 1 diabetes, menopause, Breast Cancer Index.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+# Family Medicine Evidence Brief — September 25, 2026
+
+Four main items qualified—three primarily outpatient and one inpatient. Two are newly published; the diabetes and bacteremia statements are pivotal recent guidance not previously reported.
+
+Obtain at least two follow-up blood-culture sets 48 hours after the initial positive culture and repeat every 24–48 hours until clearance. Perform transthoracic echocardiography routinely in adults; add transesophageal echocardiography when endocarditis-risk features persist despite a negative TTE.

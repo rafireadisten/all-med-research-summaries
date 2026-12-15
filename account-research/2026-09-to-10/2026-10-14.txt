@@ -1,0 +1,18 @@
+Family Medicine Evidence Brief | 2026-10-14
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-10-14T08:32:35Z
+Indexed topics: Sickle-cell pain and hereditary cancer testing.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+# Family Medicine Evidence Brief — October 14, 2026 / Two previously unreported JAMA trials qualified—one inpatient and one outpatient. The 1:1 main-brief balance reflects the available evidence; no weaker outpatient studies were added to force the preferred 3:1 ratio.
+
+Dated section from the archived October 13–17 audio recap:
+
+First, sickle-cell vaso-occlusive pain. Intravenous arginine did not improve clinically important outcomes. It should not be added routinely to standard inpatient analgesia. Continue prompt, individualized opioid treatment, adjunctive nonopioid therapy, hydration when indicated, and surveillance for acute chest syndrome and other complications.
+
+Second, hereditary cancer testing. Digital education and coaching produced a modest increase in completion of genetic testing. The likely value is operational: use structured reminders, decision support, and navigation to close the gap between identifying a high-risk patient and actually completing counseling and testing. The benefit was modest, so digital outreach should supplement rather than replace clinician discussion.
+
+Third, medium-vessel ischemic stroke. Imaging-defined perfusion mismatch did not identify a subgroup with a clear benefit from thrombectomy. Do not use that signal alone to justify routine endovascular treatment for medium-vessel occlusion outside appropriate protocols or specialist decision-making.
+
+Fourth, critical-care transfusion practice. Cold-stored platelets remained effective through twenty-one days in the selected setting studied. This may improve availability for bleeding emergencies, especially where conventional platelet supply is limited. Implementation depends on blood-bank protocols, regulatory requirements, and the exact patient population.

@@ -27,3 +27,7 @@ Added 39 credited Wikimedia Commons landscape and townscape photographs across 1
 ## 2026-12-14 — In-Depth editorial standard
 
 Added open research, claim-level citations, and proportionate review of applicable guidelines to the instructions for new and revised In-Depth chapters.
+
+## 2026-12-15 — Historical Family Medicine review index
+
+Indexed September and October account-search records by date, linked archived full texts, and preserved recovered passages and dated recap sections with provenance in account-research/2026-09-to-10.

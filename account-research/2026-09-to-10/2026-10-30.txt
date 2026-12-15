@@ -1,0 +1,16 @@
+Family Medicine Evidence Brief | 2026-10-30
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-10-30T08:28:04Z
+Indexed topics: Cardiovascular prevention and syncope monitoring.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+# Family Medicine Evidence Brief — October 30, 2026
+
+AHA/AAP/ACOG/SMFM — Female-specific cardiovascular prevention across the life course
+
+Cardiovascular risk assessment in girls and women should systematically incorporate menstrual, reproductive, pregnancy, menopausal, psychosocial, and conventional cardiovascular history—not treat these as separate specialties.
+
+NEJM ASPIRED — Do not use 14-day monitoring indiscriminately after unexplained syncope
+
+In 2,234 patients whose syncope remained unexplained after ED evaluation, immediately applying a 14-day ECG patch did not reduce recurrent syncope at one year.

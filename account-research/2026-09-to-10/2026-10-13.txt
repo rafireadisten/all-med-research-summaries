@@ -1,0 +1,19 @@
+Family Medicine Evidence Brief | 2026-10-13
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-10-13T08:36:06Z
+Indexed topics: Advanced heart failure referral, migraine antibodies in pregnancy, alcohol withdrawal.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+# Family Medicine Evidence Brief — October 13, 2026
+One outpatient/cross-setting article qualified for the main shortlist. The strongest new inpatient evidence appears in the separate Hospital Medicine Update; no weaker items were added to force the preferred 3:1 balance.
+
+JAMA — Refer advanced heart failure before irreversible deterioration.
+
+Dated section from the archived October 13–17 audio recap:
+
+First, advanced heart failure referral. A JAMA review reinforced the I NEED HELP warning signs: repeated admissions, inotrope use, worsening kidney or liver function, escalating diuretics, low blood pressure, intolerance of guideline-directed therapy, very low ejection fraction, defibrillator shocks, and persistent congestion. The practical message is to refer before irreversible organ dysfunction or frailty removes options. Do not wait for cardiogenic shock or a final admission.
+
+Second, pregnancy and anti-C-G-R-P migraine monoclonal antibodies. A JAMA Neurology analysis found a possible increase in spontaneous abortion, with a hazard ratio around one point four two. This is not proof of causation, but it is enough to change counseling. For patients who are pregnant or planning pregnancy, review whether to stop treatment, discuss the drug's long half-life, and favor better-established options when feasible.
+
+Third, hospital alcohol withdrawal. In a hospital-medicine comparison, phenobarbital was not clearly superior to diazepam. The action is not to switch protocols on the assumption that phenobarbital is universally better. Use a standardized pathway, match the drug to local expertise and patient risk, and monitor closely for oversedation and respiratory compromise.

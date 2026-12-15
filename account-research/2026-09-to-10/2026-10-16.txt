@@ -1,0 +1,24 @@
+Family Medicine Evidence Brief | 2026-10-16
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-10-16T08:36:58Z
+Indexed topics: Vaginal laser after breast cancer.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+# Family Medicine Evidence Brief — October 16, 2026
+
+One pivotal outpatient deimplementation study qualified for the main brief. No new inpatient article met the main-list threshold; weaker evidence was not added to manufacture the preferred 3:1 balance.
+
+### **JAMA Network Open — Vaginal CO₂ laser offered no additional benefit after breast cancer**
+
+**PRACTICE-CHANGING · OUTPATIENT · Breast-cancer survivorship/gynecology · Secondary analysis of a sham-controlled randomized trial**
+
+Among 84 breast-cancer survivors receiving aromatase inhibitors, five monthly fractional CO₂-laser sessions did not improve sexual function, dyspareunia, vaginal health, or objective measures beyond sham treatment plus moisturizers, lubricants, and vibrator therapy.
+
+Dated section from the archived October 13–17 audio recap:
+
+First, genitourinary symptoms in breast-cancer survivors receiving aromatase inhibitors. Vaginal carbon-dioxide laser did not perform better than sham or nonhormonal management. Do not recommend it as a proven therapy. Begin with moisturizers and lubricants, assess infection and dermatologic causes, and coordinate any consideration of local hormonal therapy with oncology and gynecology.
+
+Second, prehospital brain injury testing. G-F-A-P showed promise as a blood biomarker, but this remains preliminary. It should not replace neurologic examination, validated decision rules, or indicated imaging, and it should not independently determine transport destination.
+
+Third, intensive-care sedation. In the SAVE I-C-U trial, inhaled isoflurane did not reduce mortality. It may remain a sedation option in equipped units, but it should not be selected for an expected survival advantage. Consider workflow, device needs, environmental exposure, hemodynamics, and staff experience.

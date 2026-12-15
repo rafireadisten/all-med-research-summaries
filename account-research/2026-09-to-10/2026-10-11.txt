@@ -1,0 +1,16 @@
+Family Medicine Evidence Brief | 2026-10-11
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-10-11T08:37:39Z
+Indexed topics: Adolescent substance use, diabetes and obesity, pulmonary embolism.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+# Family Medicine Evidence Brief — October 11, 2026
+
+Two outpatient trials qualified: a culturally tailored adolescent substance-use intervention and a pivotal, previously unreported retatrutide trial in patients with type 2 diabetes. One smaller pulmonary-embolism trial qualified for the separate critical-care track.
+
+JAMA Network Open — Family e-health intervention reduced adolescent substance use
+
+Retatrutide produced substantial weight and HbA1c reductions in type 2 diabetes
+
+Mechanical thrombectomy improved selected functional outcomes after intermediate-high-risk PE.

@@ -1,0 +1,12 @@
+Family Medicine Evidence Brief | 2026-09-16
+Account-search excerpts. Historical recovery from ChatGPT Work, 2026-12-15.
+Source message (UTC): 2026-09-16T10:36:29Z
+Indexed topics: Severe burns, cardiovascular-kidney-metabolic health, HPV screening, respiratory rehabilitation.
+
+Passages returned by account search (partial; exactness against full thread unverified):
+
+# Family Medicine Evidence Brief — September 16, 2026
+
+Five main items qualified: four primarily outpatient and one inpatient. Three appeared in the September 15 JAMA issue; the CKM guideline is a pivotal previously unreported lookback.
+
+In 238 adults with burns covering at least 20% of body surface area, IV vitamin C 50 mg/kg every six hours increased the composite of death or persistent organ dysfunction versus placebo: 40.8% versus 29.7%.
