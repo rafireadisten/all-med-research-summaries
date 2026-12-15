@@ -31,3 +31,7 @@ Added open research, claim-level citations, and proportionate review of applicab
 ## 2026-12-15 — Historical Family Medicine review index
 
 Indexed September and October account-search records by date, linked archived full texts, and preserved recovered passages and dated recap sections with provenance in account-research/2026-09-to-10.
+
+## 2026-12-15 — Daily audio playlists
+
+Added a newest-first continuous daily brief playlist with backup recordings and an independent AM Music Player. Open Playlists from the homepage audio section or navigation drawer.
