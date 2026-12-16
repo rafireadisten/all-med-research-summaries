@@ -35,3 +35,7 @@ Indexed September and October account-search records by date, linked archived fu
 ## 2026-12-15 — Daily audio playlists
 
 Added a newest-first continuous daily brief playlist with backup recordings and an independent AM Music Player. Open Playlists from the homepage audio section or navigation drawer.
+
+## 2026-12-16 — Playlists navigation
+
+Added a visible homepage header link and bottom navigation entry for Playlists, and included Playlists alongside Audio in shared navigation.
