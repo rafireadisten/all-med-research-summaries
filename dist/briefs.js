@@ -588,5 +588,32 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-15.txt",
   "audio": null
+},
+{
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 16, 2026",
+  "summary": "Targeted arthritis therapy around vaccination, ATS asthma relievers, active conservative kidney care versus dialysis preparation, ARDS ventilator titration, and Wednesday specialty reviews.",
+  "topics": [
+    "Primary care",
+    "Vaccination",
+    "Hospital medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Vascular surgery",
+    "Pulmonary medicine",
+    "Neurology",
+    "Colorectal surgery",
+    "Nephrology",
+    "Hematology",
+    "Orthopedics",
+    "Psychiatry",
+    "Public health",
+    "Health policy"
+  ],
+  "file": "briefs/2026-12-16.txt",
+  "audio": null
 }
 ];

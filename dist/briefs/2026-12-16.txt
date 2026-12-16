@@ -1,0 +1,376 @@
+Family Medicine Evidence Brief — Wednesday, December 16, 2026
+All Medicine | Open Medicine Publication Reviews
+
+AI reviewed original indexed abstracts, selected full text and guidance, one published emergency case and an official New York State bulletin. Access scopes are recorded below. The first-publication window ran from August 18 through December 16, 2026. All 49 files in the public GitHub brief index were read for comparison. Available DOI, PMID, source URLs, normalized titles and related reports were screened. Unindexed editions and other material outside that catalogue could not be screened. The November 20 inpatient deprescribing study and December 12 asymptomatic carotid procedure comparison were among the duplicates omitted. General medicine had two outpatient items and one inpatient item. Comparable age-normalized citation counts were unavailable. The single influence score uses the documented clinical rubric. The recording and recap are shorter than the planning targets.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+JAMA Internal Medicine — COVER trial of holding targeted arthritis medication around a COVID-19 vaccine dose
+OUTPATIENT | PRACTICE-CHANGING
+General specialty: Preventive Medicine | Subspecialty: Adult immunization
+First publication or bulletin date: 2026-10-05
+BLUF: For patients on the targeted arthritis medicines studied, holding treatment for two weeks after vaccination did not measurably improve antibody response and increased short-term flares.
+PICO-T: Population: Adults with inflammatory arthritis taking a stable TNF inhibitor, IL-17 inhibitor, abatacept or JAK inhibitor | Intervention: Hold treatment for two weeks after a supplemental COVID-19 vaccine dose | Control: Continue treatment | Outcomes: Spike IgG fold rise and disease flare through six weeks | Trial type: Multicenter pragmatic randomized trial
+Exact quantitative data: 840 randomized. The hold-to-continue geometric mean fold-rise ratio was 0.96 (95% CI 0.36–2.56). The flare odds ratio was 2.27 (1.41–3.65). Among questionnaire respondents, worsening by ≥10 points occurred in 54/256 (21.1%) vs 23/253 (9.1%), a reported difference of 12.0 points (95% CI 5.9–18.1). The authors reported recovery by six weeks.
+Approximate quantitative data: About 12 extra questionnaire-defined flare events per 100 respondents with the hold, or an approximate number needed to harm of 9 among respondents, calculated from the reported absolute difference.
+Quantitative clinical recall: About one in five vs one in eleven respondents reported meaningful short-term worsening, with no statistically significant antibody gain.
+Practice implications and limitations: Coordinate vaccine timing with rheumatology and avoid extending this finding to drugs or hold schedules outside the trial. Humoral response is a surrogate and its confidence interval was wide. The questionnaire outcome was available in a subset.
+All Med Influence Score: 8.6/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42832241/ | https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2854542
+Verification: V1 | Source access: Original indexed abstract and publisher online-first date and methods excerpt | References: https://pubmed.ncbi.nlm.nih.gov/42832241/ | https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2854542 | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+The Lancet Regional Health – Europe — STARKIDS pediatric weight management
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Pediatrics | Subspecialty: Pediatric weight management
+First publication or bulletin date: 2026-10-14
+BLUF: A family program in primary care improved the one-year BMI response, but the between-group BMI difference was not sustained at 18 months.
+PICO-T: Population: Children or adolescents with overweight or obesity in German pediatric or family practices | Intervention: Stepwise family counseling with digital support | Control: One-time counseling as optimized usual care | Outcomes: BMI z-score and quality of life at 12 and 18 months | Trial type: Cluster randomized trial
+Exact quantitative data: 89 practices randomized, 44 vs 45. 611 families assigned, 379 vs 232, with 343 vs 216 included in the intention-to-treat analysis. At 12 months, BMI z-score fell ≥0.2 in 114/343 (33%) vs 47/216 (22%), risk difference 0.11 (95% CI 0.03–0.20, P=.0256). No 18-month between-group BMI response was established (P=.6940). Adolescent quality of life did not differ significantly. No treatment-related serious adverse events were reported.
+Approximate quantitative data: About 11 additional children per 100 achieved the 12-month BMI z-score threshold. Using the reported difference, about 10 families would need the program for one additional child to cross that threshold at one year, rounded up.
+Quantitative clinical recall: At one year, about one in three vs one in five crossed the BMI response threshold, and the difference was no longer apparent by 18 months.
+Practice implications and limitations: When referring to a family weight program, schedule a maintenance contact and assess outcomes meaningful to the child. The intervention was unblinded, randomization was by practice, and the BMI response did not establish durable health improvement.
+All Med Influence Score: 7.8/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42927175/
+Verification: V1 | Source access: Original indexed abstract, including design, time points, safety and electronic publication date | References: https://pubmed.ncbi.nlm.nih.gov/42927175/ | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+Hospital Medicine
+
+European Journal of Pharmacology — Early dapagliflozin and residual congestion at discharge
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hospital Medicine | Subspecialty: Acute heart failure
+First publication or bulletin date: 2026-12-10
+BLUF: Starting dapagliflozin within 24 hours reduced residual congestion on ultrasound in a small trial. The finding supports reviewing eligibility during admission, with limited evidence for ultrasound as a discharge target.
+PICO-T: Population: Adults hospitalized with acute heart failure receiving IV loop diuretics | Intervention: Dapagliflozin 10 mg daily within 24 hours plus standard care | Control: Standard care | Outcomes: Eight-zone ultrasound B-line count at clinician-determined discharge | Trial type: Single-center open-label randomized trial with blinded imaging assessment
+Exact quantitative data: 100 randomized 1:1. Discharge scans were available for 45 intervention and 41 control patients. Median B-line counts were 4.0 vs 9.0, Hodges-Lehmann shift −3.0 (95% CI −5.0 to −1.0, P=.008). The imaging threshold of <5 B-lines was met in 23/45 (51.1%) vs 7/41 (17.1%), RR 2.99 (95% CI 1.44–6.23, P=.001). Weight loss was not greater. Comparative clinical safety outcomes and readmission were not verified.
+Approximate quantitative data: About half vs one in six of those scanned reached the imaging threshold. The raw difference was about 34 percentage points in patients with scans.
+Quantitative clinical recall: Among about 100 randomized patients, early therapy shifted discharge ultrasound by about three B-lines on the estimated location-shift measure.
+Practice implications and limitations: For eligible, clinically stable patients, review initiation and safety monitoring during the admission. Fourteen percent lacked discharge imaging, discharge timing varied, and the outcome was a surrogate. Do not base discharge readiness on the imaging threshold alone. One hospital medicine item qualified.
+All Med Influence Score: 7.3/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43166580/
+Verification: V1 | Source access: Original indexed abstract and online-first date | References: https://pubmed.ncbi.nlm.nih.gov/43166580/ | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+2. Emergency Medicine
+
+International Journal of Emergency Medicine — Bedside ultrasound in an atypical type A dissection
+INPATIENT | EDUCATIONAL CASE
+General specialty: Emergency Medicine | Subspecialty: Vascular emergencies
+First publication or bulletin date: 2026-10-09
+BLUF: A visible aortic flap redirected evaluation in a patient with persistent, atypical chest pain. CT angiography showed extensive type A dissection.
+PICO-T: Not applicable — case report
+Exact quantitative data: One 74-year-old man in Kumasi, Ghana, presented after two weeks of central chest pain, palpitations and exertional fatigue. The ECG was normal and troponin I was 0.08 ng/mL. Ultrasound showed a mobile flap and aortic diameters of 5.21–6.35 cm. CT confirmed a dissection from the aortic root to the right common iliac artery and an 80-mm aortic root. Anti-impulse therapy was started. Local repair was unavailable. He was discharged stable after 12 days and was reported well at 30 days.
+Approximate quantitative data: The root was about 8 cm on CT and the hospital course lasted nearly two weeks.
+Quantitative clinical recall: Two weeks of atypical symptoms and a normal ECG did not exclude extensive type A disease in this one patient.
+Practice implications and limitations: Consider acute aortic syndrome alongside other dangerous causes of chest pain, even with a modest troponin rise. A positive bedside finding can speed definitive imaging and specialist involvement. The reported disposition reflected a resource constraint. This case supplies no test-accuracy estimate and does not support conservative discharge as routine care.
+Direct references: https://link.springer.com/article/10.1186/s12245-026-01402-y
+Verification: V1 | Source access: Publisher case abstract, online date and selected case material | References: https://link.springer.com/article/10.1186/s12245-026-01402-y | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+3. Cardiology Research
+
+JACC — ASAP-TOO appendage closure when oral anticoagulation was unsuitable
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Atrial fibrillation and stroke prevention
+First publication or bulletin date: 2026-10-31
+BLUF: The underpowered trial did not establish a stroke or systemic embolism benefit. Bleeding clustered early with the required post-implant antiplatelet regimen.
+PICO-T: Population: Atrial fibrillation, CHA₂DS₂-VASc ≥2 and considered unsuitable for oral anticoagulation | Intervention: Watchman closure plus protocol antiplatelet treatment | Control: Single antiplatelet treatment or no treatment | Outcomes: Ischemic stroke or systemic embolism through up to five years and bleeding | Trial type: Multinational randomized trial stopped early
+Exact quantitative data: 481 randomized, 320 vs 161. Only 31 of 101 planned efficacy events accrued. Stroke or systemic embolism was 7.8% vs 11.4%, HR 0.73 (95% CI 0.35–1.52, P=.39). Major bleeding was 22.1% vs 15.7%, HR 1.64 (95% CI 0.96–2.81, P=.067). Withdrawal was 7.8% vs 24.2%. Median follow-up was 1,768 vs 876 days. Three pericardial effusions required intervention in the device arm.
+Approximate quantitative data: About 8 vs 11 thromboembolic events per 100 and 22 vs 16 major bleeds per 100. Both comparisons were inconclusive and follow-up differed.
+Quantitative clinical recall: In about 480 patients, fewer thromboembolic events and more major bleeds were observed numerically after closure, with wide uncertainty.
+Practice implications and limitations: Clarify why the patient cannot take anticoagulation and whether they can tolerate the early antiplatelet exposure before referral. Early stopping, differential withdrawal and unequal observation time prevent a reliable causal absolute benefit or harm estimate.
+All Med Influence Score: 8.1/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43018511/
+Verification: V1 | Source access: Original indexed trial abstract and online-first metadata | References: https://pubmed.ncbi.nlm.nih.gov/43018511/ | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+4. Intensive Care Research
+
+American Journal of Respiratory and Critical Care Medicine — PET trial of EIT-guided PEEP
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: ARDS and mechanical ventilation
+First publication or bulletin date: 2026-12-11
+BLUF: The tested electrical impedance tomography (EIT) strategy did not improve 28-day ARDS mortality compared with a low PEEP table.
+PICO-T: Population: Mechanically ventilated adults with mild-to-severe ARDS in 17 Chinese ICUs | Intervention: EIT-guided positive end-expiratory pressure (PEEP) | Control: Low PEEP/FiO₂ table | Outcomes: 28-day mortality, ventilator-free days and early respiratory mechanics | Trial type: Multicenter randomized trial
+Exact quantitative data: 676 randomized, 329 vs 347. Mortality was 100/329 (30.4%) vs 104/347 (30.0%). Reported rounded risk difference 0.00 (95% CI −0.07 to 0.07, P=.905), adjusted HR 1.01 (95% CI 0.77–1.33, P=.92). Ventilator-free days and ICU stay did not differ significantly. At one hour, plateau and driving pressures were higher and compliance lower with EIT. Group-level PEEP was broadly similar through day seven.
+Approximate quantitative data: About three in ten died in either group by four weeks. The risk-difference interval allows about seven fewer or seven more deaths per 100.
+Quantitative clinical recall: In roughly 680 ventilated patients, both strategies had about 30 deaths per 100 at day 28, with higher early airway pressures in the EIT group.
+Practice implications and limitations: Keep standard lung-protective targets when considering this protocol. Check driving and plateau pressures after any adjustment. The study answers a question about this particular titration strategy and does not establish equivalence or the value of other EIT uses.
+All Med Influence Score: 8.6/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43167983/
+Verification: V1 | Source access: Original indexed trial abstract and publication metadata | References: https://pubmed.ncbi.nlm.nih.gov/43167983/ | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+5. Diabetes Research
+
+Diabetes, Obesity and Metabolism — Replacing or reducing mealtime insulin with a GLP-1-based strategy
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Diabetes management
+First publication or bulletin date: 2026-09-14
+BLUF: In selected adults on established basal-bolus regimens, planned reduction of mealtime insulin while retaining basal insulin reduced weight and insulin use without a clear short-term HbA1c difference.
+PICO-T: Population: Adult outpatients with type 2 diabetes on established basal-bolus or multiple daily insulin injections | Intervention: Add a GLP-1 receptor agonist and withdraw, replace or substantially reduce scheduled prandial insulin while maintaining basal insulin | Control: Continue the established insulin regimen | Outcomes: HbA1c, weight, daily insulin dose and hypoglycemia over trial-specific follow-up | Trial type: Systematic review and meta-analysis of randomized trials
+Exact quantitative data: Seven trials, 1,332 participants. Pooled mean differences were −0.08 HbA1c percentage points (95% CI −0.28 to 0.12, P=.391), −4.94 kg for weight (95% CI −7.37 to −2.51, P=.003) and −33.32 units/day of insulin (95% CI −52.23 to −14.41, P=.006). At least one hypoglycemic event had pooled RR 0.76 (95% CI 0.66–0.87, P=.007). The authors cautioned that this safety result remained uncertain. Comparable arm-level event counts and severe hypoglycemia were not verified.
+Approximate quantitative data: About 5 kg less weight and 33 fewer daily insulin units on average across study protocols. The pooled relative hypoglycemia estimate was about one-quarter lower, with uncertainty about portability.
+Quantitative clinical recall: Across about 1,300 trial participants, a monitored switch reduced daily insulin by about 33 units on average without a statistically significant difference in HbA1c.
+Practice implications and limitations: Consider a structured switch for a suitable patient who wants fewer injections. Agree on glucose monitoring and criteria to reinstate mealtime insulin. The pooled effect does not specify a universal dose reduction or establish long-term equivalence, and the safety analysis used variable reporting.
+All Med Influence Score: 8.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42736042/ | https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.71359?af=R
+Verification: V1 | Source access: Original indexed abstract, publisher text excerpts and online-first date | References: https://pubmed.ncbi.nlm.nih.gov/42736042/ | https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.71359?af=R | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+Vascular Surgery Research
+
+Journal of Vascular Surgery — Timing of revascularization after carotid symptoms
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Vascular Medicine | Subspecialty: Carotid revascularization
+First publication or bulletin date: 2026-09-21
+BLUF: Among patients selected for carotid revascularization, the three-to-fourteen-day group had fewer early events than the urgent group. Timing comparisons are observational.
+PICO-T: Population: Adults undergoing revascularization after symptomatic carotid disease | Intervention: Revascularization at 0–2 days or ≥15 days | Control: Revascularization at 3–14 days | Outcomes: 30-day stroke, TIA, myocardial infarction or death and later reintervention | Trial type: Multicenter retrospective cohort
+Exact quantitative data: 821 procedures. The 30-day composite was 8.0%, 2.8% and 4.0% for 0–2, 3–14 and ≥15 days, respectively (P=.03). Death was 2.9%, 0.3% and 0.3% (P=.01). Urgent timing was associated with the adjusted composite, HR 2.50 (95% CI 1.02–6.12, P=.044). At median follow-up 2.8 years (IQR 1.1–5.3), reintervention was 6.6%, 1.1% and 3.1%, respectively (P<.01). Overall long-term mortality did not significantly differ.
+Approximate quantitative data: About 8 vs 3 vs 4 early events per 100 across the three timing groups. The difference between the urgent and early groups was about five per 100, unadjusted.
+Quantitative clinical recall: Among about 820 procedures, the three-to-fourteen-day group had about three composite events per 100 by 30 days.
+Practice implications and limitations: Refer urgently after suspected carotid TIA or nondisabling stroke and document when symptoms began. Timing should be set by the stroke and vascular teams in light of infarct burden, instability and procedural risk. Patients treated within two days may have been sicker, and the cohort excluded people never revascularized. Prior editions covered asymptomatic procedure choice and antiplatelet management. This study addresses timing in symptomatic patients.
+All Med Influence Score: 7.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42767435/
+Verification: V1 | Source access: Original indexed abstract and online-first metadata | References: https://pubmed.ncbi.nlm.nih.gov/42767435/ | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+Pulmonary Research
+
+American Thoracic Society — Official guideline on anti-inflammatory asthma relievers
+OUTPATIENT | PRACTICE-CHANGING
+General specialty: Pulmonary Medicine | Subspecialty: Asthma
+First publication or bulletin date: 2026-11-03
+BLUF: The ATS gives explicit recommendations for inhaled corticosteroid and short-acting bronchodilator rescue options. It also makes a strong recommendation for maintenance-and-reliever therapy with inhaled corticosteroid and formoterol at steps 3–5.
+PICO-T: Not applicable — clinical practice guideline
+Exact quantitative data: Six PICO questions across National Asthma Education and Prevention Program steps 1–5 for adolescents and adults aged ≥12 years. At steps 1–2, as-needed-only ICS plus SABA or ICS–formoterol was strongly recommended over SABA alone and conditionally recommended over scheduled ICS plus as-needed SABA. At steps 3–5, ICS–formoterol maintenance-and-reliever therapy was strongly recommended over scheduled ICS–LABA plus as-needed SABA. For patients using scheduled ICS–LABA at steps 3–5, ICS plus SABA was conditionally recommended as the reliever over SABA alone. The original abstract supplies recommendation strengths and no single pooled NNT.
+Approximate quantitative data: Two lower treatment steps and three higher steps have distinct reliever decisions. A separate reliever containing ICS is an option when scheduled maintenance continues.
+Quantitative clinical recall: For steps 3–5, check whether maintenance and rescue can use the same ICS–formoterol regimen or whether the patient needs an ICS-containing alternative reliever.
+Practice implications and limitations: This adds the ATS’s conditional ICS plus SABA option and its recommendation grades to the December 6 VA/DoD pathway review. Confirm age, indication, product, access and technique before updating an action plan. Strength varies by comparison. Prior edition: https://rafireadisten.github.io/all-med-research-summaries/briefs/2026-12-06.md
+All Med Influence Score: 9.2/10
+Direct references: https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag577/9010894?login=false | https://pubmed.ncbi.nlm.nih.gov/42974958/
+Verification: V1 | Source access: Issuing society’s guideline abstract and recommendation text plus electronic publication date | References: https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag577/9010894?login=false | https://pubmed.ncbi.nlm.nih.gov/42974958/ | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+Neurology Research
+
+JAMA — FOCUS trial of selective cooling during thrombectomy
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Neurology | Subspecialty: Stroke and cerebrovascular disease
+First publication or bulletin date: 2026-12-11
+BLUF: Adjunctive intra-arterial cooling did not improve the 90-day disability distribution. Lower hemorrhage rates were safety observations and did not establish functional benefit.
+PICO-T: Population: Adults aged 18–80 with intracranial ICA or M1 occlusion, NIHSS 6–25 and thrombectomy within 24 hours of last known well | Intervention: Intra-arterial cold saline during thrombectomy | Control: Thrombectomy alone, with usual medical management in both arms | Outcomes: 90-day modified Rankin Scale distribution and hemorrhage | Trial type: Multicenter assessor-blinded randomized trial
+Exact quantitative data: 258 randomized and completed, 130 vs 128. Median 90-day modified Rankin score was 2 vs 3 (IQR 1–4 in both), adjusted common OR 1.16 (95% CI 0.75–1.79, P=.51). Symptomatic hemorrhage was 4/130 (3.1%) vs 8/128 (6.2%). Any intracranial hemorrhage was 35/130 (26.9%) vs 58/128 (45.3%). Procedure complications were 11/130 (8.5%) vs 6/128 (4.7%).
+Approximate quantitative data: About 3 vs 6 in 100 had symptomatic hemorrhage, while about 8 vs 5 in 100 had a procedural complication. Functional benefit was not established.
+Quantitative clinical recall: In about 260 patients, a one-point difference in median disability did not translate into a statistically significant improvement in the primary disability distribution.
+Practice implications and limitations: Continue timely standard stroke pathways. Consider cooling a research question given the inconclusive functional estimate, different directions of safety signals and narrow eligibility.
+All Med Influence Score: 8.2/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43170719/
+Verification: V1 | Source access: Original indexed abstract, online date, entry criteria and safety outcomes | References: https://pubmed.ncbi.nlm.nih.gov/43170719/ | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+Colorectal Surgery Research
+
+Techniques in Coloproctology — Three-week ileostomy closure after restorative surgery
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Colorectal Surgery | Subspecialty: Stoma reversal
+First publication or bulletin date: 2026-10-27
+BLUF: In selected patients with confirmed healing, reversal at three weeks was technically easier. The possibility of delaying adjuvant chemotherapy makes coordination important.
+PICO-T: Population: Adults after restorative colorectal resection with a temporary diverting ileostomy and confirmed anastomotic healing before reversal | Intervention: Closure at three weeks | Control: Conventional delayed closure | Outcomes: Operative duration, adhesions, postoperative outcomes and adjuvant chemotherapy delays | Trial type: Multicenter randomized trial
+Exact quantitative data: 224 randomized, 112 per arm. Mean operating time was 90 ±12 vs 130 ±18 minutes (P<.001). Extended adhesiolysis was required in 5.4% vs 21.4% (P<.001). Adhesion severity differed (P=.04). Chemotherapy delays of 1–4 weeks occurred in 3.6% of the early group and none of the delayed group. All affected patients later started planned treatment. Exact postoperative morbidity counts and observation window were not verified in the indexed abstract.
+Approximate quantitative data: About 40 minutes less operating time and 16 fewer extended adhesiolysis procedures per 100. Roughly seven early reversals avoid one extended adhesiolysis procedure using the raw difference, rounded up.
+Quantitative clinical recall: Among about 224 patients, reversal at three weeks reduced extended adhesiolysis from about one in five to one in twenty, with some chemotherapy delays.
+Practice implications and limitations: Have colorectal surgery confirm healing and coordinate the plan with oncology if adjuvant treatment is indicated. The primary benefit was technical. The trial does not establish equivalent rates of uncommon complications.
+All Med Influence Score: 7.6/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42944996/
+Verification: V1 | Source access: Original indexed abstract and electronic publication metadata | References: https://pubmed.ncbi.nlm.nih.gov/42944996/ | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+Nephrology Research
+
+The Lancet — Prepare for Kidney Care trial
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Nephrology | Subspecialty: Advanced kidney disease and dialysis decisions
+First publication or bulletin date: 2026-11-04
+BLUF: In older adults with advanced kidney failure, preparation for either structured conservative care or dialysis showed no statistically significant advantage in quality-adjusted life-years. Both deserve a concrete discussion before default access planning.
+PICO-T: Population: UK adults with confirmed eGFR <15 mL/min/1.73 m², aged ≥80 or aged 65–79 with WHO performance status ≥3 or Davies comorbidity score ≥2 | Intervention: Preparation for structured conservative kidney management | Control: Preparation for dialysis | Outcomes: Quality-adjusted life-years (QALYs), mortality and access complications over mean 4.5 years | Trial type: Pragmatic phase 3 randomized superiority trial
+Exact quantitative data: 445 randomized, 228 vs 217. Mean QALYs 1.354 (95% CI 1.201–1.508) vs 1.472 (1.288–1.655), adjusted difference −0.147 (95% CI −0.350 to 0.056, P=.16). Prespecified important difference 0.345 QALYs. Deaths were 157/228 (69%) vs 136/217 (63%), adjusted HR 1.10 (95% CI 0.87–1.40, P=.42). Hospital admissions numbered 510 vs 442, adjusted incidence rate ratio 1.06 (95% CI 0.86–1.30). Nonprespecified access complications favored conservative preparation, adjusted incidence rate ratio 0.41 (95% CI 0.19–0.88), based on 74 events in 36 participants.
+Approximate quantitative data: The adjusted gap was about 0.15 quality-adjusted years. The confidence interval includes a difference near the prespecified important threshold, so similarity is not proven.
+Quantitative clinical recall: Over about four and a half years in 445 participants, planned dialysis did not demonstrate a statistically significant advantage in quality-adjusted survival.
+Practice implications and limitations: Arrange a joint decision visit covering symptom management, treatment burden and what should trigger reassessment. This was a comparison of preparation pathways. Selection and nonadherence limit transferability, particularly to urgent indications, transplant candidates or systems without comparable conservative support.
+All Med Influence Score: 9.1/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42982076/ | https://www.sciencedirect.com/science/article/pii/S0140673626018180
+Verification: V1 | Source access: Original indexed first-online date and abstract, publisher methods, harms and outcome table | References: https://pubmed.ncbi.nlm.nih.gov/42982076/ | https://www.sciencedirect.com/science/article/pii/S0140673626018180 | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+Hematology Research
+
+Blood — ENERGY trial of nipocalimab in warm autoimmune hemolytic anemia
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hematology | Subspecialty: Autoimmune hemolytic anemia
+First publication or bulletin date: 2026-08-28
+BLUF: One of two nipocalimab schedules improved durable hemoglobin response. The result supports a specialist discussion for selected patients with persistent disease and leaves uncertainty about the best regimen.
+PICO-T: Population: Patients with warm autoimmune hemolytic anemia | Intervention: Nipocalimab 30 mg/kg every four weeks or 15 mg/kg every two weeks | Control: Placebo | Outcomes: Durable hemoglobin response, fatigue, steroid exposure and safety through 24 weeks | Trial type: Double-blind phase 2/3 randomized trial
+Exact quantitative data: 115 randomized, 38/38/39. Response required hemoglobin ≥10 g/dL and ≥2 g/dL above baseline at three consecutive visits ≥28 days apart beginning by week 16, without rescue. Responses were 9/38 (23.7%), 8/38 (21.1%) and 3/39 (7.7%). Four-week dosing met the prespecified criterion (one-sided P=.015). Two-week dosing did not (P=.044 as reported). Mean fatigue score improvement was 3.4, 1.2 and 0.6 points. No new safety signal was described. Arm-specific serious adverse event counts were not verified.
+Approximate quantitative data: About 24 vs 8 in 100 reached durable response on the four-week schedule versus placebo, a raw difference of about 16 points. The calculated NNT is about 7 for one additional response over the trial window, rounded up.
+Quantitative clinical recall: In about 115 participants, the statistically significant four-week schedule produced about one durable response per four treated versus fewer than one in ten on placebo.
+Practice implications and limitations: Discuss the result with hematology when current treatment has not provided durable control. Confirm indication and access independently. Small arms, sparse events and nominal fatigue analyses limit interpretation. The two schedules were not shown to be equivalent.
+All Med Influence Score: 7.8/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42664110/ | https://clinicaltrials.gov/study/NCT04119050
+Verification: V1 | Source access: Original indexed abstract and trial registry citation confirming first-online date | References: https://pubmed.ncbi.nlm.nih.gov/42664110/ | https://clinicaltrials.gov/study/NCT04119050 | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+Orthopedic Reconstructive and Joint Surgery Research
+
+Journal of Clinical Medicine — Hip arthroplasty nerve block adjuvants
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Orthopedics | Subspecialty: Hip and knee arthroplasty
+First publication or bulletin date: 2026-12-01
+BLUF: Dexamethasone delayed first rescue opioid use more than dexmedetomidine at the doses studied. Bradycardia was more frequent with dexmedetomidine than saline control.
+PICO-T: Population: Adults aged ≥65 undergoing total hip arthroplasty under spinal anesthesia | Intervention: Pericapsular block with ropivacaine and dexamethasone 4 mg or dexmedetomidine 25 µg | Control: Ropivacaine with saline | Outcomes: Time to first rescue oxycodone for resting pain score ≥4, opioid use and adverse events through 48 hours | Trial type: Single-center blinded randomized trial
+Exact quantitative data: 120 randomized, 40 per arm. Median time to rescue was 15.5 hours with dexamethasone, 13.2 hours with dexmedetomidine and 7.5 hours with saline (global P<.0001). Dexamethasone minus dexmedetomidine 2.3 hours (unadjusted bootstrap 95% CI 0.7–8.0, adjusted pairwise P=.0026). Bradycardia occurred in 10%, 30% and 5%, respectively. Both adjuvants reduced opioid use through 48 hours versus control. No quadriceps weakness was detected at scheduled exams.
+Approximate quantitative data: Rescue was delayed around two hours with dexamethasone compared with dexmedetomidine. Bradycardia affected about three in ten with dexmedetomidine vs one in twenty on saline.
+Quantitative clinical recall: In 120 older hip replacement patients, dexamethasone delayed first rescue analgesia by a little over two hours versus dexmedetomidine.
+Practice implications and limitations: When reviewing a hip arthroplasty analgesia protocol, balance rescue opioid timing with hemodynamic effects. This narrow treatment package does not establish comparative sensory block duration, mechanism, recovery or long-term safety.
+All Med Influence Score: 7.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43175363/
+Verification: V1 | Source access: Original indexed abstract and electronic date | References: https://pubmed.ncbi.nlm.nih.gov/43175363/ | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+General Psychiatry Research
+
+The Lancet Global Health — DiaDeM behavioral activation for depression with diabetes
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Psychiatry | Subspecialty: Mood disorders
+First publication or bulletin date: 2026-12-04
+BLUF: Six culturally adapted behavioral activation sessions delivered by trained nonspecialists in diabetes clinics improved depression symptoms at six months.
+PICO-T: Population: Adults with type 2 diabetes and depression in five clinics in Bangladesh and Pakistan | Intervention: Six adapted behavioral activation sessions integrated into diabetes care | Control: Optimized usual care | Outcomes: PHQ-9 depression severity at six months and intervention-related harms | Trial type: Multicenter randomized trial with blinded outcome assessment
+Exact quantitative data: 603 randomized, 301 vs 302. Primary analysis included 269 vs 282. Adjusted six-month PHQ-9 means were 8.98 (95% CI 7.89–10.08) vs 15.12 (14.43–15.80), adjusted difference −6.14 points (95% CI −7.43 to −4.85, P<.0001). No intervention-related safety signal was identified. Comparative event counts were not verified.
+Approximate quantitative data: About a six-point lower depression score at six months on the 27-point scale.
+Quantitative clinical recall: About 600 participants were randomized, and the adapted six-session program improved PHQ-9 by about six points versus optimized usual care at six months.
+Practice implications and limitations: Consider a supervised behavioral activation pathway inside chronic disease care when mental health referral is difficult. Plan follow-up and escalation based on symptoms and risk. The unblinded intervention was tailored to these sites, 80% of participants were female, and the primary outcome was depression severity.
+All Med Influence Score: 8.6/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43139047/
+Verification: V1 | Source access: Original indexed abstract and first-online date | References: https://pubmed.ncbi.nlm.nih.gov/43139047/ | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+Public Health Surveillance — New York State
+
+NYSDOH — Influenza activity and vaccination outreach
+CROSS-SETTING | PUBLIC HEALTH SURVEILLANCE
+General specialty: Public Health | Subspecialty: Respiratory surveillance
+First publication or bulletin date: 2026-12-09 update
+BLUF: New York reported increasing laboratory-confirmed influenza and hospitalizations for the week ending November 28, alongside statewide outreach to older adults.
+PICO-T: Not applicable — state public health bulletin
+Exact quantitative data: 18,198 laboratory-confirmed cases, up 17% from the previous week. Influenza hospitalizations increased 35% over the same period. The department announced updated outreach for adults aged ≥60. Those figures come from the December 9 bulletin and do not describe the current week.
+Approximate quantitative data: About 18,200 confirmed cases, a case increase of about one-sixth and a hospitalization increase of about one-third from the prior week.
+Quantitative clinical recall: In the reported week, confirmed cases reached about 18,000 and hospitalizations rose by about a third statewide.
+Practice implications and limitations: Review vaccination gaps and make same-day advice accessible for higher-risk patients with new influenza symptoms. The observed increase was statewide, counts depend on reporting and testing, and the bulletin does not provide a Hudson Valley-specific estimate. This is the state update, distinct from the December 14 national summary.
+Direct references: https://press.health.ny.gov/2026-12-09_new-york-state-department-health-urges-new-yorkers-get-vaccinated-against-influenza
+Verification: V1 | Source access: Official state bulletin with dated case and hospitalization comparisons | References: https://press.health.ny.gov/2026-12-09_new-york-state-department-health-urges-new-yorkers-get-vaccinated-against-influenza | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+Health Systems and Health Policy Research
+
+JAMA Health Forum — Private equity acquisition and pediatric bed availability
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Health Systems | Subspecialty: Pediatric inpatient capacity
+First publication or bulletin date: 2026-12-11
+BLUF: Acquisition was associated with fewer well-newborn and pediatric floor beds. Regional planners can use the finding to check transfer and bed capacity during ownership changes.
+PICO-T: Population: US acute care hospitals with perinatal or pediatric services, observed in 2000–2021 | Intervention: Private equity acquisition | Control: Matched nonacquired hospitals | Outcomes: Annual beds and service closure defined as two consecutive years of zero beds | Trial type: Retrospective matched difference-in-differences study
+Exact quantitative data: 197 acquired hospitals matched to 985 controls from 4,947 hospitals. Adjusted well-newborn beds changed from 12.5 to 12.1 vs 12.6 to 12.9, estimated 6% relative decrease (95% CI −8% to −3%, P<.001). Pediatric floor beds changed from 3.7 to 3.5 vs 3.8 to 4.1, estimated 13% relative decrease (95% CI −17% to −9%, P<.001). Pediatric floor closure RR 1.46 (95% CI 1.01–2.11). NICU and PICU bed differences were not statistically significant.
+Approximate quantitative data: About one in eight pediatric floor beds relative to baseline was lost in the adjusted estimate. The pediatric floor closure risk was roughly one and a half times that of matched controls.
+Quantitative clinical recall: Across about 1,200 matched hospitals, pediatric floor capacity was roughly 13% lower after acquisition relative to the comparison trend.
+Practice implications and limitations: Ask regional partners what staffed capacity and transport links are available after an ownership change. This observational result cannot establish which ownership practices caused the changes or whether patient outcomes worsened.
+All Med Influence Score: 7.8/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43171080/ | https://jamanetwork.com/journals/jama-health-forum/fullarticle/2857543
+Verification: V1 | Source access: Original indexed abstract and publisher posted publication date and adjusted results excerpt | References: https://pubmed.ncbi.nlm.nih.gov/43171080/ | https://jamanetwork.com/journals/jama-health-forum/fullarticle/2857543 | Review date: 2026-12-16 (Eastern) | Reviewer type: AI source reviewer
+
+Key Takeaways Review
+
+Ask what can stay in place when giving a vaccine. COVER showed no statistically significant antibody advantage from holding the studied targeted arthritis medicines, and about 12 additional questionnaire respondents per 100 had meaningful short-term worsening. Before advising a hold, verify the specific drug and the planned vaccine date and coordinate with rheumatology. The evidence applies to the therapies and timing studied.
+
+Give an asthma patient a usable rescue plan. The ATS guideline lays out strong recommendations against a rescue bronchodilator alone at steps 1–2 and for ICS–formoterol maintenance and relief at steps 3–5 versus its stated comparator. It also conditionally favors an ICS-containing separate reliever over a short-acting bronchodilator alone for patients remaining on scheduled ICS–LABA. Verify which inhalers the patient actually has and how they fit the plan.
+
+Discuss two kidney failure pathways explicitly. Prepare for Kidney Care found no statistically significant QALY advantage after about four and a half years, with uncertainty large enough to matter. The trial compared preparing for two approaches. Explain what symptoms the team will manage now, what each pathway demands at home and when a change in symptoms or priorities would reopen the choice.
+
+Pair medication simplification with a monitoring plan. In the diabetes review, replacing or reducing mealtime insulin with a GLP-1-based strategy was associated with about 5 kg less weight and 33 fewer insulin units per day on average, with no statistically significant difference in HbA1c. Individual protocols and hypoglycemia reporting varied. Set a time to review glucose trends and agree on when prandial coverage should resume.
+
+Make therapy access part of chronic disease care. The DiaDeM program offered six supervised behavioral activation sessions within diabetes clinics and lowered depression scores by about 6 points at six months. In a local program, protect the ability to follow up, document symptom response and arrange escalation for higher-risk patients.
+
+Closing action: At the next visit with an older adult approaching kidney failure, document the patient’s top priority and arrange a joint nephrology discussion of both care pathways.
+
+BEGIN AUDIO NARRATION
+All Medicine Daily Brief for Wednesday, December sixteenth, twenty twenty-six.
+
+A I reviewed original abstracts, selected published material, one emergency case and a state surveillance bulletin for this edition. Independent clinical review was not performed.
+
+Family Medicine, General Internal Medicine and Hospital Medicine.
+
+About eight hundred and forty adults with inflammatory arthritis were randomized to pause or continue selected targeted drugs for two weeks after a supplemental COVID vaccine. The antibody response did not differ significantly. Among people who completed the flare questionnaire, about one in five who held treatment worsened, versus about one in eleven who continued. The flare signal was statistically significant, and the authors reported recovery by six weeks. Ask which drug the patient takes and agree on vaccine timing with rheumatology before interrupting treatment.
+
+About six hundred families participated in a German primary care study. About a third of the children offered an ongoing family program reached the one-year weight response threshold, compared with about a fifth offered one counseling visit. The difference was statistically significant at one year, but it was not statistically significant at eighteen months. No serious events attributed to the program were reported. Plan the next contact before the initial program ends.
+
+Hospital Medicine.
+
+A single hospital randomized about a hundred patients receiving intravenous diuretics for acute heart failure. Those who started dapagliflozin early had significantly fewer ultrasound signs of congestion at discharge. About half of those with scans reached the imaging threshold, compared with about one in six on usual care. Scans were missing in some patients and were taken at different discharge times. Discuss inpatient eligibility and safety monitoring, and judge discharge readiness from the whole clinical picture.
+
+Emergency Medicine.
+
+A seventy-four-year-old man in Ghana had chest pain and exertional fatigue for about two weeks. The electrocardiogram was normal. A bedside scan showed a moving flap in the aorta, and CT confirmed a dissection extending from the root to the right iliac artery. The team started treatment to reduce aortic wall stress. Local surgical repair was unavailable, and the patient was reported well at a month. This single case illustrates recognition. A bedside finding that suggests dissection should prompt definitive evaluation and specialist involvement.
+
+Cardiology Research.
+
+About four hundred and eighty people with atrial fibrillation who were considered unsuitable for oral anticoagulants were randomized to appendage closure or a control strategy. Through up to five years, stroke or systemic embolism affected about eight versus eleven in a hundred. Major bleeding affected about twenty-two versus sixteen in a hundred and clustered early after implantation. Neither main comparison was statistically significant. Enrollment stopped early and follow-up differed substantially. Ask whether the patient can tolerate the antiplatelet treatment that accompanies the proposed procedure.
+
+Intensive Care Research.
+
+About six hundred and eighty patients on ventilators for acute respiratory distress syndrome received a pressure strategy guided by electrical impedance imaging or a standard low-pressure table. About three in ten died within four weeks in either group. The mortality difference was not statistically significant, and the study did not establish equivalence. Airway pressures were higher early in the imaging group. Continue to check lung-protective pressure targets when changing ventilator settings.
+
+Diabetes Research.
+
+Seven trials included about thirteen hundred adults using basal and mealtime insulin for type two diabetes. A planned switch to a regimen with a G L P one drug reduced daily insulin use by about thirty-three units and weight by about five kilograms on average. Those differences were statistically significant. The difference in A one C was not statistically significant. The pooled estimate suggested fewer lows, but the authors cautioned about how the studies measured them. Keep basal insulin as specified in the strategy, monitor glucose closely and agree on when to restart mealtime coverage.
+
+Vascular Surgery Research.
+
+The vascular study followed about eight hundred and twenty procedures after carotid symptoms. About eight in a hundred patients treated within two days had a stroke, transient ischemic attack, heart attack, or died in the first month, compared with about three in a hundred treated from day three through day fourteen and four in a hundred treated later. The difference was statistically significant, but timing was not randomized. Arrange urgent specialist assessment right away and give the team an accurate symptom onset time.
+
+Pulmonary Research.
+
+The American Thoracic Society reviewed six questions about inhaled steroids in asthma rescue treatment for adolescents and adults. At steps one and two, it strongly favors a reliever that includes an inhaled steroid over a rescue bronchodilator alone. At steps three through five, it strongly favors inhaled steroid with formoterol for both maintenance and relief over a separate rescue bronchodilator alone. For patients staying on scheduled maintenance with an inhaled steroid and a long-acting bronchodilator, it conditionally favors including an inhaled steroid in the separate reliever. Check the prescribed inhalers and the written action plan together.
+
+Neurology Research.
+
+About two hundred and sixty adults were randomized to cooling during thrombectomy or thrombectomy alone. The difference in disability across the groups at ninety days was not statistically significant. Symptomatic brain bleeding was observed in about three versus six in a hundred, while procedure complications were more frequent in the cooling group. Those observations do not establish an overall benefit. Keep the focus on timely standard stroke care.
+
+Colorectal Surgery Research.
+
+About two hundred and twenty patients with temporary ileostomies participated. Once healing was confirmed, closure at three weeks took about forty minutes less and significantly reduced the need for extensive removal of adhesions. A few patients in the early-closure group had chemotherapy delayed by one to four weeks. Ask the surgical and oncology teams to agree on timing together when adjuvant treatment is planned.
+
+Nephrology Research.
+
+About four hundred and forty-five older adults with advanced kidney failure were randomized to prepare for structured conservative management or prepare for dialysis. Over about four and a half years, the difference in length and quality of life combined was not statistically significant. The study did not establish equivalence. Access complications were less frequent with conservative preparation in an analysis that was not prespecified. Discuss both pathways with nephrology, including symptom control, what matters most to the patient and when the decision should be revisited.
+
+Hematology Research.
+
+About a hundred and fifteen people with warm autoimmune hemolytic anemia were randomized. A durable response required hemoglobin of at least ten grams per deciliter and a rise of at least two, sustained over three visits without rescue therapy. About one in four on the four-week schedule responded, versus fewer than one in ten on placebo. That comparison met the trial's significance criterion. The two-week schedule did not. Bring the result to hematology when discussing persistent disease.
+
+Orthopedic Reconstructive and Joint Surgery Research.
+
+In one trial of a hundred and twenty older adults having hip replacement, dexamethasone as a nerve block additive delayed the first rescue opioid by about two hours compared with dexmedetomidine. The difference was statistically significant. Slow heart rate occurred in about three in ten with dexmedetomidine and one in twenty with saline, a statistically significant comparison. Ask the anesthesia team how it weighs postoperative pain relief against hemodynamic effects.
+
+General Psychiatry Research.
+
+About six hundred adults living with diabetes and depression took part in five clinics in Bangladesh and Pakistan. Six sessions of behavioral activation delivered by trained nonspecialists lowered the average depression score by about six points more than optimized usual care at six months. That difference was statistically significant, and no safety signal was attributed to the intervention. Where access to specialty care is limited, consider a supervised pathway within the diabetes service and arrange reassessment.
+
+Public Health Surveillance — New York State.
+
+New York State reported about eighteen thousand laboratory-confirmed flu cases for the week ending November twenty-eighth. Cases were up by about a sixth, and hospitalizations rose by about a third. These are statewide figures from the December ninth bulletin. Review vaccination gaps and make it easy for higher-risk patients to reach the office promptly when symptoms start.
+
+Health Systems and Health Policy Research.
+
+A national comparison of roughly twelve hundred matched hospitals found that private equity acquisition was associated with about thirteen percent fewer pediatric floor beds and six percent fewer well-newborn beds. These differences were statistically significant. Changes in intensive care beds were not statistically significant. This was observational. When hospital ownership changes, confirm staffed local beds, transport and backup transfer routes.
+
+Key Takeaways Review
+
+First, check the medicine before recommending a pause at a vaccine visit. The arthritis trial found more short-term flares with a two-week hold and no statistically significant improvement in antibody levels. Ask what the patient takes, which condition it treats and who should help make the decision. That makes the trial's result useful in a real visit, where two people with the same diagnosis may take different drugs.
+
+Second, reconcile asthma inhalers with the action plan. The American Thoracic Society gives different advice for lower and higher treatment steps. Have the patient show you which device they use when symptoms start. For patients on scheduled maintenance, clarify whether the same device is used for relief or there is a separate reliever that also contains an inhaled steroid.
+
+Third, set up kidney care decisions before an urgent admission. The kidney trial followed about four hundred and forty-five patients for about four and a half years. The study did not demonstrate a statistically significant difference in quality-adjusted survival. Ask the patient whether time at home, symptom relief or another outcome matters most. Explain the support and follow-up available in each pathway and set a time to revisit the choice.
+
+Fourth, when simplifying insulin, agree on how you will respond to the next glucose readings. Across about thirteen hundred people in seven trials, the switch reduced insulin use and weight without a statistically significant difference in average blood sugar. Tell the patient which dose stays in place and whom to call if readings rise or lows occur.
+
+Finally, ask whether the patient with diabetes and depression can actually reach treatment. Six supervised behavioral activation sessions improved depression scores at six months in the trial. Arrange a follow-up conversation to see whether treatment started, whether symptoms are changing and what should trigger escalation.
+
+At the next visit with an older adult approaching kidney failure, document the patient’s top priority and arrange a joint nephrology discussion of both care pathways.
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 17 | V2 0 | V3 0 | V4 0. Most items were checked from original abstracts or selected source passages. Some comparative harms, trial-specific observation windows and article supplements could not be verified. Comparable citation data were unavailable. No independent clinical review was documented.
+Correction history: Original issue. No corrections recorded.
+Publication approval: AUTO-APPROVED
