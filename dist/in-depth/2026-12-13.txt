@@ -1,0 +1,51 @@
+Radiotherapy for high-risk localized pancreatic cancer
+
+All Medicine In Depth | Originating brief 2026-12-13
+
+V1 · AI source review · No documented human clinical review
+
+The local-control question
+
+In high-risk localized pancreatic ductal adenocarcinoma, a treatment can prevent recurrence near the pancreas while distant disease still determines survival. Resectability, vascular involvement and the ability to complete systemic therapy shape that trade-off. A tumor board needs the baseline stage and the intended endpoint before interpreting a radiation trial. [1–4]
+
+What MASTERPLAN found
+
+MASTERPLAN randomized 74 patients to perioperative chemotherapy with stereotactic body radiotherapy (49) or chemotherapy alone (25). At 12 months, estimated locoregional recurrence was 20.2% versus 52.0%. The reported subdistribution hazard ratio was 0.44 (95% CI 0.22–0.88). That analysis accounts for competing events. Grade 3 or worse adverse events occurred in 33/47 versus 16/25 treated participants. The estimates support a local-control signal in this phase 2 population. Survival benefit remains unestablished. [1]
+
+Why A021501 led to a different emphasis
+
+Alliance A021501 studied borderline-resectable disease using modified FOLFIRINOX with or without hypofractionated radiation. The radiation arm closed after a prespecified interim assessment of margin-negative resections. Its estimated 18-month survival was 47.3%. The trial evaluated regimens against a historical efficacy benchmark. Differences in eligibility, regimen, early stopping and primary endpoint prevent interpreting the two studies as opposite answers to a single question. [1,2]
+
+Controversies and unanswered questions
+
+The Pan-Asian adaptation of the ESMO guideline favors induction treatment for borderline-resectable disease and trial enrollment where possible (recommendations 4o–4q). MASTERPLAN adds evidence for local control. It leaves open who gains longer survival or better quality of life from additional radiation, especially when treatment interrupts systemic therapy. Local recurrence, resection margin, distant failure, toxicity and survival should be reported separately in future comparisons. [1–3]
+
+Key points
+
+MASTERPLAN’s positive endpoint was locoregional recurrence at 12 months. [1]
+
+Radiation decisions depend on anatomy, systemic disease risk and which outcome matters most to the patient. [1–3]
+
+References and original brief
+
+[1] Oar A et al. Perioperative chemotherapy and stereotactic body radiotherapy versus perioperative chemotherapy alone in patients with high-risk, localised pancreatic cancer (MASTERPLAN): an open-label, phase 2, multicentre, randomised trial of the Australasian Gastro-Intestinal Trials Group. The Lancet Oncology, 2026.
+Source from the dated brief · PubMed abstract
+https://pubmed.ncbi.nlm.nih.gov/42914998/
+
+[2] Katz MHG et al. Efficacy of Preoperative mFOLFIRINOX vs mFOLFIRINOX Plus Hypofractionated Radiotherapy for Borderline Resectable Adenocarcinoma of the Pancreas. JAMA Oncology, 2022.
+Open research article · Results reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9284408/
+
+[3] Tai D et al. Pan-Asian adapted ESMO clinical practice guidelines for pancreatic cancer. ESMO Open, 2025, recommendations 4o–4r.
+Clinical context · Relevant section reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12546840/
+
+[4] Wikipedia contributors. Pancreatic cancer.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Pancreatic_cancer
+
+[5] All Medicine. Daily evidence brief, 2026-12-13.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-13.txt
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

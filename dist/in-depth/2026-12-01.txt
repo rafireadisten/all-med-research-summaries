@@ -1,0 +1,51 @@
+Denosumab, tooth extraction and fracture risk
+
+All Medicine In Depth | Originating brief 2026-12-01
+
+V1 · AI source review · No documented human clinical review
+
+One procedure, two competing risks
+
+Denosumab inhibits RANK ligand and suppresses bone resorption. The dental concern is impaired healing of an extraction site. The skeletal concern is loss of fracture protection when subsequent treatment is delayed. A useful consultation starts with three dates: the last injection, when the tooth needs treatment, and the next planned osteoporosis treatment. Establish whether infection makes deferral unsafe before discussing an elective window. [1–4]
+
+What the Korean cohort measured
+
+Kong and colleagues studied 42,403 adults receiving denosumab for osteoporosis who underwent extraction. Patients whose procedures occurred 151–210 days after injection had a lower adjusted hazard of medication-related osteonecrosis of the jaw than those treated within 90 days (HR 0.71). The estimate for 211–270 days was 0.41. These ratios compare rates over time. Neither gives the absolute chance of osteonecrosis for an individual tooth extraction. [1]
+
+Why the two specialties may emphasize different dates
+
+The Korean multidisciplinary position statement discusses procedure timing and healing. The Endocrine Society’s recommendation 3.3, an ungraded good-practice statement for postmenopausal osteoporosis, cautions against delaying or stopping denosumab without subsequent therapy to protect against rebound bone loss and fracture. The cohort measured elapsed time to extraction. It did not randomly assign an interruption or a strategy for resuming therapy. [1–3]
+
+Controversies and unanswered questions
+
+An early extraction may identify a patient with urgent dental disease, itself a risk for poor healing. Adjustment cannot fully remove this difference. Conversely, an absence of statistically significant excess fractures in one interval does not establish a safe delay for someone with prior vertebral fractures. The practical handoff is a shared dental and osteoporosis plan with responsibility for reassessing healing and the next dose. [1–3]
+
+Key points
+
+Document the last injection, dental urgency and the plan for continued fracture prevention. [1–3]
+
+The timing study supports an association for elective procedures. It cannot define a universally safe drug holiday. [1,3]
+
+References and original brief
+
+[1] Kong SH et al. Time Since Last Denosumab Dose and Jaw Osteonecrosis Risk After Tooth Extraction in Osteoporosis. JAMA Internal Medicine, 2026.
+Source from the dated brief · Publisher abstract and key points
+https://doi.org/10.1001/jamainternmed.2026.6220
+
+[2] Kim JW et al. Journal of the Korean Association of Oral and Maxillofacial Surgeons, 2025. Medication-related osteonecrosis of the jaw: an evidence-based 2025 position statement from a Korean multidisciplinary task force.
+Open position statement · Results or relevant sections reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12766015/
+
+[3] Endocrine Society. Pharmacological management of osteoporosis in postmenopausal women, 2020 update, §3.3
+Guidance or clinical context · Relevant recommendation or summary reviewed
+https://www.endocrine.org/clinical-practice-guidelines/osteoporosis-in-postmenopausal-women
+
+[4] Wikipedia contributors. Medication-related osteonecrosis of the jaw.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Medication-related_osteonecrosis_of_the_jaw
+
+[5] All Medicine. Daily evidence brief, 2026-12-01.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-01.md
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

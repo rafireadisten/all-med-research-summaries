@@ -1,0 +1,9 @@
+All Medicine In Depth. Nodal prostate cancer recurrence and radiation fractionation.
+
+This educational review was prepared and source-checked by AI.
+
+RHAPSODY randomized 84 men after nodal recurrence. The shorter radiation course required ten fewer visits. Severe late bowel or urinary toxicity was observed in about six per hundred on the shorter schedule and in none on the longer schedule. The trial met its safety benchmark, but was too small to establish equal long-term cancer control. In ORIOLE, a separate trial of 54 men, treating visible metastases reduced short-term progression compared with observation. That result answers a different treatment question.
+
+Reference links are available in the written chapter.
+
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-05.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).

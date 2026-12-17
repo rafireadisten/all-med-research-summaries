@@ -1,0 +1,9 @@
+All Medicine In Depth. Confirming and treating resistant hypertension.
+
+This educational review was prepared and source-checked by AI.
+
+The American College of Cardiology pathway begins with a question: Is pressure still elevated when measured correctly outside the office and when medications are taken as intended? In the PATHWAY-2 crossover trial of 335 people, adding spironolactone lowered home systolic pressure by about nine points more than placebo, a statistically significant difference. The finding supports a role for sodium retention. Kidney function and potassium matter when applying the result. The trial compared drugs and cannot determine who benefits most from a procedure.
+
+Reference links are available in the written chapter.
+
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-02.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).

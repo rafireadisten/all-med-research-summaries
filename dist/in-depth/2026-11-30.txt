@@ -1,0 +1,51 @@
+Home blood pressure monitoring and treatment adjustment
+
+All Medicine In Depth | Originating brief 2026-11-30
+
+V1 · AI source review · No documented human clinical review
+
+Who acts on the home reading?
+
+In treated hypertension, recording a high pressure and correcting it are separate steps. A home log can uncover a pattern that one office visit misses. Its value depends on a correctly sized upper-arm cuff, a reproducible resting measurement, and a clinician who can review a series of readings alongside symptoms. A single high value gives little information about the pressure a patient experiences over a week. [2,3,4]
+
+What the two trials added
+
+The SIMPLE trial randomized 364 treated adults after a common run-in. Both groups could measure pressure at home. The intervention added remote review, clinician-directed titration and delivery of combination tablets. At six months the between-group difference in office systolic pressure favored the intervention by 3.9 mm Hg. Discontinuation for adverse events was 8.3% versus 0.5%. Those two outcomes belong together when deciding whether a service is working. [1,5]
+
+Can a primary care practice reproduce the effect?
+
+HOME BP randomized 622 patients with poorly controlled hypertension in UK primary care. At one year the intervention lowered systolic pressure by an adjusted 3.4 mm Hg more than usual care (95% CI 0.8–6.1 greater reduction). The convergence across trials supports linking home readings to treatment review. The 2025 US hypertension guideline also emphasizes team-based care and home monitoring. Neither trial isolates the contribution of free delivery, a clinician’s time, or the device itself. [1–3]
+
+Controversies and unanswered questions
+
+Average pressure is an intermediate outcome. The trials cannot tell a practice how many strokes its remote service will prevent. Patients who lack connectivity, stop tablets because of dizziness, or never transmit a second reading can disappear from a dashboard. A fair local assessment would count those people in the original denominator and report tolerability alongside pressure change. [1,2]
+
+Key points
+
+The six-month benefit came from a package that included review, titration and medication delivery. [1]
+
+Track adverse-event discontinuation alongside average pressure when evaluating remote care. [1,2]
+
+References and original brief
+
+[1] Maimaitiaili R et al. Simplified Regimen for Hypertension Management With Telemedicine and Blood Pressure Self-Monitoring: A Randomized Clinical Trial. JAMA Network Open, 2026.
+Source from the dated brief · Published results and adverse-event table
+https://doi.org/10.1001/jamanetworkopen.2026.45941
+
+[2] McManus RJ et al. BMJ, 2021. Home and Online Management and Evaluation of Blood Pressure (HOME BP) using a digital intervention in poorly controlled hypertension: randomised controlled trial.
+Open research article · Results or relevant sections reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7814507/
+
+[3] AHA/ACC. 2025 High Blood Pressure Guideline, key recommendations
+Guidance or clinical context · Relevant recommendation or summary reviewed
+https://professional.heart.org/en/science-news/2025-high-blood-pressure-guideline/top-things-to-know
+
+[4] Wikipedia contributors. Hypertension.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Hypertension
+
+[5] All Medicine. Daily evidence brief, 2026-11-30.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-11-30.md
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

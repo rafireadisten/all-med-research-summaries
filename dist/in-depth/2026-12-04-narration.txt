@@ -1,0 +1,9 @@
+All Medicine In Depth. Antibiotic route and duration after orthopedic infection surgery.
+
+This educational review was prepared and source-checked by AI.
+
+In SOLARIO, 500 adults had orthopedic infection surgery and a local antibiotic carrier implanted. Among those assessed, about eleven in a hundred had definite treatment failure after a short systemic course, compared with about fourteen in a hundred after a longer course. The result met the prespecified noninferiority criterion. OVIVA asked a different question in more than a thousand adults. Oral therapy met its noninferiority criterion against intravenous therapy, with fewer catheter complications. Always distinguish the route of treatment from its duration and document what surgery achieved.
+
+Reference links are available in the written chapter.
+
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-04.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).

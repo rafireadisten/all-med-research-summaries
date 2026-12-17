@@ -1,0 +1,9 @@
+All Medicine In Depth. Evaluating suspected acute thoracic aortic dissection.
+
+This educational review was prepared and source-checked by AI.
+
+For adults with suspected acute nontraumatic thoracic aortic dissection, the clinical context determines whether a rule-out test is appropriate. The ACEP pathway combines a low risk score with a sensitive D-dimer below 500 nanograms per milliliter in fibrinogen-equivalent units. A review of thirteen studies showed the trade-off: sending more people for imaging catches more disease and also increases unnecessary imaging. Concerning examination or ultrasound findings warrant definitive assessment.
+
+Reference links are available in the written chapter.
+
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-06.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).

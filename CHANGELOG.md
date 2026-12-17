@@ -39,3 +39,7 @@ Added a newest-first continuous daily brief playlist with backup recordings and 
 ## 2026-12-16 — Playlists navigation
 
 Added a visible homepage header link and bottom navigation entry for Playlists, and included Playlists alongside Audio in shared navigation.
+
+## 2026-12-17 — In Depth evidence chapters
+
+Revised all 14 chapters with dedicated pages, source-specific citations, dated brief provenance, clinical controversies, key points, accessible quantitative comparisons where applicable, and written and narration TXT downloads. Added V1 source-access disclosures and links to the prior revision. No audio generated.

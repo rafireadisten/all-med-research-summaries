@@ -1,0 +1,9 @@
+All Medicine In Depth. Rifabutin interactions and the timing of HIV treatment.
+
+This educational review was prepared and source-checked by AI.
+
+A correction to the HIV treatment recommendations changes how certain antiretrovirals are grouped in the rifabutin interaction table. Check the corrected table against the entire medication list. CAMELIA addressed a different question in 661 adults with tuberculosis and often advanced HIV. Starting antiretroviral treatment at two weeks improved survival compared with waiting eight weeks, while immune reconstitution inflammation occurred more often. Tuberculous meningitis requires a separate timing assessment.
+
+Reference links are available in the written chapter.
+
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-07.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).

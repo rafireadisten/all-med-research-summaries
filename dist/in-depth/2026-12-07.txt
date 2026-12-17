@@ -1,0 +1,55 @@
+Rifabutin interactions and the timing of HIV treatment
+
+All Medicine In Depth | Originating brief 2026-12-07
+
+V1 · AI source review · No documented human clinical review
+
+What changed in the December brief
+
+The initiating document is a correction to Table 2 of the IAS–USA recommendations. It changes which antiretroviral combinations belong on particular rifabutin dosing rows, including ritonavir-boosted protease inhibitors and efavirenz. A copied interaction table can therefore give a wrong answer even when the reader selects the correct drug name. The amended table and the patient’s complete medication list are the appropriate starting points. [1,6]
+
+Why timing and interactions must be considered together
+
+Rifamycins can alter exposure to antiretrovirals, and other drugs can alter rifabutin exposure. Starting both treatments also changes the inflammatory response to tuberculosis as immunity recovers. These are distinct mechanisms. A pharmacokinetic correction supplies no estimate of when to start antiretroviral therapy (ART), and evidence on ART timing cannot validate a particular rifabutin dose. [1–3]
+
+The survival evidence behind early ART
+
+CAMELIA enrolled 661 previously untreated adults with tuberculosis and CD4 counts ≤200 cells/mm³. The median CD4 count was 25. Starting ART two weeks after tuberculosis treatment began improved survival compared with an eight-week start, although immune reconstitution inflammatory syndrome was more frequent. The result is particularly informative for advanced immunosuppression. The regimen and population constrain extrapolation to patients already virologically suppressed. [2]
+
+Controversies and unanswered questions
+
+The NIH tuberculosis/HIV guidance distinguishes advanced immunosuppression, higher CD4 counts and TB meningitis. For ART-naive adults with active nonmeningeal TB, the NIH panel recommends initiation within two weeks when CD4 is below 50 cells/mm³ and within two to eight weeks when CD4 is at least 50 (both AI). In meningeal disease, inflammation in a confined space alters the risk of rapid immune recovery. In practice, the HIV clinician, TB team and pharmacist need a shared list of the exact rifamycin, ART components and boosters whenever either regimen changes. Evidence from active TB cannot be applied wholesale to latent infection or nontuberculous mycobacterial disease. [2,3,6]
+
+Key points
+
+Use the corrected Table 2 and reconcile every antiretroviral, rifamycin and booster. [1,6]
+
+The evidence for early ART is strongest in advanced immunosuppression; CNS involvement changes the timing decision. [2,3]
+
+References and original brief
+
+[1] JAMA editors. Incorrect Information in Table. JAMA, 2026.
+Source from the dated brief · Published correction text
+https://jamanetwork.com/journals/jama/fullarticle/2857873
+
+[2] Blanc FX et al. New England Journal of Medicine, 2011. Earlier versus Later Start of Antiretroviral Therapy in HIV-Infected Adults with Tuberculosis.
+Open research article · Results or relevant sections reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4879711/
+
+[3] NIH Adult and Adolescent ARV Guidelines Panel. Tuberculosis/HIV Coinfection, September 2024, recommendations on active TB
+Guidance or clinical context · Relevant recommendation or summary reviewed
+https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/coinfections-tuberculosis-hiv
+
+[4] Wikipedia contributors. Tuberculosis.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Tuberculosis
+
+[5] All Medicine. Daily evidence brief, 2026-12-07.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-07.md
+
+[6] Gandhi RT et al. Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the International Antiviral Society–USA Panel. JAMA, 2026.
+Corrected guidance cited in the original brief · Table 2 correction checked
+https://doi.org/10.1001/jama.2026.19722
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

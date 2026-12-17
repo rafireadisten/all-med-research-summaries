@@ -1,460 +1,152 @@
-All Medicine. In Depth.
+All Medicine In Depth. Home blood pressure monitoring and treatment adjustment.
 
-Essential hypertension.
+This educational review was prepared and source-checked by AI.
 
-This is an AI prepared educational research draft. The source article is Closed-loop telemedicine for treated hypertension, published in JAMA Network Open.
+Two randomized trials asked what happens when a home pressure reading leads to a treatment review. In the first, 364 adults could monitor at home. The group that also received remote review, medication adjustment and delivery averaged about four points lower systolic pressure at six months. The difference was statistically significant. About eight in a hundred stopped treatment because of side effects, compared with fewer than one in a hundred with usual care. In the UK HOME BP trial of 622 people, the difference after a year was about three points. These studies measured pressure. They leave open how best to reach people who cannot transmit readings.
 
-The study design was Randomized trial; 364 adults.
+Reference links are available in the written chapter.
 
-Office systolic pressure fell 3.9 mm Hg more with intervention at six months; discontinuation due to adverse events was 8.3 percent versus 0.5 percent.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-11-30.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-Normal physiology. Normal arterial pressure depends on cardiac output, vascular resistance, renal sodium balance and baroreflexes.
 
-Pathophysiology. Persistent vascular resistance, sodium retention and neurohormonal activation promote endothelial injury and cardiac and renal remodeling.
+All Medicine In Depth. Denosumab, tooth extraction and fracture risk.
 
-Disease progression and research relevance. Treated but uncontrolled hypertension, before or during target-organ damage.
+This educational review was prepared and source-checked by AI.
 
-Diagnostic strategies. Validated home monitoring, orthostatic measurements and assessment of adherence and secondary causes.
+A Korean cohort followed more than 42,000 adults receiving denosumab who needed a tooth extraction. Later elective extractions were associated with less jaw osteonecrosis than extractions in the first three months after an injection. The timing was chosen in practice. Dental infection or urgency could explain some of the difference. Meanwhile, prolonged interruption of osteoporosis therapy can expose someone to fractures. The dentist and prescribing team need a shared plan for the procedure, healing assessment and the next treatment.
 
-Therapeutic mechanisms and effectiveness. Thiazide-like diuretics reduce sodium retention; ACE inhibitors or ARBs attenuate angiotensin signaling; calcium channel blockers reduce vascular tone. These classes reduce cardiovascular events in appropriate populations.
+Reference links are available in the written chapter.
 
-Drawbacks and uncertainties. Hypotension, electrolyte disturbances, kidney injury, access and adherence; the trial did not establish event reduction.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-01.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-Healthcare system optimization. Nurse or pharmacist review, validated cuffs, accessible medication delivery and a clinician-approved titration plan.
 
-Patient and caregiver support. Ask about dizziness, affordability, digital literacy and caregiver assistance.
+All Medicine In Depth. Confirming and treating resistant hypertension.
 
-Future research. Test equitable remote monitoring with hard cardiovascular outcomes and safety endpoints.
+This educational review was prepared and source-checked by AI.
 
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
+The American College of Cardiology pathway begins with a question: Is pressure still elevated when measured correctly outside the office and when medications are taken as intended? In the PATHWAY-2 crossover trial of 335 people, adding spironolactone lowered home systolic pressure by about nine points more than placebo, a statistically significant difference. The finding supports a role for sodium retention. Kidney function and potassium matter when applying the result. The trial compared drugs and cannot determine who benefits most from a procedure.
 
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
+Reference links are available in the written chapter.
 
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-02.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-All Medicine. In Depth.
 
-Osteoporosis and jaw osteonecrosis.
+All Medicine In Depth. CFTR carrier screening and residual reproductive risk.
 
-This is an AI prepared educational research draft. The source article is Timing tooth extraction during denosumab therapy, published in JAMA Internal Medicine.
+This educational review was prepared and source-checked by AI.
 
-The study design was Retrospective cohort; 42,403 adults.
+In a screening cohort of nearly 176,000 people, comprehensive CFTR sequencing identified more than 6,000 carriers. Limited panels would have detected roughly half to two thirds of them. An earlier study identified 58 couples at increased risk; a 23-variant panel would have missed 18. Finding an additional carrier changes a counseling conversation. It does not, by itself, establish a diagnosis or predict severity for a future child. Partner testing, residual risk and the meaning of the particular variants all matter.
 
-Adjusted jaw osteonecrosis hazard ratios were 0.71 at 151 to 210 days and 0.41 at 211 to 270 days versus extraction within 90 days.
+Reference links are available in the written chapter.
 
-Normal physiology. Bone remodeling couples osteoclast resorption with osteoblast formation; jaw healing requires vascularized tissue and infection control.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-03.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-Pathophysiology. Bone loss and microarchitectural deterioration increase fragility; antiresorptives suppress remodeling and can complicate jaw healing.
 
-Disease progression and research relevance. Established osteoporosis on treatment, with an indicated dental extraction.
+All Medicine In Depth. Antibiotic route and duration after orthopedic infection surgery.
 
-Diagnostic strategies. Assess fracture history, bone density, dental infection and extraction urgency.
+This educational review was prepared and source-checked by AI.
 
-Therapeutic mechanisms and effectiveness. Denosumab blocks RANKL and reduces fractures; bisphosphonates inhibit osteoclast function; anabolic agents stimulate bone formation in selected patients.
+In SOLARIO, 500 adults had orthopedic infection surgery and a local antibiotic carrier implanted. Among those assessed, about eleven in a hundred had definite treatment failure after a short systemic course, compared with about fourteen in a hundred after a longer course. The result met the prespecified noninferiority criterion. OVIVA asked a different question in more than a thousand adults. Oral therapy met its noninferiority criterion against intravenous therapy, with fewer catheter complications. Always distinguish the route of treatment from its duration and document what surgery achieved.
 
-Drawbacks and uncertainties. Rare jaw osteonecrosis, hypocalcemia and rebound vertebral fractures after denosumab interruption; observational timing evidence cannot prove safety.
+Reference links are available in the written chapter.
 
-Healthcare system optimization. Coordinate dentist and prescriber; avoid delaying urgent infection care or unplanned denosumab interruption; arrange healing review and continuation or transition.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-04.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-Patient and caregiver support. Discuss dental pain, eating, fear of fractures and access to dental services.
 
-Future research. Prospective peri-dental management studies and biomarkers of bone turnover and healing.
+All Medicine In Depth. Nodal prostate cancer recurrence and radiation fractionation.
 
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
+This educational review was prepared and source-checked by AI.
 
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
+RHAPSODY randomized 84 men after nodal recurrence. The shorter radiation course required ten fewer visits. Severe late bowel or urinary toxicity was observed in about six per hundred on the shorter schedule and in none on the longer schedule. The trial met its safety benchmark, but was too small to establish equal long-term cancer control. In ORIOLE, a separate trial of 54 men, treating visible metastases reduced short-term progression compared with observation. That result answers a different treatment question.
 
+Reference links are available in the written chapter.
 
-All Medicine. In Depth.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-05.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-Resistant hypertension.
 
-This is an AI prepared educational research draft. The source article is ACC expert consensus decision pathway for resistant hypertension, published in JACC.
+All Medicine In Depth. Evaluating suspected acute thoracic aortic dissection.
 
-The study design was Expert consensus; no trial sample.
+This educational review was prepared and source-checked by AI.
 
-The pathway emphasizes confirmation of true resistance, secondary causes, optimized diuresis and mineralocorticoid receptor antagonism before selected procedural options.
+For adults with suspected acute nontraumatic thoracic aortic dissection, the clinical context determines whether a rule-out test is appropriate. The ACEP pathway combines a low risk score with a sensitive D-dimer below 500 nanograms per milliliter in fibrinogen-equivalent units. A review of thirteen studies showed the trade-off: sending more people for imaging catches more disease and also increases unnecessary imaging. Concerning examination or ultrasound findings warrant definitive assessment.
 
-Normal physiology. Kidneys regulate extracellular volume and arterial pressure through sodium handling and the renin-angiotensin-aldosterone system.
+Reference links are available in the written chapter.
 
-Pathophysiology. Excess aldosterone, sodium retention, sympathetic activation or secondary disease can sustain hypertension despite multidrug therapy.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-06.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-Disease progression and research relevance. Persistent hypertension on three appropriate agents including a diuretic, or controlled on four or more.
 
-Diagnostic strategies. Exclude white-coat effect, inaccurate measurements, nonadherence and contributors; investigate secondary causes as indicated.
+All Medicine In Depth. Rifabutin interactions and the timing of HIV treatment.
 
-Therapeutic mechanisms and effectiveness. Optimize diuretics and other first-line drugs; mineralocorticoid receptor antagonists reduce aldosterone-mediated sodium retention; renal denervation targets renal sympathetic nerves in selected patients.
+This educational review was prepared and source-checked by AI.
 
-Drawbacks and uncertainties. Hyperkalemia, renal dysfunction, orthostasis and procedural uncertainty; consensus is not a new comparative trial.
+A correction to the HIV treatment recommendations changes how certain antiretrovirals are grouped in the rifabutin interaction table. Check the corrected table against the entire medication list. CAMELIA addressed a different question in 661 adults with tuberculosis and often advanced HIV. Starting antiretroviral treatment at two weeks improved survival compared with waiting eight weeks, while immune reconstitution inflammation occurred more often. Tuberculous meningitis requires a separate timing assessment.
 
-Healthcare system optimization. Coordinate primary care, nephrology, hypertension specialists and pharmacy; arrange laboratory monitoring.
+Reference links are available in the written chapter.
 
-Patient and caregiver support. Address pill burden, cost, sleep apnea evaluation and home measurement access.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-07.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-Future research. Compare phenotype-guided treatments and renal denervation using long-term clinical outcomes.
 
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
+All Medicine In Depth. Early recurrence after symptomatic intracranial stenosis.
 
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
+This educational review was prepared and source-checked by AI.
 
+PIPERS enrolled 1,460 adults soon after a stroke or transient ischemic attack caused by intracranial atherosclerosis. Early PCSK9 inhibition added to statin-based care was associated with about three recurrent events per hundred within a month, versus about ten per hundred on the comparison regimen. The reduction was statistically significant and included transient events. In a separate trial of 451 patients with severe symptomatic narrowing, early stroke or death was more common with stenting than with intensive medical therapy alone. The trials address distinct decisions.
 
-All Medicine. In Depth.
+Reference links are available in the written chapter.
 
-Cystic fibrosis.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-08.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-This is an AI prepared educational research draft. The source article is Comprehensive CFTR sequencing for reproductive carrier screening, published in JAMA.
 
-The study design was Retrospective diagnostic-yield cohort; 175,858 screened.
+All Medicine In Depth. Follow-up after hospitalization for infant bronchiolitis.
 
-Of 6,142 detected carriers, limited panels would have detected 55.0 percent, 57.5 percent and 65.8 percent respectively.
+This educational review was prepared and source-checked by AI.
 
-Normal physiology. CFTR regulates epithelial chloride and bicarbonate transport, maintaining hydrated secretions.
+Among nearly two thousand young children discharged after bronchiolitis, about three quarters were advised to attend routine follow-up. A recommendation did not guarantee attendance. In a separate randomized trial of 304 children, as-needed follow-up met the prespecified standard for parental reassurance and required fewer visits. The study was too small to settle the question of rare serious deterioration. Assess feeding, breathing, caregiver confidence and access to prompt reassessment before deciding what follow-up should accomplish.
 
-Pathophysiology. Biallelic pathogenic CFTR variants impair ion transport, causing mucus dehydration, airway infection and pancreatic dysfunction.
+Reference links are available in the written chapter.
 
-Disease progression and research relevance. Preconception or prenatal risk assessment, before disease manifestation in offspring.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-09.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-Diagnostic strategies. Carrier screening differs from diagnosis; sweat chloride and molecular testing support diagnosis when indicated.
 
-Therapeutic mechanisms and effectiveness. CFTR modulators improve protein processing or channel gating for eligible variants; airway clearance, antibiotics and pancreatic enzymes address complications.
+All Medicine In Depth. Statins for primary prevention across three decades.
 
-Drawbacks and uncertainties. Variant-specific eligibility, treatment expense, infection and irreversible organ damage; higher carrier yield is not proof of improved patient outcomes.
+This educational review was prepared and source-checked by AI.
 
-Healthcare system optimization. Genetic counseling, partner testing and referral to accredited CF centers; communicate residual risk.
+The original West of Scotland trial randomized nearly 6,600 middle-aged men with elevated LDL cholesterol. Randomized treatment lasted about five years. Over nearly thirty years, about eighteen in a hundred originally assigned pravastatin died from cardiovascular causes, compared with about twenty in a hundred assigned placebo. The difference was statistically significant. Many men in both groups used statins after the trial. The follow-up supports an advantage to an early start while leaving the optimal duration unanswered.
 
-Patient and caregiver support. Support reproductive autonomy, family education and access to specialist care.
+Reference links are available in the written chapter.
 
-Future research. Study equitable screening outcomes, rare-variant function and gene or RNA replacement.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-10.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
 
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
+All Medicine In Depth. Glucose monitoring in gestational diabetes.
 
+This educational review was prepared and source-checked by AI.
 
-All Medicine. In Depth.
+In a trial of 100 women with gestational diabetes, both monitoring groups spent about ninety-five percent of their time within the pregnancy glucose range by week thirty-six. The difference was not statistically significant. Another trial enrolled 154 women with relatively low starting A1c. More women using sensors gained weight within recommendations, while average glucose measures were similar. The practical question is whether extra readings will change care for an individual patient.
 
-Orthopedic infection.
+Reference links are available in the written chapter.
 
-This is an AI prepared educational research draft. The source article is SOLARIO: short systemic antibiotics after orthopedic-infection surgery with local antibiotics, published in NEJM.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-11.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-The study design was Noninferiority randomized trial; 500 randomized, 475 analyzed.
 
-Definite treatment failure was 11.1 percent versus 14.1 percent; treatment-related symptoms at week six were 17.2 percent versus 45.2 percent.
+All Medicine In Depth. Primary pyruvate dehydrogenase complex deficiency.
 
-Normal physiology. Intact bone and soft tissue resist infection through perfusion, immune defenses and structural barriers.
+This educational review was prepared and source-checked by AI.
 
-Pathophysiology. Bacteria adhere to implants and form biofilms; devitalized tissue and impaired perfusion reduce antimicrobial access.
+The FDA approved sodium dichloroacetate for primary pyruvate dehydrogenase complex deficiency. A matched survival comparison suggested a substantially lower risk of death over about three and a half years. A randomized crossover trial in 34 children found no statistically significant difference on its main observer-rated motor score. Survival and everyday motor function are separate outcomes. A 19-child cohort also described experience with ketogenic therapy. Treatment discussions should cover genotype, complications and the outcomes most important to the family.
 
-Disease progression and research relevance. Postoperative treatment after surgical source control and implantation of local antibiotic carrier.
+Reference links are available in the written chapter.
 
-Diagnostic strategies. Obtain appropriate deep cultures and assess implant stability, source control and systemic infection.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-12.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
 
-Therapeutic mechanisms and effectiveness. Debridement removes infected tissue; local antibiotic carriers increase local exposure; systemic agents target susceptible pathogens.
 
-Drawbacks and uncertainties. Recurrent infection, resistance, toxicity and wide noninferiority margin; do not generalize to inadequate source control or bacteremia.
+All Medicine In Depth. Radiotherapy for high-risk localized pancreatic cancer.
 
-Healthcare system optimization. Orthopedic and infectious-disease teams jointly document source control, duration, culture results and follow-up.
+This educational review was prepared and source-checked by AI.
 
-Patient and caregiver support. Address mobility, wound care, pain, rehabilitation and burdens of prolonged IV treatment.
+MASTERPLAN randomized 74 patients with high-risk localized pancreatic cancer. At one year, recurrence near the pancreas was estimated at about one in five with stereotactic radiation plus chemotherapy, compared with about one in two with chemotherapy alone. The difference was statistically significant. Serious treatment burdens remained common. A separate trial in borderline-resectable disease closed its radiation arm at an interim assessment. Eligibility, treatment sequence and endpoints differed. The local-control benefit does not establish a longer life.
 
-Future research. Study biofilm-directed agents, local delivery kinetics and subgroup-specific duration.
+Reference links are available in the written chapter.
 
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
-
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
-
-
-All Medicine. In Depth.
-
-Oligorecurrent prostate cancer.
-
-This is an AI prepared educational research draft. The source article is RHAPSODY: 15 versus 25 fractions of elective nodal radiotherapy, published in JAMA Network Open.
-
-The study design was Phase 2 randomized safety trial; 84 randomized, 81 treated.
-
-Late severe gastrointestinal or genitourinary toxicity was 5.7 percent versus 0 percent; both arms were below the prespecified 15 percent unacceptable-toxicity threshold.
-
-Normal physiology. Androgen receptor signaling regulates normal prostate epithelial growth and function.
-
-Pathophysiology. Malignant clones may persist after local therapy and spread through lymphatic pathways; androgen dependence varies over time.
-
-Disease progression and research relevance. PET-detected nodal-only recurrence after previous prostate or postoperative radiotherapy.
-
-Diagnostic strategies. Review PSA kinetics, imaging, prior radiation fields and competing risks.
-
-Therapeutic mechanisms and effectiveness. Radiotherapy damages DNA; androgen deprivation suppresses androgen signaling; systemic therapy selection depends on disease extent and sensitivity.
-
-Drawbacks and uncertainties. Urinary and bowel toxicity, fatigue, sexual effects and metabolic effects; safety trial does not establish equivalent cancer control.
-
-Healthcare system optimization. Multidisciplinary review of imaging, prior plans and treatment burden; arrange survivorship and bone health care.
-
-Patient and caregiver support. Discuss transportation, urinary symptoms, intimacy and patient preferences.
-
-Future research. Study optimal fractionation, molecular imaging selection and systemic-local combinations.
-
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
-
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
-
-
-All Medicine. In Depth.
-
-Acute aortic dissection.
-
-This is an AI prepared educational research draft. The source article is Thoracic aortic dissection: ACEP clinical policy summarized by AFP, published in American Family Physician.
-
-The study design was Guideline summary; no trial sample.
-
-The archived brief describes risk-stratified imaging and selective D-dimer use; high suspicion requires definitive evaluation without delay.
-
-Normal physiology. The aortic media distributes pulsatile load through elastin, collagen and smooth muscle.
-
-Pathophysiology. Medial disruption and blood entry into the wall create a false lumen, risking rupture and branch-vessel malperfusion.
-
-Disease progression and research relevance. Acute symptomatic presentation, before definitive diagnosis or intervention.
-
-Diagnostic strategies. Recognize abrupt severe pain, syncope, neurologic deficits or malperfusion; use risk assessment and definitive imaging without delaying urgent transfer.
-
-Therapeutic mechanisms and effectiveness. Anti-impulse therapy reduces wall stress; ascending dissection generally requires urgent surgical evaluation; selected descending complications may require endovascular repair.
-
-Drawbacks and uncertainties. Hemodynamic instability, renal injury, neurologic complications and lifelong surveillance burden.
-
-Healthcare system optimization. Activate emergency transfer, vascular or cardiothoracic consultation, imaging and longitudinal blood pressure care.
-
-Patient and caregiver support. Communicate urgency, postoperative rehabilitation, genetic evaluation when indicated and family support.
-
-Future research. Investigate improved biomarkers, imaging prediction and durable aortic remodeling.
-
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
-
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
-
-
-All Medicine. In Depth.
-
-HIV and mycobacterial coinfection.
-
-This is an AI prepared educational research draft. The source article is Correction to IAS, USA HIV treatment recommendations: rifabutin interaction table, published in JAMA.
-
-The study design was Official correction; no trial sample.
-
-The archived correction changes rifabutin dosing with interacting antiretrovirals; it is not new comparative efficacy evidence.
-
-Normal physiology. CD4 T cells coordinate adaptive immunity; hepatic and intestinal enzymes regulate drug exposure.
-
-Pathophysiology. HIV depletes and dysregulates CD4 cells; mycobacterial infection exploits impaired immunity; CYP-mediated interactions alter drug exposure.
-
-Disease progression and research relevance. Established HIV requiring concurrent antimycobacterial treatment.
-
-Diagnostic strategies. Identify organism, resistance, immune status and complete medication list; distinguish active infection from prophylaxis.
-
-Therapeutic mechanisms and effectiveness. ART suppresses viral replication; rifabutin inhibits bacterial RNA polymerase; multidrug treatment prevents resistance.
-
-Drawbacks and uncertainties. Drug interactions, uveitis, cytopenias, hepatotoxicity and immune reconstitution inflammatory syndrome; confirm dosing with current specialist resources.
-
-Healthcare system optimization. Coordinate HIV and TB specialists, public health, pharmacy, laboratory monitoring and adherence support.
-
-Patient and caregiver support. Address stigma, housing, transportation, treatment complexity and confidentiality.
-
-Future research. Study interaction-sparing regimens and exposure-guided dosing.
-
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
-
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
-
-
-All Medicine. In Depth.
-
-Symptomatic intracranial atherosclerosis.
-
-This is an AI prepared educational research draft. The source article is PIPERS: early PCSK9 inhibition after stroke or TIA, published in JAMA Neurology.
-
-The study design was Randomized trial; 1,460 adults.
-
-Thirty-day recurrent ischemic stroke or TIA was 3.2 percent versus 10.3 percent; excellent functional outcome was 58.5 percent versus 50.1 percent.
-
-Normal physiology. Cerebral arteries deliver oxygen and maintain flow through autoregulation.
-
-Pathophysiology. Atherosclerotic stenosis causes embolization, impaired perfusion or branch occlusion.
-
-Disease progression and research relevance. Early secondary prevention after ischemic stroke or TIA attributed to intracranial stenosis.
-
-Diagnostic strategies. Confirm stroke mechanism and stenosis using appropriate imaging; evaluate competing embolic causes.
-
-Therapeutic mechanisms and effectiveness. Statins reduce cholesterol synthesis; ezetimibe inhibits intestinal cholesterol absorption; PCSK9 antibodies increase LDL receptor recycling; selected antiplatelet regimens reduce thrombosis.
-
-Drawbacks and uncertainties. Bleeding, access and injection costs; short follow-up and restricted population limit generalization.
-
-Healthcare system optimization. Stroke team, pharmacy authorization, rehabilitation and risk-factor follow-up before and after discharge.
-
-Patient and caregiver support. Address disability, speech and mobility needs, medication affordability and caregiver training.
-
-Future research. Replicate early PCSK9 results and test longer-term clinical outcomes and cost effectiveness.
-
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
-
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
-
-
-All Medicine. In Depth.
-
-Infant bronchiolitis.
-
-This is an AI prepared educational research draft. The source article is Primary care follow-up after hospitalization for bronchiolitis: A sub-study of the Eliminating Monitor Overuse Trial, published in Journal of Hospital Medicine.
-
-The study design was Cross-sectional substudy; 1,935 children.
-
-Most children were advised routine seven-day follow-up; the study identifies a potential opportunity for risk-based follow-up, not proof of safety.
-
-Normal physiology. Small airways conduct air with mucociliary clearance; infants have narrow airways and limited reserve.
-
-Pathophysiology. Viral epithelial injury causes edema, mucus and small-airway obstruction, increasing work of breathing.
-
-Disease progression and research relevance. Recovery after hospital admission in otherwise healthy infants aged two to 23 months.
-
-Diagnostic strategies. Assess breathing, hydration, oxygenation and risk factors; avoid unnecessary tests in typical illness.
-
-Therapeutic mechanisms and effectiveness. Supportive oxygen when indicated, hydration and feeding support; RSV prevention reduces disease risk but does not treat established bronchiolitis.
-
-Drawbacks and uncertainties. Apnea, dehydration, respiratory failure and caregiver uncertainty; routine bronchodilators and antibiotics are generally not beneficial in typical disease.
-
-Healthcare system optimization. Individualize follow-up by risk and symptom course, provide clear return precautions and ensure access to urgent reassessment.
-
-Patient and caregiver support. Teach feeding and respiratory warning signs; consider transport, language and caregiver confidence.
-
-Future research. Randomize follow-up strategies with readmission, safety and family burden outcomes.
-
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
-
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
-
-
-All Medicine. In Depth.
-
-Coronary atherosclerosis and primary prevention.
-
-This is an AI prepared educational research draft. The source article is Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study, published in JAMA.
-
-The study design was Randomized trial with long-term linkage; 6,567 men.
-
-Cardiovascular mortality was 17.6 percent versus 20.5 percent over up to 29.8 years; rate ratio 0.84, confidence interval 0.75 to 0.94.
-
-Normal physiology. Healthy endothelium regulates vascular tone and limits thrombosis; lipoproteins transport lipids.
-
-Pathophysiology. ApoB-containing particles accumulate in the arterial intima, driving inflammation, plaque formation and possible rupture.
-
-Disease progression and research relevance. Primary prevention before clinically recognized myocardial infarction.
-
-Diagnostic strategies. Assess absolute cardiovascular risk, lipid profile, family history and risk enhancers; use calcium scoring selectively.
-
-Therapeutic mechanisms and effectiveness. Statins inhibit HMG-CoA reductase and increase hepatic LDL clearance; other lipid agents and lifestyle interventions may reduce risk when appropriate.
-
-Drawbacks and uncertainties. Muscle symptoms, small diabetes risk in susceptible patients, adherence and historical male-only cohort; all-cause mortality was not significantly reduced.
-
-Healthcare system optimization. Shared decision-making, affordable generics, adherence follow-up and risk-factor management.
-
-Patient and caregiver support. Address concerns about adverse effects, long-term benefit and medication cost.
-
-Future research. Evaluate lifetime prevention across diverse populations and personalized lipid targets.
-
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
-
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
-
-
-All Medicine. In Depth.
-
-Gestational diabetes.
-
-This is an AI prepared educational research draft. The source article is Scan-based continuous glucose monitoring in gestational diabetes, published in JAMA Network Open.
-
-The study design was Randomized trial; 100 randomized, 93 analyzed.
-
-Time in pregnancy glucose range at 36 weeks was 94.8 percent versus 94.4 percent; adjusted difference 0.70 percentage points, confidence interval minus 1.22 to 2.62.
-
-Normal physiology. Placental hormones increase insulin resistance during pregnancy; pancreatic beta cells normally compensate.
-
-Pathophysiology. Insufficient insulin compensation causes hyperglycemia and can increase fetal insulin secretion and growth.
-
-Disease progression and research relevance. Established, well-controlled gestational diabetes during pregnancy.
-
-Diagnostic strategies. Use appropriate glucose testing and review fasting and postprandial patterns; arrange postpartum diabetes screening.
-
-Therapeutic mechanisms and effectiveness. Nutrition and activity reduce glycemic excursions; insulin replaces inadequate secretion; monitoring helps guide treatment.
-
-Drawbacks and uncertainties. Hypoglycemia, monitoring burden, device cost and uncertain neonatal benefit in this small, well-controlled population.
-
-Healthcare system optimization. Coordinate obstetrics, diabetes education, nutrition and postpartum primary care.
-
-Patient and caregiver support. Support food access, device literacy, anxiety reduction and practical monitoring schedules.
-
-Future research. Study real-time CGM in higher-risk populations and neonatal outcomes.
-
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
-
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
-
-
-All Medicine. In Depth.
-
-Primary pyruvate dehydrogenase complex deficiency.
-
-This is an AI prepared educational research draft. The source article is FDA announcement: first treatment for primary pyruvate dehydrogenase complex deficiency, published in FDA.
-
-The study design was Regulatory announcement; matched survival analysis.
-
-The archived brief reports approximately 83 percent lower mortality risk over 3.5 years in a matched analysis; not a randomized survival endpoint.
-
-Normal physiology. Pyruvate dehydrogenase converts pyruvate to acetyl-CoA, connecting glycolysis to mitochondrial oxidation.
-
-Pathophysiology. Deficient enzyme activity limits oxidative metabolism, promotes lactate accumulation and compromises energy-demanding tissues.
-
-Disease progression and research relevance. Confirmed inherited metabolic disease, often with neurologic manifestations.
-
-Diagnostic strategies. Metabolic and molecular evaluation, lactate interpretation and specialist assessment of genotype and phenotype.
-
-Therapeutic mechanisms and effectiveness. Ketogenic nutrition can provide alternative fuel in selected patients; thiamine may help responsive variants; dichloroacetate inhibits PDH kinase and promotes residual PDH activity.
-
-Drawbacks and uncertainties. Neuropathy and ketoacidosis concerns in the archived notice; genotype-specific response and matched-analysis confounding; verify regulatory label before use.
-
-Healthcare system optimization. Metabolic genetics, neurology, dietetics, pharmacy, rehabilitation and emergency illness plans.
-
-Patient and caregiver support. Support feeding, developmental services, caregiver respite and access to rare-disease expertise.
-
-Future research. Investigate genotype-specific response, enzyme restoration and gene-based approaches.
-
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
-
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
-
-
-All Medicine. In Depth.
-
-Pancreatic ductal adenocarcinoma.
-
-This is an AI prepared educational research draft. The source article is MASTERPLAN pancreatic cancer radiotherapy trial, published in The Lancet Oncology.
-
-The study design was Randomized phase 2 trial; 74 randomized.
-
-Twelve-month locoregional recurrence was 20.2 percent versus 52.0 percent; subdistribution hazard ratio 0.44, confidence interval 0.22 to 0.88.
-
-Normal physiology. Pancreatic acinar cells produce digestive enzymes, ducts secrete bicarbonate and islets regulate glucose.
-
-Pathophysiology. KRAS pathway activation, tumor suppressor loss, desmoplasia and immune evasion drive invasive disease and metastasis.
-
-Disease progression and research relevance. High-risk localized disease during multimodal treatment planning.
-
-Diagnostic strategies. Pancreas protocol imaging, staging and tissue diagnosis when indicated; assess resectability and molecular testing.
-
-Therapeutic mechanisms and effectiveness. Chemotherapy targets DNA synthesis and mitosis; SBRT causes focal DNA damage; resection removes localized tumor in selected patients; molecularly selected therapies may exploit DNA repair defects.
-
-Drawbacks and uncertainties. Systemic dissemination, toxicity, resistance and early trial closure; survival advantage from adding SBRT is unestablished.
-
-Healthcare system optimization. Pancreatic multidisciplinary review, biliary care, nutrition, enzyme replacement when indicated, symptom control and trial access.
-
-Patient and caregiver support. Address pain, jaundice, cachexia, financial stress and caregiver needs; integrate palliative care early.
-
-Future research. Investigate RAS inhibition, neoantigen vaccines, stromal biology and molecular residual disease; distinguish experimental approaches from established care.
-
-Published clinical case review is pending verification. The patient concerns described are clinical considerations, not extracted individual patient observations.
-
-Reference source links for all cited and reviewed articles are available in the accompanying AI written All Medicine brief.
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-13.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).

@@ -1,0 +1,9 @@
+All Medicine In Depth. Home blood pressure monitoring and treatment adjustment.
+
+This educational review was prepared and source-checked by AI.
+
+Two randomized trials asked what happens when a home pressure reading leads to a treatment review. In the first, 364 adults could monitor at home. The group that also received remote review, medication adjustment and delivery averaged about four points lower systolic pressure at six months. The difference was statistically significant. About eight in a hundred stopped treatment because of side effects, compared with fewer than one in a hundred with usual care. In the UK HOME BP trial of 622 people, the difference after a year was about three points. These studies measured pressure. They leave open how best to reach people who cannot transmit readings.
+
+Reference links are available in the written chapter.
+
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-11-30.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).

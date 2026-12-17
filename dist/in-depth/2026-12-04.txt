@@ -1,0 +1,51 @@
+Antibiotic route and duration after orthopedic infection surgery
+
+All Medicine In Depth | Originating brief 2026-12-04
+
+V1 · AI source review · No documented human clinical review
+
+Source control defines the comparison
+
+Bone infection can persist in poorly perfused tissue or on implanted material. At handoff, the most informative details are what the surgeon removed, whether hardware remains, what deep cultures grew and whether a local antibiotic carrier was placed. Those details determine whether the studies below resemble the patient in front of the team. [1–4]
+
+SOLARIO tested duration after a specific operation
+
+All 500 randomized adults had surgery for orthopedic infection and received an implanted local antibiotic carrier. Systemic treatment lasted at most seven days or at least four weeks. At 12 months, definite failure occurred in 26/234 (11.1%) versus 34/241 (14.1%) in the primary analysis. The short-minus-long difference was −3.0 percentage points (95% CI −9.0 to +3.0). The upper bound fell below the prespecified 10-point noninferiority margin. This permits some uncertainty about harm and does not establish superiority. [1]
+
+OVIVA tested a separate choice
+
+In OVIVA, 1,054 adults were randomized to oral or intravenous antibiotics for the first six weeks of treatment. One-year failures among those with outcome data were 13.2% with oral and 14.6% with intravenous therapy. Catheter complications were more common with intravenous treatment. OVIVA informs the route when a suitable oral agent exists. SOLARIO informs duration after local antibiotic implantation. The trials cannot be combined to validate every short oral regimen. [1,2]
+
+Controversies and unanswered questions
+
+The fracture-related infection consensus organizes systemic therapy around surgery, implant retention and biofilm-active options. SOLARIO updates a narrower decision. Confidence falls when debridement is incomplete, the local agent does not cover the recovered organism, or no carrier was implanted. An operative report and microbiology review can resolve more of that uncertainty than a generic duration printed on discharge papers. [1,3]
+
+Key points
+
+Record the surgical strategy and local antibiotic delivery before applying SOLARIO. [1,3]
+
+Duration and route have separate evidence bases and separate eligibility conditions. [1,2]
+
+References and original brief
+
+[1] McNally M et al. Short or Long Antibiotic Regimens in Orthopedics. NEJM, 2026.
+Source from the dated brief · Open full-text trial results
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7619510/
+
+[2] Li HK et al. New England Journal of Medicine, 2019. Oral versus Intravenous Antibiotics for Bone and Joint Infection.
+Open research article · Results or relevant sections reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6522347/
+
+[3] Depypere M et al. Recommendations for systemic antimicrobial therapy in fracture-related infection. Journal of Orthopaedic Trauma, 2020
+Guidance or clinical context · Relevant recommendation or summary reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6903362/
+
+[4] Wikipedia contributors. Osteomyelitis.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Osteomyelitis
+
+[5] All Medicine. Daily evidence brief, 2026-12-04.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-04.md
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

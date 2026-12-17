@@ -1,0 +1,51 @@
+Follow-up after hospitalization for infant bronchiolitis
+
+All Medicine In Depth | Originating brief 2026-12-09
+
+V1 · AI source review · No documented human clinical review
+
+What should the follow-up visit accomplish?
+
+Bronchiolitis increases work of breathing and can interfere with feeding. At discharge, trajectory matters: respiratory effort, oral intake, oxygen requirement, caregiver confidence and the ability to return for reassessment. A follow-up policy has at least three possible goals: detect deterioration, reassure families and support recovery. Evidence for one goal cannot automatically answer the other two. [1–4]
+
+What the 2026 substudy actually observed
+
+Harris and colleagues examined 1,935 eligible children aged 2–23 months. Seventy-seven percent were advised routine follow-up. Within seven days, 45% with that recommendation attended a visit, compared with 24% advised to follow up as needed. The recommendation itself was associated with illness severity, including ICU care. This is evidence about practice patterns and attendance. It cannot determine whether scheduling a visit prevented a readmission. Children with several higher-risk features were excluded. [1]
+
+A randomized answer about caregiver anxiety
+
+BeneFIT assigned 304 children to scheduled or as-needed posthospital follow-up. Among families with primary-outcome data, the mean day-seven parental anxiety score was 3.9 with as-needed and 4.2 with scheduled care. The difference was −0.3 points (95% CI −1.0 to +0.4), within the 1.1-point noninferiority margin. Fewer clinic visits were needed. The trial’s precision for anxiety does not extend to rare severe deterioration. [2]
+
+Controversies and unanswered questions
+
+As-needed care assumes that a family can recognize worsening illness, reach the team and obtain assessment. NICE NG9 §§1.5–1.6 emphasizes discharge readiness and written safety information, including worsening breathing, reduced intake, apnea and cyanosis. A scheduled visit can still serve a specific purpose when feeding, caregiver support or access is uncertain. The actionable question is what risk that particular visit is meant to address. [1–3]
+
+Key points
+
+A scheduled visit, a recommendation and an attended visit are distinct outcomes. [1]
+
+As-needed follow-up preserved parental reassurance in selected children with an accessible route back to care. [2,3]
+
+References and original brief
+
+[1] Harris C et al. Primary care follow-up after hospitalization for bronchiolitis: A sub-study of the Eliminating Monitor Overuse (EMO) Trial. Journal of Hospital Medicine, 2026.
+Source from the dated brief · PubMed abstract
+https://pubmed.ncbi.nlm.nih.gov/43122341/
+
+[2] Coon ER et al. JAMA Pediatrics, 2020. Comparison of As-Needed and Scheduled Posthospitalization Follow-up for Children Hospitalized for Bronchiolitis: The Bronchiolitis Follow-up Intervention Trial (BeneFIT) Randomized Clinical Trial - PMC.
+Open research article · Results or relevant sections reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7489830/
+
+[3] NICE. Bronchiolitis in children: diagnosis and management. NG9, updated 2021, §§1.5–1.6
+Guidance or clinical context · Relevant recommendation or summary reviewed
+https://www.nice.org.uk/guidance/ng9/chapter/Recommendations
+
+[4] Wikipedia contributors. Bronchiolitis.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Bronchiolitis
+
+[5] All Medicine. Daily evidence brief, 2026-12-09.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-09.md
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

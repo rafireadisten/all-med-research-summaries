@@ -1,0 +1,59 @@
+Primary pyruvate dehydrogenase complex deficiency
+
+All Medicine In Depth | Originating brief 2026-12-12
+
+V1 · AI source review · No documented human clinical review
+
+Why the biochemical defect matters
+
+The pyruvate dehydrogenase complex links glycolysis to mitochondrial oxidation by converting pyruvate to acetyl-CoA. Impaired flux can increase lactate and limit energy production in the developing brain. A lactate elevation alone cannot identify the specific defect. Molecular and biochemical characterization helps distinguish primary complex deficiency from other mitochondrial disorders and informs genetic counseling. [1,3,4]
+
+Separate the approval from the survival comparison
+
+The FDA approved sodium dichloroacetate for primary deficiency in December 2026. It inhibits a kinase that normally suppresses activity of the complex. The FDA considered a placebo-controlled trial, a natural-history study and expanded-access data. Its estimate of approximately 83% lower risk of death over 3.5 years came from a matched comparison with untreated patients. That is a relative estimate. The announcement does not provide the group-level absolute risks needed to calculate a number needed to treat. [1]
+
+What the placebo-controlled trial measured
+
+Stacpoole and colleagues studied 34 children in a crossover trial with four-month treatment periods and a one-month washout. Its primary measure was observer-reported motor function. The treatment and placebo periods did not differ significantly on that endpoint (P = .512). A family asking whether the drug will improve day-to-day motor function is asking a different question from whether a matched survival analysis favored treatment. Both results belong in the discussion. [1,6]
+
+What older open research adds
+
+Sofou and colleagues followed 19 children receiving a ketogenic diet for a median of 2.9 years. The cohort described changes in epilepsy, ataxia and daily function. One child stopped because of acute pancreatitis. The biochemical rationale is that ketones can supply alternative fuel downstream of the impaired reaction. Between-patient variation and the absence of a randomized comparison limit conclusions about survival or the incremental effect of diet with the new drug. [2,3]
+
+Controversies and unanswered questions
+
+Matching is useful in a rare disorder, but baseline neurologic severity, genotype and supportive care may still differ across groups. Families also need outcomes beyond survival, including seizures, function and treatment burden. The FDA specifies pretreatment pharmacogenetic testing and identifies peripheral neuropathy and ketoacidosis as serious risks. GeneReviews supplies background on phenotype and supportive care and predates the new approval. [1–3]
+
+Key points
+
+The FDA’s survival estimate came from matched treated and untreated patients. [1]
+
+The 34-child crossover trial did not demonstrate improvement in its primary observer-rated motor outcome (P = .512). [6]
+
+References and original brief
+
+[1] US Food and Drug Administration. FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency | FDA. FDA, 2026.
+Source from the dated brief · Full FDA announcement
+https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency
+
+[2] Sofou K et al. Ketogenic diet in pyruvate dehydrogenase complex deficiency: short- and long-term outcomes. Journal of Inherited Metabolic Disease, 2017.
+Open research article · Results reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5306430/
+
+[3] Ganetzky R et al. Primary Pyruvate Dehydrogenase Complex Deficiency Overview. GeneReviews, 2021.
+Clinical context · Relevant section reviewed
+https://www.ncbi.nlm.nih.gov/books/NBK571223/
+
+[4] Wikipedia contributors. Pyruvate dehydrogenase deficiency.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Pyruvate_dehydrogenase_deficiency
+
+[5] All Medicine. Daily evidence brief, 2026-12-12.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-12.txt
+
+[6] Stacpoole PW et al. Phase III trial of sodium dichloroacetate for pyruvate dehydrogenase complex deficiency in children. JCI Insight, 2026.
+Open primary trial · Published abstract reviewed
+https://insight.jci.org/articles/view/200149
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

@@ -1,0 +1,51 @@
+CFTR carrier screening and residual reproductive risk
+
+All Medicine In Depth | Originating brief 2026-12-03
+
+V1 · AI source review · No documented human clinical review
+
+What a carrier result means
+
+CFTR influences salt and water movement across epithelial surfaces. Reproductive carrier screening asks whether a parent carries a variant relevant to a future pregnancy. A positive result in one parent does not establish cystic fibrosis in a fetus or predict the severity of a future child’s illness. Interpretation depends on both partners’ variants, their classification and the phenotype associated with that combination. [1–4]
+
+Three denominators that change the interpretation
+
+Makhamreh and colleagues examined 175,858 people screened at one US commercial laboratory. Sequencing with deletion/duplication analysis identified 6,142 carriers. Three predefined panels would have identified 55.0%–65.8% of these people. The study also counted 340 distinct pathogenic or likely pathogenic variants. The percentage of distinct variants missed answers a different question from the percentage of people missed, because variants differ in frequency. [1]
+
+Does broader testing change counseling?
+
+Beauchamp and colleagues compared sequencing with a historical 23-variant panel. Among 58 couples identified as at risk by sequencing, 18 would have been missed by the smaller panel. That couple-level result helps explain why individual carrier yield matters. The 2023 ACMG position statement expanded the minimum set to 100 variants. A minimum set permits broader testing, and its performance should be assessed in the population actually screened. [2,3]
+
+Controversies and unanswered questions
+
+A broader assay can identify more carriers while increasing the need to explain variable expressivity and residual risk. The 2026 study included variants associated with CFTR-related disorders as well as classic disease. Counting every additional finding as a prevented case of classic CF would overstate benefit. Effects on informed choice, partner testing, turnaround during pregnancy and out-of-pocket cost remain separate outcomes. [1–3]
+
+Key points
+
+Distinguish variants found, individual carriers found and couples identified as at risk. [1,2]
+
+A negative targeted panel leaves residual reproductive risk that depends on the assay and the couple. [1–3]
+
+References and original brief
+
+[1] Makhamreh MM et al. Comprehensive Sequencing vs Variant Set–Based Screening for Cystic Fibrosis Carrier Detection. JAMA, 2026.
+Source from the dated brief · PubMed abstract and publisher summary
+https://doi.org/10.1001/jama.2026.22376
+
+[2] Beauchamp KA et al. Genetics in Medicine, 2019. Sequencing as a first-line methodology for cystic fibrosis carrier screening.
+Open research article · Results or relevant sections reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6831513/
+
+[3] ACMG. Updated recommendations for CFTR carrier screening. Genetics in Medicine, 2023
+Guidance or clinical context · Relevant recommendation or summary reviewed
+https://pubmed.ncbi.nlm.nih.gov/37310422/
+
+[4] Wikipedia contributors. Cystic fibrosis.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Cystic_fibrosis
+
+[5] All Medicine. Daily evidence brief, 2026-12-03.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-03.md
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

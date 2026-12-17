@@ -1,0 +1,9 @@
+All Medicine In Depth. Early recurrence after symptomatic intracranial stenosis.
+
+This educational review was prepared and source-checked by AI.
+
+PIPERS enrolled 1,460 adults soon after a stroke or transient ischemic attack caused by intracranial atherosclerosis. Early PCSK9 inhibition added to statin-based care was associated with about three recurrent events per hundred within a month, versus about ten per hundred on the comparison regimen. The reduction was statistically significant and included transient events. In a separate trial of 451 patients with severe symptomatic narrowing, early stroke or death was more common with stenting than with intensive medical therapy alone. The trials address distinct decisions.
+
+Reference links are available in the written chapter.
+
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-08.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).

@@ -1,0 +1,51 @@
+Glucose monitoring in gestational diabetes
+
+All Medicine In Depth | Originating brief 2026-12-11
+
+V1 · AI source review · No documented human clinical review
+
+What the sensor can and cannot capture
+
+Intermittently scanned continuous glucose monitoring samples interstitial glucose throughout the day. Finger-stick self-monitoring samples selected moments, often fasting or after meals. A sensor can reveal patterns missed between checks. To improve a clinical outcome, that extra information must change a decision about food, activity or medication in time to matter. A high percentage of time in range at baseline leaves little room for a large average gain. [1–4]
+
+Two trials in relatively well-controlled gestational diabetes
+
+Moon and colleagues randomized 100 women. At 36 weeks, time within 63–140 mg/dL was 94.8% with scanned monitoring and 94.4% with finger-stick monitoring. The adjusted difference was 0.70 percentage points (95% CI −1.22 to +2.62). The trial did not demonstrate superiority on this endpoint. In another randomized study, Lai and colleagues enrolled 154 women with HbA1c below 6%. Glycemic measures were similar between groups; gestational weight gain within recommendations was more frequent with CGM (59.7% versus 40.3%). [1,2]
+
+Keep maternal and neonatal endpoints separate
+
+Time in range describes glucose exposure. Appropriate gestational weight gain, birth weight and neonatal morbidity answer different questions. A favorable secondary measure in a small trial needs confirmation before it supports universal device coverage. Conversely, a small average difference in a tightly controlled cohort can coexist with substantial practical value for a patient struggling with finger sticks or unexplained glucose patterns. [1,2]
+
+Controversies and unanswered questions
+
+The ADA’s 2027 Standards, pregnancy chapter, finds insufficient evidence for universal CGM use in gestational diabetes. Evidence in pregnancies complicated by type 1 diabetes concerns a different population. The research priority is to identify who gains from sensor-guided changes, which neonatal outcomes improve, and how device burden and cost compare with a workable finger-stick plan. [1–3]
+
+Key points
+
+In the 2026 trial both groups averaged more than 94% time in the pregnancy glucose range. [1]
+
+Device decisions should account for treatment burden and whether the additional glucose data will change care. [1–3]
+
+References and original brief
+
+[1] Moon SJ et al. Intermittently Scanned Continuous Glucose Monitoring in Gestational Diabetes: A Randomized Clinical Trial. JAMA Network Open, 2026.
+Source from the dated brief · Published results
+https://doi.org/10.1001/jamanetworkopen.2026.48022
+
+[2] Lai M et al. Effect of continuous glucose monitoring compared with self-monitoring of blood glucose in gestational diabetes patients with HbA1c <6%: a randomized controlled trial. Frontiers in Endocrinology, 2023.
+Open research article · Results reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10155499/
+
+[3] American Diabetes Association. Management of Diabetes in Pregnancy. Standards of Care in Diabetes—2027, §15.
+Clinical context · Relevant section reviewed
+https://diabetesjournals.org/care/article/50/Supplement_1/S362/173030/15-Management-of-Diabetes-in-Pregnancy-Standards
+
+[4] Wikipedia contributors. Gestational diabetes.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Gestational_diabetes
+
+[5] All Medicine. Daily evidence brief, 2026-12-11.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-11.txt
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

@@ -1,0 +1,51 @@
+Statins for primary prevention across three decades
+
+All Medicine In Depth | Originating brief 2026-12-10
+
+V1 · AI source review · No documented human clinical review
+
+Why a 30-year result needs two clocks
+
+For primary prevention, one clock measures randomized exposure and the other measures follow-up. WOSCOPS originally assigned 6,595 middle-aged Scottish men with elevated LDL cholesterol to pravastatin or placebo. Study treatment lasted an average of 4.9 years. Subsequent hospital and death records can preserve the original comparison by assignment, but medication use after the trial was no longer controlled. [1,2]
+
+The same cohort at two horizons
+
+At 20 years, Ford and colleagues found lower all-cause mortality among men originally assigned pravastatin (HR 0.87, 95% CI 0.80–0.94). In the later linkage study, cardiovascular mortality over nearly 30 years was 17.6% after initial pravastatin assignment and 20.5% after placebo. The calculated absolute difference was 2.9 percentage points. These publications follow the same underlying trial. Treating them as two independent replications would overstate the evidence. [1,2]
+
+Translate baseline risk before translating benefit
+
+The cohort’s mean LDL was about 192 mg/dL. The USPSTF’s 2022 primary-prevention recommendation applies to selected adults aged 40–75 with risk factors and explicitly excludes LDL above 190 mg/dL or known familial hypercholesterolemia. Its Grade B recommendation at a ten-year risk of at least 10% should not be used as the sole framework for everyone resembling WOSCOPS. Women, younger adults and people with lower baseline LDL were not represented by this cohort. [1–3]
+
+Controversies and unanswered questions
+
+Does an early start leave a lasting advantage? Original assignment supports that interpretation, but later statin use and changing cardiovascular care make it difficult to identify how much benefit came from the initial exposure alone. The result cannot establish that stopping at five years is advisable. For an individual patient the relevant comparison includes present risk, expected treatment duration, tolerability and preferences. [1–3]
+
+Key points
+
+Five years of randomization and nearly 30 years of follow-up answer different questions. [1,2]
+
+Estimate absolute benefit using the patient’s baseline risk and the population covered by the applicable guidance. [1–3]
+
+References and original brief
+
+[1] Petrie JR et al. Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study. JAMA, 2026.
+Source from the dated brief · Publisher results and PubMed abstract
+https://doi.org/10.1001/jama.2026.22665
+
+[2] Ford I et al. Circulation, 2016. Long-Term Safety and Efficacy of Lowering Low-Density Lipoprotein Cholesterol With Statin Therapy: 20-Year Follow-Up of West of Scotland Coronary Prevention Study.
+Open research article · Results or relevant sections reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4894764/
+
+[3] USPSTF. Statin use for the primary prevention of cardiovascular disease in adults, 2022 clinician summary
+Guidance or clinical context · Relevant recommendation or summary reviewed
+https://www.uspreventiveservicestaskforce.org/uspstf/document/ClinicalSummaryFinal/statin-use-in-adults-preventive-medication
+
+[4] Wikipedia contributors. Atherosclerosis.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Atherosclerosis
+
+[5] All Medicine. Daily evidence brief, 2026-12-10.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-10.md
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

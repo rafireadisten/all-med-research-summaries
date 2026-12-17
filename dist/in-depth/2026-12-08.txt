@@ -1,0 +1,51 @@
+Early recurrence after symptomatic intracranial stenosis
+
+All Medicine In Depth | Originating brief 2026-12-08
+
+V1 · AI source review · No documented human clinical review
+
+Identify the stroke mechanism
+
+Intracranial plaque may narrow an artery, obstruct a perforator or provide a source of downstream emboli. A stenosis on angiography can also be incidental. The evidence below concerns patients whose recent ischemic event was attributed to the affected artery. Establishing that territorial relationship matters before using a trial result to counsel someone with a new TIA. [1–4]
+
+PIPERS measured events in the first month
+
+PIPERS enrolled 1,460 adults soon after a stroke or TIA attributed to intracranial atherosclerotic stenosis and with LDL cholesterol ≥70 mg/dL. Adding early PCSK9 inhibition to statin-based care reduced recurrent ischemic stroke or TIA at 30 days: 24/744 (3.2%) versus 74/716 (10.3%). The calculated absolute difference is about seven fewer composite events per 100 treated over one month. The reported hazard ratio was 0.37 (95% CI 0.23–0.59). A TIA and a disabling stroke both count toward that endpoint. [1]
+
+How this fits aggressive medical therapy
+
+SAMMPRIS studied a different intervention in 451 patients with recent symptoms and 70%–99% stenosis. Stroke or death within 30 days occurred in 14.7% with stenting plus intensive medical therapy and 5.8% with medical therapy alone. The 2022 AAN practice advisory recommends high-intensity statin therapy targeting LDL below 70 mg/dL (Level B). PIPERS postdates that guidance and addresses when to intensify lipid lowering, rather than reopening the procedural comparison. [1–3]
+
+Controversies and unanswered questions
+
+The PIPERS regimen was open label with blinded outcome adjudication. Its short horizon leaves durability, long-term disability, affordability and continuity after discharge unresolved. An institution considering early use should distinguish prevention of the composite endpoint in a selected high-risk population from prevention of disabling stroke across all ischemic stroke mechanisms. [1–3]
+
+Key points
+
+The absolute difference in PIPERS was about seven fewer recurrent stroke-or-TIA events per 100 over 30 days. [1]
+
+Confirm that intracranial atherosclerosis plausibly caused the qualifying event before extrapolating. [1–3]
+
+References and original brief
+
+[1] Wu L et al. PCSK9 Inhibitors and Reduced Early Stroke Recurrence in Patients With sICAS: The PIPERS Randomized Clinical Trial. JAMA Neurology, 2026.
+Source from the dated brief · PubMed record and publisher results table
+https://doi.org/10.1001/jamaneurol.2026.4436
+
+[2] Derdeyn CP et al. Lancet, 2014. Aggressive medical treatment with or without stenting in high-risk patients with intracranial artery stenosis (SAMMPRIS): the final results of a randomised trial.
+Open research article · Results or relevant sections reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3971471/
+
+[3] Turan TN et al. AAN practice advisory on stroke prevention in symptomatic large artery intracranial atherosclerosis. Neurology, 2022
+Guidance or clinical context · Relevant recommendation or summary reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8967328/
+
+[4] Wikipedia contributors. Cerebral atherosclerosis.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Cerebral_atherosclerosis
+
+[5] All Medicine. Daily evidence brief, 2026-12-08.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-08.md
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

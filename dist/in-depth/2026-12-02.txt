@@ -1,0 +1,51 @@
+Confirming and treating resistant hypertension
+
+All Medicine In Depth | Originating brief 2026-12-02
+
+V1 · AI source review · No documented human clinical review
+
+Apparent resistance is a starting point
+
+An elevated clinic pressure despite several drugs can reflect sustained hypertension, a white-coat effect, missed doses, interfering substances or inadequate diuresis. Each has a different consequence. Adding another agent on the strength of one clinic measurement could lower an already acceptable home pressure. The ACC pathway begins with measurement quality and out-of-office confirmation, followed by medication reconciliation and assessment for secondary causes. [1,3]
+
+What a crossover trial can show
+
+PATHWAY-2 randomized 335 patients with persistent hypertension despite a three-drug regimen. Participants crossed through periods of spironolactone, placebo, bisoprolol and doxazosin. Comparing each person across treatment periods reduced confounding by stable characteristics. Spironolactone lowered average home systolic pressure by 8.70 mm Hg more than placebo (95% CI 7.69–9.72), and by 4.26 mm Hg more than the average of the two active alternatives. The endpoint was home pressure. [2]
+
+From mechanism to follow-up
+
+The response to mineralocorticoid blockade supports sodium retention as one important mechanism. It cannot diagnose primary aldosteronism in a particular responder. Kidney function, potassium and the patient’s ability to obtain follow-up testing matter when translating a drug comparison into a treatment choice. The 2026 ACC expert pathway places optimization of medication and evaluation of secondary contributors ahead of consideration of renal denervation. It is a consensus document without a randomized sample of its own. [1–3]
+
+Controversies and unanswered questions
+
+Which patients warrant a procedure after contemporary drug treatment? PATHWAY-2 compared drugs and supplies no head-to-head answer about renal denervation. Its short treatment periods also leave long-term cardiovascular outcomes uncertain. Referral is most informative when accompanied by the home or ambulatory record, actual tolerated doses, reasons for discontinuation and relevant laboratory trends. [1–3]
+
+Key points
+
+Confirm sustained out-of-office elevation and actual treatment exposure before labeling resistance. [1,3]
+
+PATHWAY-2 supports mineralocorticoid blockade for lowering home pressure in its trial population. [2]
+
+References and original brief
+
+[1] Davis LL et al. Optimizing Blood Pressure Care in Patients With Resistant Hypertension: 2026 ACC Expert Consensus Decision Pathway: A Report of the American College of Cardiology Solution Set Oversight Committee. JACC, 2026.
+Source from the dated brief · PubMed record and ACC pathway summary
+https://pubmed.ncbi.nlm.nih.gov/42831847/
+
+[2] Williams B et al. Lancet, 2015. Spironolactone versus placebo, bisoprolol, and doxazosin to determine the optimal treatment for drug-resistant hypertension (PATHWAY-2).
+Open research article · Results or relevant sections reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4655321/
+
+[3] American College of Cardiology. Resistant hypertension pathway overview, October 2026
+Guidance or clinical context · Relevant recommendation or summary reviewed
+https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/10/05/20/22/ACC-Releases-New-Guidance-For-Managing-Resistant-Hypertension
+
+[4] Wikipedia contributors. Hypertension.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Hypertension
+
+[5] All Medicine. Daily evidence brief, 2026-12-02.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-02.md
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

@@ -1,0 +1,51 @@
+Nodal prostate cancer recurrence and radiation fractionation
+
+All Medicine In Depth | Originating brief 2026-12-05
+
+V1 · AI source review · No documented human clinical review
+
+Define the target before interpreting the trial
+
+After definitive prostate treatment, a rising PSA can lead to imaging that detects a few recurrent nodes. Treating all visible lesions, treating an elective nodal field, and changing the number of fractions within that field are three different interventions. The scan used to define limited disease also changes who qualifies. A man with a few lesions on conventional imaging may have more on PSMA PET. [1–4]
+
+What RHAPSODY established about toxicity
+
+RHAPSODY randomized 84 men with PET-detected nodal recurrence following prior radiotherapy. Eighty-one started protocol treatment. Both groups received elective nodal radiation with a boost. Late grade 3 or worse gastrointestinal or genitourinary toxicity through 24 months occurred in 5.7% with 15 fractions and 0% with 25. Both arms were below the trial’s 15% unacceptable-toxicity threshold. Zero observed events in a small arm still leaves meaningful uncertainty about the true event rate. [1,5]
+
+Where lesion-directed treatment fits
+
+ORIOLE randomized 54 men with recurrent hormone-sensitive oligometastatic disease to stereotactic ablative radiation or observation. At six months, composite progression occurred in 7/36 versus 11/18. The composite included PSA and imaging progression as well as clinical events. ORIOLE supports a short-term disease-control effect in selected patients. It does not compare the elective nodal schedules tested by RHAPSODY. [1,2]
+
+Controversies and unanswered questions
+
+Fifteen fractions save ten treatment visits, a concrete benefit for someone traveling daily. The trade-off includes late bowel and urinary effects, and uncertainty about comparative long-term cancer control. The EAU treatment chapter (§6.6.8) emphasizes imaging-dependent definitions and uncertain survival benefit for metastasis-directed therapy in M1 disease. Regional nodal recurrence deserves a separate staging discussion. [1–3]
+
+Key points
+
+RHAPSODY informs scheduling and late toxicity after nodal recurrence. [1]
+
+ORIOLE informs short-term progression after treating visible metastases; overall survival remains a separate question. [2,3]
+
+References and original brief
+
+[1] Salazar Vilches CJ et al. Radiotherapy and Subsequent Toxic Effects in Nodal Oligorecurrent Prostate Cancer: The RHAPSODY Randomized Clinical Trial. JAMA Network Open, 2026.
+Source from the dated brief · PubMed record and open publisher results
+https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857333
+
+[2] Phillips R et al. JAMA Oncology, 2020. Outcomes of Observation vs Stereotactic Ablative Radiation for Oligometastatic Prostate Cancer.
+Open research article · Results or relevant sections reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7225913/
+
+[3] European Association of Urology. Prostate Cancer Guidelines, Treatment §6.6.8, accessed December 2026
+Guidance or clinical context · Relevant recommendation or summary reviewed
+https://uroweb.org/guidelines/prostate-cancer/chapter/treatment
+
+[4] Wikipedia contributors. Prostate cancer.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Prostate_cancer
+
+[5] All Medicine. Daily evidence brief, 2026-12-05.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-05.md
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.

@@ -1,0 +1,9 @@
+All Medicine In Depth. Radiotherapy for high-risk localized pancreatic cancer.
+
+This educational review was prepared and source-checked by AI.
+
+MASTERPLAN randomized 74 patients with high-risk localized pancreatic cancer. At one year, recurrence near the pancreas was estimated at about one in five with stereotactic radiation plus chemotherapy, compared with about one in two with chemotherapy alone. The difference was statistically significant. Serious treatment burdens remained common. A separate trial in borderline-resectable disease closed its radiation arm at an interim assessment. Eligibility, treatment sequence and endpoints differed. The local-control benefit does not establish a longer life.
+
+Reference links are available in the written chapter.
+
+Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-13.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).

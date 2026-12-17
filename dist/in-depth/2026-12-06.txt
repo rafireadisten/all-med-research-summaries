@@ -1,0 +1,51 @@
+Evaluating suspected acute thoracic aortic dissection
+
+All Medicine In Depth | Originating brief 2026-12-06
+
+V1 · AI source review · No documented human clinical review
+
+When a rule-out strategy is relevant
+
+Acute dissection can impair branch-vessel flow as blood separates layers of the aortic wall. The initial question is whether the presentation raises concern for an acute aortic syndrome. The aortic dissection detection risk score (ADD-RS) gives one point per category with a high-risk condition, pain feature or examination finding. Multiple findings within one category do not create multiple points. Shock or a convincing perfusion deficit warrants urgent definitive evaluation. [1,3,4]
+
+The threshold and its units
+
+White’s briefed review summarizes the ACEP policy for adults with suspected acute nontraumatic thoracic dissection. In a low-risk presentation with ADD-RS ≤1, a highly sensitive D-dimer below 500 ng/mL fibrinogen-equivalent units can support exclusion without advanced imaging (Level B). Units and assay matter. A positive result is nonspecific, and a concerning finding on focused cardiac ultrasound prompts definitive imaging regardless of the score. [1,3]
+
+What diagnostic accuracy costs
+
+Ren and colleagues synthesized 13 studies of suspected acute aortic syndromes. Triggering further testing for ADD-RS >1 or an elevated D-dimer yielded pooled sensitivity of 98.3% and specificity of 51.4%. Lowering the score trigger to >0 increased sensitivity to 99.8% and reduced specificity to 21.8%. More people without disease would undergo imaging to identify a smaller number of additional cases. These are test characteristics in selected cohorts, not the probability that a particular patient is safe to discharge. [2]
+
+Controversies and unanswered questions
+
+A low-risk pathway is vulnerable to misclassification before the blood draw. The underlying studies also included related aortic syndromes, and their case mix affects transportability. The important bedside distinction is between a patient whose history and exam genuinely place them in the low-risk group and a patient whose unresolved findings still require anatomic imaging. [1–3]
+
+Key points
+
+Use the risk score, clinical assessment and assay-specific units together. [1–3]
+
+A concerning ultrasound or high-risk presentation warrants definitive assessment. [1,3]
+
+References and original brief
+
+[1] White L. Suspected Acute Nontraumatic Thoracic Aortic Dissection: Evaluation and Management Guidance From ACEP. American Family Physician, 2026.
+Source from the dated brief · Published guideline summary
+https://www.aafp.org/afp/2026/1100/practice-guidelines-thoracic-aortic-dissection
+
+[2] Ren S et al. PLOS ONE, 2024. Diagnostic accuracy of the aortic dissection detection risk score alone or with D-dimer for acute aortic syndromes: Systematic review and meta-analysis.
+Open systematic review · Results or relevant sections reviewed
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11192411/
+
+[3] American College of Emergency Physicians. Clinical policy on suspected acute nontraumatic thoracic aortic dissection. Annals of Emergency Medicine, 2025
+Guidance or clinical context · Relevant recommendation or summary reviewed
+https://www.annemergmed.com/article/S0196-0644%2825%2900188-X/pdf#page=3
+
+[4] Wikipedia contributors. Aortic dissection.
+Open encyclopedia · Background terminology
+https://en.wikipedia.org/wiki/Aortic_dissection
+
+[5] All Medicine. Daily evidence brief, 2026-12-06.
+Editorial provenance · Archived text checked
+https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-06.md
+
+Verification: V1 | Source access: Accessible source portions identified in the chapter bibliography | References: Dated brief, initiating publication and supporting sources checked as listed | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written text). No documented human clinical review.
