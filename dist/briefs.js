@@ -615,5 +615,32 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-16.txt",
   "audio": null
+},
+{
+  "id": "2026-12-17",
+  "date": "2026-12-17",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 17, 2026",
+  "summary": "ADA 2027 glucagon and insulin technology guidance, tobacco cessation incentives in lung screening, endometrial cancer survival after platinum and immunotherapy, and Thursday specialty reviews.",
+  "topics": [
+    "Primary care",
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Cardiovascular surgery",
+    "Thoracic surgery",
+    "Neurosurgery",
+    "General surgery",
+    "Urology",
+    "Oncology",
+    "Sports medicine",
+    "Addiction medicine",
+    "Public health",
+    "Medical humanities"
+  ],
+  "file": "briefs/2026-12-17.txt",
+  "audio": null
 }
 ];

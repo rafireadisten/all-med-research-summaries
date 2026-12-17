@@ -1,0 +1,440 @@
+# All Medicine Daily Brief — Thursday, December 17, 2026
+Eastern edition | Evidence window: August 19 through December 17, 2026
+
+Listening length: 2,501 main words and 466 recap and closing words. This edition is shorter than planned after applying the evidence, source-access and duplication thresholds.
+
+AI review disclosure: I checked original article abstracts and, where available, selected article text and tables, an issuing society's guideline update, and an official CDC surveillance report. Each item gives the scope actually checked. This edition received V1 AI source checks.
+
+Archive coverage: All 50 files linked from the All Medicine archive index were accessible. I checked DOI, PMID, normalized title, source URL and related findings, including follow-ups that use different titles. The accessible archive included daily, combined, monthly and retrospective files. Unindexed releases and private records were outside the check. The CDC closure is a material follow-up to the December 15 edition. I excluded previously covered trials even when their December issue dates were recent.
+
+Scores use the clinical rubric on the How page at https://rafireadisten.github.io/all-med-research-summaries/how.html. Comparable age- and field-normalized citation percentiles were unavailable, so the edition uses the clinical rubric at full weight.
+
+## 1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+### Primary care
+
+### JAMA — Offer both facilitated and self-guided advance care planning
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | General specialty: Geriatrics | Subspecialty: Advance care planning | First published online October 7, 2026.
+
+BLUF: Both approaches generated substantial advance care planning activity in older adults with serious illness. The trial found no statistically significant difference within either prespecified racial group. Clinics can offer a self-guided pathway with facilitator support available for people who prefer a conversation or need help completing it.
+
+PICO-T: Population: Community-dwelling Black and White adults aged 65 or older with serious illness at 10 Southern U.S. primary care and geriatrics clinics | Intervention: Facilitator-guided Respecting Choices First Steps | Control: Self-guided Five Wishes with lay facilitation support | Outcomes: New formal or informal planning within 12 months, plus treatment interaction and facilitator racial concordance | Trial type: Multisite cluster-randomized trial.
+
+Exact quantitative data: N=791 across 10 clinics, 409 in facilitated and 382 in self-guided clinics. Among Black participants with outcome data, completion was 152/213 (71%) versus 131/213 (62%), adjusted RR 1.15 (95% CI 0.83–1.59). Among White participants it was 133/196 (68%) versus 131/167 (78%), adjusted RR 0.88 (95% CI 0.65–1.18). The pooled interaction had an adjusted RR of 1.32 (95% CI 1.03–1.69). Formal planning occurred in 130/789 and formal or informal planning in 547/789. Facilitator racial concordance was not associated with completion.
+
+Approximate quantitative data: About 7 in 10 had a new conversation or formal record by one year, and about 1 in 6 had new formal documentation. The unadjusted arm gaps were about 10 percentage points in opposite directions for the two groups. The adjusted within-group intervals preclude a reliable NNT.
+
+Quantitative clinical recall: In about 800 older adults with serious illness, about 7 in 10 completed some planning but only about 1 in 6 added formal documentation.
+
+Practice implications and limits: Ask how the patient wants to start. Agree on a date to revisit the plan and document who can speak for the patient. The pooled interaction supports studying whether different delivery models improve access and outcomes. The trial examined completion rather than whether care matched documented preferences. Both groups had access to lay facilitators. Comparative harms were outside the reported outcome scope.
+
+All Med Influence Score: 7.9/10
+Direct references: https://jamanetwork.com/journals/jama/article-abstract/2854960 | https://pubmed.ncbi.nlm.nih.gov/42842242/
+Verification: V1 | Source access: Indexed publisher abstract, online publication date and original PubMed abstract | References: https://jamanetwork.com/journals/jama/article-abstract/2854960 | https://pubmed.ncbi.nlm.nih.gov/42842242/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+### Therapist-guided online CBT for migraine-related disability
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | General specialty: Neurology | Subspecialty: Headache medicine | First published online November 5, 2026, Internet Interventions.
+
+BLUF: Adding online acceptance-based CBT to routine migraine care modestly improved disability at 12 months. Migraine days and pain intensity showed no statistically significant between-arm improvement.
+
+PICO-T: Population: People with frequent episodic or chronic migraine in Swedish primary care | Intervention: Tailored, therapist-guided online acceptance-based CBT added to usual care | Control: Usual medical care | Outcomes: Migraine frequency, intensity, headache impact and mental well-being after treatment and at 6 and 12 months | Trial type: Randomized controlled trial.
+
+Exact quantitative data: N=154 (76 with added CBT and 78 with usual care). Estimated mean HIT-6 scores were 63.9 versus 64.4 at baseline and 57.5 versus 61.4 at 12 months. Estimated monthly migraine days were 11.7 versus 13.7 at 12 months after baseline values of 14.2 versus 15.1. The 12-month between-arm difference in change on the Headache Impact Test, HIT-6, was −3.406 points (95% CI −5.970 to −0.841, P=.010). The difference in change in mental well-being score was +5.472 after treatment (95% CI 0.071–10.873, P=.047) and +5.563 at month 12 (95% CI 0.176–10.950, P=.043). At six months neither interaction was statistically significant. No follow-up showed a statistically significant interaction for monthly migraine days or pain intensity.
+
+Approximate quantitative data: At one year the groups differed by about 3 points in the change in headache impact and about 6 points in the change in well-being. A valid event-based NNT could not be derived.
+
+Quantitative clinical recall: In about 150 patients, adjunctive CBT improved headache impact by about 3 points at one year, with no demonstrated reduction in migraine days.
+
+Practice implications and limits: For patients whose migraine still disrupts daily activities, discuss therapist-guided CBT alongside medical treatment. Set a separate function goal and continue to track headache days and medication use. The trial was modest in size, used subjective outcomes and compared with usual care alone. A secondary six-month cutoff analysis favored CBT for the percentage with ≥15 migraine days per month (14.8% versus 29.7%, P=.045), but the primary continuous frequency analysis did not show an intervention effect. Comparative harms could not be verified in the passages reviewed.
+
+All Med Influence Score: 7.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43036772/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC13770601/
+Verification: V1 | Source access: Original abstract, manuscript first page and selected results | References: https://pubmed.ncbi.nlm.nih.gov/43036772/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC13770601/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+### Hospital Medicine Update
+
+### JAMA Network Open — A 42-day therapeutic anticoagulation strategy for hospitalized COVID-19
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | General specialty: Hospital Medicine | Subspecialty: Thrombosis prevention | First published online September 23, 2026.
+
+BLUF: A small trial found no statistically significant benefit from a full-dose strategy that began in hospital and continued after discharge. Reassess the anticoagulation indication at discharge and apply current guidance to the patient's setting and thrombosis and bleeding risks.
+
+PICO-T: Population: Adults hospitalized with COVID-19 | Intervention: Therapeutic low-molecular-weight heparin in hospital followed by edoxaban after discharge through day 42 | Control: Inpatient prophylactic low-molecular-weight heparin followed by placebo after discharge | Outcomes: Death, venous or arterial thromboembolism by day 42 and major or clinically relevant nonmajor bleeding | Trial type: Randomized clinical trial.
+
+Exact quantitative data: N=139 randomized, 68 therapeutic and 71 prophylactic. Among 137 with primary assessment, events occurred in 14/67 (21%) versus 20/70 (29%). HR 0.74 (95% CI 0.38–1.48, P=.40). Per-protocol HR 0.66 (95% CI 0.32–1.37, P=.26). There were 7 versus 6 bleeding events. Duplex surveillance was scheduled at day 14 or discharge and at day 42.
+
+Approximate quantitative data: About 2 in 10 versus 3 in 10 met the composite endpoint. The crude gap was about 8 percentage points. The confidence interval includes benefit and harm, so the data do not support a reliable NNT.
+
+Quantitative clinical recall: In about 140 hospitalized patients with COVID-19, continued therapeutic anticoagulation through six weeks did not establish a statistically significant reduction in death or clots.
+
+Practice implications and limits: Review whether atrial fibrillation, documented thrombosis or another independent indication requires continued anticoagulation. This combined-strategy trial cannot identify the separate effect of either the inpatient or postdischarge component. It was small and imprecise. ASH recommendation 3 suggests against routine postdischarge thromboprophylaxis for patients without suspected or confirmed venous thromboembolism or another indication. This conditional recommendation has very low certainty and calls for individualized assessment.
+
+All Med Influence Score: 7.2/10
+Direct references: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854379 | https://pubmed.ncbi.nlm.nih.gov/42776529/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC11950770/
+Verification: V1 | Source access: Indexed publisher date and original PubMed abstract, plus ASH guideline recommendation 3 | References: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854379 | https://pubmed.ncbi.nlm.nih.gov/42776529/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC11950770/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+Coverage: One Hospital Medicine selection qualified. The general medicine mix is 2 outpatient to 1 inpatient, short of the 3:1 target. The recent ward mobility trial and related bloodstream-infection step-down coverage were already in the archive.
+
+## 2. Emergency Medicine
+
+### Daily Emergency Medicine Case Review — Upper-airway obstruction after presumed asthma
+CROSS-SETTING | EDUCATIONAL CASE REPORT | General specialty: Emergency Medicine | Subspecialty: Airway emergencies | First published October 5, 2026, Cureus.
+
+BLUF: Stridor and profound hypoxemia immediately after extubation prompted direct visualization of a mobile supraglottic lesion in a patient treated for severe asthma. Reintubation stabilized oxygenation.
+
+PICO-T: Not applicable — case report.
+
+Exact quantitative data: N=1, a 74-year-old man with asthma and several recent admissions for presumed exacerbations, presenting with acute dyspnea and pulseless electrical activity arrest. Circulation returned after 5 minutes and he was intubated and admitted to intensive care. At extubation the following day he developed severe stridor and oxygen saturation fell to approximately 60%. Video laryngoscopy during emergency reintubation showed a mobile supraglottic lesion and saturation returned to 100% after reintubation. Ear, nose and throat surgeons excised the lesion. Histopathology showed granulation tissue. He later transferred to the ward and returned to baseline after two weeks in hospital.
+
+Approximate quantitative data: Over minutes, saturation recovered from roughly 60% to 100% after the airway was secured. These are observations in one patient.
+
+Quantitative clinical recall: In this 74-year-old patient, new stridor with saturation around 60% after extubation was the diagnostic turning point.
+
+Educational implication and limits: In a patient labeled as having asthma, new stridor or unexplained profound hypoxemia warrants urgent consideration of an upper-airway emergency, including edema, vocal fold dysfunction or a structural lesion. The neck CT in this case did not convincingly show the lesion. The initial arrest could have had multiple contributors. A case report establishes neither how often this occurs nor a preferred airway technique.
+
+All Med Influence Score: 5.5/10
+Direct references: https://pmc.ncbi.nlm.nih.gov/articles/PMC13734698/ | https://pubmed.ncbi.nlm.nih.gov/42985722/
+Verification: V1 | Source access: Original abstract and report's clinical course and discussion | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13734698/ | https://pubmed.ncbi.nlm.nih.gov/42985722/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## 3. Cardiology Research
+
+### NEJM and ACC — Pulmonary-artery denervation in heart failure with group 2 pulmonary hypertension
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | General specialty: Cardiology | Subspecialty: Cardiomyopathy and heart failure | First published online August 30, 2026.
+
+BLUF: In a China-based randomized trial, denervation plus medical therapy reduced a composite of clinical worsening. The evidence supports referral for specialist phenotyping and a discussion of investigational options in closely matching patients.
+
+PICO-T: Population: Adults aged 18–75 with symptomatic heart failure and pulmonary hypertension from left heart disease, across ejection fractions | Intervention: Pulmonary-artery denervation plus guideline-directed medical therapy | Control: Guideline-directed medical therapy alone | Outcomes: Death, heart or lung transplantation, heart failure hospitalization, outpatient worsening or decline in six-minute walk distance, median follow-up 338 days | Trial type: Multicenter open-label randomized trial.
+
+Exact quantitative data: N=264 (134 versus 130). Kaplan–Meier two-year estimated clinical worsening 25.7% versus 51.5%, HR 0.49 (95% CI 0.30–0.82, P=.006). Two access-site hematomas versus one occurred, with no other reported procedural complications. Follow-up adverse events occurred with similar frequency. The source defines postcapillary disease by mean pulmonary-artery pressure >20 mm Hg and wedge pressure >15 mm Hg. Pulmonary vascular resistance >2 Wood units distinguishes combined post- and precapillary from isolated postcapillary disease.
+
+Approximate quantitative data: About one-quarter versus one-half had estimated clinical worsening by two years, an estimated 26-percentage-point gap. The median observation was about 11 months, which limits how securely a two-year absolute effect or NNT can be generalized.
+
+Quantitative clinical recall: In roughly 260 patients the estimated two-year worsening composite was about 26% with denervation and 52% with medical therapy alone.
+
+Practice implications and limits: For persistent symptoms despite appropriate HF care, refer to a heart failure or pulmonary hypertension service to clarify hemodynamics and eligibility for specialist options. The open-label composite included outpatient worsening and change in walking distance. The trial did not isolate a survival effect and was conducted in one country. Device-industry funding was reported.
+
+All Med Influence Score: 7.8/10
+Direct references: https://www.nejm.org/doi/full/10.1056/NEJMoa2609056 | https://mediacenteratypon.nejmgroup-production.org/NEJMoa2609056.pdf | https://www.acc.org/latest-in-cardiology/articles/2026/08/29/08/48/sun-324am-padn-esc-2026
+Verification: V1 | Source access: Indexed NEJM abstract, selected journal PDF methods and ACC report | References: https://www.nejm.org/doi/full/10.1056/NEJMoa2609056 | https://mediacenteratypon.nejmgroup-production.org/NEJMoa2609056.pdf | https://www.acc.org/latest-in-cardiology/articles/2026/08/29/08/48/sun-324am-padn-esc-2026 | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## 4. Intensive Care Research
+
+### Critical Care Update — Adjunctive ulinastatin in sepsis
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | General specialty: Critical Care | Subspecialty: Sepsis and shock | First published online November 6, 2026, CHEST.
+
+BLUF: Ulinastatin added to usual ICU sepsis care did not reduce 28-day mortality and increased adverse events. The results weigh against adding it routinely.
+
+PICO-T: Population: Adults in the ICU meeting Sepsis-3 criteria within 48 hours of admission | Intervention: IV ulinastatin 400,000 IU every 8 hours for up to 10 days plus standard care | Control: Placebo plus standard care | Outcomes: 28-day mortality and adverse events | Trial type: Multicenter double-masked randomized trial.
+
+Exact quantitative data: N=347 randomized, 335 in the authors' efficacy analysis after withdrawals. Death at 28 days was 39/165 (23.6%) versus 39/170 (22.9%), reported absolute difference +0.7 percentage points (95% CI −8.4 to 9.7, P=.98), HR 1.03 (95% CI 0.66–1.61, P=.90). Adverse events occurred in 96/169 (56.8%) versus 73/171 (42.7%) in the safety analysis, +14.1 percentage points (95% CI 3.6–24.6, P=.009). The calculated NNH from the point estimate is about 7 for any recorded adverse event during study observation.
+
+Approximate quantitative data: About 1 in 4 died in both groups by four weeks. Any adverse event was recorded in about 6 in 10 versus 4 in 10.
+
+Quantitative clinical recall: Among about 350 people with sepsis, about one-quarter died in either group by day 28, and ulinastatin added about 14 adverse-event patients per 100 treated.
+
+Practice implications and limits: The trial informs decisions about adding this agent to standard care. The mortality interval allows a clinically important effect in either direction. The safety difference was for any reported adverse event, and event-specific rates were not verified from the accessible abstract.
+
+All Med Influence Score: 8.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42994751/
+Verification: V1 | Source access: Original indexed abstract, source date and reported efficacy and safety | References: https://pubmed.ncbi.nlm.nih.gov/42994751/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## 5. Diabetes Research
+
+### ADA 2027 Standards — Rehearse severe hypoglycemia rescue and reassess insulin delivery
+CROSS-SETTING | PRACTICE-CHANGING GUIDELINE UPDATE | General specialty: Endocrinology | Subspecialty: Diabetes management | Released online December 14, 2026, Diabetes Care.
+
+BLUF: The update spells out when to give glucagon in severe hypoglycemia, expands guidance on automated insulin delivery and identifies glycated albumin as an additional option when A1C is unsuitable.
+
+PICO-T: Not applicable — clinical practice guideline and summary of revisions.
+
+Exact quantitative data: Recommendation 6.17 supports glucagon for severe hypoglycemia if the person cannot or will not take oral carbohydrate or has impaired consciousness or loss of protective airway or swallowing reflexes (grade A for administration). Ready-to-use preparations are preferred (grade B). Recommendation 6.1 lists glycated albumin, fructosamine or continuous glucose monitoring metrics when an A1C alternative is needed. Recommendation 9.1 prefers automated insulin delivery for adults with type 1 diabetes, with individualized system selection. Recommendations 9.27a and 9.27b expand consideration, including selected adults with type 2 diabetes on basal insulin whose glycemic goals remain unmet (grade B for consideration in this group). This is a guideline synthesis with no single N, effect estimate or NNT.
+
+Approximate quantitative data: No arm estimates apply. At the next insulin review, two concrete decisions are whether the patient's supporters can give rescue glucagon and whether an automated delivery discussion is appropriate.
+
+Quantitative clinical recall: The 2027 guideline's grade-A rescue action is to use glucagon in severe hypoglycemia when oral carbohydrate cannot be taken safely or is refused.
+
+Practice implications and limits: Check that someone nearby knows where glucagon is and can administer the prescribed device. Review severe lows and device candidacy before intensifying insulin. The evidence grades apply per recommendation. Access, cost, training and the ability to manage supplies matter for device choice.
+
+All Med Influence Score: 9.2/10
+Direct references: https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027 | https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes | https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic | https://diabetesjournals.org/care/article/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment
+Verification: V1 | Source access: Issuing society release, indexed guideline revision text and selected recommendations in sections 6 and 9 | References: https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027 | https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes | https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic | https://diabetesjournals.org/care/article/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## Cardiovascular Surgery Research
+
+### AHA Circulation — Off-pump versus on-pump bypass in prefrail and frail adults
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | General specialty: Cardiovascular Surgery | Subspecialty: Coronary artery bypass | First published online November 10, 2026.
+
+BLUF: FRAGILE found no statistically significant difference in the 30-day major outcome between pump strategies. Frailty alone did not establish a preferred strategy. A secondary wound infection signal favored off-pump surgery.
+
+PICO-T: Population: Adults aged 60 or older with prefrailty or frailty undergoing CABG | Intervention: Off-pump CABG | Control: On-pump CABG | Outcomes: Death, MI, stroke, renal failure, ARDS or reoperation for bleeding at 30 days, plus wound infection and one-year survival, cognition and quality of life | Trial type: Multicenter open-label randomized trial.
+
+Exact quantitative data: N=508 (258 off-pump and 250 on-pump). The 30-day composite occurred in 28/258 (10.9%) versus 40/250 (16.0%), reported RR for on-pump versus off-pump 1.47 (95% CI 0.94–2.31, P=.09). Wound infections were 9/258 (3.5%) versus 20/250 (8.0%, P=.04). Estimated one-year survival was 96.1% versus 92.8% (P=.099). One-year cognition and quality of life showed no statistically significant differences.
+
+Approximate quantitative data: About 11 versus 16 in 100 met the primary composite, a calculated 5.1-point difference. About 4 versus 8 in 100 developed a wound infection. The primary interval does not establish a reliable NNT.
+
+Quantitative clinical recall: In about 500 prefrail or frail bypass patients, 30-day major outcomes were about 11% off pump and 16% on pump, with uncertainty around the difference.
+
+Practice implications and limits: Use the trial to inform shared decision-making about tradeoffs, including wound risk, anatomy and team experience. The primary result did not establish equivalence. The wound result is secondary and should be interpreted in the context of multiple outcomes.
+
+All Med Influence Score: 7.8/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43006184/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC13777004/
+Verification: V1 | Source access: Original indexed date, article abstract and selected endpoints and interpretation | References: https://pubmed.ncbi.nlm.nih.gov/43006184/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC13777004/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## Thoracic Surgery Research
+
+### Perioperative esketamine after thoracoscopic lung resection
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | General specialty: Anesthesiology | Subspecialty: Perioperative medication management | First published online October 28, 2026, British Journal of Anaesthesia.
+
+BLUF: A low-dose perioperative esketamine protocol reduced any residual cough-evoked surgical-site pain at three months. The positive result can inform anesthesia and thoracic surgery protocol review.
+
+PICO-T: Population: Adults undergoing video-assisted thoracoscopic lung resection | Intervention: Esketamine at induction followed by intraoperative and 48-hour postoperative infusion | Control: Saline | Outcomes: Surgical-region pain during coughing, numeric rating score ≥1 at three months, plus early pain, rescue analgesia and adverse events | Trial type: Multicenter double-blind randomized trial.
+
+Exact quantitative data: N=914 randomized, 873 in the modified analysis cohort (435 and 438), 830 with observed primary outcome. The regimen was a 0.1 mg/kg induction bolus, 0.1 mg/kg/h intraoperatively and 0.015 mg/kg/h for 48 hours after surgery. At month 3, 61/414 (14.7%) versus 88/416 (21.2%) with observed outcomes met the primary endpoint, adjusted OR 0.62 (95% CI 0.43–0.90, P=.013). In a post hoc analysis with a score ≥3 during coughing, pain affected 2.9% versus 6.3%, adjusted OR 0.39 (95% CI 0.19–0.84, P=.015). The investigators did not observe an overall increase in adverse effects.
+
+Approximate quantitative data: About 15 versus 21 in 100 had any cough-evoked pain at three months, an unadjusted difference of about 6.5 points. The calculated number needed to treat is about 16 using the observed primary event rates and rounding up.
+
+Quantitative clinical recall: In a trial of about 900 lung resection patients, perioperative esketamine reduced cough-evoked pain by roughly six or seven cases per 100 at three months.
+
+Practice implications and limits: Discuss this exact monitored protocol with anesthesia when reviewing lung resection analgesia. The primary threshold included mild pain. Pain interference was not systematically measured and the higher-pain cutoff was exploratory. Other dosing schedules and procedures require separate evidence.
+
+All Med Influence Score: 8.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42951789/ | https://escholarship.org/content/qt8nq691md/qt8nq691md.pdf
+Verification: V1 | Source access: Original abstract and date, manuscript results, primary table and discussion | References: https://pubmed.ncbi.nlm.nih.gov/42951789/ | https://escholarship.org/content/qt8nq691md/qt8nq691md.pdf | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## Neurosurgery Research
+
+### Burr-hole drainage with or without intraoperative irrigation
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | General specialty: Neurosurgery | Subspecialty: Chronic subdural hematoma | First published online September 21, 2026, Neurosurgery.
+
+BLUF: One randomized trial found fewer reoperations without irrigation when both groups received postoperative drains. The result deserves local review because a larger earlier Finnish trial found the opposite direction.
+
+PICO-T: Population: Patients undergoing initial burr-hole surgery for chronic subdural hematoma | Intervention: No intraoperative irrigation, with postoperative drainage | Control: Intraoperative irrigation and postoperative drainage | Outcomes: Reoperation for recurrence within three months, function, complications and postoperative imaging | Trial type: Randomized controlled trial.
+
+Exact quantitative data: N=242 randomized (128 no irrigation, 114 irrigation), with three-month follow-up completed by 231 (95.5%). Reoperation for recurrence occurred in 12/128 (9.4%) versus 21/114 (18.4%). Adjusted risk difference −9.4 percentage points (95% CI −18.5 to −0.4, P=.02). Functional outcomes and complication rates did not differ significantly. For context, the earlier FINISH trial randomized 589 patients and found reoperation by six months in 54/295 (18.3%) without irrigation versus 37/294 (12.6%) with irrigation. It did not establish noninferiority of no irrigation. In exploratory analysis, each additional 10 mL of postoperative pneumocephalus was associated with OR 1.31 for recurrence (95% CI 1.10–1.56, P=.003).
+
+Approximate quantitative data: About 9 versus 18 reoperations per 100 people over three months, with a trial-specific calculated NNT of about 11 from the adjusted point estimate. The wide interval and opposite result of the prior trial limit application of this number.
+
+Quantitative clinical recall: In about 240 patients with drains, omitting irrigation lowered reoperation from about 18% to 9% in this trial, with conflicting randomized evidence elsewhere.
+
+Practice implications and limits: Neurosurgery services can compare irrigation and drainage techniques and audit their own recurrence and reoperation rates before changing operative protocol. The air-volume finding is exploratory, and it does not establish that air caused recurrence.
+
+All Med Influence Score: 7.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42765684/ | https://www.sciencedirect.com/science/article/pii/S014067362400686X
+Verification: V1 | Source access: Original indexed abstract and online date, plus earlier FINISH trial abstract for context | References: https://pubmed.ncbi.nlm.nih.gov/42765684/ | https://www.sciencedirect.com/science/article/pii/S014067362400686X | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## General Surgery Research
+
+### CASA RELAX — Post-appendectomy antibiotic duration
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | General specialty: General Surgery | Subspecialty: Acute care surgery | First published online November 13, 2026, Surgical Infections.
+
+BLUF: After appendectomy, a shorter postoperative antibiotic strategy had a favorable probability on a ranked endpoint that included antibiotic exposure. The interval around clinical outcomes alone remained wide, especially for complicated disease.
+
+PICO-T: Population: Adults having appendectomy for simple or complicated appendicitis | Intervention: No postoperative antibiotics for simple appendicitis, up to one day for complicated disease | Control: Up to one day for simple disease, four days for complicated disease | Outcomes: Ranked clinical complications with antibiotic exposure used to break ties, with the exact follow-up horizon not verified from the accessible abstract | Trial type: Multicenter Bayesian randomized trial.
+
+Exact quantitative data: N=346 analyzed at 9 sites, including 265 simple and 81 complicated cases, of which 11 were gangrenous. For clinical outcome ranking alone, the restrictive strategy had cumulative OR 0.84 (95% credible interval 0.42–1.72), with 68% posterior probability of a more favorable rank. In complicated cases the OR was 0.69 (95% credible interval 0.27–1.68), with 79% posterior probability of benefit. With exposure also ranked, the shorter strategy had an 80% posterior probability of a more desirable outcome. Arm-specific complication and adverse-event risks were not verified from the accessible summary.
+
+Approximate quantitative data: About three-quarters of the cohort had simple disease. The composite ranking that included antibiotic exposure gave roughly a four-in-five posterior probability in favor of the shorter strategy. A complication NNT cannot be calculated from these data.
+
+Quantitative clinical recall: Among about 350 appendectomy patients, the short course favored the antibiotic-exposure composite with 80% posterior probability, with uncertainty about complications alone.
+
+Practice implications and limits: Review the operative diagnosis, adequacy of source control and clinical course before finalizing discharge antibiotics. The trial supports protocol discussion with surgeons and stewardship teams. The small complicated subgroup and the use of exposure as part of the outcome limit a universal duration decision. This is distinct from the December 13 coverage of antibiotics instead of initial surgery.
+
+All Med Influence Score: 7.8/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43026015/
+Verification: V1 | Source access: Original indexed abstract and online date | References: https://pubmed.ncbi.nlm.nih.gov/43026015/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## Urology Research
+
+### Implantable tibial neuromodulation for urgency urinary incontinence
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | General specialty: Urology | Subspecialty: Voiding disorders | First published online December 8, 2026, European Urology Focus.
+
+BLUF: Active stimulation reduced daily leakage compared with keeping the implanted device inactive. A specialist consultation can weigh the short-term benefit against implantation-related risks and alternatives.
+
+PICO-T: Population: Patients with urgency urinary incontinence who received a tibial neuromodulation implant | Intervention: Device activated after a four-week healing period | Control: Device implanted and left inactive | Outcomes: Daily urgency leakage and complete continence on three-day diaries at four months after implantation, plus adverse events | Trial type: Multicenter unblinded randomized trial.
+
+Exact quantitative data: N=117 (79 active, 38 inactive). The adjusted difference in leakage episodes was −2.22 per day (95% CI −2.94 to −1.50, P<.001). Zero urgency leakage on a three-day diary occurred in 19/75 (25%) versus 1/37 (2.7%). There were nine superficial infections requiring antibiotics, one severe medication-related allergic reaction and one explant for wound dehiscence across the study. The accessible abstract did not give risk by randomized arm for those events.
+
+Approximate quantitative data: About two fewer leaks per day. About one-quarter versus one in 40 recorded complete continence. The calculated absolute difference in diary-based continence is about 23 points from the reported counts, corresponding to an approximate NNT of 5 over four months among assessed patients.
+
+Quantitative clinical recall: In about 120 implanted patients active stimulation reduced urgency leakage by about two episodes a day at four months.
+
+Practice implications and limits: Ask how often leakage interferes with activities and whether the person would accept a procedure for the expected benefit. This device-specific trial was unblinded, used an inactive implant comparator and had short follow-up. Both arms incurred implantation risk.
+
+All Med Influence Score: 7.9/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43154940/
+Verification: V1 | Source access: Original indexed abstract and online date | References: https://pubmed.ncbi.nlm.nih.gov/43154940/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## Oncology Research
+
+### TroFuse-005 — Sacituzumab tirumotecan after platinum and immunotherapy
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | General specialty: Oncology | Subspecialty: Gynecologic oncology | First published online October 26, 2026, The Lancet.
+
+BLUF: The phase 3 trial showed better progression-free and overall survival compared with physician-selected chemotherapy in advanced or recurrent endometrial cancer after platinum and checkpoint inhibition. Severe adverse events were more frequent.
+
+PICO-T: Population: Adults with advanced or recurrent endometrial carcinoma or carcinosarcoma after platinum and PD-1 or PD-L1 therapy | Intervention: Sacituzumab tirumotecan | Control: Physician-selected doxorubicin or paclitaxel | Outcomes: Blinded-review progression-free survival, overall survival and safety, median follow-up 14 months | Trial type: International open-label phase 3 randomized trial.
+
+Exact quantitative data: N=776 (386 versus 390), at 242 centers in 31 countries and regions. Median progression-free survival was 7.2 months (95% CI 5.6–7.6) versus 3.9 months (95% CI 3.7–5.3), HR 0.59 (95% CI 0.50–0.70, P<.0001). Median overall survival was 19.0 months (95% CI 16.1 to not reached) versus 12.1 months (95% CI 11.0–15.2), HR 0.68 (95% CI 0.55–0.84, P=.0001). Grade 3 or higher adverse events affected 265/384 (69%) versus 210/367 (57%), serious events 133/384 (35%) versus 117/367 (32%), and treatment-related deaths were 3 versus 3.
+
+Approximate quantitative data: Median survival differed by about 7 months and median time to progression or death by about 3 months. About 12 more patients per 100 treated experienced a grade 3 or higher event. This is about one additional affected patient for every nine treated in the observed safety population. A survival NNT cannot be derived from median survival.
+
+Quantitative clinical recall: In nearly 800 patients after platinum and immunotherapy, median survival was about 19 versus 12 months, with severe adverse events in about 7 versus 6 out of 10 treated patients.
+
+Practice implications and limits: Expedite gynecologic oncology reassessment at progression and discuss treatment access, eligibility and adverse-event burden with the specialist. The trial was industry funded and open label, with blinded central assessment of progression. The results address the studied treatment sequence, and do not establish benefit earlier in care.
+
+All Med Influence Score: 9.2/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42933460/
+Verification: V1 | Source access: Original indexed abstract, online and issue metadata, and reported efficacy and safety denominators | References: https://pubmed.ncbi.nlm.nih.gov/42933460/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## Orthopedic Sports Medicine
+
+### Psychologically informed rehabilitation after rotator cuff repair
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | General specialty: Sports and Exercise Medicine | Subspecialty: Shoulder rehabilitation | First published online November 26, 2026, Orthopaedics & Traumatology: Surgery & Research.
+
+BLUF: Six added sessions improved early activity-related pain and measured shoulder function after arthroscopic repair. Neither co-primary outcome differed significantly at six months.
+
+PICO-T: Population: Adults aged 18–75 undergoing primary repair of a full-thickness supraspinatus tear | Intervention: Standard rehabilitation plus six cognitive-behavioral physical therapy sessions | Control: Standard rehabilitation | Outcomes: Activity-related pain and Constant–Murley shoulder score at three and six months | Trial type: Single-center parallel randomized trial.
+
+Exact quantitative data: N=68 randomized, 55 analyzed as complete cases (26 versus 29). The group-by-time interaction P values were .023 for activity-related visual analog pain and .013 for Constant–Murley. At three months mean pain was 2.8±2.0 versus 4.4±1.5 (P=.002), a calculated 1.6-point difference. The three-month Constant–Murley contrast had P=.007. Neither co-primary comparison was statistically significant at six months. Arm-level harms and the magnitude of the function contrast were not verified from the abstract.
+
+Approximate quantitative data: The early pain difference was about 1.5 to 2 points. About one in five randomized patients was missing from the analysis.
+
+Quantitative clinical recall: In a study of about 70 repair patients, pain with activity at three months averaged about 3 versus 4½, with no statistically significant difference at six months.
+
+Practice implications and limits: For selected patients whose movement is limited by fear or distress, consider discussing these barriers with the therapist and setting functional milestones. Extra contact in the intervention arm makes the cognitive-behavioral effect hard to isolate. This trial does not establish a change in final function or tendon healing.
+
+All Med Influence Score: 7.1/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43085541/
+Verification: V1 | Source access: Original indexed abstract and online date | References: https://pubmed.ncbi.nlm.nih.gov/43085541/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## Addiction Psychiatry Research
+
+### JAMA — Incentives added to tobacco treatment around lung cancer screening
+OUTPATIENT | PRACTICE-CHANGING FOR SCREENING PROGRAM DESIGN | General specialty: Psychiatry | Subspecialty: Addiction medicine | First published online October 5, 2026.
+
+BLUF: In medically underserved adults referred for lung cancer screening, incentives contingent on confirmed abstinence increased six-month sustained quitting when added to a program offering cessation medication. The absolute improvement was about four to five additional quitters per 100.
+
+PICO-T: Population: Adults who smoked, were referred for lung cancer screening and met racial, ethnic, rural or socioeconomic eligibility at five U.S. centers | Intervention: Ask, advise and refer plus free cessation pharmacotherapy and incentives up to $600, with a separate arm adding a mobile tool | Control: Ask, advise and refer alone or with free pharmacotherapy alone | Outcomes: Biochemically confirmed sustained abstinence through six months | Trial type: Four-arm randomized clinical trial.
+
+Exact quantitative data: N=3,259 randomized, 3,220 analyzed. Six-month quit rates were 4.3% with usual care, 5.1% with free medication added, 8.8% with incentives and free medication, and 7.2% with incentives, free medication and the mobile tool. Incentives versus usual care gave an adjusted +4.6 points (95% CI 2.1–7.0, P<.001). Incentives versus free medication gave +4.1 points (95% CI 1.7–6.4, P<.001). Free medication versus usual care alone gave +0.5 points (95% CI −1.7 to 2.6, P=.66).
+
+Approximate quantitative data: About 9 versus 4 to 5 in 100 quit. Calculated NNTs are 22 versus usual care and 25 versus referral plus free medication at six months, using the adjusted differences and rounding up.
+
+Quantitative clinical recall: Among roughly 3,300 medically underserved adults referred for lung screening, incentives plus cessation medication produced about four additional sustained quitters per 100 compared with medication availability alone.
+
+Practice implications and limits: Programs can evaluate an incentive pathway that includes medication access and biochemical confirmation. Free medication was tested as an offer in this implementation, so the comparison does not establish that medications are ineffective. The absolute quit rate remained low, durability past six months and event-specific harms were not verified here, and local funding and implementation matter.
+
+All Med Influence Score: 8.8/10
+Direct references: https://jamanetwork.com/journals/jama/article-abstract/2854847 | https://pubmed.ncbi.nlm.nih.gov/42832220/
+Verification: V1 | Source access: Indexed publisher record and first online date, original PubMed abstract and quantitative comparison | References: https://jamanetwork.com/journals/jama/article-abstract/2854847 | https://pubmed.ncbi.nlm.nih.gov/42832220/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## U.S. Public Health Surveillance
+
+### CDC — Final update on the raw-oyster Salmonella outbreak
+CROSS-SETTING | OFFICIAL SURVEILLANCE UPDATE | General specialty: Public Health | Subspecialty: Foodborne illness surveillance | Material update December 16, 2026, United States.
+
+BLUF: CDC closed the multistate investigation. Compared with the December 7 report covered in the December 15 All Medicine edition, the final tally added two cases and one state, with no increase in documented hospitalizations.
+
+PICO-T: Not applicable — outbreak surveillance and investigation.
+
+Exact quantitative data: The final tally was 39 cases in 17 states, up from 37 cases in 16 states. Hospitalizations remained 9, now among 31 people with available information (29%), previously 9 of 30. The final tally recorded 0 deaths and extended the latest illness onset from November 3 to November 6.
+
+Approximate quantitative data: The final investigation counted about 40 cases nationwide. Roughly 3 in 10 with known status were hospitalized.
+
+Quantitative clinical recall: CDC closed the outbreak at 39 identified cases across 17 states, with 9 known hospitalizations and no reported deaths.
+
+Community and clinician implications: The closure updates the status of this investigation. CDC still advises cooking shellfish to reduce foodborne illness risk. For compatible illness, a food history with what was eaten and when can assist evaluation and reporting. Identified cases underestimate all illnesses.
+
+Direct references: https://www.cdc.gov/salmonella/outbreaks/oysters-10-26/investigation.html | https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-15.txt
+Verification: V1 | Source access: Official final CDC bulletin and earlier GitHub archive text for comparison | References: https://www.cdc.gov/salmonella/outbreaks/oysters-10-26/investigation.html | https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-15.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## Medical Humanities
+
+### JAMA — Conversational Consent, by Chris Feudtner
+CROSS-SETTING | NARRATIVE MEDICINE ESSAY | General specialty: Medical Humanities | Subspecialty: Clinical communication | First published online October 8, 2026.
+
+BLUF: In a difficult pediatric conversation, ask permission to move to the next topic and give the family an opportunity to set the pace. That can clarify how much the family is prepared to discuss in that moment.
+
+PICO-T: Not applicable — narrative medicine essay.
+
+Quantitative scope: No sample, comparator, effect estimate or NNT is applicable. The essay offers a professional principle about empathy and respect.
+
+Practice implication and limit: Before introducing a difficult prognosis or treatment tradeoff, check whether the patient or family is ready to hear it and offer to pause after the first point. This is a communication practice, with no measured effect reported by the essay.
+
+All Med Influence Score: 6.2/10
+Direct references: https://jamanetwork.com/journals/jama/article-abstract/2855022 | https://pubmed.ncbi.nlm.nih.gov/42848409/
+Verification: V1 | Source access: Indexed publisher date and narrative abstract | References: https://jamanetwork.com/journals/jama/article-abstract/2855022 | https://pubmed.ncbi.nlm.nih.gov/42848409/ | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer
+
+## Key Takeaways Review
+
+- Diabetes: Ask the patient and their chosen support person to demonstrate which glucagon product they have and how to give it. Review whether an automated insulin delivery discussion is timely. ADA clarifies the severe hypoglycemia circumstances in which oral carbohydrate is unsuitable or refused.
+- Tobacco treatment: An incentive pathway with biochemical confirmation led to about four or five more sustained quitters per 100 referred patients. Use this signal in program design and keep access to cessation treatment.
+- Oncology: After both platinum and checkpoint inhibition, TroFuse-005 showed a roughly seven-month gap in median overall survival, alongside more severe toxicity. Make timely specialist reassessment part of the transition at progression.
+- Urgent care: When the airway signs no longer fit the working diagnosis, reassess the location of obstruction promptly. The emergency report illustrates what post-extubation stridor revealed in one patient.
+- Advance care planning: Discussions were common and formal documentation was less common. Ask the patient's preferred way to plan and make the record accessible across settings.
+
+Closing action: At your next insulin safety review, ask the patient and a support person to show where the prescribed glucagon is and explain when and how they would use it.
+
+BEGIN AUDIO NARRATION
+Welcome to All Medicine for Thursday, December seventeenth, twenty twenty-six. This edition was reviewed using AI against original abstracts, selected article text, an issuing society's guideline, and an official surveillance report. The written edition specifies the material reviewed for each item. We start with decisions in primary and hospital care, then cover the emergency case, heart and critical care evidence, diabetes guidance, and the Thursday specialties.
+
+Family medicine and general internal medicine. Advance care planning can start with a conversation or a self-guided tool. A randomized study in about eight hundred older adults with serious illness compared those paths in ten primary care and geriatrics clinics. Lay facilitators were available in both approaches. About seven in ten participants completed some new planning by a year, and about one in six had new formal documentation. Completion included family conversations as well as recorded documents or orders. The differences between the approaches were not statistically significant within either of the two groups the investigators planned to analyze separately. The pooled analysis did find that the relative comparison differed between Black and White participants. The estimate inside each group was imprecise. Matching facilitator and participant race was not associated with completion in this study.
+
+In clinic, ask the patient where they want to start. Some people first want time to read a form and speak with family. Others prefer help working through the questions. In either case, put the next step in the chart and make the plan available to the team that would need it after hours. The trial measured planning activity, so we still need to know how these approaches affect the care people actually receive.
+
+For frequent migraine, a Swedish trial assigned about one hundred fifty people to usual treatment with or without therapist-guided, online acceptance-based cognitive behavioral therapy. At a year the intervention group improved about three points more on a headache impact scale. The change was statistically significant, and mental well-being also improved. The difference in change in monthly migraine days and pain intensity was not statistically significant. This is a reasonable option to discuss with people who want additional help functioning between attacks or coping with unpredictable symptoms. When you follow up, ask about activities that matter to them and record headache days separately. Improvement in one dimension can be meaningful even if the other moves little. The trial was small and used self-reported outcomes. The comparison also gave the intervention group extra therapist contact.
+
+Hospital medicine. A trial of about one hundred forty patients admitted with COVID compared two linked strategies. One used full-dose anticoagulation in hospital and continued an oral anticoagulant after discharge. The other used prophylactic dosing in hospital and a placebo after discharge. By six weeks, the composite of death or a clot occurred in about two in ten patients with full-dose treatment and about three in ten with prophylaxis. The difference was not statistically significant and the estimate was imprecise. There were seven bleeding events with the therapeutic strategy and six with the comparator. One reason to revisit this evidence is the discharge medication review. Check whether the patient has a separate indication to continue anticoagulation and weigh thrombotic and bleeding risks under current guidance. The study tested the two parts as one strategy, so it cannot say which part contributed what.
+
+Emergency medicine. A seventy-four-year-old man with asthma and several admissions labeled as exacerbations came in short of breath and suffered a cardiac arrest. Circulation returned after five minutes and he was intubated. After apparent improvement in bronchospasm, he was extubated the next day. Severe stridor appeared immediately, and his oxygen saturation fell to around sixty percent. Direct visualization during emergency reintubation showed a large mobile lesion sitting above the vocal cords. Reintubation restored oxygenation and the ear, nose and throat team excised the lesion. Pathology showed granulation tissue. He moved to the ward and returned to baseline after roughly two weeks in hospital.
+
+This was one case. The lesion might have contributed to the initial arrest and there were other potential contributors, including asthma and infection. The decision to remember is the change triggered by a new sign. Stridor after apparent resolution of bronchospasm prompted the team to look higher in the airway. Neck imaging did not convincingly show the lesion. At the bedside, an acute mismatch between the examination and the working diagnosis should trigger a fresh look at where obstruction could be occurring and early escalation to the team that can manage the airway.
+
+Cardiology. About two hundred sixty people with heart failure and pulmonary hypertension due to left heart disease were randomized in China to pulmonary artery denervation plus medical therapy or medical therapy alone. The composite captured death, transplantation, heart failure hospitalization, outpatient worsening and declining walk distance. At two years, the estimated proportion with clinical worsening was about one quarter after denervation and about one half with medical therapy alone. The difference was statistically significant. Typical follow-up was closer to eleven months so the later estimates warrant caution. There were two access-site hematomas with the procedure strategy and one with medical therapy alone. A survival advantage by itself was not established.
+
+These patients had confirmed disease with mean pulmonary artery pressure above twenty millimeters of mercury and wedge pressure above fifteen. Pulmonary vascular resistance above two Wood units distinguished the combined form from isolated postcapillary disease. The decision is a referral question for patients with persistent symptoms despite appropriate heart failure care. A specialist can confirm the hemodynamics and determine whether the intervention is relevant or investigational for that patient. The study was open label. Some of its endpoints could be influenced by knowledge of treatment.
+
+Intensive care. A placebo-controlled trial randomized about three hundred fifty adults with sepsis to add ulinastatin or placebo to standard care. About a quarter in each group died by four weeks. The mortality difference was not statistically significant. Adverse events occurred in about six in ten receiving ulinastatin and about four in ten receiving placebo. Using the reported difference, around fourteen more patients per hundred had at least one recorded adverse event, a statistically significant increase. The study leaves uncertainty about mortality in either direction and the accessible report did not establish which specific harms accounted for the difference. Those data weigh against routinely adding the drug to standard sepsis care.
+
+Diabetes. The American Diabetes Association released its twenty twenty-seven Standards of Care this week. The update makes severe hypoglycemia rescue explicit. Give glucagon when the person is unable or unwilling to take oral carbohydrate, including when consciousness is reduced or protective airway or swallowing reflexes are lost. A ready-to-use product is preferred. The practical skill is in the hands of the person who will be there. Ask that person to identify the device, say where it is kept and explain what they would do if the patient could not safely swallow. A prescription alone cannot answer those questions.
+
+The standards prefer automated insulin delivery for adults with type one diabetes, with system selection tailored to the person. They also say to consider it for selected people with type two diabetes who use basal insulin and remain above individual goals. Discuss preferences, device training, supply access and day-to-day demands. For people whose A one C is unsuitable for monitoring, the update explicitly includes glycated albumin alongside fructosamine and continuous glucose monitoring metrics. These are guideline recommendations drawn from a body of evidence, so a single trial size or statistical significance does not apply.
+
+Cardiovascular surgery. About five hundred prefrail and frail older adults having bypass surgery were randomized to an off-pump or on-pump procedure. In the first month, about eleven in a hundred off pump and sixteen in a hundred on pump had a major outcome, such as death, heart attack, stroke or renal failure. That difference was not statistically significant. Wound infections occurred in about four versus eight in a hundred, favoring off pump in a secondary comparison. At a year there was no statistically significant difference in survival, cognition or quality of life. The result allows a discussion of both approaches. For individual operative selection, factors such as coronary anatomy and the surgical team's experience still matter.
+
+Thoracic surgery. About nine hundred patients having thoracoscopic lung resection were randomized to a low-dose esketamine protocol or saline. The protocol started at induction and continued through the first two days after surgery. At three months, about fifteen in a hundred receiving esketamine and twenty-one in a hundred receiving saline had any pain in the surgical area when coughing, a statistically significant difference. The primary measure included scores as low as one on the pain scale. A smaller exploratory analysis of pain scoring at least three also favored esketamine. The investigators did not observe an increase in overall adverse effects. The team reviewing a thoracic analgesia pathway can consider the monitored protocol while keeping the endpoint in perspective. Pain severity and interference with activity are separate questions, and persistent disability was not systematically measured.
+
+Neurosurgery. About two hundred forty people having their first burr-hole procedure for a chronic subdural hematoma received drains after surgery. They were randomized to irrigation during the procedure or no irrigation. Over three months, about nine in a hundred without irrigation and eighteen in a hundred with irrigation had recurrence requiring another operation. That difference was statistically significant in this study. Functional outcomes and complication rates did not differ significantly. A larger Finnish trial followed patients for six months and found about eighteen reoperations in a hundred without irrigation and thirteen in a hundred with irrigation. It did not establish that omitting irrigation was noninferior. The new study also linked more air seen after surgery to recurrence in an exploratory analysis, without establishing that the air caused it. For neurosurgery services, the different results support a review of procedural details and local reoperation outcomes before changing technique.
+
+General surgery. About three hundred fifty appendectomy patients were analyzed in a randomized comparison of shorter and longer antibiotic strategies. For simple disease the shorter plan gave no postoperative antibiotics and the comparison gave up to a day. For complicated disease the shorter plan allowed up to a day and the longer plan used four days. The main ranking considered both clinical complications and exposure to antibiotics. The probability that the shorter plan had the more favorable ranking was eighty percent. This was a Bayesian estimate. The result for clinical outcomes alone was uncertain and the complicated subgroup was small. At discharge, confirm the operative diagnosis and adequacy of source control with the surgeon before deciding the plan. This study looked at treatment after surgery.
+
+Urology. Close to a hundred twenty people with urgency urinary leakage received an implant that stimulates the tibial nerve. The investigators activated it after healing in one group and left it inactive in the other. At four months active treatment reduced leakage by about two episodes a day relative to the inactive group, a statistically significant difference. A three-day diary showed complete continence in about one in four with active treatment and only a few in a hundred with the device off. Nine patients had superficial infections needing antibiotics, one had a severe medication-related allergic reaction, and one needed the implant removed when the wound opened. Both groups had the implant. Short follow-up and lack of blinding matter when discussing whether a procedure is worth the likely benefit for a particular patient.
+
+Oncology. About eight hundred patients with advanced or recurrent endometrial cancer after platinum chemotherapy and immunotherapy were assigned to sacituzumab tirumotecan or a chemotherapy chosen by their clinician. Median time until progression or death was about seven months with the antibody drug conjugate and four months with comparator chemotherapy. Median overall survival was about nineteen months versus twelve. Both differences were statistically significant. Severe adverse events occurred in about seven in ten treated patients versus about six in ten. There were three treatment-related deaths in each arm. This evidence can inform timely gynecologic oncology reassessment at progression, including a discussion of eligibility, access and the toxicity burden. The study addresses the treatment sequence tested, with uncertainty outside that population.
+
+Orthopedic sports medicine. About seventy people having a first repair of a full-thickness supraspinatus tear were randomized to usual rehabilitation with or without six additional sessions of psychologically informed physical therapy. At three months the activity-related pain score was about three with the added sessions and about four and a half with usual rehabilitation. The difference was statistically significant, and measured shoulder function also favored the added sessions at that point. Neither primary measure differed significantly at six months. Only fifty-five participants were analyzed at follow-up, and the usual care group did not get the same amount of extra contact. If fear or distress is interfering with activity, discussing those barriers with the therapist is one practical way to use the result. The trial did not establish a lasting advantage or better tendon healing.
+
+Addiction psychiatry. About thirty-three hundred medically underserved people who smoked and were referred for lung cancer screening took part in a four-group trial. In the group offered incentives for verified quitting in addition to counseling referral and free medication access, about nine in a hundred were still abstinent at six months. About five in a hundred quit with medication access and referral alone, and about four in a hundred with referral alone. Adding incentives improved sustained, biochemically confirmed abstinence by about four to five additional people per hundred. The improvement was statistically significant against both of those comparison programs. Providing access to free medication by itself did not produce a statistically significant increase in this implementation. That comparison measures how the program offered treatment. Patient-level decisions about cessation medication still rely on the broader evidence.
+
+For programs, the exercise is concrete. Decide who will enroll patients, who will follow them and how abstinence will be confirmed. An incentive belongs inside a treatment pathway that a patient can actually use. The study did not establish how much of the benefit persists beyond six months.
+
+Public health. The CDC closed the raw-oyster Salmonella investigation on December sixteenth. Compared with its previous update covered in this brief, the final tally added two cases and one state. It closed with thirty-nine known cases across seventeen states and nine known hospitalizations. No deaths were reported. About three in ten people whose status was known were hospitalized. The last recorded illness onset moved from November third to November sixth. The community message is to cook shellfish. Clinicians assessing gastrointestinal illness can still ask what was eaten, where and when. Surveillance counts represent identified cases.
+
+Medical humanities. A pediatrician writing about difficult conversations asks clinicians to seek permission before moving into the next topic. You might say, would it be all right if we talk about what we expect over the next few days? Then pause. If a family wants more time or a support person present, the conversation can start there. The author is describing a communication principle, with no measured treatment effect in the essay.
+
+Key Takeaways Review
+
+Start with diabetes because the next step is small enough to do today. At a visit for a person who uses insulin, ask what happened during the last severe low and who was nearby. If the person was unable to swallow safely or could not take carbohydrate, the guideline's rescue action is glucagon. Ask who can find the product, recognize the situation and use it. The device choice matters less if nobody knows where the device is kept. For a patient using basal insulin who remains above their individualized goals, review the barriers to day-to-day management and whether automated delivery fits their circumstances. On a patient-by-patient basis, separate a rescue plan from a longer-term technology decision.
+
+Tobacco treatment offers a change for a clinic or screening program. About four or five additional people in every hundred quit when incentives were added to an intervention that offered medication and cessation referrals. The absolute increase was modest, and sustained abstinence remained under one in ten. The finding matters because the program tested a confirmed outcome in a population often facing barriers to care. Make the handoff from screening referral to treatment easy to complete. If using incentives, design the verification and follow-up process along with the medication and counseling pathway.
+
+The oncology result gives a reason to connect someone with their treatment team promptly when disease progresses after platinum and checkpoint inhibition. The difference in median overall survival was about seven months. The severe adverse-event frequency was also higher. In a follow-up conversation, communicate both what the study found on survival and what it means for the patient's experience of treatment. The oncology team can apply the eligibility conditions and check actual access.
+
+The emergency case is a reminder to reexamine physiology when the story changes. After extubation, acute stridor and profound desaturation suggested a different airway problem despite apparent improvement in bronchospasm. Direct visualization revealed the mobile lesion. In urgent care and hospital transitions, a working diagnosis is useful as long as the new findings still fit. Escalate based on the change in airway findings and the patient's stability.
+
+Finally, ask people with serious illness where they want to start planning. Around seven in ten trial participants had a discussion or formal plan, but only around one in six added formal documentation. Ask who would speak for the person, what that person knows and whether the plan will be available if another team has to act. A medical humanities practice from today's edition fits into that same visit. Ask permission before the hardest part of the conversation, and let the patient or family respond before you go further.
+
+At your next insulin safety review, ask the patient and a support person to show where the prescribed glucagon is and explain when and how they would use it.
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 17 | V2 0 | V3 0 | V4 0. Sources range from indexed abstracts to selected full-text sections and official records. Some arm-specific safety results, confidence intervals and follow-up details were unavailable as noted. Comparable citation metadata were not verified for this issue. No independent clinical review was documented.
+Correction history: Initial release, December 17, 2026 (Eastern).
+Publication approval: AUTO-APPROVED
