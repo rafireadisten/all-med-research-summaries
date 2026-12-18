@@ -143,6 +143,13 @@ def run(root=ROOT, synth=None):
                   'provider':'ElevenLabs','publication_status':status}
         if status == 'draft':
             record['verification'] = item['verification']
+        if item.get('long_form') is True and target.is_file():
+            duration = mp3_duration(target)
+            maximum = float(item.get('max_duration_seconds', 3000))
+            if duration >= maximum:
+                raise ValueError(f'{ident}: duration {duration:.2f}s must be below {maximum:.2f}s')
+            record['duration_seconds'] = round(duration, 2)
+            record['narration_mode'] = 'monthly-composite'
         if records.get(ident, {}).get('fingerprint') == fingerprint and target.is_file():
             print('Already generated:', ident)
             if records[ident] != record:

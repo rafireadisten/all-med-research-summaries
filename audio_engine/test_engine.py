@@ -131,4 +131,10 @@ class Tests(unittest.TestCase):
             record = json.loads((root/'dist/audio/index.json').read_text())['monthly-2026-12']
             self.assertEqual(record['duration_seconds'], 2520.4)
             self.assertEqual(record['narration_mode'], 'monthly-composite')
-            self.assertGreater(synth.call_count, 1)
+            calls = synth.call_count
+            self.assertGreater(calls, 1)
+            run(root, synth)
+            record = json.loads((root/'dist/audio/index.json').read_text())['monthly-2026-12']
+            self.assertEqual(record['duration_seconds'], 2520.4)
+            self.assertEqual(record['narration_mode'], 'monthly-composite')
+            self.assertEqual(synth.call_count, calls)

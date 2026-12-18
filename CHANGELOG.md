@@ -1,5 +1,11 @@
 # All Medicine — Change log
 
+## 2026-12-18 — Monthly audio metadata regression repair
+
+- Restored the verified December monthly narration duration and monthly-composite mode after a later no-op audio run removed those fields from the audio index.
+- Updated the audio engine to revalidate existing long-form MP3 duration before preserving or repairing its index record, preventing future scheduled runs from hiding a verified monthly player.
+- Added a repeat-run regression test confirming that an existing monthly MP3 is not regenerated and retains its duration and narration mode.
+
 ## 2026-12-18 — December Monthly Research Review
 
 - Prepared the separate monthly edition covering December 1–17, with nine deduplicated section selections, clinical-only All Med Influence Scores, V1 source checks, exact quantitative findings, limitations, originating brief dates, and full publication disclosures.

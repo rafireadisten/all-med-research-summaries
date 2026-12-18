@@ -789,6 +789,8 @@
     "fingerprint": "a777d6d7a91e37689627ec5b821933f5a894d3690e773448a12ac9f05c995643",
     "source_sha256": "33cf96a8b5e5690ac72a1306f14a7a9dd1d418d14184d843df55fa172e4072ed",
     "provider": "ElevenLabs",
-    "publication_status": "reviewed"
+    "publication_status": "reviewed",
+    "duration_seconds": 2698.4,
+    "narration_mode": "monthly-composite"
   }
 }
