@@ -642,5 +642,32 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-17.txt",
   "audio": null
+},
+{
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 18, 2026",
+  "summary": "Structured sedative tapering, pediatric respiratory pathways, vedolizumab after first anti-TNF failure, rusfertide, and New York respiratory surveillance.",
+  "topics": [
+    "Primary care",
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Vascular surgery",
+    "Pulmonary medicine",
+    "Physical medicine and rehabilitation",
+    "Gastroenterology",
+    "Nephrology",
+    "Hematology",
+    "Orthopedics",
+    "Psychiatry",
+    "Public health",
+    "Health policy"
+  ],
+  "file": "briefs/2026-12-18.txt",
+  "audio": null
 }
 ];

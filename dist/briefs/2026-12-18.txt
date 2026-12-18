@@ -1,0 +1,368 @@
+# All Medicine Daily Brief — Friday, December 18, 2026
+Eastern edition | Evidence window: August 20 through December 18, 2026
+
+AI review disclosure: I used AI to check original abstracts, selected full-text methods, results and case passages, federal prescribing information and a New York State surveillance report. Per-item footers describe actual source access.
+
+Archive coverage: Read 51 of 51 indexed All Medicine texts, including combined, monthly and retrospective editions. Checked candidate identifiers, source URLs, normalized titles and related findings. Unindexed and private records were outside the comparison. The New York surveillance item cross-references December 16 and reports the subsequent dated reporting period.
+
+Listening length: 1631 main words and 331 recap and closing words. This edition is shorter than planned after applying the evidence, source-access and duplication thresholds.
+
+All Med Influence Score uses the site's clinical rubric. Comparable normalized citation data were unavailable and the clinical rubric carried full weight. Method: https://rafireadisten.github.io/all-med-research-summaries/how.html
+
+## 1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+### Primary care
+
+### Primary care
+
+### HYPE — A structured sedative taper in older adults
+OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Geriatrics | Subspecialty: Medication safety and deprescribing
+First publication or surveillance date: November 30, 2026 · Age and Ageing
+
+BLUF: A structured visit with shared decision-making and a gradual taper increased the chance of at least halving benzodiazepine receptor agonist exposure at six months.
+PICO-T: Population: Older patients taking benzodiazepine receptor agonists in Swiss primary care | Intervention: Shared decision-making, self-efficacy support and a taper plan | Control: Sham intervention | Outcomes: At least 50% daily dose reduction at six months, symptoms and safety | Trial type: Cluster-randomized trial
+Exact quantitative data: 130 patients enrolled through 46 GPs and 123 had dose data. The primary endpoint occurred in 23/38 (60.5%) versus 20/85 (23.5%), raw difference 37.0 percentage points (95% CI 17.1–56.9, P<.001), reported NNT 2.70. Adjusted OR 7.47 (95% CI 1.71–32.7, P=.008). Falls, fractures, deaths, cognition, mood, sleep and quality of life did not differ significantly.
+Approximate quantitative data: About 61 versus 24 in 100 halved their doses, or roughly one additional patient per three offered the structured program.
+Quantitative clinical recall: In about 130 older patients, a structured taper helped about six in ten halve their dose by six months versus about one in four with the comparator.
+Practice implications and limitations: At a chronic sedative review, agree on goals and a gradual individualized taper with follow-up for insomnia, anxiety and withdrawal. Dose reduction was GP-reported and the sample cannot exclude uncommon harms or establish long-term safety.
+All Med Influence Score: 8.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43138491/
+Verification: V1 | Source access: Indexed original abstract and publication metadata | References: https://pubmed.ncbi.nlm.nih.gov/43138491/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+### New York safety-net primary care — Community health worker support in prediabetes
+OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Preventive Medicine | Subspecialty: Diabetes prevention
+First publication or surveillance date: October 30, 2026 · PLOS One
+
+BLUF: This year-long coaching model increased contact with care but did not demonstrate prevention of diabetes. Define what a local program is intended to achieve and track that outcome.
+PICO-T: Population: Adults aged 18–75 with HbA1c 5.7–6.4% at Manhattan VA or Bellevue primary care | Intervention: 12 months of community health worker coaching, education and referral | Control: Usual care | Outcomes: Incident type 2 diabetes through up to six months after the intervention, risk factors and utilization | Trial type: Pragmatic cluster-randomized trial
+Exact quantitative data: 14 teams randomized. Among 728 intervention recipients and 1,781 selected controls, diabetes was recorded in 43 (5.9%) versus 76 (4.3%), difference +1.6 percentage points (95% CI −3.68 to 4.10). Primary care encounters 77.6% versus 62.5%, ED encounters 35.0% versus 29.1%. HbA1c, weight, BP and lipids did not differ significantly. Hospitalization was uncommon and similar.
+Approximate quantitative data: About 6 versus 4 diabetes diagnoses per 100, with uncertainty in both directions. About 15 more patients per 100 had primary care contact. No defensible prevention NNT.
+Quantitative clinical recall: Across 14 New York primary care teams, the tested program increased visits but did not establish a reduction in diabetes incidence.
+Practice implications and limitations: Measure both participation and clinical outcomes when implementing a coaching program, and preserve access to structured diabetes prevention. Recruitment differed between groups and clinical events were infrequent.
+All Med Influence Score: 7.8/10
+Direct references: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361464
+Verification: V1 | Source access: Publisher date, methods, enrollment flow and selected results | References: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361464 | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+### Hospital Medicine Update
+
+### Pediatrics — Respiratory care pathways in general hospitals
+INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Hospital Medicine | Subspecialty: Pediatric inpatient care
+First publication or surveillance date: October 1, 2026 · Pediatrics
+
+BLUF: A bundle of order sets, audit and feedback, and mentoring improved adherence to evidence-based respiratory care for hospitalized children.
+PICO-T: Population: Children admitted with asthma, pneumonia or bronchiolitis in U.S. general hospitals | Intervention: Three respiratory pathways with implementation support | Control: Waitlist hospitals | Outcomes: Seven-practice adherence composite, ICU transfer, length of stay and 30-day readmission or ED revisit | Trial type: Pragmatic cluster-randomized trial
+Exact quantitative data: 43 hospitals randomized and 11,760 admissions analyzed. Adjusted absolute improvement in adherence 9.9 percentage points (95% CI 7.4–12.4), with significant improvement in four of seven practices. ICU transfer adjusted OR 0.69 (95% CI 0.54–0.89). Length of stay and 30-day return did not differ significantly. Absolute ICU-transfer risks and event-specific harms were not verified.
+Approximate quantitative data: About 10 percentage points more adherence and about one-third lower odds of ICU transfer. No valid absolute NNT for transfer from the checked data.
+Quantitative clinical recall: Across nearly 12,000 pediatric admissions, supported pathways improved adherence by about 10 points, with fewer ICU transfers in the adjusted analysis.
+Practice implications and limitations: General hospitals can pair order sets with feedback and local mentoring when updating common pediatric admission pathways. The intervention was a bundle. ICU transfer was secondary and can depend on local thresholds.
+All Med Influence Score: 8.4/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42815921/ | https://publications.aap.org/pediatrics/article/158/5/e2026076299/210623/Implementing-Respiratory-Illness-Care-Pathways-in
+Verification: V1 | Source access: Indexed abstract and publisher online date | References: https://pubmed.ncbi.nlm.nih.gov/42815921/ | https://publications.aap.org/pediatrics/article/158/5/e2026076299/210623/Implementing-Respiratory-Illness-Care-Pathways-in | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+Coverage: One Hospital Medicine selection qualified. The general medicine mix was two outpatient to one inpatient. The other candidates either overlapped prior editions or lacked sufficient evidence for inclusion.
+
+## 2. Emergency Medicine
+
+### Daily Emergency Medicine Case Review — Tamponade after pacemaker placement
+CROSS-SETTING · EDUCATIONAL CASE REPORT
+General specialty: Emergency Medicine | Subspecialty: Cardiovascular emergencies
+First publication or surveillance date: September 20, 2026 · Clinical Practice and Cases in Emergency Medicine
+
+BLUF: In shock four days after pacemaker placement, bedside echocardiography revealed tamponade despite unrevealing device interrogation and chest radiography.
+PICO-T: Not applicable — case report
+Exact quantitative data: N=1. A 66-year-old woman taking oral anticoagulation presented with weakness, nausea, profound hypotension and rapid atrial fibrillation. Bedside ultrasound showed a large effusion, right-sided chamber collapse and a plethoric inferior vena cava. Initial drainage of 400 mL of bloody fluid improved hemodynamics. Imaging showed approximately 2 mm of right atrial lead protrusion, the suspected source. About 1.2 L total was drained before removal on hospital day 4. The specialist team did not revise the lead and she was discharged stable after resumption of anticoagulation.
+Approximate quantitative data: About four days elapsed from implant to shock. Roughly 400 mL was removed during initial stabilization, with about a liter in total during admission.
+Quantitative clinical recall: In this one case, shock four days after pacemaker implantation persisted despite normal device interrogation and improved promptly after 400 mL drainage.
+Practice implications and limitations: Shock after recent device placement warrants consideration of tamponade alongside arrhythmia, bleeding, pulmonary embolism and other causes. Early bedside imaging can redirect emergency evaluation. Lead management and anticoagulation in this patient do not establish a general protocol.
+All Med Influence Score: 6.1/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43014387/ | https://escholarship.org/content/qt3cw2c4rb/qt3cw2c4rb.pdf | https://pmc.ncbi.nlm.nih.gov/articles/PMC13754503/
+Verification: V1 | Source access: Original abstract and case report PDF presentation, online date, interventions and disposition | References: https://pubmed.ncbi.nlm.nih.gov/43014387/ | https://escholarship.org/content/qt3cw2c4rb/qt3cw2c4rb.pdf | https://pmc.ncbi.nlm.nih.gov/articles/PMC13754503/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## 3. Cardiology Research
+
+### Drug-coated balloons versus drug-eluting stents in de novo coronary disease
+CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Interventional cardiology
+First publication or surveillance date: December 10, 2026 · American Journal of Cardiology
+
+BLUF: Pooled randomized evidence found a lower major bleeding risk with a balloon-based strategy, with uncertainty around the primary device-oriented efficacy outcome.
+PICO-T: Population: Adults undergoing PCI for de novo coronary disease | Intervention: Drug-coated balloon strategy, with bailout stenting where indicated | Control: Second-generation drug-eluting stent strategy | Outcomes: Device-oriented composite, major bleeding and individual events over weighted follow-up 24.9 months | Trial type: Random-effects meta-analysis of randomized trials
+Exact quantitative data: Nine trials, N=7,405. Device-oriented composite RR 1.12 (95% CI 0.84–1.50). Major bleeding RR 0.65 (0.43–0.98). All-cause death RR 1.05 (0.81–1.37), cardiovascular death 1.06 (0.75–1.49), MI 0.91 (0.70–1.18), vessel thrombosis 0.50 (0.21–1.22) and target-lesion revascularization 1.30 (0.59–2.84). Pooled absolute risks were not verified.
+Approximate quantitative data: About 7,400 patients with about two years of weighted follow-up. Major bleeding risk was about one-third lower in relative terms. A pooled absolute NNT was not derived.
+Quantitative clinical recall: Across nine trials and about 7,400 patients, a balloon-based strategy showed about one-third lower relative major bleeding risk, with an inconclusive primary composite.
+Practice implications and limitations: For selected patients with heightened bleeding risk, discuss lesion suitability and antiplatelet strategy with interventional cardiology. The interval for the primary composite permits meaningful benefit or harm. Devices and bailout protocols varied.
+All Med Influence Score: 8.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43166781/
+Verification: V1 | Source access: Original indexed meta-analysis abstract and online date | References: https://pubmed.ncbi.nlm.nih.gov/43166781/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## 4. Intensive Care Research
+
+### Critical Care Update — Imaging-guided postural drainage during ventilation
+INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Mechanical ventilation
+First publication or surveillance date: December 1, 2026 · Journal of Nursing Research
+
+BLUF: Imaging-guided positioning for drainage shortened reported ventilation duration in one randomized trial. The adjusted ICU-length-of-stay comparison was inconclusive.
+PICO-T: Population: Mechanically ventilated ICU patients | Intervention: Nursing-led position changes guided by pulmonary infection location on imaging | Control: Routine positioning | Outcomes: Ventilation duration, oxygenation, length of stay and 28-day mortality | Trial type: Randomized controlled trial
+Exact quantitative data: N=384. Median ventilation duration 7 versus 9 days (P<.05). PaO₂/FiO₂ differed at three reported assessment points (P<.001). Mean ICU stay 12.3 versus 13.4 days, with no statistically significant difference after adjustment. No between-group difference in 28-day mortality was reported. Arm-specific mortality counts and adverse-event rates were not verified.
+Approximate quantitative data: Two fewer median ventilation days. The crude ICU-stay difference was about one day and was not significant after adjustment.
+Quantitative clinical recall: In about 380 ventilated patients, imaging-guided drainage was associated with seven versus nine median ventilation days, without an established mortality benefit.
+Practice implications and limitations: Teams considering adoption can review reproducibility, positioning tolerance and ventilator-liberation criteria locally. The abstract did not establish the size or precision of mortality and harm effects.
+All Med Influence Score: 7.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42993667/
+Verification: V1 | Source access: Original indexed abstract and online date | References: https://pubmed.ncbi.nlm.nih.gov/42993667/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## 5. Diabetes Research
+
+### A diabetes-trained psychologist for adults with type 1 diabetes
+OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Diabetes management
+First publication or surveillance date: November 20, 2026 · Diabetes Care
+
+BLUF: Specialized psychological care reduced diabetes distress and improved treatment satisfaction. It did not establish a one-year HbA1c benefit.
+PICO-T: Population: Adults with type 1 diabetes and elevated HbA1c | Intervention: Access to a diabetes-educated psychologist alongside diabetes care | Control: Conventional care | Outcomes: HbA1c, diabetes distress, treatment satisfaction and quality of life at 52 weeks | Trial type: Multicenter open-label randomized trial
+Exact quantitative data: N=151, baseline mean HbA1c 9.2%. Median 9 sessions (IQR 7–11). HbA1c fell 0.58 percentage points versus 0.36, adjusted difference −0.2 (95% CI −0.6 to 0.2, P=.31). Distress difference −0.2 (−0.4 to −0.03, P=.040), satisfaction +3.5 (1.3–5.6, P=.004), quality of life +0.3 (−0.1 to 0.7, P=.15). Comparative adverse-event counts were not verified.
+Approximate quantitative data: About a half-point versus a third-point fall in HbA1c, with no significant adjusted difference. Participants typically attended about nine sessions.
+Quantitative clinical recall: In about 150 adults, specialized psychological support improved distress and satisfaction, with no demonstrated HbA1c advantage at one year.
+Practice implications and limitations: Offer referral for distress when appropriate and set a psychosocial goal. Continue reviewing insulin use and glucose data separately. Secondary outcomes were subjective, and participants knew their assignment.
+All Med Influence Score: 7.9/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43062372/ | https://diabetesjournals.org/care/article/doi/10.2337/dc26-1843/172983/The-Effect-of-a-Diabetes-Educated-Psychologist-on
+Verification: V1 | Source access: Publisher and PubMed original abstracts and first online date | References: https://pubmed.ncbi.nlm.nih.gov/43062372/ | https://diabetesjournals.org/care/article/doi/10.2337/dc26-1843/172983/The-Effect-of-a-Diabetes-Educated-Psychologist-on | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## Vascular Surgery Research
+
+### Carotid endarterectomy in selected symptomatic near-occlusion
+INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Vascular Surgery | Subspecialty: Carotid disease
+First publication or surveillance date: November 18, 2026 · Annals of Vascular Surgery
+
+BLUF: Selected symptomatic near-occlusion patients underwent eversion endarterectomy with low observed perioperative stroke rates. The study informs procedural counseling when intervention is already being considered.
+PICO-T: Population: Symptomatic patients undergoing carotid endarterectomy | Intervention: Near-occlusion anatomy among operated patients | Control: Operated patients with symptomatic non-near-occlusion stenosis | Outcomes: Perioperative stroke, myocardial injury and procedural complications | Trial type: Retrospective propensity-matched cohort
+Exact quantitative data: 1,321 operations, 85 near-occlusions. Matched N=255 (85 vs 170). Perioperative stroke 1.2% versus 2.4%. Myocardial injury 2.4% each (P>.9), hyperperfusion syndrome 13% versus 14% (P>.9), cranial nerve injury 5.9% versus 4.1% (P=.5), surgical revision 7.1% versus 5.9% (P=.7), postoperative bleeding 5.9% versus 5.3% (P>.9).
+Approximate quantitative data: About one versus two perioperative strokes per 100 selected surgical patients. Hyperperfusion syndrome affected roughly one in seven in both groups. No causal NNT.
+Quantitative clinical recall: Among roughly 250 matched operations, near-occlusion patients had about a 1% observed perioperative stroke rate, with limited comparative precision.
+Practice implications and limitations: Clarify anatomy and discuss these observed procedural risks with the vascular team. There was no medical-management comparator. Selection, small numbers and residual confounding limit the result. December 16 covered timing of revascularization. This study addresses near-occlusion anatomy.
+All Med Influence Score: 7.2/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43045010/
+Verification: V1 | Source access: Indexed original abstract and online date | References: https://pubmed.ncbi.nlm.nih.gov/43045010/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## Pulmonary Research
+
+### Interval versus continuous training for fibrotic interstitial lung disease
+OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Pulmonary Medicine | Subspecialty: Interstitial lung disease
+First publication or surveillance date: September 10, 2026 · American Journal of Respiratory and Critical Care Medicine
+
+BLUF: Interval training did not outperform work-matched moderate continuous training. It gives programs a supervised alternative for selected patients who prefer it or tolerate it better.
+PICO-T: Population: Adults with fibrotic ILD stratified by exertional saturation below versus at least 90% | Intervention: Interval cycling in eight-week pulmonary rehabilitation | Control: Work-matched continuous cycling | Outcomes: Cycle endurance, six-minute walk, symptoms and safety after rehabilitation and at six months | Trial type: Randomized trial
+Exact quantitative data: N=131. Between-arm difference in change in cycle endurance −63 seconds (95% CI −195 to 68). Six-minute walk difference +4 m (−20 to 28). No adverse events were reported in either group and no statistically significant difference was found in the secondary outcomes. Completion was similar.
+Approximate quantitative data: About one minute lower estimated endurance improvement with intervals, with uncertainty in both directions. Walking differed by about four meters between programs.
+Quantitative clinical recall: In about 130 people with fibrotic ILD, intervals did not significantly improve endurance versus continuous training in supervised rehabilitation.
+Practice implications and limitations: Refer appropriate patients to pulmonary rehabilitation and discuss pacing and monitored exertional desaturation. The study was not designed to establish equivalence or rule out rare harms.
+All Med Influence Score: 7.9/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42720586/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC13808757/ | https://academic.oup.com/ajrccm/article/212/12/3011/8789978
+Verification: V1 | Source access: Indexed original manuscript abstract and publisher online-date record | References: https://pubmed.ncbi.nlm.nih.gov/42720586/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC13808757/ | https://academic.oup.com/ajrccm/article/212/12/3011/8789978 | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## Physical Medicine and Rehabilitation
+
+### Intensive task practice for chronic stroke
+OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Rehabilitation Medicine | Subspecialty: Stroke rehabilitation
+First publication or surveillance date: October 31, 2026 · Annals of Physical and Rehabilitation Medicine
+
+BLUF: An intensive task-specific program improved use of both hands in a small chronic stroke trial. The comparison combined a different program with a substantially higher therapy dose.
+PICO-T: Population: Adults with chronic hemiparetic stroke | Intervention: Two-week HABIT-ILE program, 50 hours | Control: Usual rehabilitation, mean 4 hours 36 minutes in two weeks | Outcomes: Adult Assisting Hand Assessment–Stroke, function and participation after training and at three months | Trial type: Randomized trial
+Exact quantitative data: N=46. Intervention-arm Assisting Hand Assessment gains reported as +6.24% of logits at two weeks and +7.05% at three months, with a significant between-group result. COPM performance and satisfaction P<.001. No significant between-arm lower-limb differences were seen. Control-arm primary changes, CIs and comparative harms were not verified from the abstract.
+Approximate quantitative data: Roughly 50 versus 5 hours delivered over two weeks, with a gain of about 7% of logits on the intervention group’s assisting-hand measure at three months.
+Quantitative clinical recall: In about 45 adults with chronic stroke, intensive training improved bimanual use through three months, with no established lower-limb benefit.
+Practice implications and limitations: Discuss goal-directed practice if hand use remains a priority months after stroke. The study was small and does not separate time in therapy from the specific program. This is a different population from the prior pediatric cerebral palsy HABIT-ILE review.
+All Med Influence Score: 7.3/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42966330/
+Verification: V1 | Source access: Indexed original abstract and first online date | References: https://pubmed.ncbi.nlm.nih.gov/42966330/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## Gastroenterology Research
+
+### EFFICACI — Vedolizumab after failure of a first subcutaneous anti-TNF
+OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Gastroenterology | Subspecialty: Inflammatory bowel disease
+First publication or surveillance date: December 3, 2026 · The Lancet Gastroenterology & Hepatology
+
+BLUF: In active ulcerative colitis after one subcutaneous anti-TNF failed, switching to vedolizumab improved steroid-free remission at 14 weeks versus switching to infliximab.
+PICO-T: Population: Adults aged 18–75 with left-sided or extensive UC, Mayo ≥6 and endoscopy subscore ≥2, after at least eight weeks of adalimumab or golimumab with inadequate response | Intervention: IV vedolizumab | Control: IV infliximab | Outcomes: Steroid-free remission at week 14, plus safety through the 54-week study | Trial type: Multicenter double-blind randomized induction trial with open-label extension
+Exact quantitative data: N=151 across 18 centers (78 vedolizumab and 73 infliximab). Remission required total Mayo ≤2 with no item >1, including endoscopy. At week 14 remission occurred in 26/78 (33%) versus 13/73 (18%), risk difference 16 percentage points (95% CI 2–29, P=.029). Any adverse event during blinded induction 56/78 (72%) versus 52/73 (71%). Across the entire study 69/78 (88%) versus 63/73 (86%), with no new safety signals or deaths.
+Approximate quantitative data: About one-third versus one in six reached steroid-free remission. Calculated NNT about 7 at week 14 using the published risk difference and rounding up.
+Quantitative clinical recall: Among about 150 patients after a first subcutaneous anti-TNF failed, vedolizumab yielded about 16 additional steroid-free remissions per 100 by week 14.
+Practice implications and limitations: Coordinate reassessment once an adequate first course has failed, including confirmation of active colitis and distinguishing inadequate response from intolerance. This trial does not rank other classes or establish the best sequence after multiple biologics. The December 14 VERDICT study evaluated treatment targets, a separate decision.
+All Med Influence Score: 8.7/10
+Direct references: https://www.sciencedirect.com/science/article/pii/S2468125326002773 | https://pubmed.ncbi.nlm.nih.gov/43132088/
+Verification: V1 | Source access: Publisher online date and original abstract methods, effects and safety; PubMed bibliographic record | References: https://www.sciencedirect.com/science/article/pii/S2468125326002773 | https://pubmed.ncbi.nlm.nih.gov/43132088/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## Daily Nephrology Update
+
+### AHA Circulation — ISCHEMIA-CKD EXTEND
+CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Nephrology | Subspecialty: Cardiorenal care
+First publication or surveillance date: November 7, 2026 · Circulation
+
+BLUF: Eight-year follow-up did not establish a survival advantage for routine initial angiography and possible revascularization in stable coronary disease with advanced CKD.
+PICO-T: Population: Stable coronary disease with at least moderate ischemia and advanced CKD | Intervention: Initial angiography and feasible revascularization plus guideline-directed medical therapy | Control: Initial medical therapy, reserving angiography for treatment failure | Outcomes: All-cause and cardiovascular mortality, median follow-up eight years | Trial type: Extended follow-up of a randomized trial
+Exact quantitative data: N=777 (388 invasive, 389 conservative), with 429 deaths and 95% vital-status retention among survivors. Estimated eight-year all-cause mortality 57.4% versus 56.8%, adjusted HR 1.05 (95% CI 0.87–1.28). Cardiovascular mortality 40.3% versus 38.4%, HR 1.06 (0.84–1.34). Restricted mean survival 1,941 versus 1,990 days, adjusted difference −99 days (95% interval −245 to 46). Extended follow-up primarily ascertained vital status.
+Approximate quantitative data: A little under six in ten died over eight years in either strategy. The absolute mortality estimate differed by about one percentage point or less. A survival NNT was not established.
+Quantitative clinical recall: In nearly 800 adults with advanced CKD and stable ischemia, mortality was about 57% with either initial strategy over eight years.
+Practice implications and limitations: Discuss symptoms, procedural risk and patient goals with cardiology and nephrology when considering elective angiography. Acute coronary syndromes and the need to address refractory symptoms require separate decisions. This long-term analysis does not settle benefit for every symptom or subgroup.
+All Med Influence Score: 8.8/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42998238/
+Verification: V1 | Source access: Original indexed abstract, online date and extended mortality results | References: https://pubmed.ncbi.nlm.nih.gov/42998238/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## Hematology Research
+
+### VERIFY — Rusfertide for phlebotomy-dependent polycythemia vera
+OUTPATIENT · PRACTICE-CHANGING FOR SPECIALIST DISCUSSION
+General specialty: Hematology | Subspecialty: Myeloproliferative neoplasms
+First publication or surveillance date: October 13, 2026 · Journal of Clinical Oncology
+
+BLUF: Adding rusfertide improved hematocrit control and reduced phlebotomy burden. The FDA approved it for adults with polycythemia vera in August 2026.
+PICO-T: Population: Adults with polycythemia vera requiring frequent phlebotomy despite standard care | Intervention: Rusfertide plus standard therapy | Control: Placebo plus standard therapy | Outcomes: No eligibility for phlebotomy during weeks 20–32, number of phlebotomies and hematocrit <45% through week 32 | Trial type: Phase 3 double-blind randomized trial
+Exact quantitative data: N=293 (147 versus 146). Primary response 113/147 (77%) versus 48/146 (33%), P<.0001. Mean phlebotomies 0.5±1.2 versus 1.8±1.5, P<.0001. Hematocrit <45% maintained in 92/147 (63%) versus 21/146 (14%), P<.0001. Fatigue and symptom scores improved (P=.0252 and .0240). In the blinded safety population, injection-site reactions affected 81/145 (56%) versus 48/146 (33%), serious adverse events 5/145 (3%) versus 7/146 (5%), with no deaths. Label adverse reactions included anemia (16% versus 4.1%) and thrombocytosis (8% versus 0.7%). FDA warns about new or worsening thrombocytosis, injection-site reactions and embryo-fetal toxicity, and calls for CBC monitoring every 2–4 weeks after initiation and during dose changes, or as indicated.
+Approximate quantitative data: About 77 versus 33 in 100 met the response definition, a 44-point gain. Calculated NNT about 3 over the response window. Average phlebotomy burden dropped by about one to two procedures over 32 weeks. The absolute difference in labeled thrombocytosis was about 7 points.
+Quantitative clinical recall: In about 300 phlebotomy-dependent patients, three-quarters on rusfertide versus one-third on placebo avoided meeting phlebotomy criteria during weeks 20–32.
+Practice implications and limitations: Review phlebotomy frequency and hematocrit trends and refer persistent treatment burden to hematology. Match any use to the label and monitoring advice. The efficacy endpoint measured phlebotomy eligibility. Thrombosis and long-term cancer outcomes were not established.
+All Med Influence Score: 8.8/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42868322/ | https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-its-kind-polycythemia-vera-rare-blood-disorder | https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220605Orig1s000lbl.pdf | https://pmc.ncbi.nlm.nih.gov/articles/PMC13850800/
+Verification: V1 | Source access: Original trial abstract and selected safety table, first online date, FDA approval and prescribing information | References: https://pubmed.ncbi.nlm.nih.gov/42868322/ | https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-its-kind-polycythemia-vera-rare-blood-disorder | https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220605Orig1s000lbl.pdf | https://pmc.ncbi.nlm.nih.gov/articles/PMC13850800/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## Orthopedic Trauma Surgery
+
+### Surgical approach for arthroplasty after displaced femoral neck fracture
+CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Orthopedics | Subspecialty: Hip fracture surgery
+First publication or surveillance date: November 24, 2026 · Bone & Joint Open
+
+BLUF: In a secondary observational analysis, posterior approach was associated with greater instability-related treatment and better reported one-year symptoms in selected patients.
+PICO-T: Population: Adults aged 50 or older undergoing arthroplasty for a displaced femoral neck fracture | Intervention: Posterior surgical approach | Control: Anterolateral or lateral approach | Outcomes: Dislocation treatment, reoperation and one-year WOMAC outcomes | Trial type: Propensity-matched observational analysis of a randomized trial cohort
+Exact quantitative data: 1,306 eligible, 790 matched (395 each). In the unmatched group, dislocation treatment 6.5% versus 2.4% (P=.001), reoperation 10.7% versus 7.1% (P=.030) and overall hip complications 16.5% versus 18.0% (P=.500), posterior versus other. Matched analysis favored posterior approach on WOMAC pain, stiffness and function and found more treatment for dislocation. In the posterior group, total versus hemiarthroplasty was associated with instability reoperations, OR 2.05 (95% CI 1.05–4.01).
+Approximate quantitative data: About seven versus two treated dislocations per 100 in the unmatched comparison. Four additional events per 100 is a crude association, so a causal NNH is inappropriate.
+Quantitative clinical recall: In nearly 800 matched hip-fracture patients, the posterior approach traded better reported symptom scores for more treatment for dislocation.
+Practice implications and limitations: Discuss stability and each patient’s mobility and functional goals when choosing the approach. The parent trial randomized implant type. Surgical approach was not randomized and treatment selection can account for some observed differences.
+All Med Influence Score: 7.6/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43075676/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC13794045/
+Verification: V1 | Source access: Original indexed abstract and date, selected manuscript results and matched analysis | References: https://pubmed.ncbi.nlm.nih.gov/43075676/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC13794045/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## Daily Psychiatry Update
+
+### Choosing an antidepressant for sustained response
+OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Psychiatry | Subspecialty: Mood disorders
+First publication or surveillance date: November 10, 2026 · The Lancet Psychiatry
+
+BLUF: A network meta-analysis found higher odds of sustained response and lower odds of all-cause discontinuation for escitalopram and duloxetine versus fluoxetine in head-to-head continuation studies. Certainty limits the ranking.
+PICO-T: Population: Adults with major depressive disorder in double-blind trials | Intervention: Individual antidepressant monotherapy | Control: Active antidepressant or placebo depending on trial design | Outcomes: Sustained response and all-cause discontinuation across trial-specific follow-up | Trial type: Systematic review and network meta-analysis
+Exact quantitative data: 115 studies and N=30,428 overall. Head-to-head continuation and continuation-extension subset 35 studies, N=9,888. Sustained response versus fluoxetine: escitalopram OR 1.62 (95% CI 1.21–2.18), duloxetine 1.57 (1.08–2.26), agomelatine 1.40 (1.06–1.85). Discontinuation ORs 0.60 (0.43–0.83) for escitalopram and 0.64 (0.44–0.95) for duloxetine versus fluoxetine. High risk of bias in 19/35 (54%). Comparative absolute rates and a common follow-up horizon were not verified.
+Approximate quantitative data: Roughly 30,000 participants across the review and 10,000 in the head-to-head continuation subset. Selected drugs had roughly 60% higher odds of sustained response than fluoxetine. This is an odds comparison. No absolute NNT was calculated.
+Quantitative clinical recall: Across about 10,000 head-to-head continuation participants, escitalopram and duloxetine sustained response more often and had lower dropout odds than fluoxetine, with important uncertainty about ranking.
+Practice implications and limitations: When initiating treatment, ask which adverse effects and practical barriers could compromise continuation, alongside prior response and comorbidities. Do not switch a stable responder solely because of this pooled ranking. Trial definitions and duration varied, and all-cause discontinuation does not identify a specific adverse effect.
+All Med Influence Score: 8.1/10
+Direct references: https://www.sciencedirect.com/science/article/pii/S2215036626003263 | https://pubmed.ncbi.nlm.nih.gov/43008763/
+Verification: V1 | Source access: Indexed original date, publisher abstract and selected methods and result passages | References: https://www.sciencedirect.com/science/article/pii/S2215036626003263 | https://pubmed.ncbi.nlm.nih.gov/43008763/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## New York State Public Health Surveillance
+
+### NYSDOH — Respiratory surveillance through December 5
+CROSS-SETTING · OFFICIAL SURVEILLANCE UPDATE
+General specialty: Public Health | Subspecialty: Respiratory surveillance
+First publication or surveillance date: Week ending December 5, 2026 · New York State Department of Health
+
+BLUF: The latest statewide report I could verify adds a week beyond the November 28 data covered December 16. Influenza hospitalizations rose 19% and COVID-19 hospitalizations rose 33% versus the prior week.
+PICO-T: Not applicable — state surveillance bulletin
+Exact quantitative data: Influenza cases 20,172 versus 19,293 (+5%) and hospitalizations 1,859 versus 1,558 (+19%). COVID-19 cases 5,016 versus 4,174 (+20%) and hospitalizations 635 versus 479 (+33%). RSV cases 1,563 versus 1,167 (+34%) and hospitalizations 146 versus 113 (+29%). The latest table uses updated prior-week counts. The bulletin lists widespread influenza and COVID-19 activity across 62 counties, with RSV reported in 44 counties.
+Approximate quantitative data: About 20,000 confirmed influenza cases and 1,900 influenza hospitalizations. COVID-19 hospitalizations rose by roughly one-third and RSV hospitalizations by close to one-third.
+Quantitative clinical recall: In the week ending December 5, influenza admissions increased by about one-fifth and COVID-19 admissions by about one-third across New York.
+Practice implications and limitations: Hudson Valley practices can maintain low-friction symptom triage for high-risk patients and use region-specific data for local planning. These are provisional statewide counts, and testing and reporting vary. The official source checked did not provide a verified December 12 update.
+Direct references: https://healthweb-back.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2026-2027/docs/current_respiratory_report.pdf | https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-16.txt
+Verification: V1 | Source access: Official statewide report, first-page tables and geographic activity, plus December 16 archive for comparison | References: https://healthweb-back.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2026-2027/docs/current_respiratory_report.pdf | https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/briefs/2026-12-16.txt | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+## Health Systems and Health Policy Research
+
+### JAMA Internal Medicine — Reducing low-value care in Virginia
+CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Health Systems and Health Policy | Subspecialty: Quality improvement
+First publication or surveillance date: November 9, 2026 · JAMA Internal Medicine
+
+BLUF: A statewide, clinician-led effort was associated with a modest reduction in patients receiving a low-value service. Measured harms and spending on the targeted services did not significantly change.
+PICO-T: Population: Claims from about 4.5 million patients and 17,223 clinicians in Virginia | Intervention: Participation in Smarter Care Virginia | Control: Clinicians and patients outside participating settings | Outcomes: Nine low-value services, adverse events and spending, comparing 2019 with 2021–2022 | Trial type: Observational difference-in-differences quality improvement study
+Exact quantitative data: 7,222 intervention and 10,001 control clinicians. Receipt of ≥1 low-value service declined from 10.5% to 8.5% in the intervention group and 10.7% to 9.1% in controls. Estimated absolute effect −1.1 percentage points (95% CI −2.1 to −0.1, P=.04), 10.4% relative reduction. Adverse-event estimate reported as +0.03 percentage points (95% CI −0.02 to 0.03, P=.84). Spending difference $0.33 (95% CI −$3.43 to $4.11).
+Approximate quantitative data: About one fewer person per 100 received a measured low-value service. No detected change in measured spending or harms. A causal NNT is inappropriate.
+Quantitative clinical recall: Across about 4.5 million patients, the initiative was associated with about one percentage point fewer receiving measured low-value care.
+Practice implications and limitations: Health systems can target specific services, measure use and track balancing outcomes. Administrative claims and concurrent changes limit causal interpretation. A small reduction in measured overuse cannot be assumed to yield savings.
+All Med Influence Score: 8.0/10
+Direct references: https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2856159 | https://pubmed.ncbi.nlm.nih.gov/43002436/
+Verification: V1 | Source access: Indexed original JAMA abstract and date, patient and clinician counts and estimates | References: https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2856159 | https://pubmed.ncbi.nlm.nih.gov/43002436/ | Review date: 2026-12-18 (Eastern) | Reviewer type: AI source reviewer
+
+### Key Takeaways Review
+
+- Make sedative deprescribing a planned visit. In HYPE about 61% versus 24% halved their dose over six months. Agree on a gradual taper and follow-up.
+- After adequate adalimumab or golimumab fails in active ulcerative colitis, bring the next biologic decision back to gastroenterology. EFFICACI found 33% versus 18% steroid-free remission at week 14 with vedolizumab versus infliximab.
+- In stable coronary ischemia with advanced CKD, ISCHEMIA-CKD EXTEND found roughly 57% eight-year mortality with either initial strategy. Incorporate symptoms and patient goals when considering elective angiography.
+- Shock shortly after pacemaker placement can have a mechanical cause despite apparently normal interrogation. The emergency case turned on bedside echocardiography.
+- During rising respiratory admissions, preserve easy access to symptom triage for higher-risk New Yorkers. The latest state data verified here are through December 5.
+
+Closing action: At the next chronic sedative review with an older adult, agree on a gradual taper if appropriate and book a follow-up to assess withdrawal, sleep and function.
+
+BEGIN AUDIO NARRATION
+All Medicine for Friday, December eighteenth, twenty twenty-six. I used AI to review original article abstracts, selected article text, federal prescribing information and an official state surveillance report. The written edition gives the scope for each review.
+
+The HYPE study enrolled about one hundred thirty older adults through Swiss family practices. A structured visit with shared decision-making, support and a taper plan helped about six in ten halve their daily sedative dose by six months. About one in four reached that mark with the comparison intervention. The difference was statistically significant. The trial detected no significant difference in falls, fractures, deaths, sleep or quality of life, and it was too small to exclude uncommon harms. At a routine medication review, ask what the patient still gets from the drug and what makes it difficult to taper. Agree on a gradual schedule and a follow-up for symptoms.
+
+Fourteen primary care teams at two New York safety-net sites tested a year of community health worker support for people with prediabetes. About twenty-five hundred participants were represented in the intervention and comparison groups. Roughly six in a hundred in the intervention group and four in a hundred in usual care developed diabetes. The difference was not statistically significant. More people had primary care and emergency visits. This program can improve contact, but its clinical prevention effect remains uncertain. If your practice uses coaching, decide whether you are measuring reach, participation or diabetes prevention and track each outcome separately.
+
+In hospital medicine, forty-three general hospitals studied three pediatric respiratory pathways covering asthma, pneumonia and bronchiolitis. Nearly twelve thousand admissions were analyzed. Adherence improved by about ten percentage points and the result was statistically significant. The adjusted odds of an intensive care transfer were about a third lower, a statistically significant secondary result. Length of stay and thirty-day return visits did not improve significantly. If you maintain admission order sets, consider how staff will receive feedback and coaching. The trial tested a bundle and cannot isolate the contribution of each part.
+
+A sixty-six-year-old woman taking an anticoagulant came in with weakness, nausea and shock four days after getting a pacemaker. The device interrogation and chest radiograph did not identify a cause. She also had rapid atrial fibrillation, a plausible distraction. Bedside ultrasound showed a large effusion and collapse of the right-sided chambers. Draining about four hundred milliliters of bloody fluid promptly improved her circulation. Imaging showed a small right atrial lead protrusion. The team monitored her, removed the drain on day four and discharged her stable. This single case helps identify a diagnostic turning point. A reassuring interrogation does not answer whether a patient in shock has tamponade.
+
+In cardiology, a review pooled nine randomized trials with about seventy-four hundred patients and roughly two years of follow-up. A drug-coated balloon strategy for a new coronary lesion was compared with a drug-eluting stent strategy. The primary composite showed no statistically significant difference and substantial uncertainty. Major bleeding was about a third lower in relative terms with the balloon strategy, a statistically significant secondary finding. Ask the interventional team whether the anatomy and bleeding risk make that tradeoff relevant. Devices and backup stenting practices varied, and this analysis does not establish equivalence.
+
+One ICU trial randomized about three hundred eighty patients receiving ventilation. Nurses used imaging to guide drainage positioning for the intervention group. Routine position changes were the comparison. Median ventilation was seven versus nine days, a statistically significant difference. The reported ICU-stay difference was not significant after adjustment, and a mortality benefit at four weeks was not established. A team can examine the positioning approach alongside its existing liberation protocol, checking tolerance and preserving usual airway and safety precautions.
+
+About one hundred fifty adults with type one diabetes and elevated A one C were randomized to conventional care or access to a diabetes-trained psychologist. At one year the adjusted glucose difference was not statistically significant. Diabetes distress and treatment satisfaction improved significantly in the psychological care group. Participants typically attended about nine sessions. Ask about the burden of managing diabetes and refer for distress when appropriate. Continue to review insulin and glucose data on their own merits.
+
+In vascular surgery, a matched surgical series compared about two hundred fifty people who underwent carotid endarterectomy. In selected people with symptomatic near-occlusion, about one in a hundred had a perioperative stroke, versus about two in a hundred with conventional stenosis. The comparison did not establish a statistically significant difference. Roughly one in seven in either group had hyperperfusion syndrome. The study helps describe procedural risk in selected patients. It did not compare surgery with medical care.
+
+About one hundred thirty people with fibrotic interstitial lung disease received eight weeks of pulmonary rehabilitation with interval or continuous cycling. The programs matched the exercise work. There was no statistically significant difference in cycle endurance or walking distance and no adverse events were reported. The trial does not establish equivalence or rule out uncommon harms. A rehabilitation team can offer the format a patient is more likely to sustain and monitor oxygenation during exercise.
+
+For chronic stroke, about forty-five adults were randomized to intensive task-specific practice or usual rehabilitation. The intensive group received about fifty hours in two weeks, compared with about five hours on average. Use of both hands improved significantly and the gain persisted at three months. The trial did not show a significant lower-limb benefit. The dose difference matters. A referral can specify a practical hand-use goal and let the rehabilitation team decide how much supervised practice is realistic.
+
+In gastroenterology, about one hundred fifty adults with active ulcerative colitis still had inadequate response after at least eight weeks on a first subcutaneous anti-T N F drug. The trial compared intravenous vedolizumab and infliximab. By week fourteen, about a third on vedolizumab and about one in six on infliximab achieved steroid-free remission. That difference was statistically significant. About seven in ten in either arm reported an adverse event during induction, and no deaths were recorded. The study addressed a switch after one particular type of treatment failure. When renewing or stopping steroids, coordinate the next step with gastroenterology and confirm that symptoms represent active inflammation.
+
+In the kidney chapter, nearly eight hundred people with advanced kidney disease and stable coronary ischemia had previously been randomized to an initial invasive strategy or an initial medical strategy. Over eight years a little under six in ten died with either approach. Differences in overall and cardiovascular mortality were not statistically significant. Discuss elective angiography in light of the patient’s symptoms, goals and kidney risk. The trial answers a question about a stable population and does not decide what to do in an acute coronary syndrome.
+
+In hematology, roughly three hundred adults with polycythemia vera and frequent phlebotomies received rusfertide or placebo alongside usual treatment. By the prespecified period from week twenty through thirty-two, about three in four on rusfertide versus one in three on placebo avoided meeting phlebotomy criteria. That improvement was statistically significant. The hematocrit target was below forty-five percent. Injection-site reactions affected about half of treated patients versus about a third on placebo. Anemia and increased platelet counts were more common. The label calls for a blood count every two to four weeks after starting and during dose changes, or as clinically indicated. It also warns of fetal harm based on animal studies. A lower phlebotomy burden can matter in daily life. The trial did not establish a reduction in thrombosis. Review the patient’s blood counts and actual procedure history with hematology.
+
+After displaced hip fracture, a secondary analysis matched about eight hundred patients by the likelihood of receiving a posterior or a lateral approach. Patients treated through a posterior approach reported better scores on pain and function at a year, and treatment for dislocation was more frequent. In the larger unmatched comparison about seven versus two in a hundred were treated for dislocation, a statistically significant association. The original randomization assigned implant type, so we cannot attribute the entire difference to the surgical approach. When discussing operative plans and aftercare, give the individual patient’s stability and mobility goals explicit weight.
+
+A depression review pooled about thirty thousand people. The head-to-head continuation comparisons represented about ten thousand. Escitalopram and duloxetine showed significantly higher odds of maintaining a response and lower odds of stopping treatment than fluoxetine. Those are relative odds, and they do not tell you how many extra patients in your practice will benefit. About half the head-to-head studies had high risk of bias. Consider the finding when starting treatment and discuss the barriers the patient expects. Someone who is well on a current treatment has a different decision.
+
+New York’s most recent state report I could verify covers the week ending December fifth. Influenza hospitalizations rose about a fifth, to about nineteen hundred. COVID hospitalizations rose by about a third, to more than six hundred. R S V hospitalizations also rose by close to a third, to about a hundred fifty. These statewide data move beyond the prior reporting period covered earlier in the week. Counts can change as reports come in. In the Hudson Valley, use local data for staffing decisions and make it easy for higher-risk patients with new respiratory symptoms to get timely advice.
+
+Last, the Virginia quality initiative analyzed claims for about four and a half million patients. Participating settings saw about one fewer patient per hundred receive one of the targeted low-value services. That estimated difference was statistically significant. The analysis did not find a significant change in the measured harms or spending on those services. These were observational claims, and other changes may have affected the estimates. When a local team targets one form of overuse, decide how to measure reductions and what harm could arise if clinicians go too far.
+
+Key Takeaways Review
+
+Start with the medication review that you can schedule today. In the Swiss taper study, about six in ten older patients offered the structured approach halved their sedative dose over six months, compared with about one in four controls. A taper takes more than marking a drug for discontinuation. Ask which benefit the person is afraid to lose, what a successful reduction would look like, and when you should speak again. The study measured dose reduction, so continue watching for withdrawal and for changes in sleep, falls and daily function.
+
+For a patient with active ulcerative colitis after adequate treatment with a first subcutaneous anti-T N F medicine, the next step is a coordinated specialist decision. About a third achieved steroid-free remission with vedolizumab, versus about one in six with infliximab. That comparison applies to the type of failure in the trial. Share the most recent disease activity, the medication history and the current steroid dose so the specialist can make the decision with the patient.
+
+In a stable patient with kidney disease and substantial coronary ischemia, the extended follow-up showed similar observed survival over eight years. There was no statistically significant survival difference. The reasons to consider an invasive evaluation can include symptoms and patient preferences. A new acute presentation needs its own evaluation.
+
+In the emergency case, normal device interrogation answered a question about device function. It did not account for shock. The bedside cardiac image revealed tamponade and redirected stabilization. Take recent procedures into account when new symptoms and examination findings do not fit the working diagnosis.
+
+New York reported increases in respiratory admissions, so make the point of contact easy to find for older and high-risk people with new symptoms. The state report covers the week ending December fifth. Local clinicians can combine that information with county and practice-level trends.
+
+At the next chronic sedative review with an older adult, agree on a gradual taper if appropriate and book a follow-up to assess withdrawal, sleep and function.
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 17 | V2 0 | V3 0 | V4 0. Material gaps in arm-level harms, confidence intervals and follow-up are identified in each review where applicable. Age- and field-normalized citation percentiles were not verified. No independent human clinical review was documented.
+Correction history: Initial release, December 18, 2026 (Eastern).
+Publication approval: AUTO-APPROVED
