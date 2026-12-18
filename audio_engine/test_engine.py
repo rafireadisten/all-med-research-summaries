@@ -107,3 +107,28 @@ class Tests(unittest.TestCase):
                              ['b' * 4500, 'd' * 2000])
             self.assertEqual(set(json.loads((root/'dist/audio/index.json').read_text())),
                              {'first', 'fits'})
+
+    def test_long_form_narration_uses_file_chunks_and_records_duration(self):
+        def fake_ffmpeg(args, **kwargs):
+            if args[-1].endswith('.mp3'):
+                Path(args[-1]).write_bytes(b'mp3-fixture')
+            return unittest.mock.Mock(returncode=0)
+        with tempfile.TemporaryDirectory() as d, patch.dict(os.environ, {
+            'ELEVENLABS_VOICE_ID': 'fixture', 'AUDIO_MAX_CHARS': '5000',
+            'AUDIO_RUN_MAX_CHARS': '10000',
+        }), patch('full_text.subprocess.run', side_effect=fake_ffmpeg), patch('engine.mp3_duration', return_value=2520.4):
+            root = Path(d)
+            item = self.fixture(root)
+            (root/'dist/monthly/2026-12').mkdir(parents=True)
+            script = 'Monthly narration. ' * 400
+            (root/'dist/monthly/2026-12/narration.txt').write_text(script)
+            item.update(id='monthly-2026-12', narration_file='monthly/2026-12/narration.txt',
+                        long_form=True, max_duration_seconds=3000)
+            item.pop('narration')
+            (root/'audio_engine/approved.json').write_text(json.dumps([item]))
+            synth = unittest.mock.Mock(return_value=b'mp3-fixture')
+            run(root, synth)
+            record = json.loads((root/'dist/audio/index.json').read_text())['monthly-2026-12']
+            self.assertEqual(record['duration_seconds'], 2520.4)
+            self.assertEqual(record['narration_mode'], 'monthly-composite')
+            self.assertGreater(synth.call_count, 1)

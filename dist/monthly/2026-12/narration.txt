@@ -1,0 +1,237 @@
+Welcome to the All Medicine Monthly Research Review for December twenty twenty-six, mid-month edition.
+
+This is a separate monthly publication covering the daily briefs issued from December first through December seventeenth, twenty twenty-six. The December eighteenth morning daily brief remains independent and is not part of this review. The previous monthly cutoff was November thirtieth.
+
+This edition used artificial intelligence to recheck original publisher pages, indexed abstracts, and selected open full text. No independent clinician review is recorded. The articles were deduplicated by digital object identifier or, when necessary, by title. Each article appears in only one of the nine sections. The written edition contains exact confidence intervals, probability values, bibliographic identifiers, detailed limitations, and the full verification record.
+
+The All Med Influence Scores use the documented clinical rubric. Evidence strength contributes thirty-five percent. Relevance to a concrete clinical decision contributes thirty percent. Applicability contributes twenty percent. Importance and precision of benefits or harms contributes fifteen percent. A comparable normalized citation percentile was not independently rechecked for every article, so this edition does not add citation-based points. The scores help prioritize reading. They do not measure the size of a treatment effect, replace the article, or substitute for clinical judgment.
+
+The main theme this month is implementation. Several studies do not simply add another drug or device. They change a default, assign an owner, or make a trade-off visible. The family-medicine trial asks practices to start a cancer-prevention vaccine conversation earlier. The hospital-medicine trial gives medication titration an accountable team after discharge. The neurology trial moves a specialist lipid-lowering decision into the first days after a mechanism-defined stroke. The cardiology trial shows why a convenient net composite cannot replace a discussion of ischemia and bleeding. The diabetes trial asks whether continuous glucose data will lead to a specific action. The oncology and hematology trials require careful discussion of sequence, toxicity, and time on treatment. The antibiotic trial shortens treatment only when surgical prerequisites are satisfied. The osteopathic review supports a monitored adjunct rather than a replacement for active care.
+
+We begin with outpatient family medicine.
+
+Section one. Outpatient Family Medicine.
+
+The selected article is a pragmatic cluster randomized trial of starting routine human papillomavirus vaccination at age nine or ten rather than waiting until age eleven or twelve. The All Med Influence Score is nine point two out of ten.
+
+Human papillomavirus vaccination prevents cancers, but completion before likely exposure remains lower than clinicians and public-health programs want. The practical question was whether the routine recommendation itself should move earlier. This was not a trial of a new vaccine. It was a trial of a practice policy and the clinical workflow surrounding that policy.
+
+Thirty-one pediatric or medicine-pediatrics practices in California and Colorado enrolled more than sixty-two thousand children. Sixteen practices, caring for about twenty-eight thousand children, recommended starting at age nine or ten. Fifteen practices, caring for about thirty-four thousand children, recommended starting at age eleven or twelve. Both groups received similar training about effective vaccine communication.
+
+The earlier-start policy moved the median completion age from a little over thirteen years to a little over twelve years. More importantly, about sixty-two in every one hundred children completed the series by age thirteen in the earlier group, compared with about forty-five in one hundred in the later group. That is an absolute difference of roughly sixteen to seventeen additional completions per one hundred children. Receipt of the other routine adolescent vaccines was not reduced.
+
+For a primary-care practice, the action is concrete. Make the strong cancer-prevention recommendation at age nine or ten. Update well-child templates and standing orders. Use the additional visits before age thirteen to finish the series. When a parent asks why the recommendation is earlier, the simple answer is that it creates more opportunities to complete protection before exposure, and the randomized trial found more timely completion.
+
+The study does not prove a reduction in cancer, because it measured vaccination behavior. It involved motivated urban and suburban practices in only two states, and both arms received training and feedback. Rural practices and health systems with different visit patterns may see a different effect. National recommendations and quality measures may also change more slowly than local workflows. Still, this is a large, pragmatic result for a low-complexity policy change.
+
+There is a communication lesson here. Clinicians often treat age nine as an optional early start and age eleven or twelve as the real default. A weak or optional message can recreate the very delay the study tested. Practices adopting the evidence should decide what their default sentence will be, who can administer under standing orders, and how missed opportunities will be recalled.
+
+The originating daily brief was December third. For a clinic improvement meeting, the useful measures are the proportion who start by age ten, the proportion who complete by age thirteen, missed opportunities, and whether Tdap and meningococcal vaccination remain on schedule. The trial supports moving the default, while local measurement will show whether the change works in a particular practice.
+
+Section two. Hospital Medicine.
+
+The selected article is the OPT-HF randomized trial of a digital health service after hospitalization for heart failure. The All Med Influence Score is eight point two out of ten.
+
+Heart-failure admissions often end with a list of medication gaps and a vague instruction to adjust treatment later. Blood pressure, kidney function, potassium, symptoms, access, and follow-up all affect whether a drug can be started or titrated. A good discharge summary can identify the gaps, but it cannot act on them after the patient leaves. OPT-HF tested a structured bridge.
+
+The trial enrolled one hundred fifty-four adults at five Brazilian public hospitals. Participants had heart failure with an ejection fraction below fifty percent and at least one important gap in guideline-directed treatment. Eighty-seven people received a patient app linked to a clinician dashboard, nurse-led remote monitoring, cardiologist teleconsultation, and self-care education. Sixty-seven received usual care.
+
+The treatment score ran from zero to twelve. Both groups started at about seven point two. After ninety days, the intervention group averaged ten point five, while usual care averaged seven point five. The adjusted gain was about three points on the twelve-point scale. Hospitalization occurred in about ten percent of the intervention group and twenty-two percent of the usual-care group. That secondary result was statistically borderline and came from a small number of events. Deaths did not differ significantly.
+
+The most useful clinical interpretation is not that every hospital needs the same app. The useful intervention is an accountable service. At discharge, name the unresolved drug or dose. State which laboratory or blood-pressure result is needed. Name the person who will review it. Put a date on the next contact. Make it clear who can act when the result arrives.
+
+For a hospitalist, that can change one line in the discharge plan. Instead of saying, consider adding or increasing a medication as tolerated, say that the heart-failure nurse will call in three days, the chemistry panel will be reviewed by a named clinician, and the specified dose will be reconsidered if blood pressure, potassium, kidney function, and symptoms allow. The exact local staff may differ. The ownership should not.
+
+The limitations deserve restraint. This was a small trial in five public hospitals in Brazil. The primary outcome was a medication score rather than survival, quality of life, or a large definitive hospitalization outcome. The program bundled technology, nurses, specialist access, and education, so the trial cannot say which piece created the benefit. The hospitalization result needs confirmation. Cost, staffing, and sustainability were not established.
+
+Even with those limits, the study identifies a common failure mode. A treatment plan without a responsible actor is not a plan. Health systems can use the trial to audit what happens to unresolved medication gaps after discharge. The relevant questions are whether a patient was contacted, whether safety data were obtained, whether someone made a decision, and whether the next step was communicated.
+
+The originating daily brief was December fifteenth. The practice change is to design a transition process in which titration is owned, monitored, and time-limited. The app is one way to support that process. It is not the process itself.
+
+Section three. Neurology and Neurosurgery.
+
+The selected article is the PIPERS randomized trial of early PCSK9 inhibition after ischemic stroke or transient ischemic attack caused by symptomatic intracranial atherosclerotic stenosis. The All Med Influence Score is eight point nine out of ten.
+
+Early recurrence after a stroke from symptomatic intracranial atherosclerosis can be devastating. The trial asked whether rapid and intensive lowering of atherogenic cholesterol with a PCSK9 inhibitor, added to statin-based care, would reduce events during the first month.
+
+The study enrolled one thousand four hundred sixty adults in China. They had an acute ischemic stroke or transient ischemic attack, confirmed symptomatic intracranial narrowing, and LDL cholesterol of at least seventy milligrams per deciliter. Randomization occurred at a median of about three days after symptom onset. Seven hundred forty-four participants received alirocumab or evolocumab plus intensive statin-based therapy. Seven hundred sixteen received intensive statin-based therapy, with or without ezetimibe.
+
+Within thirty days, recurrent ischemic stroke or transient ischemic attack occurred in about three in every one hundred participants receiving a PCSK9 inhibitor, compared with about ten in every one hundred in the control group. The crude absolute difference was a little over seven events per one hundred patients. That corresponds to an approximate number needed to treat of fifteen during the first month, if the effect is reproducible. Excellent functional outcome was reported in about fifty-nine percent versus fifty percent.
+
+The size and speed of the effect are attention-getting. The action, however, begins with mechanism. This is not evidence to give a PCSK9 inhibitor after every ischemic stroke. It applies to people with confirmed symptomatic intracranial atherosclerotic stenosis and the lipid criteria used in the trial. A clinician should confirm the stroke mechanism, start intensive lipid lowering, and involve a stroke specialist early enough that the decision can be made before discharge.
+
+The trial was open label, although outcomes were adjudicated without knowledge of assignment. It was conducted only in China. It grouped two different PCSK9 drugs and followed the primary outcome for thirty days. It does not establish long-term adherence, safety, affordability, or cost-effectiveness. Access to a PCSK9 inhibitor during an acute admission may differ greatly across health systems. A large result from one geography and a short horizon needs replication.
+
+The study also raises a sequencing question. Stroke teams already use antiplatelet treatment, aggressive risk-factor control, and, in selected circumstances, other interventions. The new result should be placed inside that complete pathway. It does not replace the work of identifying cardioembolism, dissection, small-vessel disease, or other mechanisms. It also does not justify relaxing blood-pressure, tobacco, diabetes, exercise, or adherence interventions.
+
+For the bedside discussion, explain that the study focused on a specific narrowing inside the skull that carries high early recurrence risk. Explain that adding a potent cholesterol-lowering injection reduced early recurrent events in the trial, but that longer-term and cross-population evidence is still limited. The patient and team then need to consider access, follow-up, injection technique, and the rest of secondary prevention.
+
+The originating daily brief was December eighth. The practical change is an early stroke-specialist conversation for the right mechanism, not a universal post-stroke prescription.
+
+Section four. Cardiology.
+
+The selected article is A-CLOSE, a trial comparing clopidogrel alone with continued clopidogrel plus aspirin after the first year following drug-eluting coronary stent implantation. The All Med Influence Score is eight point eight out of ten.
+
+Many antiplatelet decisions are framed as simplification. A patient has completed a year after stenting, so the next question seems to be whether aspirin can be stopped. A-CLOSE shows why that question must be divided into ischemic risk and bleeding risk.
+
+The trial enrolled three thousand two hundred three patients in South Korea. All had high-risk clinical or coronary-lesion features and had reached twelve months after drug-eluting-stent implantation. About sixteen hundred continued clopidogrel alone for two more years. About sixteen hundred continued clopidogrel plus aspirin.
+
+The primary net composite occurred in about five percent of each group. On that combined endpoint, clopidogrel alone met the trial's noninferiority criterion. But the individual components moved in opposite directions. Death, myocardial infarction, stent thrombosis, or stroke occurred in about three point seven percent with clopidogrel alone and one point six percent with dual treatment. Clinically relevant bleeding occurred in about one point eight percent with clopidogrel alone and four point one percent with dual treatment.
+
+In plain language, stopping aspirin reduced bleeding and increased ischemic events. The similar net composite does not make the strategies interchangeable. Some patients place greater weight on avoiding a recurrent heart attack or stroke. Others have recurrent bleeding, anemia, falls, frailty, or another reason that makes bleeding especially consequential. The trial helps quantify the trade-off; it does not choose for the individual patient.
+
+At the twelve-month visit, review the original indication for stenting, lesion complexity, prior myocardial infarction, diabetes, kidney disease, prior bleeding, hemoglobin trend, gastrointestinal risk, concurrent anticoagulation, medication adherence, and patient preferences. Coordinate the decision with cardiology. If the regimen changes, document why and what symptoms should prompt urgent assessment.
+
+The study was open label and conducted in South Korea. It tested clopidogrel-based strategies, so the result may not transfer directly to other P2Y12 inhibitors. The primary endpoint combined benefit and harm, and the word noninferior can be misleading when components diverge. The observed absolute differences were each around two percentage points, but the consequences and reversibility of those outcomes differ.
+
+There is also a teaching point about trial interpretation. A composite can be statistically efficient, yet clinically opaque. When the components plausibly have different importance or move in different directions, read them separately. Ask whether the study's composite matches the decision the patient is making.
+
+The originating daily brief was December fourth. The practice change is to stop treating de-escalation as an automatic milestone. It is a structured ischemia-versus-bleeding decision.
+
+Section five. Diabetes Mellitus.
+
+The selected article is a pragmatic primary-care trial comparing continuous glucose monitoring with fingerstick blood-glucose monitoring for adults with insulin-treated type two diabetes. The All Med Influence Score is eight point five out of ten.
+
+Continuous glucose monitors are often evaluated in specialty clinics or in populations using intensive insulin regimens. This study asked whether CGM improves glycemic control when it is used in ordinary primary-care management.
+
+Fifty clinics in Minnesota and Wisconsin were randomized. The trial enrolled three hundred sixty adults between eighteen and seventy-five years old. All had type two diabetes, used insulin, and had a baseline A one C between seven point five and twelve percent. One hundred ninety-two participants were assigned to CGM and one hundred sixty-eight to fingerstick monitoring. Care continued through routine primary-care visits over twelve months.
+
+A one C fell by about eight-tenths of a percentage point in the CGM group and about five-tenths in the fingerstick group. The adjusted incremental difference favoring CGM was about one-third of a percentage point. Diabetes distress did not meaningfully differ. In a blinded sensor assessment, the improvement in time in range was not statistically significant, and time below seventy was low in both groups.
+
+The average difference is modest. That does not make it unimportant, and it does not make the device self-executing. CGM works as a management tool when the patient and clinician know what to do with the patterns. Before prescribing, decide whether fasting trends, overnight values, meal-related excursions, activity, or suspected hypoglycemia will change a specific decision. Arrange training. Check whether the patient can obtain sensors consistently. Review alarm settings and what to do when readings do not match symptoms.
+
+At follow-up, ask whether the information led to safer dosing, more confidence, or less burden. Review whether the patient is looking at useful patterns or feeling overwhelmed by data. A person may benefit substantially even when the average trial effect is modest. Another may gain little if access is intermittent or no one acts on the information.
+
+The trial has limits. It was conducted in two Upper Midwest states. Management was open, crossover between monitoring strategies was high, and the care environment changed during the study period. It does not establish the same benefit for every insulin regimen, for people already at target, or for people unable to use the technology. It also does not answer the full cost-effectiveness question.
+
+Coverage and equity are part of applicability. A device can widen disparities if some patients cannot maintain supplies, connect a compatible phone, or obtain training in a preferred language. A primary-care implementation plan should include onboarding, troubleshooting, data review, and a route for patients without reliable digital access.
+
+The originating daily brief was December thirteenth. The practice change is to offer CGM to appropriate insulin-treated adults above target, paired with a clear plan for using the data. The device is not the intervention unless it changes a decision.
+
+Section six. Oncology.
+
+The selected article is TroFuse-005, a phase three trial of sacituzumab tirumotecan after platinum chemotherapy and checkpoint inhibition for advanced or recurrent endometrial cancer. The All Med Influence Score is nine point two out of ten.
+
+This trial addressed a difficult treatment sequence. Patients had already received platinum chemotherapy and a PD-1 or PD-L1 checkpoint inhibitor. Options after progression are limited, and both symptom control and survival matter.
+
+Seven hundred seventy-six patients at more than two hundred forty centers across thirty-one countries and regions were randomized. Three hundred eighty-six were assigned to sacituzumab tirumotecan, an antibody-drug conjugate. Three hundred ninety were assigned to a chemotherapy chosen by the treating clinician, either doxorubicin or paclitaxel.
+
+Median time until progression or death was about seven point two months with sacituzumab tirumotecan and three point nine months with comparator chemotherapy. Median overall survival was about nineteen months versus twelve months. Both primary comparisons were statistically significant. Severe adverse events occurred in about sixty-nine percent with the antibody-drug conjugate and fifty-seven percent with comparator chemotherapy. Three treatment-related deaths occurred in each group.
+
+The roughly seven-month gap in median overall survival is clinically consequential. It is also not a number needed to treat. Medians describe the time at which half the participants have had the event. Individual benefit varies, and the survival curves and patient characteristics matter. The written review contains the exact hazard ratios and confidence intervals.
+
+For clinicians outside oncology, the practice change is timely referral and communication. When a patient progresses after both platinum and immunotherapy, do not let the next decision drift. Arrange gynecologic-oncology reassessment and make the treatment history explicit. Ask the specialist to discuss eligibility, expected benefit, adverse effects, infusion logistics, monitoring, and access.
+
+For the shared decision, place benefit and burden together. A longer median survival and longer control of disease may be highly meaningful. Severe adverse events were common in both groups and more frequent with sacituzumab tirumotecan. Patients may differ in how they value additional treatment time, symptom control, travel, toxicity, and time at home.
+
+The trial was open label and industry funded, although progression was assessed centrally. It tested a specific sequence and does not establish benefit earlier in care. It also does not compare the antibody-drug conjugate with every emerging option. Longer follow-up will refine durability and later-line outcomes.
+
+Primary-care and hospital clinicians still have a role. Medication reconciliation, infection assessment, blood counts, symptom management, advance care planning, and prompt communication with oncology can determine whether treatment is delivered safely. A practice-changing oncology trial does not reduce the importance of supportive care.
+
+The originating daily brief was December seventeenth. The practice change is prompt specialist reassessment at progression, with an explicit discussion of the survival gain and toxicity burden in the studied sequence.
+
+Section seven. Hematology.
+
+The selected article is MANGROVE, a phase three trial of zanubrutinib plus rituximab as first-line treatment for older or transplant-ineligible patients with mantle-cell lymphoma. The All Med Influence Score is eight point eight out of ten.
+
+The study enrolled five hundred ten previously untreated patients. They were seventy or older, or between sixty and sixty-nine and considered unsuitable for autologous stem-cell transplantation. Two hundred fifty-seven received zanubrutinib plus rituximab, followed by ongoing zanubrutinib. Two hundred fifty-three received bendamustine plus rituximab, followed by observation.
+
+After a median follow-up of nearly forty-four months, about sixty-two percent of patients in the zanubrutinib strategy were estimated to be alive without progression at four years, compared with about forty-six percent in the bendamustine strategy. The hazard of progression or death was lower with zanubrutinib. Overall survival was about seventy-five percent versus sixty-eight percent at four years, but the interim analysis did not meet the trial's prespecified threshold for statistical significance.
+
+Severe adverse events occurred in about three-quarters of each group. Serious adverse events were reported in about fifty-seven percent with the zanubrutinib strategy and forty-six percent with the bendamustine strategy. The safety observation periods were not equal, because one strategy included continued treatment while the other ended and moved to observation.
+
+The result can change the first-line discussion. It does not establish that one strategy makes people live longer. Progression-free survival matters, particularly if progression leads to symptoms, hospitalization, or difficult later treatment. Continuous therapy also matters. It brings ongoing exposure, monitoring, adherence, cost, and the possibility of cumulative or late toxicity.
+
+When hematology presents the options, ask four questions. What is the expected time without progression? How long will treatment continue? Which adverse effects and interactions require monitoring? What is known and not known about overall survival and quality of life? For an older adult, also consider frailty, cardiovascular history, infection risk, cognitive or functional support, and the practical burden of visits and medication management.
+
+The trial was open label and industry funded. It compared strategies of different duration, complicating safety comparisons. Overall-survival data were immature. The result applies to the age and transplant-eligibility groups studied. It does not automatically define treatment for younger transplant-eligible patients or for relapsed disease.
+
+There is a broader evidence lesson. A large improvement in progression-free survival can support a new standard, but it should not be narrated as a proven survival benefit when the statistical threshold has not been met. The distinction belongs in both clinician notes and patient conversations.
+
+The originating daily brief was December fifteenth. The practice change is a more informed first-line choice, with progression-free benefit, duration, monitoring, and uncertainty about overall survival discussed together.
+
+Section eight. Variety, featuring orthopedic infection and antimicrobial stewardship.
+
+The selected article is SOLARIO, a randomized noninferiority trial of short versus long systemic antibiotics after surgery for orthopedic infection when an implanted local-antibiotic carrier was used. The All Med Influence Score is nine point one out of ten.
+
+Prolonged systemic antibiotics after bone and joint infection can cause toxicity, line complications, drug interactions, monitoring burden, and disruption of daily life. The question was whether local antibiotics delivered at the operative site could allow a much shorter systemic course after surgical source control.
+
+Five hundred adults were randomized. Four hundred seventy-five were included in the primary analysis. The short-course group received systemic antibiotics for seven days or less after surgery. The long-course group received at least four weeks. All had undergone surgery and received an implanted local-antibiotic carrier.
+
+Definite treatment failure by one year occurred in about eleven percent of the short-course group and fourteen percent of the long-course group. The short course met the prespecified noninferiority criterion. By six weeks, symptoms potentially related to treatment occurred in about seventeen percent with short therapy and forty-five percent with long therapy. That is a large reduction in treatment burden.
+
+The action belongs to the orthopedic and infectious-disease team. When the prerequisites are satisfied, they can explicitly consider a seven-day-or-shorter systemic course rather than defaulting to four weeks or more. The discharge plan should state the operation, adequacy of source control, local carrier, organism and susceptibilities, systemic duration, follow-up, wound plan, and the signs that require reassessment.
+
+The prerequisites are essential. This is not a general seven-day rule for osteomyelitis, prosthetic-joint infection, infected hardware, bacteremia, or endocarditis. It does not apply when source control is inadequate or when no local antibiotic carrier was implanted. A patient who resembles the headline but not the trial can be harmed by casual extrapolation.
+
+The study was open label. Twenty-five randomized participants were excluded from the primary analysis. The noninferiority margin allowed a difference of up to ten percentage points, which some clinicians may consider wide for treatment failure. Sensitivity analyses were consistent, but pathogen-specific and procedure-specific certainty is limited.
+
+Noninferiority trials require careful reading. Meeting the margin does not prove that the treatments are identical. It means the data were compatible with the short strategy not being worse by more than the prespecified amount. The choice of margin is a clinical judgment. Here, the observed failure rate was numerically lower with short therapy, and treatment-related symptoms were much lower, but uncertainty remains.
+
+For stewardship programs, this is an opportunity to build a defined pathway rather than an informal shortcut. Eligibility criteria, specialist agreement, discharge documentation, and outcome tracking can protect against overgeneralization. Measure recurrence, readmission, adverse drug effects, line use, and patient-reported treatment burden.
+
+The originating daily brief was December fourth. The practice change is a shorter systemic course for the selected surgical pathway, with the operative prerequisites and specialist ownership made explicit.
+
+Section nine. Osteopathic Medicine.
+
+The selected article is a preregistered systematic review and meta-analysis of osteopathic manipulative treatment for chronic low back pain. The All Med Influence Score is six point five out of ten.
+
+Chronic low back pain is common, heterogeneous, and often managed with combinations of education, activity, exercise, medications, manual care, behavioral approaches, and attention to sleep, mood, work, and social context. The review asked whether osteopathic manipulative treatment improves pain and function over a short horizon, with particular attention to sham-controlled comparisons.
+
+Seven randomized trials, including about three hundred seventy-eight adults, met the review criteria. Five trials contributed to the pain analysis. On a zero-to-ten scale, osteopathic treatment improved pain by an average of about one point three more than the comparators by six weeks. Statistical heterogeneity for that pooled estimate was low. The prediction interval suggested that a future similar trial could plausibly find an average benefit ranging from a little over half a point to about two points.
+
+Two sham-controlled studies using established disability measures contributed to the function analysis. The pooled standardized effect favored osteopathic treatment and was large, but it rests on only two studies. The reviewers rated certainty as moderate for short-term pain and for the sham-controlled function result. Adverse events were reported infrequently. Where monitored, no serious adverse event was attributed to treatment.
+
+For clinical practice, OMT can be offered as an optional, time-limited adjunct when it is accessible, appropriate, and aligned with patient preference. It should sit inside active, guideline-concordant care. Agree on a functional goal, such as walking, sleep, work tolerance, or a specific activity. Set a reassessment point. Continue only if the patient experiences a meaningful benefit that justifies the time and cost.
+
+The evidence does not support replacing exercise, self-management, or indicated medical evaluation. It does not establish durable benefit beyond six weeks. It does not prove that osteopathic techniques are superior to other evidence-based manual therapies. It does not show prevention of recurrence, disability, opioid use, or surgery.
+
+The evidence base is small. Techniques and comparators varied. Only two studies supported the pooled sham-controlled function result. Harms were underreported, so absence of observed serious harm is not the same as a precise estimate of safety. Chronic low back pain also includes people with very different drivers and prognoses, limiting average-effect interpretation.
+
+The lower influence score reflects those limitations, not a conclusion that the intervention has no value. A moderate short-term effect can matter to an individual patient. The uncertainty is about durability, comparative advantage, and the size of benefit across settings. Transparent counseling allows a patient to try an adjunct without overstating the evidence.
+
+The originating daily brief was December tenth. The practice change is to frame OMT as a monitored adjunct with functional goals, rather than as a substitute for active care or a proven long-term solution.
+
+We now bring the nine sections together.
+
+The strongest evidence in this edition comes from large randomized trials with direct clinical or implementation consequences. The HPV policy trial is unusually pragmatic and immediately actionable. The endometrial cancer trial shows both progression-free and overall-survival benefit in a defined treatment sequence. The SOLARIO trial directly challenges prolonged antibiotic exposure in a selected pathway. A-CLOSE is valuable because it reveals opposing ischemic and bleeding outcomes that a net composite can hide. MANGROVE has a clear progression-free benefit but an unestablished overall-survival difference. PIPERS has a large short-term effect that needs replication beyond one geography and thirty days.
+
+Two studies remind us that implementation can be the intervention. In OPT-HF, the app was connected to nurses, cardiologists, education, and a dashboard. The meaningful unit was an accountable service. In the diabetes trial, the sensor generated data, but the clinical value depended on the patient and primary-care team using those data to make decisions. Technology without ownership can become noise.
+
+Several results require protection against overgeneralization. PIPERS is not for every stroke. SOLARIO is not for every bone or joint infection. A-CLOSE does not show that clopidogrel alone and dual therapy are equivalent in every clinically important respect. The CGM result does not mean every insulin-treated person will benefit equally. The osteopathic review does not establish lasting benefit. MANGROVE does not yet prove longer survival. TroFuse-005 does not answer earlier-line treatment questions.
+
+The monthly review also demonstrates why absolute numbers belong in clinical discussion. Starting HPV vaccination earlier produced roughly sixteen to seventeen more completions by age thirteen for every one hundred children. Early PCSK9 inhibition was associated with about seven fewer recurrent stroke or transient ischemic attack events per one hundred participants over thirty days. In A-CLOSE, each strategy shifted important events by roughly two percentage points in opposite directions. Short antibiotics reduced treatment-related symptoms by about twenty-eight points. These quantities help clinicians and patients see the decision behind the headline.
+
+At the same time, not every effect can be translated into a number needed to treat. Differences in median survival are not NNTs. Hazard ratios do not directly tell us how many people benefit at a fixed time. Standardized mean differences are difficult to translate into an individual functional gain. The written review therefore preserves the original form of the estimate and labels calculated approximations.
+
+For outpatient family medicine, three actions stand out. First, make age nine or ten the routine HPV recommendation rather than an optional aside. Second, offer CGM with a plan for what patterns will change treatment. Third, when a specialist trial affects a shared patient, help translate the result into a sequence and follow-up plan rather than leaving it as a journal headline.
+
+For hospital medicine, the transition is a clinical intervention. Name who owns heart-failure titration. When a patient leaves after orthopedic-infection surgery, make the antimicrobial prerequisites and duration explicit. When a mechanism-defined stroke suggests early PCSK9 therapy, start the specialist and access conversation before discharge rather than after the highest-risk period has passed.
+
+For specialists, the review encourages precise language. Say that MANGROVE improved progression-free survival and that overall-survival benefit was not established at the interim analysis. Say that A-CLOSE produced similar net events while ischemic and bleeding outcomes diverged. Say that TroFuse-005 improved median overall survival in the studied sequence, alongside more severe toxicity. Precision protects shared decision-making.
+
+For health-system leaders, each selection can become a measurable pathway. HPV completion can be tracked by age. Heart-failure medication gaps can be followed to a named action. Stroke-mechanism pathways can record specialist review and access barriers. Antiplatelet decisions can document both ischemic and bleeding risk. CGM programs can measure training and follow-up. Oncology and hematology pathways can track timely reassessment and toxicity support. Antibiotic pathways can audit eligibility and recurrence. Manual-care pathways can use functional goals and stop rules.
+
+There were no empty sections this month, but evidence strength was not equal. The osteopathic review was a small short-term evidence base. OPT-HF was a small systems trial with a secondary hospitalization signal. PIPERS was large but geographically limited and brief. The phase three oncology and hematology trials were stronger, while still requiring attention to sponsor involvement, treatment burden, and unproven outcomes. The influence scores are meant to preserve those distinctions.
+
+This edition covered exactly December first through December seventeenth, twenty twenty-six. The daily brief dated December eighteenth was not used and continues on the independent morning schedule. The selected studies were deduplicated by identifier or title, and each was assigned to one section only.
+
+The closing action is simple. Choose one default or handoff that these findings can improve in your setting. Make the change explicit, assign ownership, and measure whether it happened. Evidence becomes care only when the next person knows what to do.
+
+Before closing, a short guide to using this monthly review in practice.
+
+First, separate eligibility from enthusiasm. A large effect is not useful if the patient does not match the population. For the stroke trial, confirm symptomatic intracranial atherosclerosis. For the antibiotic trial, confirm surgery, source control, and a local-antibiotic carrier. For the cancer trial, confirm the prior platinum and checkpoint-inhibitor sequence. For the lymphoma trial, confirm age and transplant eligibility. Writing the eligibility features next to the result is one of the best protections against headline medicine.
+
+Second, separate statistical significance from clinical importance. A statistically significant difference can be too small, burdensome, or uncertain to matter to a particular patient. A result that does not cross a significance boundary is not proof of no difference. In MANGROVE, the interim overall-survival comparison did not establish a benefit. That is different from proving equal survival. In A-CLOSE, the net endpoint was noninferior while clinically important components moved in opposite directions. Read the endpoint that matches the decision.
+
+Third, keep time horizons visible. PIPERS measured recurrence over thirty days. The osteopathic review measured outcomes through six weeks. OPT-HF measured the medication score at ninety days. SOLARIO followed treatment failure for a year. A result should not be silently extended beyond the period studied. A short-term benefit can still be useful, but it should be described as short term.
+
+Fourth, distinguish an intervention from the system that delivered it. Earlier HPV vaccination depended on a practice policy, training, and repeated opportunities. Heart-failure optimization depended on nurses, cardiologists, monitoring, and accountability. CGM depended on training and clinical action. When a local implementation removes the supporting system, it may not reproduce the result.
+
+Fifth, ask whose burden changes. Continued dual antiplatelet therapy may prevent ischemic events while causing more bleeding. Continuous zanubrutinib may delay progression while adding ongoing treatment. A short antibiotic course can reduce symptoms and monitoring. CGM can improve information while adding alerts and supply work. A useful plan acknowledges the burden borne by the patient, caregiver, clinic, pharmacy, and health system.
+
+Finally, document uncertainty in a way that still permits action. Uncertainty does not mean paralysis. It means naming what is known, what remains open, and what will be monitored. A clinician can recommend earlier HPV vaccination confidently, discuss early PCSK9 treatment with a specialist cautiously, or offer a time-limited OMT trial with a stop rule. The language should match the evidence.
+
+These habits make a monthly review more than a list. They turn evidence into bounded, measurable decisions. They also make correction easier. If longer follow-up, replication, new guidance, or a safety signal changes a conclusion, the pathway can be updated without pretending that the earlier uncertainty never existed.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.

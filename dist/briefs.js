@@ -669,5 +669,26 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-18.txt",
   "audio": null
+},
+{
+  "id": "monthly-2026-12",
+  "date": "2026-12-18",
+  "type": "Monthly review",
+  "title": "All Medicine Monthly Research Review — December 2026 Mid-Month Edition",
+  "summary": "Nine pivotal, deduplicated selections from daily briefs published December 1–17, with verified quantitative findings, clinical implications, limitations and narration transcript.",
+  "topics": [
+    "Monthly review",
+    "Primary care",
+    "Hospital medicine",
+    "Neurology",
+    "Cardiology",
+    "Diabetes",
+    "Oncology",
+    "Hematology",
+    "Orthopedics",
+    "Osteopathic medicine"
+  ],
+  "file": "briefs/monthly-2026-12.txt",
+  "audio": null
 }
 ];

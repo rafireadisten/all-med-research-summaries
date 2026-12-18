@@ -7,6 +7,8 @@ on:
       - 'scripts/fallback-audio.py'
       - 'dist/briefs/**'
       - 'dist/briefs.js'
+      - 'dist/monthly/**'
+      - 'dist/monthly.html'
       - 'scripts/brief-release.mjs'
       - '.github/workflows/audio-engine.yml'
   workflow_dispatch:

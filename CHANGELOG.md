@@ -1,5 +1,12 @@
 # All Medicine — Change log
 
+## 2026-12-18 — December Monthly Research Review
+
+- Prepared the separate monthly edition covering December 1–17, with nine deduplicated section selections, clinical-only All Med Influence Scores, V1 source checks, exact quantitative findings, limitations, originating brief dates, and full publication disclosures.
+- Added the edition to Monthly, Texts, and Archive without changing the December 18 daily brief.
+- Added a listener-focused monthly transcript and a resumable ElevenLabs long-form workflow. The site exposes the native player and MP3 download only after the final recording passes MP3 validation and an ffprobe duration check below 3,000 seconds.
+- Written publication is auto-approved under editorial policy. Audio and live deployment remain pending until separately verified.
+
 ## 2026-12-13 — Navigation styling and deployment correction
 
 Status: **Pending confirmation of corrective changes**.

@@ -1,0 +1,216 @@
+All Medicine Monthly Research Review — December 2026 Mid-Month Edition
+Edition record: MONTHLY-2026-12-18
+Issued: December 18, 2026 (Eastern time)
+Coverage: December 1, 2026 through December 17, 2026, inclusive
+
+This is a separate monthly publication. It does not replace, overwrite, or alter any daily composite brief. The December 18 morning daily edition remains on its independent schedule and is outside this review window.
+
+## Executive BLUF
+
+Nine findings from 17 published daily briefs were selected because they are the most likely to change a concrete clinical decision, care pathway, or specialist discussion in their section. The clearest near-term actions are to consider routine HPV vaccination initiation at age 9 or 10; explicitly assign ownership of post-discharge heart-failure titration; discuss early PCSK9 inhibition with a stroke specialist for the narrowly defined symptomatic intracranial atherosclerosis population; treat antiplatelet de-escalation after coronary stenting as an ischemia-versus-bleeding trade-off; offer CGM to appropriate insulin-treated adults with type 2 diabetes in primary care; and promptly reassess systemic options after progression of endometrial cancer following platinum and checkpoint inhibition.
+
+The review also identifies three high-value specialist decisions: a zanubrutinib-based first-line strategy improved progression-free survival in older or transplant-ineligible patients with mantle-cell lymphoma but did not yet establish an overall-survival advantage; short systemic antibiotics were noninferior after selected orthopedic-infection operations using implanted local antibiotics; and osteopathic manipulative treatment produced moderate-certainty short-term improvement in chronic low-back-pain trials, without evidence of durable benefit.
+
+## Coverage, deduplication, ranking, and verification
+
+The previous monthly cutoff was November 30, 2026. This edition screened the daily briefs dated December 1 through December 17, 2026. Articles were deduplicated by DOI when available and by normalized title when a DOI was absent. Each selected article appears in one section only. The nine selected identifiers are 10.1001/jama.2026.25893; 10.1161/CIRCHEARTFAILURE.126.015214; 10.1001/jamaneurol.2026.4436; 10.1056/NEJMoa2608533; 10.7326/ANNALS-26-00150; 10.1016/S0140-6736(26)02099-4; 10.1056/NEJMoa2610754; 10.1056/NEJMoa2506756; and 10.1515/jom-2025-0226. No duplicate DOI or normalized title remained in the final set.
+
+The documented All Med Research Article Review method was available. It scores evidence strength at 35%, relevance to a concrete clinical decision at 30%, applicability at 20%, and importance and precision of benefits or harms at 15%. A comparable age- and field-normalized citation percentile was not independently reverified for every selected article, so the clinical rubric contributes 100% to every score in this edition. Scores are rounded to one decimal and are prioritization aids, not measures of treatment effect or certainty. Eight scores preserve the clinical-influence values recorded in the originating daily brief; the osteopathic selection was scored for this edition with the same documented clinical-only rubric.
+
+All nine primary records were rechecked by AI on December 18 against an original publisher page, PubMed record, or open full text. No independent clinician review is recorded. Verification is V1, and source-access limits are stated article by article.
+
+## 1. Outpatient Family Medicine
+
+### Start routine HPV vaccination at age 9–10 rather than waiting until age 11–12
+
+All Med Influence Score: 9.2/10
+
+BLUF: A practice policy recommending HPV-vaccine initiation at age 9 or 10 moved completion earlier and increased two-dose completion by age 13 without reducing receipt of the other routinely recommended adolescent vaccines. For family medicine and pediatric primary care, this supports changing the default recommendation and EHR workflow, not merely offering an earlier start as an exception.
+
+PICO-T: Population: 62,246 children cared for in 31 urban and suburban pediatric or medicine-pediatrics practices in California and Colorado. Intervention: a practice policy recommending initiation at age 9–10. Comparator: a policy recommending initiation at age 11–12. Outcomes: age at two-dose completion, completion by age 13, age at initiation, and delivery of Tdap and meningococcal vaccines. Trial type: pragmatic cluster randomized clinical trial conducted from 2021 through 2026.
+
+Verified quantitative findings: The median age at series completion was 12.2 years with the earlier policy and 13.3 years with the later policy, an adjusted between-group difference of −1.1 years (95% CI −1.9 to −0.3). Completion by age 13 was 61.7% versus 45.1%, a 16.5-percentage-point difference (95% CI 4.1 to 29.2) and risk ratio 1.37 (95% CI 1.04 to 1.74). The adjusted hazard ratio for completion was 2.37 (95% CI 1.94 to 2.89).
+
+Why it matters and what changes: The intervention is a policy and communication change that can be implemented through standing orders, well-child templates, and reminder-recall systems. A practice can make the strong cancer-prevention recommendation at age 9 or 10 and then use the additional visits before age 13 to complete the series. The trial measured vaccination behavior rather than cancer outcomes, but earlier completion is directly relevant to protection before exposure.
+
+Limitations and controversy: Only 31 motivated practices in two states participated, with no rural sites. Both arms received training and feedback. The result does not prove a reduction in HPV infection or cancer, and it does not resolve future one-dose policy questions. The finding supports an earlier default, while national recommendations and quality measures may change on a different timetable.
+
+Originating brief: December 3, 2026. Primary source: https://doi.org/10.1001/jama.2026.25893
+
+Verification: V1 | Source access: original JAMA full article and abstract | References: https://doi.org/10.1001/jama.2026.25893 | Review date: 2026-12-18 (Eastern time) | Reviewer type: AI source check; no independent clinician review
+
+## 2. Hospital Medicine
+
+### Give post-discharge heart-failure titration a named owner
+
+All Med Influence Score: 8.2/10
+
+BLUF: A context-adapted digital service combining an app, nurse monitoring, cardiologist teleconsultation, education, and a provider dashboard substantially improved guideline-directed heart-failure treatment at 90 days after discharge. The useful intervention is the organized follow-up pathway, not the app in isolation.
+
+PICO-T: Population: 154 adults hospitalized with heart failure, ejection fraction below 50%, and defined medication gaps at five Brazilian public hospitals. Intervention: linked patient app and clinician dashboard, nurse-led remote monitoring, cardiologist teleconsultation, and self-care education. Comparator: usual care. Outcomes: 0–12 guideline-directed medical-therapy score at 90 days, self-care, health status, hospitalization, and mortality. Trial type: randomized clinical trial.
+
+Verified quantitative findings: Eighty-seven participants were assigned to the intervention and 67 to usual care; 141 had primary-outcome data. Mean treatment scores rose from 7.2 in both groups to 10.5 versus 7.5. The adjusted difference was 3.01 points (95% CI 2.30 to 3.73; P<.001). Hospitalization occurred in 9 of 87 participants (10.3%) versus 15 of 67 (22.4%), risk ratio 0.46 (95% CI 0.21 to 0.99; P=.048). Mortality did not differ significantly.
+
+Why it matters and what changes: Before discharge, document the unresolved drug or dose gap, the laboratory and blood-pressure plan, who will review the information, and the date of the next contact. The trial makes a strong case for assigning ownership of titration across the hospital-to-home transition. Health systems without the exact technology can still reproduce the accountable workflow.
+
+Limitations and controversy: The trial was small, conducted in five public hospitals in Brazil, and used a medication score rather than a patient-important primary outcome. The hospitalization result was secondary and barely crossed the significance threshold. The multicomponent intervention prevents attribution to the app, nurse, cardiologist, education, or surveillance alone. Replication and implementation-cost data are needed.
+
+Originating brief: December 15, 2026. Primary source: https://pubmed.ncbi.nlm.nih.gov/42993694/
+
+Verification: V1 | Source access: PubMed original abstract and indexed metadata | References: https://pubmed.ncbi.nlm.nih.gov/42993694/ | Review date: 2026-12-18 (Eastern time) | Reviewer type: AI source check; no independent clinician review
+
+## 3. Neurology and Neurosurgery
+
+### Early PCSK9 inhibition after stroke or TIA from symptomatic intracranial atherosclerosis
+
+All Med Influence Score: 8.9/10
+
+BLUF: In a high-risk, mechanism-defined stroke population, adding alirocumab or evolocumab within about three days to intensive statin-based therapy produced a large 30-day reduction in recurrent ischemic stroke or TIA. The result should prompt early stroke-specialist discussion; it should not be generalized to all ischemic strokes.
+
+PICO-T: Population: 1,460 adults in China with ischemic stroke or TIA from confirmed symptomatic intracranial atherosclerotic stenosis and LDL cholesterol at least 70 mg/dL. Intervention: alirocumab or evolocumab plus intensive statin-based treatment. Comparator: intensive statin-based treatment, with or without ezetimibe. Outcomes: recurrent ischemic stroke or TIA at 30 days, functional outcome, laboratory measures, and safety. Trial type: multicenter open-label randomized clinical trial with blinded outcome adjudication.
+
+Verified quantitative findings: Recurrent ischemic stroke or TIA occurred in 24 of 744 participants (3.2%) receiving PCSK9 inhibition and 74 of 716 (10.3%) receiving control treatment. The competing-risk hazard ratio was 0.37 (95% CI 0.23 to 0.59; P<.001). The crude absolute difference was 7.1 percentage points, corresponding to an approximate NNT of 15 over 30 days. Excellent functional outcome was reported in 58.5% versus 50.1%.
+
+Why it matters and what changes: Confirm the stroke mechanism and intensify lipid lowering immediately. For a patient who fits the trial, involve a stroke specialist before discharge to decide whether early PCSK9 therapy is appropriate and feasible. The large absolute early-recurrence difference is clinically important in a population with a known front-loaded risk.
+
+Limitations and controversy: The trial was open label, conducted only in China, grouped two PCSK9 drugs, and followed the primary outcome for 30 days. Long-term recurrent events, safety, adherence, affordability, and cost-effectiveness remain uncertain. A striking short-term effect from one geography and care setting requires replication before it becomes a universal pathway.
+
+Originating brief: December 8, 2026. Primary source: https://doi.org/10.1001/jamaneurol.2026.4436
+
+Verification: V1 | Source access: original JAMA Neurology full article and abstract | References: https://doi.org/10.1001/jamaneurol.2026.4436 | Review date: 2026-12-18 (Eastern time) | Reviewer type: AI source check; no independent clinician review
+
+## 4. Cardiology
+
+### Clopidogrel alone versus extended dual antiplatelet therapy after coronary stenting
+
+All Med Influence Score: 8.8/10
+
+BLUF: At 12 months after drug-eluting-stent implantation in patients with high ischemic-risk features, clopidogrel monotherapy was noninferior to continued clopidogrel-plus-aspirin for a net composite, but the similar composite concealed opposing outcomes: substantially more ischemic events and substantially less bleeding with monotherapy. The strategies are not clinically interchangeable for an individual patient.
+
+PICO-T: Population: 3,203 patients in South Korea with high-risk clinical or lesion features who had completed 12 months after drug-eluting-stent implantation. Intervention: clopidogrel monotherapy for 24 additional months. Comparator: extended dual therapy with clopidogrel plus aspirin. Outcomes: net adverse clinical events; death, myocardial infarction, stent thrombosis, or stroke; and BARC type 2, 3, or 5 bleeding. Trial type: open-label noninferiority randomized trial.
+
+Verified quantitative findings: Net adverse clinical events occurred in 5.0% with monotherapy and 5.1% with dual therapy, risk difference −0.1 percentage points (90% CI −1.3 to 1.2; P=.001 for noninferiority). The ischemic composite occurred in 3.7% versus 1.6%, hazard ratio 2.33 (95% CI 1.47 to 3.69; P<.001). Clinically relevant bleeding occurred in 1.8% versus 4.1%, hazard ratio 0.43 (95% CI 0.27 to 0.67; P<.001).
+
+Why it matters and what changes: At the one-year visit, do not stop aspirin by reflex in a patient whose coronary anatomy or clinical history confers high ischemic risk. Review bleeding history, ischemic risk, adherence, gastroprotection, and patient preferences with cardiology. The net composite can be useful for trial efficiency, but the component outcomes are what patients experience.
+
+Limitations and controversy: This was an open-label trial in South Korea using clopidogrel-based regimens. A noninferior net composite does not mean equivalent ischemic protection. Generalizability to other antiplatelet agents and populations is uncertain. The core controversy is how to value a roughly two-percentage-point reduction in ischemic events against a roughly two-percentage-point increase in bleeding.
+
+Originating brief: December 4, 2026. Primary source: https://doi.org/10.1056/NEJMoa2608533
+
+Verification: V1 | Source access: original NEJM abstract and article page | References: https://doi.org/10.1056/NEJMoa2608533 | Review date: 2026-12-18 (Eastern time) | Reviewer type: AI source check; no independent clinician review
+
+## 5. Diabetes Mellitus
+
+### Continuous glucose monitoring for insulin-treated type 2 diabetes in primary care
+
+All Med Influence Score: 8.5/10
+
+BLUF: In routine primary-care management, CGM produced a modest additional HbA1c reduction compared with fingerstick monitoring over 12 months, without a meaningful difference in diabetes distress. The evidence supports offering CGM to insulin-treated adults above target when the readings will be used to guide decisions.
+
+PICO-T: Population: 360 adults aged 18–75 with type 2 diabetes, insulin use, and baseline HbA1c 7.5%–12% across 50 clinics in Minnesota and Wisconsin. Intervention: CGM-based self-monitoring and pragmatic primary-care management. Comparator: fingerstick blood-glucose monitoring. Outcomes: HbA1c change at 12 months, diabetes distress, and blinded CGM metrics. Trial type: clinic-randomized pragmatic trial.
+
+Verified quantitative findings: The CGM group included 192 participants and the fingerstick group 168. Mean HbA1c changed by −0.80 percentage points (95% CI −0.98 to −0.61) with CGM and −0.47 points (95% CI −0.66 to −0.27) with fingerstick monitoring. The adjusted differential change was −0.33 percentage points (95% CI −0.59 to −0.07). Diabetes Distress Scale scores did not meaningfully differ.
+
+Why it matters and what changes: Offer CGM as a management tool, not merely a data feed. Agree on what patterns will prompt a meal, activity, or insulin adjustment; arrange training and supply access; and revisit whether the information is improving decisions. A one-third-point average incremental HbA1c benefit is modest but relevant at population scale.
+
+Limitations and controversy: The trial was restricted to two Upper Midwest states, management was open, crossover was high, and the care environment changed during the study period. It does not establish benefit for every insulin regimen or for patients already at goal. The result should not obscure costs, coverage barriers, alarm burden, and the need to prevent hypoglycemia.
+
+Originating brief: December 13, 2026. Primary source: https://pubmed.ncbi.nlm.nih.gov/43112592/
+
+Verification: V1 | Source access: PubMed original abstract and indexed metadata | References: https://pubmed.ncbi.nlm.nih.gov/43112592/ | Review date: 2026-12-18 (Eastern time) | Reviewer type: AI source check; no independent clinician review
+
+## 6. Oncology
+
+### Sacituzumab tirumotecan after platinum chemotherapy and checkpoint inhibition in endometrial cancer
+
+All Med Influence Score: 9.2/10
+
+BLUF: Sacituzumab tirumotecan improved both progression-free and overall survival compared with physician-selected chemotherapy in advanced or recurrent endometrial cancer after platinum and PD-1 or PD-L1 therapy. The survival gain came with more grade 3 or higher adverse events.
+
+PICO-T: Population: 776 adults with advanced or recurrent endometrial carcinoma or carcinosarcoma previously treated with platinum chemotherapy and checkpoint inhibition. Intervention: sacituzumab tirumotecan. Comparator: physician-selected doxorubicin or paclitaxel. Outcomes: blinded-review progression-free survival, overall survival, and safety. Trial type: international open-label phase 3 randomized trial at 242 centers in 31 countries and regions.
+
+Verified quantitative findings: Median progression-free survival was 7.2 months (95% CI 5.6 to 7.6) versus 3.9 months (95% CI 3.7 to 5.3), hazard ratio 0.59 (95% CI 0.50 to 0.70; P<.0001). Median overall survival was 19.0 months (95% CI 16.1 to not reached) versus 12.1 months (95% CI 11.0 to 15.2), hazard ratio 0.68 (95% CI 0.55 to 0.84; P=.0001). Grade 3 or higher adverse events occurred in 69% versus 57%; treatment-related deaths were three in each group.
+
+Why it matters and what changes: At progression after both platinum and immunotherapy, arrange timely gynecologic-oncology reassessment rather than recycling a default cytotoxic option without discussing the trial. The roughly seven-month difference in median overall survival is clinically consequential, while eligibility, access, administration, and toxicity remain central to shared decision-making.
+
+Limitations and controversy: The study was open label and industry funded, although progression was centrally assessed. It evaluates a specific treatment sequence and does not prove benefit earlier in care or against every contemporary alternative. Median survival differences are not NNTs. Severe toxicity was common in both arms and more frequent with the antibody-drug conjugate.
+
+Originating brief: December 17, 2026. Primary source: https://pubmed.ncbi.nlm.nih.gov/42933460/
+
+Verification: V1 | Source access: PubMed original abstract, efficacy and safety denominators, and indexed metadata | References: https://pubmed.ncbi.nlm.nih.gov/42933460/ | Review date: 2026-12-18 (Eastern time) | Reviewer type: AI source check; no independent clinician review
+
+## 7. Hematology
+
+### Zanubrutinib and rituximab as first-line treatment for older or transplant-ineligible patients with mantle-cell lymphoma
+
+All Med Influence Score: 8.8/10
+
+BLUF: Zanubrutinib plus rituximab followed by continued zanubrutinib improved progression-free survival compared with bendamustine plus rituximab followed by observation. Overall survival had not crossed the prespecified interim significance boundary, and the strategies differ substantially in duration and exposure.
+
+PICO-T: Population: 510 previously untreated patients aged 70 or older, or aged 60–69 and unsuitable for autologous stem-cell transplantation. Intervention: zanubrutinib plus rituximab followed by zanubrutinib monotherapy. Comparator: bendamustine plus rituximab followed by observation. Outcomes: independently assessed progression-free survival, overall survival, and adverse events. Trial type: phase 3 randomized trial.
+
+Verified quantitative findings: At a median 44.1 months, estimated 48-month progression-free survival was 62.4% versus 46.2%, hazard ratio for progression or death 0.57 (95% CI 0.43 to 0.76; P<.001). Interim 48-month overall survival was 75.1% versus 67.6% and did not meet the prespecified significance criterion. Grade 3 or higher adverse events occurred in 75.0% versus 73.6%; serious events in 56.6% versus 46.0%, across unequal observation periods.
+
+Why it matters and what changes: For an older patient starting therapy, ask hematology to explain the expected progression-free benefit, time on treatment, monitoring, access, and adverse effects of continuous therapy. The result can shift first-line discussion, but it does not yet establish longer life.
+
+Limitations and controversy: This was an open-label, industry-funded comparison of strategies with different durations and safety-observation time. Overall-survival data were immature. Continuous therapy changes cost, adherence, infection risk, cardiovascular monitoring, and patient burden. Progression-free survival is important, but its value must be weighed against indefinite exposure and the unproven survival difference.
+
+Originating brief: December 15, 2026. Primary source: https://doi.org/10.1056/NEJMoa2610754
+
+Verification: V1 | Source access: original NEJM abstract and article page | References: https://doi.org/10.1056/NEJMoa2610754 | Review date: 2026-12-18 (Eastern time) | Reviewer type: AI source check; no independent clinician review
+
+## 8. Variety — Orthopedic Infection and Antimicrobial Stewardship
+
+### Short systemic antibiotics after orthopedic-infection surgery using implanted local antibiotics
+
+All Med Influence Score: 9.1/10
+
+BLUF: In selected adults who had operative source control and implantation of a local-antibiotic carrier, seven days or less of systemic antibiotics was noninferior to four weeks or more for definite failure at 12 months and produced far fewer treatment-related symptoms. This is a pathway-changing result when its prerequisites are met.
+
+PICO-T: Population: 500 adults after surgery for orthopedic infection with an implanted local-antibiotic carrier; 475 in the primary analysis. Intervention: systemic antibiotics for seven days or less after surgery. Comparator: systemic antibiotics for at least four weeks. Outcomes: definite treatment failure by 12 months and treatment-related symptoms by week six. Trial type: multicenter open-label noninferiority randomized trial.
+
+Verified quantitative findings: Definite failure occurred in 26 of 234 participants (11.1%) in the short-course group and 34 of 241 (14.1%) in the long-course group. The risk difference was −3.0 percentage points (95% CI −9.0 to 3.0), meeting the prespecified 10-point noninferiority margin. Treatment-related symptoms by week six occurred in 17.2% versus 45.2%, a −28.0-point difference (95% CI −36.4 to −19.6).
+
+Why it matters and what changes: Infectious-disease and orthopedic teams can explicitly consider a short systemic course in the discharge plan when there has been adequate surgery and a local-antibiotic carrier was implanted. This can reduce adverse effects, line complications, monitoring, and treatment burden. The result should change default thinking in the tested pathway, not become a blanket rule for bone and joint infection.
+
+Limitations and controversy: The trial was open label, excluded 25 randomized patients from the primary analysis, and used a relatively wide 10-percentage-point noninferiority margin. It does not apply to nonsurgical infection, inadequate source control, endocarditis, bacteremia requiring longer treatment, or operations without implanted local antibiotics. The acceptable noninferiority margin and the role of specific pathogens remain points for specialist judgment.
+
+Originating brief: December 4, 2026. Primary source: https://doi.org/10.1056/NEJMoa2506756
+
+Verification: V1 | Source access: original NEJM abstract and article page | References: https://doi.org/10.1056/NEJMoa2506756 | Review date: 2026-12-18 (Eastern time) | Reviewer type: AI source check; no independent clinician review
+
+## 9. Osteopathic Medicine
+
+### Short-term osteopathic manipulative treatment for chronic low back pain
+
+All Med Influence Score: 6.5/10
+
+BLUF: A preregistered systematic review found moderate-certainty short-term improvement in pain and function with osteopathic manipulative treatment. It supports OMT as an optional adjunct within active, nonopioid care, but it does not establish durable benefit or superiority over other manual therapies.
+
+PICO-T: Population: approximately 378 adults with chronic low back pain across seven randomized trials. Intervention: osteopathic manipulative treatment. Comparator: sham or attenuated OMT, usual care, or wait-list. Outcomes: pain and disability at no more than six weeks, plus reported adverse events. Trial type: systematic review and random-effects meta-analysis of randomized trials, preregistered and reported under PRISMA.
+
+Verified quantitative findings: Across five trials, pain improved by a mean 1.32 points on a 0–10 scale (95% CI 0.93 to 1.71 points better; I²=6%; 95% prediction interval 0.59 to 2.05 points better). In two sham-controlled studies using the Oswestry or Roland–Morris measures, the standardized mean difference for function was 1.75 (95% CI 1.37 to 2.13; I²=0%). Adverse events were infrequently reported; no serious adverse event was attributed to OMT where monitoring was reported.
+
+Why it matters and what changes: A clinician may offer OMT as a time-limited adjunct when it is accessible and aligns with patient preference, while keeping exercise, function, self-management, and avoidance of unnecessary opioids central. Set a reassessment point and continue only if there is a meaningful functional benefit.
+
+Limitations and controversy: Seven trials and about 378 participants are a small base. Outcomes ended by six weeks, only two function studies were suitable for the sham-controlled pooled analysis, techniques and comparators varied, and harms were underreported. The standardized function estimate is large but rests on little evidence. The review does not demonstrate long-term prevention of disability or an osteopathic-specific advantage over other evidence-based manual or exercise approaches.
+
+Originating brief: December 10, 2026. Primary source: https://doi.org/10.1515/jom-2025-0226
+
+Verification: V1 | Source access: open-access full text under CC BY 4.0 and PubMed record | References: https://doi.org/10.1515/jom-2025-0226 | Review date: 2026-12-18 (Eastern time) | Reviewer type: AI source check; no independent clinician review
+
+## Monthly synthesis for clinicians
+
+The selections point toward a recurring implementation lesson: a clinically useful result often changes a default, owner, or discussion rather than creating a universal prescription. Earlier HPV vaccination changes the default age. OPT-HF changes who owns titration after discharge. PIPERS changes the urgency of a specialist lipid-lowering discussion for a narrowly defined mechanism. A-CLOSE makes the ischemia-bleeding trade-off explicit. CGM requires an action plan for the data. The cancer and lymphoma trials require discussion of sequence, duration, toxicity, and unproven outcomes. SOLARIO changes antibiotic duration only after defined source-control steps. The OMT review supports a monitored adjunct, not replacement of active care.
+
+No section was left empty in this edition. That does not mean the evidence base was equally strong across sections. The osteopathic selection is a small short-term meta-analysis and carries a lower score. OPT-HF is a small systems trial with a secondary hospitalization result. PIPERS has a large effect but limited geography and follow-up. The oncology and hematology trials are stronger phase 3 evidence, with treatment burden and sponsor involvement that require explicit discussion.
+
+## Narration and references
+
+The monthly narration transcript is published with the HTML edition. It preserves sample sizes and key clinical takeaways while leaving exact confidence intervals, P values, bibliographic identifiers, and full references in this written edition. The final audio is not labeled available unless the ElevenLabs workflow produces the complete MP3 and ffprobe verifies a duration strictly below 3,000 seconds.
+
+Reference source links for all cited and reviewed articles are available above.
+
+Verification coverage: V0 0 | V1 9 | V2 0 | V3 0 | V4 0. Primary publisher pages, PubMed records, or open full text were checked by AI. Full text was available for the JAMA HPV trial, JAMA Neurology PIPERS trial, and open-access osteopathic review; other items were checked primarily from original indexed abstracts and publisher article pages. No independent clinician review is documented. Comparable normalized citation percentiles were not reverified for all nine selections, so no citation component was used in the displayed scores.
+Correction history: Original monthly edition issued December 18, 2026.
+Publication approval: AUTO-APPROVED

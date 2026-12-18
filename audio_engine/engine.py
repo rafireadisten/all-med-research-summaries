@@ -1,5 +1,5 @@
 """Generate reviewed recordings or explicitly labeled audio drafts."""
-import hashlib, json, os, re, shutil, urllib.request, urllib.error
+import hashlib, json, os, re, shutil, subprocess, urllib.request, urllib.error
 from pathlib import Path
 from full_text import eligible_dates, narration_for_day, HUMANIZED_START, split_speech, record_full_text, write_validated_audio
 
@@ -43,6 +43,27 @@ def publication_status(item):
         raise ValueError('Audio drafts need a spoken draft label and verification level')
     return 'draft'
 
+def narration_script(item, root):
+    script = item.get('narration')
+    if isinstance(script, str) and script.strip():
+        return script
+    relative = item.get('narration_file')
+    if not isinstance(relative, str) or not re.fullmatch(r'monthly/\d{4}-\d{2}/narration\.txt', relative):
+        raise ValueError('Empty narration')
+    source = (root / 'dist' / relative).resolve()
+    monthly = (root / 'dist' / 'monthly').resolve()
+    if monthly not in source.parents:
+        raise ValueError('Invalid narration file')
+    return source.read_text().strip()
+
+def mp3_duration(path):
+    result = subprocess.run(
+        ['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+         '-of', 'default=noprint_wrappers=1:nokey=1', str(path)],
+        check=True, capture_output=True, text=True,
+    )
+    return float(result.stdout.strip())
+
 def run(root=ROOT, synth=None):
     queue = json.loads((root/'audio_engine/approved.json').read_text())
     out = root/'dist/audio'
@@ -70,8 +91,7 @@ def run(root=ROOT, synth=None):
             raise ValueError('Invalid source')
         if digest(source.read_bytes()) != item['source_sha256']:
             raise ValueError('Source changed; review again')
-        if not isinstance(item.get('narration'), str) or not item['narration'].strip():
-            raise ValueError('Empty narration')
+        narration_script(item, root)
         pending_items.append((item,status))
     def synthesize(script):
         if not re.fullmatch(r'[a-zA-Z0-9_-]+', voice):
@@ -115,9 +135,7 @@ def run(root=ROOT, synth=None):
             raise ValueError('Invalid source')
         if digest(source.read_bytes()) != item['source_sha256']:
             raise ValueError('Source changed; review again')
-        script = item['narration']
-        if not isinstance(script, str) or not script.strip():
-            raise ValueError('Empty narration')
+        script = narration_script(item, root)
         fingerprint = digest(json.dumps([item['source_sha256'], script, voice, model], ensure_ascii=False).encode())
         filename = ident+'-'+fingerprint[:16]+'.mp3'
         target = out/filename
@@ -131,11 +149,28 @@ def run(root=ROOT, synth=None):
                 records[ident] = record
                 write_index(index, records)
             continue
-        if len(script) > chunk_limit or len(script) > budget:
+        if item.get('long_form') is True:
+            progress = out/'.narration-progress'/fingerprint
+            budget, complete = record_full_text(
+                split_speech(script, chunk_limit), target, progress, budget, synthesize,
+            )
+            if not complete:
+                print('Long-form narration pending:', ident)
+                break
+            duration = mp3_duration(target)
+            maximum = float(item.get('max_duration_seconds', 3000))
+            if duration >= maximum:
+                target.unlink(missing_ok=True)
+                raise ValueError(f'{ident}: duration {duration:.2f}s must be below {maximum:.2f}s')
+            record['duration_seconds'] = round(duration, 2)
+            record['narration_mode'] = 'monthly-composite'
+            shutil.rmtree(progress)
+        elif len(script) > chunk_limit or len(script) > budget:
             print('Deferred:', ident)
             continue
-        budget -= len(script)
-        write_validated_audio(target, synthesize(script))
+        else:
+            budget -= len(script)
+            write_validated_audio(target, synthesize(script))
         records[ident] = record
         write_index(index, records)
         generated += 1
