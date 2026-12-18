@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "head": "57a99d772d468810b03cc5d3fda50aedb02cc686",
+  "head": "93f51287cdf48d052760ec6d35fe01df75052209",
   "commits": [
     {
       "commit": "7cadf019c924a279d0937b1e59a87fbbc74812c5",
@@ -17981,6 +17981,48 @@
           }
         }
       ]
+    },
+    {
+      "commit": "93f51287cdf48d052760ec6d35fe01df75052209",
+      "tree": "1c428340f30a81fbf503972f3e4372bc23f2594c",
+      "parents": [
+        "57a99d772d468810b03cc5d3fda50aedb02cc686"
+      ],
+      "author": "all-medicine-audio[bot]",
+      "committer": "all-medicine-audio[bot]",
+      "committed_unix": 1797600504,
+      "files": [
+        {
+          "path": "dist/audio/index.json",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "5e14bfb5096cfbd450eb5c731f33a503a53951f1",
+            "kind": "blob",
+            "sha256": "53f6800be2691748c77bece5438d29aa4cfed4d019306da7725a9c12516a5a39",
+            "bytes": 34911
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "82fcf83193a7e1ff621fa01076411b0d9c0607cc",
+            "kind": "blob",
+            "sha256": "c88d5f299d364cde6d087adf3654792f5c0afd2b732136d8886bba6ffb138b05",
+            "bytes": 35315
+          }
+        },
+        {
+          "path": "dist/audio/monthly-2026-12-a777d6d7a91e3768.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "69026703602109dfbe80888bed70c8305b9f2364",
+            "kind": "blob",
+            "sha256": "071a576a108f7948ba95e3c120bb4aa24d4cd0f6147e922a6ae631ca53bff167",
+            "bytes": 43175642
+          }
+        }
+      ]
     }
   ],
   "workflow_runs": [
@@ -28650,12 +28692,29 @@
       "event": "push",
       "head_sha": "57a99d772d468810b03cc5d3fda50aedb02cc686",
       "head_branch": "main",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-18T13:26:31Z",
       "run_started_at": "2026-12-18T13:26:31Z",
-      "updated_at": "2026-12-18T13:26:40Z",
+      "updated_at": "2026-12-18T13:28:32Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50304793083",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50304793136,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "push",
+      "head_sha": "57a99d772d468810b03cc5d3fda50aedb02cc686",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-18T13:26:31Z",
+      "run_started_at": "2026-12-18T13:26:31Z",
+      "updated_at": "2026-12-18T13:27:03Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50304793136",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
@@ -28667,12 +28726,29 @@
       "event": "push",
       "head_sha": "57a99d772d468810b03cc5d3fda50aedb02cc686",
       "head_branch": "main",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-18T13:26:31Z",
       "run_started_at": "2026-12-18T13:26:31Z",
-      "updated_at": "2026-12-18T13:26:41Z",
+      "updated_at": "2026-12-18T13:27:46Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50304793164",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50305124224,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "93f51287cdf48d052760ec6d35fe01df75052209",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-18T13:28:34Z",
+      "run_started_at": "2026-12-18T13:28:34Z",
+      "updated_at": "2026-12-18T13:28:43Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50305124224",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
@@ -28958,7 +29034,8 @@
     "5b89595b5ed696fa8a34898e1bea0ecc602ac8d8",
     "5a9f322f3d328977fd166416d509ef40bef6e5c1",
     "a6eb72192fa840f5518af9aa44e3fcae83472957",
-    "57a99d772d468810b03cc5d3fda50aedb02cc686"
+    "57a99d772d468810b03cc5d3fda50aedb02cc686",
+    "93f51287cdf48d052760ec6d35fe01df75052209"
   ],
   "branch_heads": {
     "am-voice-development": "d040f4f0123bc383a49c2d816999034f094a26ca",
@@ -28966,7 +29043,7 @@
     "copilot/fix-failing-github-action-recover": "a19c1c74306bdb0e55fd8c38acb536657fdbceba",
     "copilot/fix-recover-job-failure": "d2679b3527057a27ca83e14fb4e8339e66782376",
     "improve-independent-volume-controls-20261218": "69e1c851c2783839310ea5b7c45c117ff5362181",
-    "main": "57a99d772d468810b03cc5d3fda50aedb02cc686",
+    "main": "93f51287cdf48d052760ec6d35fe01df75052209",
     "qa/commit-and-workflow-ledger": "e40da3099aa47be8e7cda3850278f599f30271c4",
     "ui/compact-dual-players-2026-12-18": "4ce6488720517630e68eb0235bbb087bb27abe31"
   },
