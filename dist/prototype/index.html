@@ -104,7 +104,7 @@
     <a href="about.html">About</a>
     <a href="prototype/">Prototype</a>
   </nav>
-<iframe class="radio-frame" id="classical-radio" src="prototype/radio.html?v=compact-players-2" title="Background Music Player" allow="autoplay"></iframe>
+<iframe class="radio-frame" id="classical-radio" src="prototype/radio.html?v=compact-players-3&amp;mini=1" title="Background Music Player" allow="autoplay"></iframe>
 <script>
 const frame=document.getElementById('classical-radio');
 const footer=document.querySelector('.bottom-nav');
@@ -112,5 +112,6 @@ function measureFooter(){if(footer)document.documentElement.style.setProperty('-
 if(footer&&typeof ResizeObserver==='function')new ResizeObserver(measureFooter).observe(footer);addEventListener('resize',measureFooter);measureFooter();
 addEventListener('message',e=>{if(e.origin===location.origin&&e.source===frame.contentWindow&&e.data?.type==='allmed-radio-size'){frame.classList.toggle('collapsed',e.data.collapsed===true);if(Number.isFinite(e.data.height))frame.style.height=Math.max(48,Math.min(600,e.data.height))+'px'}});
 // Music and research narration are independent media players.
-</script></body>
+</script><script src="background-player.js?v=2"></script>
+</body>
 </html>
