@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "head": "412625333cbcb04d26f448871a0e33ea9771e2cc",
+  "head": "5b89595b5ed696fa8a34898e1bea0ecc602ac8d8",
   "commits": [
     {
       "commit": "7cadf019c924a279d0937b1e59a87fbbc74812c5",
@@ -16991,6 +16991,588 @@
           }
         }
       ]
+    },
+    {
+      "commit": "5b89595b5ed696fa8a34898e1bea0ecc602ac8d8",
+      "tree": "2c5c50920dac76847a6e498b832bd931f3ed481c",
+      "parents": [
+        "412625333cbcb04d26f448871a0e33ea9771e2cc"
+      ],
+      "author": "rafireadisten",
+      "committer": "GitHub",
+      "committed_unix": 1797593815,
+      "files": [
+        {
+          "path": "dist/about.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "075371ec7b7e6b12d385d7ee43f11816c8b2b92f",
+            "kind": "blob",
+            "sha256": "aaeef0358843ba6caa0b0086fc926baef632a32f4102245e8d5a872a37f72c89",
+            "bytes": 4185
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "e28c0e2ae9ea27cfb213fbc0e1fae102da85dd29",
+            "kind": "blob",
+            "sha256": "374bb5f32003b69a5a9ea15c43a098183e1ab47552ae8e801cf4a3ad1d4b88af",
+            "bytes": 4234
+          }
+        },
+        {
+          "path": "dist/archive.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "b0e435a5e58a5e9a7d94daebde21adcc12e66709",
+            "kind": "blob",
+            "sha256": "e75967be4739bcaab63272417a509c6991468e8c68f40a1f814e3b15c4c1e004",
+            "bytes": 7975
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "cbda4fd28e5eb20bc634b4f47429143cee922ccf",
+            "kind": "blob",
+            "sha256": "b029a80fe53655a10df6b613b25e24a769f2de8c309a5ab4a3137d4680aceec1",
+            "bytes": 8024
+          }
+        },
+        {
+          "path": "dist/background-player.js",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "a730c5e7b1745cc1fb5c62b3d164067be8969e58",
+            "kind": "blob",
+            "sha256": "82a9d4dff06819ec2d66233fe60ab2c172b3014ee761a6a615c1a5340fe4d4eb",
+            "bytes": 2989
+          }
+        },
+        {
+          "path": "dist/backup.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "a6f970c76d5accda8e71827afd61044b18338010",
+            "kind": "blob",
+            "sha256": "dd757a0bcc746b35b1fb43b2a1a23d40ec5637f804a0bc86ea8899e5041527a4",
+            "bytes": 3169
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "22cbd991764154ae7c4eca5b57a25885722fd109",
+            "kind": "blob",
+            "sha256": "52e1b35a1ab484102360463eccfda5f6ff50eb089c54cbf16b12fae4239bd705",
+            "bytes": 3257
+          }
+        },
+        {
+          "path": "dist/how.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "64702db5e211851e6aa918f5f2e3a293c2ec5f46",
+            "kind": "blob",
+            "sha256": "65ac5766a0c91c9226b7375be578613b7c447a72608c45ec63d447e61948e844",
+            "bytes": 5089
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "11037683906d842a3c05c9d951e44bba3048c156",
+            "kind": "blob",
+            "sha256": "d680d27f93a256e8c6bf78f22cc74a3a2a62e2530066ac9545ac8c1084d67fda",
+            "bytes": 5138
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-11-30.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "dc5835fc29bfae352d6084bd21543f7796f5543f",
+            "kind": "blob",
+            "sha256": "2227c34a647c81908f101f111d478b772f127ba8c8be1e80d59069bf07fffed4",
+            "bytes": 6094
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "3609fb4b10a7f663d8fbd1af89d8d182785a5069",
+            "kind": "blob",
+            "sha256": "9a61ce84f69234d245cc7573bcbdd35bb4ea2f191b03e6fff58397b94242ee3f",
+            "bytes": 6146
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-01.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "03f73fe1ba449a3b0aac54b5bf2be2922f34dd3e",
+            "kind": "blob",
+            "sha256": "fce0e627c865f453b60502c1521464af4e505af4fb7e6f79082fbd30f2e782b8",
+            "bytes": 5991
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "46444a23112ba3a487e484188659c442fc6518eb",
+            "kind": "blob",
+            "sha256": "8521e4cc86a678350866fee42824ed36a33c2d5e3e82b635feb0aebea344b7f8",
+            "bytes": 6043
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-02.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "180fb23cd845cd286e344901e95f5f52780dde52",
+            "kind": "blob",
+            "sha256": "a367ec7f9bfd12df6fd148a5f9f51a99472ec4879f26c27767bec663e2545cd5",
+            "bytes": 5841
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "bb95f4e72858d3f325dc6cce30c7021d02211428",
+            "kind": "blob",
+            "sha256": "c55adc7600be85f01ff3c79cfaa0b918f6c48988f43e702199b477f6007c4ee6",
+            "bytes": 5893
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-03.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "543ace542630b91d7992f1d35cebc468504ba9b1",
+            "kind": "blob",
+            "sha256": "0d369a19dad341540f5014b22694c40fed0903078c6647749013fd63b56ecb34",
+            "bytes": 6068
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "adf9cef7dc4cc0a0cc033a6ef89411af0296094c",
+            "kind": "blob",
+            "sha256": "c07be2b9c6c81bd9d1ed1c9fa6b1ce701f0e22a1742dc642859ace0b9ece05cc",
+            "bytes": 6120
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-04.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "5048e6dc8b37df36826d3373c63f5efb5655007c",
+            "kind": "blob",
+            "sha256": "bc2757563710ba0232f0bc1b81aefe30dc5aae18345280a21b699964dfde0732",
+            "bytes": 5968
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "510bd4ff0c6f6bb37401ddffd47fdd0a975775ac",
+            "kind": "blob",
+            "sha256": "f1998907e0365ca980c5ad25a2368056e97bc7b7bf2d3af0fd9d788a247fa7f9",
+            "bytes": 6020
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-05.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "7fcd45ae1d9f2ecc90051d1222b72b8b53b46225",
+            "kind": "blob",
+            "sha256": "396edff4600e97775a6a01e331b4b1fe8e96700edcfa687ae0383a1b53f927a9",
+            "bytes": 6108
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "6234bd4a85738da49bcfb9bbbd038b166abbab48",
+            "kind": "blob",
+            "sha256": "8a0f87497fe2882a8802014e54cff58d913f65ad88755a1c8698f50aaea768d7",
+            "bytes": 6160
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-06.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "4bb8ce689db3af5f132f0725d035c291df1d6f07",
+            "kind": "blob",
+            "sha256": "f098767449890b2014f49c03d89779be51ae98b88d5ec155bf05d71b6e9023af",
+            "bytes": 5843
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "f3faa1dc0d9795854842c2bb72344c5feb5d226b",
+            "kind": "blob",
+            "sha256": "940e202a4ed3a4e4480b68c35688a7e66f43ae0e74a10f2330465c3edf476819",
+            "bytes": 5895
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-07.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "dd8164fb153fd2c29ed9be98e27dbbf84fea76cf",
+            "kind": "blob",
+            "sha256": "cc6cad18db2f8525ca9cf12d2a5f7aac1be0bd7dbc44977de45c7439c38201b2",
+            "bytes": 6230
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "cc4ac301a9aae302f695650a4e4b9b64498d9047",
+            "kind": "blob",
+            "sha256": "0d86d413927827dcc3d8bf8f0c964ccec7c745d14ea58e4d1bccaad80516eec7",
+            "bytes": 6282
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-08.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "e5a21666d066b282dc4357abbf6b02fd2835e967",
+            "kind": "blob",
+            "sha256": "2bda9e9e4e19fedc70d5b28f3bd527fb7e860e306fd5799a0d2737946ef3e1b1",
+            "bytes": 6213
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "20e55768555117322bcddf26d42fcb17150ba7f9",
+            "kind": "blob",
+            "sha256": "c30c6f22724b8c767fc678e0693b1693c104cdca31e655102369881337adaf3a",
+            "bytes": 6265
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-09.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "aefad375e5a99718a44de75881af7811d8fa20ba",
+            "kind": "blob",
+            "sha256": "03ffb82841fb5fa16957501862a8a19e67349b5b4554673846ba7f040f1a5a67",
+            "bytes": 6129
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "bff18a1065745f9512aeedea483b2487d2428bb6",
+            "kind": "blob",
+            "sha256": "0b3d9ede3b2297acddda31185c52b12f4aa710c56cd3ddf3c9fd2669a4ed2f54",
+            "bytes": 6181
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-10.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "42c05f1dcfc76aabfddaf044b0ca862f9f34271c",
+            "kind": "blob",
+            "sha256": "3f02ecd7e7479767ac6c82bf36fcf42fb8e9d7c2185d6a09dd34b5674f1a87df",
+            "bytes": 6350
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "d1abcd87cb320d3866fcc53453e9a5ea4396a339",
+            "kind": "blob",
+            "sha256": "82d7910d59b5382db1dfc37977ef291a8d23e33fd21d67a43d454328a841613b",
+            "bytes": 6402
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-11.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "39399c4be0fe477b8ac2987d9baf589cc85e0cf2",
+            "kind": "blob",
+            "sha256": "e15467206549914a7fd94b23002bd2442bc9f1780fbf4c87ee345a9fbd117870",
+            "bytes": 6290
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "32c4eeb814ddb69fb46f9e6c6e7569867a6f6ff4",
+            "kind": "blob",
+            "sha256": "4ee733f130093717caa2b949ee3e8d3b970a7a6ad0af8f82c79428327c37aa4b",
+            "bytes": 6342
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-12.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "f7aed605c010863470e1bd29d447585592ad69ab",
+            "kind": "blob",
+            "sha256": "103e64334fecd6b4ad612136ee38c437ee07ebca165f0137af8c6c639ab0d5b6",
+            "bytes": 6615
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "9820a1c405266635c1c76ebe796a915814ae112f",
+            "kind": "blob",
+            "sha256": "36a090f7c783c9c9ad9d54e5c54aca02e03c531e632a6d122ca6b9b098af15a4",
+            "bytes": 6667
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-13.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "2f632767c041c264ae1579b2bb07189dbc7373d9",
+            "kind": "blob",
+            "sha256": "0e6cd07a6a1d9e40c2bd63671e57ece3e9d5bc9f3a4cb2bc7e4794bab65700fe",
+            "bytes": 6305
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "862c688835b6062062cdb35e6ad2d7b14e71f252",
+            "kind": "blob",
+            "sha256": "14df3ed9c562d82412ec6de120e2ca3e322117b7f739e5b4793d35a321ecbcce",
+            "bytes": 6357
+          }
+        },
+        {
+          "path": "dist/in-depth/index.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "f4010fd0b6a65a209746d46a14083d60914167c8",
+            "kind": "blob",
+            "sha256": "2b85af3e93b8f216e196f22d3058c1c732d9cabf3e5897961b68b55a0fd0070d",
+            "bytes": 3465
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "5547042333a9f89e68409706a49d238bae96c805",
+            "kind": "blob",
+            "sha256": "915cb7acbe90b6d96c34424e7820717dd92cda41fbe51fded5aef4a1f85fbed4",
+            "bytes": 3517
+          }
+        },
+        {
+          "path": "dist/index.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "9e65d0972e1ce6b604a62a77660e6eb3ae57c68b",
+            "kind": "blob",
+            "sha256": "f6bee6de8f7b65611ddf369d32bf70acd3b8049220a88532baf7eda2581cc1cf",
+            "bytes": 5972
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "a937920b4de81a40e51588e0372500541a87a468",
+            "kind": "blob",
+            "sha256": "4b9e0ad63f89f6db0b17d7cd5f80de518688a99098f55189f1aa3270eee35e95",
+            "bytes": 6024
+          }
+        },
+        {
+          "path": "dist/join.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "6033e210ec0896a9a5aa59e5d0bb4ed2108777b5",
+            "kind": "blob",
+            "sha256": "7b118ce2cf69c6883ea7f621b4a0a9595d981a2b680cb0e8f8bedea6e8f66b27",
+            "bytes": 5546
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "949915cd7248d3a8a6fe0e97634de66e0dda3141",
+            "kind": "blob",
+            "sha256": "799f3530cfde07e344da2f99f2d584fd0351d5bfb8ae8ec8543c69b7230697f0",
+            "bytes": 5595
+          }
+        },
+        {
+          "path": "dist/monthly.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "221754234366728368c5438538d56d8b27722647",
+            "kind": "blob",
+            "sha256": "577cdaf675e536d60a468fcc2926cab786427a5d1066555b28120fa2003e18af",
+            "bytes": 3222
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "e722b76f424d56477c3442da3fc64cb07560a2f2",
+            "kind": "blob",
+            "sha256": "3b6e188ea5f4e14056e56d40a115ab506a1cfc36f0f74c58ef4b1b8cc268b62a",
+            "bytes": 3271
+          }
+        },
+        {
+          "path": "dist/monthly/2026-11/index.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "228b554c7b96c2be235f28a4a96f18a1e6bef094",
+            "kind": "blob",
+            "sha256": "8f0c27e34358a900c8359725c5da0e73f7c93e11ad2f19a5ca1af900c363b4ea",
+            "bytes": 22614
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "cc206780c6892f5479d705f26df5425d967a4305",
+            "kind": "blob",
+            "sha256": "9bc3cf98633fdcabd88e38c4cb8abf9654ca6e0910d57da89e4744d501393bb2",
+            "bytes": 22669
+          }
+        },
+        {
+          "path": "dist/nejm-retrospective/index.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "7d4d197e662622facd0dcf9a40d70fbd591536b1",
+            "kind": "blob",
+            "sha256": "3a7586ca111778cc7b707e559888d56f1ed3250ad895fe9924e451444bcb5b27",
+            "bytes": 10130
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "a99431b63fad207b87db963cd989e873441bccdf",
+            "kind": "blob",
+            "sha256": "38620bdaaccf43e6c1dc3cbae3404fbb836b10cce98318c986c86261b41b8c25",
+            "bytes": 10182
+          }
+        },
+        {
+          "path": "dist/playlists.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "3c262cd71251f752539b64679da9667139070060",
+            "kind": "blob",
+            "sha256": "fe33fc2f6ec0b090399564bf5dbb0cbf858b08ba52c96b2e393dea802c0e7075",
+            "bytes": 3318
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "fadaa4cc15fe096388ba4964b47773e674e54b6a",
+            "kind": "blob",
+            "sha256": "9d8c46bcc01a7536ade51c2219ae7d944dba0ec81a1b474eb18a7c03dfbf0f4f",
+            "bytes": 3406
+          }
+        },
+        {
+          "path": "dist/prototype/index.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "7d8fb39ffdee35eb5589ceaf0d8f597344d1485c",
+            "kind": "blob",
+            "sha256": "d14b7646dd8d5c2e82fa85f2a2a87c44c566c82daf20562c0d0c0655989ae13f",
+            "bytes": 6546
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "f819cf09638f96c9709a0fe7ae13d39899effb9e",
+            "kind": "blob",
+            "sha256": "9d59d44a0650e13388e244d08406ec3f25bf8d55f58ec475bdafdfefc34867d9",
+            "bytes": 6617
+          }
+        },
+        {
+          "path": "dist/prototype/music-about.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "794f8c5af3bf99eef8b3d84a5b639ba36541d3dd",
+            "kind": "blob",
+            "sha256": "fdd768594b4adc27cf3a1b1558e32ff7842a48ac2c9318cd2dafe9768e0bf078",
+            "bytes": 1358
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "aebf60c4fb838f4dbbbeecd9e862efd30de9d9ee",
+            "kind": "blob",
+            "sha256": "a10e1dfe7289aa4ad2792b2e99cbe648f97d77bc88e775eb5f4a5e5a9cbacf18",
+            "bytes": 1410
+          }
+        },
+        {
+          "path": "dist/prototype/music.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "a64945978be697ec9ad7f91f18cae5ed1a231941",
+            "kind": "blob",
+            "sha256": "182387421ba9255e10346bc64ad1e8c0b2da4576c028f1e8075ae43f52617bea",
+            "bytes": 3497
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "0036eab0bc51a3670ad008cc2073d01fd3fed653",
+            "kind": "blob",
+            "sha256": "b5b08a1fc9cf033419fd6d38dad245d260bcc6bc1f82a08634b6f99efff73241",
+            "bytes": 3596
+          }
+        },
+        {
+          "path": "dist/prototype/radio.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "51a42991234bb764245beb700193f5908af00938",
+            "kind": "blob",
+            "sha256": "ecea02c82c17fc097244f6cd1b2e64da946f68991fda3acb3c586539b40ff5b9",
+            "bytes": 8387
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "e5806e11ceed93d61a548b0f8bf5e446cffde225",
+            "kind": "blob",
+            "sha256": "f88474e29281e15132304265d574501e9fdc8b74a6a473f8a2172c515f1b71b8",
+            "bytes": 9761
+          }
+        },
+        {
+          "path": "dist/styles.css",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "fa704af333f2a592947ca94c8823e7659d44fbbc",
+            "kind": "blob",
+            "sha256": "495534c346bf0b36f934d405a5b0d1d2414786a47d1e9fbb3bd168770bdce96e",
+            "bytes": 22613
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "7bfd57a68fc83dae6283be4d009f7f3eed2c59d2",
+            "kind": "blob",
+            "sha256": "31cdf80f9098cd996eff2253e9e3f0fda11e9b15a069ed23ff9498d4f1b41ecd",
+            "bytes": 23836
+          }
+        },
+        {
+          "path": "scripts/stage-pages.mjs",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "cc82cc3fa5ec622eb0cf341ef09a9b9f55f7a16c",
+            "kind": "blob",
+            "sha256": "a3de5493a3c62768e526d0f0e4144aa2ee2b70cb79fcfb14ebdc0c625f1b38c1",
+            "bytes": 6087
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "a56a3fe20020748c0537f423d19ef4fc40127f92",
+            "kind": "blob",
+            "sha256": "6c0b1f66422b92c057b06879ddde7d5b5dde3c051928eef9c07247435e867d1d",
+            "bytes": 7239
+          }
+        }
+      ]
     }
   ],
   "workflow_runs": [
@@ -27346,6 +27928,91 @@
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50287148410,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "workflow_run",
+      "head_sha": "412625333cbcb04d26f448871a0e33ea9771e2cc",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-18T11:36:28Z",
+      "run_started_at": "2026-12-18T11:36:28Z",
+      "updated_at": "2026-12-18T11:36:58Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50287148410",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50287184301,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "pull_request",
+      "head_sha": "4ce6488720517630e68eb0235bbb087bb27abe31",
+      "head_branch": "ui/compact-dual-players-2026-12-18",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-18T11:36:42Z",
+      "run_started_at": "2026-12-18T11:36:42Z",
+      "updated_at": "2026-12-18T11:37:07Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50287184301",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50287184426,
+      "run_attempt": 1,
+      "name": "Prototype Web App - Dual Audio Engine",
+      "event": "pull_request",
+      "head_sha": "4ce6488720517630e68eb0235bbb087bb27abe31",
+      "head_branch": "ui/compact-dual-players-2026-12-18",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-18T11:36:42Z",
+      "run_started_at": "2026-12-18T11:36:42Z",
+      "updated_at": "2026-12-18T11:37:19Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50287184426",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50287224875,
+      "run_attempt": 1,
+      "name": "Prototype Web App - Dual Audio Engine",
+      "event": "push",
+      "head_sha": "5b89595b5ed696fa8a34898e1bea0ecc602ac8d8",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-18T11:36:58Z",
+      "run_started_at": "2026-12-18T11:36:58Z",
+      "updated_at": "2026-12-18T11:37:06Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50287224875",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50287224941,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "5b89595b5ed696fa8a34898e1bea0ecc602ac8d8",
+      "head_branch": "main",
+      "status": "queued",
+      "conclusion": null,
+      "created_at": "2026-12-18T11:36:58Z",
+      "run_started_at": "2026-12-18T11:36:58Z",
+      "updated_at": "2026-12-18T11:37:01Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50287224941",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
     }
   ],
   "reachable_commits": [
@@ -27624,14 +28291,15 @@
     "b7162dfa0041eec6068a641b8550f00c468902a9",
     "88061a9a2416f189db4e366708933c81f5155d2a",
     "5a67f2657cd1cc445e3c1c005ac44ccce74dd0bb",
-    "412625333cbcb04d26f448871a0e33ea9771e2cc"
+    "412625333cbcb04d26f448871a0e33ea9771e2cc",
+    "5b89595b5ed696fa8a34898e1bea0ecc602ac8d8"
   ],
   "branch_heads": {
     "am-voice-development": "d040f4f0123bc383a49c2d816999034f094a26ca",
     "audio-humanized-2026-12-14": "ccb8684eeec7b5e0c4742888ccee4468b8ada956",
     "copilot/fix-failing-github-action-recover": "a19c1c74306bdb0e55fd8c38acb536657fdbceba",
     "copilot/fix-recover-job-failure": "d2679b3527057a27ca83e14fb4e8339e66782376",
-    "main": "412625333cbcb04d26f448871a0e33ea9771e2cc",
+    "main": "5b89595b5ed696fa8a34898e1bea0ecc602ac8d8",
     "qa/commit-and-workflow-ledger": "e40da3099aa47be8e7cda3850278f599f30271c4",
     "ui/compact-dual-players-2026-12-18": "4ce6488720517630e68eb0235bbb087bb27abe31"
   },
