@@ -47,6 +47,25 @@ export const tracks = [
     ]
   },
   {
+    "id": "outpatient-neurology",
+    "title": "Outpatient & General Neurology",
+    "weekday": 3,
+    "sundays": [],
+    "scope": "Office Neurology; Movement Disorders; Parkinson's Disease; Cognitive Disorders; General Neurology (non-stroke); Headaches; Neuropathies",
+    "journals": [
+      "Neurology",
+      "JAMA Neurology",
+      "Lancet Neurology",
+      "Annals of Neurology",
+      "Movement Disorders",
+      "Brain",
+      "Headache",
+      "Cephalalgia",
+      "Muscle & Nerve",
+      "Alzheimer's & Dementia"
+    ]
+  },
+  {
     "id": "cerebrovascular",
     "title": "Cerebrovascular Medicine & Surgery",
     "weekday": 3,
