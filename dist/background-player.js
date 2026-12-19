@@ -3,7 +3,10 @@
   "use strict";
   const script = document.currentScript;
   if (!script || window.top !== window.self || document.querySelector("iframe.am-background-player")) return;
-  const radio = new URL("prototype/radio.html?v=compact-players-3&mini=1", script.src);
+  const radio = new URL("prototype/radio.html?v=monthly-mix-1&mini=1", script.src);
+  if (/(?:\/monthly\.html|\/monthly(?:\/|$))/.test(location.pathname)) {
+    radio.searchParams.set("monthlyMix", "1");
+  }
   const existing = Array.from(document.querySelectorAll("iframe[src]")).find(frame => {
     try {
       const src = new URL(frame.src, document.baseURI);

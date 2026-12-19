@@ -21,6 +21,8 @@ select{box-sizing:border-box;width:100%;min-width:0;max-width:100%;text-overflow
 #loop{margin-left:auto;white-space:nowrap}
 #loop[aria-pressed="true"]{color:var(--accent);border-color:var(--accent);background:var(--background)}
 .volume-row{gap:5px}
+.monthly-mix .volume-row{margin-top:5px}
+#volume-note{margin:3px 0 0;color:var(--muted);font-size:11px}
 .music-volume-label{font-size:11px;color:var(--muted)}
 input[type="range"]{accent-color:var(--accent);flex:1;width:0;min-width:35px;min-height:36px;margin:0}
 #music-volume-level{font-size:11px;min-width:30px;text-align:right;font-variant-numeric:tabular-nums}
@@ -30,7 +32,7 @@ a:hover{text-decoration:underline}
 [hidden]{display:none!important}
 @media(max-width:270px){.selectors{grid-template-columns:1fr}.panel{padding:7px}.row{gap:4px}.music-volume-label{font-size:10px}}
 @media(pointer:coarse){button,select,input[type="range"]{min-height:44px}button{min-width:44px}a{min-height:44px}}
-</style></head><body><section class="panel" id="music-panel"><div class="row head"><div class="identity"><span class="player-title">Background Music Player</span><span id="status" role="status">Ready</span></div><button id="play" aria-label="Play">▶</button><button id="pause" aria-label="Pause">Ⅱ</button><button id="toggle" aria-expanded="true" aria-controls="details" aria-label="Minimize">−</button></div><div id="details"><div class="selectors"><select id="genre" aria-label="Select genre playlist"></select><select id="track" aria-label="Select track"></select></div><div class="row transport"><button id="stop" aria-label="Stop music">■</button><button id="next" aria-label="Next track">⏭</button><button id="loop" type="button" aria-pressed="false" aria-label="Loop current track" title="Repeat current track">↻ Loop</button></div><div class="row volume-row"><label class="music-volume-label" for="volume">Music</label><button id="down" aria-label="Music volume down">−</button><input id="volume" type="range" min="0" max="1" step=".01" value=".25" aria-label="Music volume only"><button id="up" aria-label="Music volume up">+</button><output id="music-volume-level" for="volume">25%</output></div><div class="row footer-row"><a href="music.html" target="_parent">Playlist</a><a href="music-about.html" target="_parent">Credits</a></div></div><audio id="radio" preload="none"></audio></section><script>
+</style></head><body><section class="panel" id="music-panel"><div class="row head"><div class="identity"><span class="player-title">Background Music Player</span><span id="status" role="status">Ready</span></div><button id="play" aria-label="Play">▶</button><button id="pause" aria-label="Pause">Ⅱ</button><button id="toggle" aria-expanded="true" aria-controls="details" aria-label="Minimize">−</button></div><div id="details"><div class="selectors"><select id="genre" aria-label="Select genre playlist"></select><select id="track" aria-label="Select track"></select></div><div class="row transport"><button id="stop" aria-label="Stop music">■</button><button id="next" aria-label="Next track">⏭</button><button id="loop" type="button" aria-pressed="false" aria-label="Loop current track" title="Repeat current track">↻ Loop</button></div><div class="row volume-row"><label class="music-volume-label" for="volume">Music volume</label><button id="down" aria-label="Music volume down">−</button><input id="volume" type="range" min="0" max="1" step=".01" value=".25" aria-label="Music volume only"><button id="up" aria-label="Music volume up">+</button><output id="music-volume-level" for="volume">25%</output></div><div class="row footer-row"><a href="music.html" target="_parent">Playlist</a><a href="music-about.html" target="_parent">Credits</a></div></div><p id="volume-note" hidden></p><audio id="radio" preload="none"></audio></section><script>
 const by=id=>document.getElementById(id),a=by('radio'),select=by('track'),status=by('status'),v=by('volume'),tracks=window.ALLMED_CATALOG.slice();
 let index=0,url='',token=0,genre='All';
 const genreSelect=by('genre');
@@ -43,13 +45,65 @@ function refreshTracks(){const value=index;select.replaceChildren();const groups
 refreshGenres();refreshTracks();
 function setLoop(enabled){a.loop=enabled;by("loop").setAttribute("aria-pressed",String(enabled));by("loop").textContent=enabled?"↻ On":"↻ Loop";try{localStorage.setItem("allmed-radio-loop",String(enabled))}catch{}}
 let loopSaved=false;try{loopSaved=localStorage.getItem("allmed-radio-loop")==="true"}catch{}setLoop(loopSaved);by("loop").onclick=()=>setLoop(!a.loop);
-// Use the native media pipeline, like the narration player. A Web Audio
-// MediaElementSource can be suspended when the browser is backgrounded.
-let musicLevel=.25, wantsPlayback=false;
-function volume(n){if(!Number.isFinite(n))return;musicLevel=Math.max(0,Math.min(1,n));a.volume=musicLevel;v.value=musicLevel;by('music-volume-level').textContent=Math.round(a.volume*100)+'%';v.title=Math.abs(a.volume-musicLevel)>.01?'Browser limits per-player volume; use a supported browser for independent volume.':'Music volume only';try{localStorage.setItem('allmed-radio-volume',String(musicLevel))}catch{}}
+// Keep the native path where supported. Use a music-only gain node on Monthly
+// when the browser ignores media-element volume (notably iPhone Safari).
+const monthlyMix=new URLSearchParams(location.search).get('monthlyMix')==='1';
+const note=by('volume-note');
+if(monthlyMix){
+  const panel=by('music-panel');
+  panel.classList.add('monthly-mix');
+  panel.insertBefore(document.querySelector('.volume-row'),by('details'));
+  v.setAttribute('aria-describedby','volume-note');
+}
+const AudioContextClass=window.AudioContext||window.webkitAudioContext;
+let musicLevel=.25,wantsPlayback=false,context,gain,needsGain=false,gainFailed=false;
+if(monthlyMix){
+  // Probe before playback even if the saved level happens to be 100%.
+  try{a.volume=.5}catch{}
+  needsGain=Math.abs(a.volume-.5)>.01;
+}
+function volume(n){
+  if(!Number.isFinite(n))return;
+  musicLevel=Math.max(0,Math.min(1,n));
+  if(gain){
+    gain.gain.value=musicLevel;
+  }else{
+    try{a.volume=musicLevel}catch{}
+    if(monthlyMix&&Math.abs(a.volume-musicLevel)>.01)needsGain=true;
+  }
+  const unavailable=needsGain&&(!AudioContextClass||gainFailed);
+  v.value=musicLevel;
+  by('music-volume-level').textContent=unavailable?'—':Math.round((needsGain?musicLevel:a.volume)*100)+'%';
+  v.title=unavailable||(!monthlyMix&&Math.abs(a.volume-musicLevel)>.01)?'Independent music volume is unavailable in this browser.':'Music volume only';
+  if(monthlyMix){
+    note.textContent=unavailable?'Independent music volume is unavailable in this browser.':needsGain&&!gain?'This setting applies when music starts.':'';
+    note.hidden=!note.textContent;
+  }
+  try{localStorage.setItem('allmed-radio-volume',String(musicLevel))}catch{}
+}
+function prepareMusicGain(){
+  if(!needsGain||!AudioContextClass||gainFailed)return;
+  try{
+    if(!gain){
+      context=new AudioContextClass();
+      const stage=context.createGain();
+      stage.gain.value=musicLevel;
+      stage.connect(context.destination);
+      try{a.volume=1}catch{}
+      context.createMediaElementSource(a).connect(stage);
+      gain=stage;
+      volume(musicLevel);
+    }
+    if(context.state!=='running')return context.resume();
+  }catch{
+    gainFailed=true;
+    if(!gain&&context)context.close().catch(()=>{});
+    volume(musicLevel);
+  }
+}
 let saved;try{saved=localStorage.getItem('allmed-radio-volume')}catch{}volume(saved!=null&&Number.isFinite(Number(saved))?Number(saved):.25);
 function load(i){token++;a.pause();a.removeAttribute('src');a.load();if(url)URL.revokeObjectURL(url);url='';index=(i+tracks.length)%tracks.length;select.value=index;status.textContent='Ready'}
-async function play(){wantsPlayback=true;const current=++token;try{if(!a.getAttribute('src')){const t=tracks[index];if(t.file)a.src=t.file;else{url=window.makeAllMedDemo({...t,group:t.musicalStyle||t.group});a.src=url}}await a.play();if(current===token)status.textContent='Playing'}catch{if(current===token)status.textContent='Playback unavailable'}}
+async function play(){wantsPlayback=true;const current=++token;try{if(!a.getAttribute('src')){const t=tracks[index];if(t.file)a.src=t.file;else{url=window.makeAllMedDemo({...t,group:t.musicalStyle||t.group});a.src=url}}const gainReady=prepareMusicGain();await Promise.all([a.play(),gainReady]);if(current===token)status.textContent='Playing'}catch{if(current===token){a.pause();status.textContent='Playback unavailable. Press play to retry.';}}}
 function pause(){wantsPlayback=false;token++;a.pause();status.textContent='Paused'}
 function stop(){pause();try{a.currentTime=0}catch{}status.textContent='Stopped'}
 by('play').onclick=play;by('pause').onclick=pause;by('stop').onclick=stop;by('next').onclick=()=>{const active=wantsPlayback;load(nextIndex());if(active)play()};select.onchange=()=>{const active=wantsPlayback;load(Number(select.value));if(active)play()};a.onended=()=>{if(!wantsPlayback)return;if(a.loop){a.currentTime=0;play();return}load(nextIndex());play()};a.onerror=()=>{wantsPlayback=false;status.textContent='Audio unavailable'};a.onplay=()=>{status.textContent='Playing'};a.onpause=()=>{if(a.paused&&!a.ended&&wantsPlayback){status.textContent='Playback interrupted or paused';wantsPlayback=false;}};
