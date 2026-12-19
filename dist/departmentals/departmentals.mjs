@@ -8,7 +8,7 @@ const due=scheduledTracks(date), window=evidenceWindow(date);
 $('today').textContent=date+' (Eastern) · '+(due.length?due.map(t=>t.title).join(' / '):'No required edition today')+' · Evidence window '+window.start+' to '+window.end+'. Schedule only; not a publication confirmation.';
 const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 for(const t of tracks){
-  const card=node('article',null,'dept-card');card.append(node('p',days[t.weekday]+(t.sundays.length?' · '+t.sundays.map(n=>['','1st','2nd','3rd','4th'][n]).join(' and ')+' Sundays':''),'dept-muted'),node('h3',t.title),node('p',t.scope));
+  const card=node('article',null,'dept-card');card.append(node('p',days[t.weekday]+(t.monthWeeks.length?' · '+t.monthWeeks.map(n=>['','1st','2nd','3rd','4th'][n]).join(' and ')+' '+days[t.weekday]+'s of month':''),'dept-muted'),node('h3',t.title),node('p',t.scope));
   const link=node('a','View editions');link.href='#archive';link.addEventListener('click',()=>{$('track').value=t.id;render();});card.append(link);$('channels').append(card);$('track').append(new Option(t.title,t.id));
 }
 let editions=[], loaded=false;
