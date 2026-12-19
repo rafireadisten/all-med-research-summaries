@@ -1,0 +1,355 @@
+All Medicine Daily Brief
+Saturday, December 19, 2026 | America/New_York
+Research window: August 21–December 19, 2026, by first publication.
+AI source review checked the original article material and official surveillance listed under each item. Scope ranges from indexed abstracts to publisher full text. Archive coverage: all 53 indexed files available before publication were reviewed for DOI, PMID, normalized title, source URL and overlapping findings. Archive holdings outside that index could not be assessed.
+All Med Influence Score uses the How page's clinical rubric: 35% evidence strength, 30% actionability, 20% applicability and 15% magnitude and precision. A comparable article-age citation percentile was unavailable, so the clinical rubric supplied the full score.
+General medicine mix: 3 outpatient items to 1 inpatient item. One qualifying Hospital Medicine review was included.
+This shorter edition contains 1,662 main narration words and 320 recap and closing words.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+JAMA — Digital outreach for overdue statin refills
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Preventive cardiology and lipid disorders
+First publication or bulletin date: 2026-08-29
+BLUF: A targeted second outreach modestly increased short-term refills among adults with documented refill gaps. Use the gap as a cue to address access barriers and patient preferences.
+PICO-T: Population: 20,604 adults with a statin indication and low refill adherence | Intervention: Initial digital outreach and rerandomized outreach for nonresponders | Control: Usual communication or comparison outreach modality | Outcomes: Refill within 14 days, with cumulative refill through 28 days | Trial type: Sequential multiple-assignment randomized trial
+Exact quantitative data (EQD): Initial refill 14.4% vs 12.0%, adjusted risk difference 2.3 percentage points (95% CI 1.3–3.4), adjusted RR 1.20 (95% CI 1.10–1.30). Among first-stage nonresponders, second outreach 13.0% vs 10.4%, adjusted difference 2.5 points (95% CI 1.3–3.7). Switching vs repeating the modality 13.2% vs 12.5%, adjusted RR 1.06 (95% CI 0.94–1.17). No clinical event or safety inference from these refill outcomes.
+Approximate quantitative data (AQD): About two to three extra short-term refills per 100 adults contacted.
+Quantitative clinical recall (QCR): Among about 20,600 adults, targeted outreach moved 14-day statin refill from 12% to about 14%.
+Practice implications and limitations: Build a second contact into the refill workflow where feasible. A refill does not measure ingestion or long-term persistence. A single integrated system excluded Medicare beneficiaries and required digital reachability.
+All Med Influence Score: 8.1/10
+Direct references: https://jamanetwork.com/journals/jama/fullarticle/2853392 | https://pubmed.ncbi.nlm.nih.gov/42667613/
+Verification: V1 | Source access: Publisher article text and citation record | References: https://jamanetwork.com/journals/jama/fullarticle/2853392 | https://pubmed.ncbi.nlm.nih.gov/42667613/ | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Text reminders after an unreturned colorectal screening invitation
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Preventive Medicine | Subspecialty: Cancer screening
+First publication or bulletin date: 2026-11-05
+BLUF: In London, an extra text or navigator call reached some persistent screening nonresponders. Use inexpensive text outreach first when feasible and reserve navigator time for patients who need help overcoming barriers.
+PICO-T: Population: 3,129 invitees still unscreened 18 weeks after invitation | Intervention: Text reminder or telephone navigation | Control: Usual care | Outcomes: Screening participation by week 26 after invitation | Trial type: Three-arm randomized trial
+Exact quantitative data (EQD): Intention-to-treat uptake was 6.5% with text versus 2.0% with usual care (P<.001), and 7.5% with navigation versus 2.0% (P<.001). The two active arms did not differ significantly. Calculated absolute gains were 4.5 and 5.5 percentage points respectively. No adverse-event data were verified.
+Approximate quantitative data (AQD): About five extra completions per 100 late nonresponders approached.
+Quantitative clinical recall (QCR): Among about 3,100 late nonresponders, participation rose from 2% to about 7% after an extra outreach attempt.
+Practice implications and limitations: Check the screening registry for returned kits and track completions after contact. UK screening pathways, contactability and the unusually low baseline response affect transferability. The active comparison does not establish equivalence.
+All Med Influence Score: 7.7/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42988857/ | https://www.nature.com/articles/s41416-026-03645-1
+Verification: V1 | Source access: Indexed original abstract, publisher date and DOI | References: https://pubmed.ncbi.nlm.nih.gov/42988857/ | https://www.nature.com/articles/s41416-026-03645-1 | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+JAMA Network Open — Pediatric blood pressure measurement
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Pediatrics | Subspecialty: Hypertension
+First publication or bulletin date: 2026-12-18
+BLUF: A practice collaborative improved recommended repeat-measurement steps but left the rest of the hypertension care pathway largely unchanged. Build a second workflow for follow-up after an elevated reading.
+PICO-T: Population: 9,090 children with at least one elevated BP in 59 U.S. pediatric practices | Intervention: Quality improvement collaborative with a later intensified phase | Control: Baseline or delayed rollout | Outcomes: Ten guideline-adherence measures including measurement, diagnosis and follow-up | Trial type: Stepped-wedge cluster-randomized trial, stopped at 12 months
+Exact quantitative data (EQD): One of 10 measures improved significantly. Measurement algorithm adherence was 141/4,738 encounters (3.0%) at baseline, 402/3,475 (11.6%) during intervention, and 260/1,368 (19.0%) during the intensified phase. No significant improvement in diagnosis, follow-up, evaluation or management. Among 171 error reviews, failure to recognize an elevated reading was identified 93 times and failure to repeat 91 times.
+Approximate quantitative data (AQD): Correct measurement steps rose from about three to nineteen per 100 encounters across phases.
+Quantitative clinical recall (QCR): Among about 9,100 children with elevated readings, only one of ten measures improved despite a roughly sixfold increase in documented measurement adherence from baseline to the intensified phase.
+Practice implications and limitations: Assign who rechecks an elevated BP and who closes the follow-up loop. COVID-19 shortened the study, and encounter proportions are phase observations. Clinical outcomes and safety effects were not established.
+All Med Influence Score: 7.7/10
+Direct references: https://doi.org/10.1001/jamanetworkopen.2026.49784
+Verification: V1 | Source access: Publisher article text, dates and phase results | References: https://doi.org/10.1001/jamanetworkopen.2026.49784 | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Hospital Medicine Update
+
+Early medication safety intervention for older medical inpatients
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hospital Medicine | Subspecialty: Medication safety
+First publication or bulletin date: 2026-12-05
+BLUF: Medication-focused interventions started within 72 hours reduced short-term drug-related adverse outcomes. When staffing is constrained, prioritize early reconciliation and review for older adults with clear medication risk.
+PICO-T: Population: 25,709 older hospitalized adults in 33 randomized trials | Intervention: Medication-focused safety work begun within 72 hours | Control: Usual care or usual medication management | Outcomes: In-hospital drug-related adverse outcomes and 30-day readmission | Trial type: Systematic review and meta-analysis of randomized trials
+Exact quantitative data (EQD): Drug-related adverse outcomes RR 0.76 (95% CI 0.61–0.95). Thirty-day readmissions RR 0.91 (95% CI 0.83–1.00). No significant effects for mortality, length of stay, quality of life, medication burden or falls. Pooled arm risks unavailable in the checked abstract, so an absolute difference and NNT cannot be verified.
+Approximate quantitative data (AQD): About one-quarter lower relative risk of drug-related adverse outcomes. Readmission effect was borderline.
+Quantitative clinical recall (QCR): Across nearly 26,000 participants, starting a medication safety intervention within three days was associated with about 24% lower relative risk of short-term drug-related adverse outcomes.
+Practice implications and limitations: Reconcile early and hand changes forward at discharge. Interventions and outcome definitions varied, and most trials had high risk of bias. Distinct from the December 18 review of an ICU sedative taper.
+All Med Influence Score: 7.8/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43142387/ | https://doi.org/10.1007/s40266-026-01347-0
+Verification: V1 | Source access: Indexed original abstract and DOI metadata | References: https://pubmed.ncbi.nlm.nih.gov/43142387/ | https://doi.org/10.1007/s40266-026-01347-0 | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+2. Emergency Medicine
+
+Daily Emergency Medicine Case Review — Occipital artery pseudoaneurysm at staple removal
+CROSS-SETTING | EDUCATIONAL CASE
+General specialty: Emergency Medicine | Subspecialty: Vascular emergencies
+First publication or bulletin date: 2026-09-20
+BLUF: A persistent scalp mass at a staple removal visit contained arterial flow despite an apparently closed wound without active bleeding.
+PICO-T: Not applicable — case report
+Exact quantitative data (EQD): One anticoagulated 85-year-old. Ultrasound collection measured 2.9 × 1.5 × 2.9 cm, with a 1.4 × 0.7 × 1.0 cm focus of internal flow. Angiography supported the diagnosis. Compression produced transient thrombosis. After neurosurgical assessment, the patient was discharged with follow-up and underwent elective percutaneous embolization.
+Approximate quantitative data (AQD): A roughly 3-cm apparent hematoma contained a roughly 1.4-cm vascular focus.
+Quantitative clinical recall (QCR): In one anticoagulated older adult with a persistent 3-cm scalp mass, color Doppler revealed internal flow and changed the evaluation.
+Practice implications and limitations: Consider a resolving hematoma, infection and a vascular lesion before manipulating a persistent mass. This case illustrates a diagnostic pivot. It does not establish test performance or a treatment pathway.
+All Med Influence Score: 6.0/10
+Direct references: https://escholarship.org/content/qt1394c2vm/qt1394c2vm.pdf | https://pubmed.ncbi.nlm.nih.gov/43014401/
+Verification: V1 | Source access: Published article-in-press PDF, case description and issue metadata | References: https://escholarship.org/content/qt1394c2vm/qt1394c2vm.pdf | https://pubmed.ncbi.nlm.nih.gov/43014401/ | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+3. Cardiology Research
+
+JAMA — ACASA-TAVI anticoagulation after transcatheter aortic valve implantation
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Structural and valvular heart disease
+First publication or bulletin date: 2026-08-30
+BLUF: Anticoagulation reduced CT-detected leaflet thrombosis compared with aspirin. Clinical benefit remains uncertain, so discuss the result with the valve team rather than routinely switching antithrombotic therapy.
+PICO-T: Population: 360 adults aged 65–80 after TAVI for severe aortic stenosis at three Norwegian centers | Intervention: Direct oral anticoagulant monotherapy | Control: Aspirin monotherapy | Outcomes: CT-defined leaflet thrombosis and composite of bleeding, thromboembolism or death at 12 months | Trial type: Randomized open-label trial with blinded endpoints
+Exact quantitative data (EQD): Among 336 completers, CT endpoint 27 (16.2%) vs 48 (28.6%), RR 0.55 (95% CI 0.37–0.82), P=.004. Composite safety endpoint 13 (7.5%) vs 19 (10.6%), reported risk difference −3.3 points (95% CI −9.5 to 2.8), P<.001 for noninferiority. Calculated CT endpoint difference from reported proportions −12.4 points, about nine treated per CT finding avoided, a surrogate result.
+Approximate quantitative data (AQD): About 12 fewer CT findings per 100 patients. The clinical composite met its noninferiority criterion.
+Quantitative clinical recall (QCR): At one year in about 360 post-TAVI patients, CT leaflet thickening was seen in about 16% on anticoagulation and 29% on aspirin.
+Practice implications and limitations: The small trial was open label and not powered to establish individual clinical event benefits. Noninferiority on the safety composite cannot establish lower bleeding or better survival. Review independent indications for anticoagulation with the procedural team.
+All Med Influence Score: 7.4/10
+Direct references: https://doi.org/10.1001/jama.2026.17036 | https://pubmed.ncbi.nlm.nih.gov/42669043/
+Verification: V1 | Source access: JAMA original article abstract and source date; PubMed record | References: https://doi.org/10.1001/jama.2026.17036 | https://pubmed.ncbi.nlm.nih.gov/42669043/ | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+4. Intensive Care Research — Critical Care Update
+
+CHEST — Pressure support versus T-piece before high-risk extubation
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Mechanical ventilation
+First publication or bulletin date: 2026-12-07
+BLUF: In a post hoc analysis, pressure support was associated with more early extubations that remained successful through day seven. The difference chiefly reflects earlier extubation, with no demonstrated difference in reintubation.
+PICO-T: Population: 1,610 ventilated adults older than 65 or with cardiac or respiratory disease | Intervention: Initial spontaneous breathing trial with pressure support | Control: T-piece trial | Outcomes: Extubation within 24 hours with survival without reintubation through day 7, and day-28 ventilator-free days | Trial type: Post hoc analysis of two multicenter randomized trials
+Exact quantitative data (EQD): Pressure support n=727, T-piece n=883. Successful early extubation 66.0% vs 59.7%, difference 6.3 points (95% CI 1.6–11.0; P=.009). Extubation within 24 hours difference 7.4 points (95% CI 3.2–11.5). Reintubation 15.3% vs 14.1%, difference 1.2 points (95% CI −2.7 to 5.3). Median day-28 ventilator-free days 27 in both groups, IQR 24–27 vs 23–27 (P=.049).
+Approximate quantitative data (AQD): About six more per 100 achieved the early-extubation composite with pressure support.
+Quantitative clinical recall (QCR): In about 1,600 high-risk adults, roughly two-thirds vs three-fifths met the early-extubation composite, with no established difference in reintubation.
+Practice implications and limitations: Consider pressure support as the first spontaneous breathing trial within a defined protocol. Treat pooled post hoc estimates as less certain than a prespecified randomized comparison. Maintain airway assessment and post-extubation planning.
+All Med Influence Score: 8.2/10
+Direct references: https://journal.chestnet.org/article/S0012-3692%2826%2907118-7/fulltext | https://pubmed.ncbi.nlm.nih.gov/43154276/
+Verification: V1 | Source access: CHEST publisher article, analyzed sample, endpoints and first online date; PubMed issue metadata | References: https://journal.chestnet.org/article/S0012-3692%2826%2907118-7/fulltext | https://pubmed.ncbi.nlm.nih.gov/43154276/ | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+5. Diabetes Research
+
+Anagliptin added to metformin and empagliflozin
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Type 2 diabetes pharmacotherapy
+First publication or bulletin date: 2026-11-16
+BLUF: Adding anagliptin improved glycemic control at 24 weeks in Korean adults on metformin and empagliflozin 10 mg. This informs a locally available DPP-4 add-on discussion when the clinical goal is additional glycemic control.
+PICO-T: Population: 195 adults in the full analysis set with type 2 diabetes on metformin and empagliflozin 10 mg | Intervention: Add anagliptin | Control: Placebo add-on | Outcomes: HbA1c change, fasting glucose and safety at 24 weeks | Trial type: Multicenter double-blind randomized phase 3 trial
+Exact quantitative data (EQD): HbA1c −0.81 vs −0.24 percentage points, difference −0.57 points (95% CI −0.74 to −0.40; P<.0001). Fasting glucose difference −12.15 mg/dL (95% CI −19.18 to −5.12; P=.0008). HbA1c ≤7.0% in 55.7% vs 25.5%. Treatment-emergent adverse events 22.7% vs 17.2%. No hypoglycemic events or deaths were reported. Calculated gain in target attainment 30.2 percentage points, about four treated for one additional target attainment, a surrogate endpoint.
+Approximate quantitative data (AQD): About 0.6 percentage points more HbA1c reduction and roughly 30 more target attainments per 100 treated.
+Quantitative clinical recall (QCR): In about 200 adults on metformin and empagliflozin, anagliptin lowered HbA1c by an additional 0.6 percentage points over about six months.
+Practice implications and limitations: Applicability depends on local availability and patient priorities. The glycemic outcome does not establish benefits for cardiovascular or kidney events, and the trial cannot rule out uncommon harms.
+All Med Influence Score: 7.2/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43036268/ | https://doi.org/10.1111/dom.71501
+Verification: V1 | Source access: Indexed original abstract and publication metadata | References: https://pubmed.ncbi.nlm.nih.gov/43036268/ | https://doi.org/10.1111/dom.71501 | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Pulmonary Research
+
+SAFER — Pulse versus lower-dose steroids for acute exacerbation of idiopathic pulmonary fibrosis
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Pulmonary Medicine | Subspecialty: Interstitial lung disease
+First publication or bulletin date: 2026-09-30
+BLUF: The trial did not demonstrate a survival advantage for pulse methylprednisolone. Hospital teams should discuss dose choice with pulmonology rather than treating the pulse as a proven survival intervention.
+PICO-T: Population: 100 adults hospitalized with acute exacerbation of idiopathic pulmonary fibrosis, eight South Korean centers | Intervention: IV methylprednisolone 10 mg/kg for 3 days then taper | Control: 1 mg/kg for 7 days then taper | Outcomes: All-cause mortality at days 28 and 90, transplant, escalation of respiratory support and adverse events | Trial type: Multicenter open-label randomized superiority trial
+Exact quantitative data (EQD): Randomized 51 and 49. Day 28 mortality 10.0% vs 14.6%, risk difference −4.6 points (95% CI −18.8 to 9.1; P=.549). Day 90 mortality 24.5% vs 29.8%, risk difference −5.3 points (95% CI −23.1 to 12.6; P=.648). Secondary outcomes did not demonstrably differ. Event-specific adverse counts were not available in the checked abstract.
+Approximate quantitative data (AQD): At three months, about one-quarter versus three in ten had died. Precision was insufficient to establish a difference.
+Quantitative clinical recall (QCR): In 100 patients, 90-day mortality was approximately 25% with a pulse versus 30% with a lower-dose regimen, without a statistically demonstrated difference.
+Practice implications and limitations: The confidence intervals include clinically important benefit or harm. Both groups received steroids, so the trial does not address steroids versus none.
+All Med Influence Score: 7.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42813947/
+Verification: V1 | Source access: Original indexed abstract, interventions, outcome data and publication record | References: https://pubmed.ncbi.nlm.nih.gov/42813947/ | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Stroke, Cerebrovascular and Neurovascular Research
+
+Oral anticoagulants versus aspirin after embolic stroke of undetermined source
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Neurology | Subspecialty: Stroke and cerebrovascular disease
+First publication or bulletin date: 2026-11-20
+BLUF: Four randomized trials analyzed at participant level did not support empiric anticoagulation for embolic stroke of undetermined source without another indication.
+PICO-T: Population: 13,970 ESUS participants from four randomized trials | Intervention: Direct oral anticoagulant | Control: Aspirin | Outcomes: Recurrent stroke and major bleeding over study-specific follow-up | Trial type: Individual participant data systematic review and meta-analysis
+Exact quantitative data (EQD): Recurrent stroke 399/6,989 vs 417/6,981, 4.6 vs 4.8 per 100 patient-years, adjusted HR 0.94 (95% CI 0.78–1.14). Major bleeding 149/6,989 vs 106/6,981, 1.6 vs 1.1 per 100 patient-years, adjusted HR 1.19 (95% CI 0.52–2.73), I² 79%, P=.0023 for heterogeneity. Calculated crude rate contrasts −0.2 and +0.5 per 100 patient-years. A pooled follow-up duration and treatment-effect P values were not verified.
+Approximate quantitative data (AQD): About five recurrent strokes per 100 patient-years in both groups.
+Quantitative clinical recall (QCR): Among about 14,000 participants, there were roughly five recurrent strokes per 100 patient-years with either strategy.
+Practice implications and limitations: Continue evaluation for a separate indication such as atrial fibrillation and coordinate with neurology. Major bleeding estimates were heterogeneous and imprecise. The left atrial enlargement subgroup was hypothesis-generating.
+All Med Influence Score: 8.5/10
+Direct references: https://www.sciencedirect.com/science/article/pii/S1474442226003662 | https://pubmed.ncbi.nlm.nih.gov/43063957/
+Verification: V1 | Source access: Indexed original abstract and publisher record | References: https://www.sciencedirect.com/science/article/pii/S1474442226003662 | https://pubmed.ncbi.nlm.nih.gov/43063957/ | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+General Surgery Research
+
+ORACLE — Supplemental operating-room air purification
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: General Surgery | Subspecialty: Surgical infection prevention
+First publication or bulletin date: 2026-12-11
+BLUF: Supplemental purification did not reduce the 30-day composite of wound infection, related complications or death. Hospital surgical teams can use this trial in equipment purchasing and infection-prevention decisions.
+PICO-T: Population: 110,538 adults enrolled across 68 operating rooms, 107,334 eligible for analysis | Intervention: Active supplemental purification in 4-week operating-room blocks | Control: Identical-looking sham | Outcomes: 30-day surgical wound infection, infection-related complications or death in inpatients and all eligible cases | Trial type: Blinded cluster-randomized trial stopped for futility
+Exact quantitative data (EQD): 58,938 inpatients randomized. Primary composite 2,389 (8.1%) vs 2,405 (8.2%), OR 0.98 (95% CI 0.92–1.05; P=.609). All eligible cases 2,959/53,730 (5.5%) vs 2,981/53,604 (5.6%), OR 0.98 (95% CI 0.93–1.05; P=.669). Calculated differences −0.1 point in each population from rounded rates. Separate device adverse event rates were not verified.
+Approximate quantitative data (AQD): About eight composite events per 100 inpatients with either assignment.
+Quantitative clinical recall (QCR): Across nearly 59,000 randomized inpatients, the composite occurred in about 8% with or without extra purification.
+Practice implications and limitations: Continue established ventilation and infection-prevention requirements. Supplemental equipment, surgeries lasting at least one hour and no preexisting wound infection define the tested setting.
+All Med Influence Score: 8.3/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42896234/
+Verification: V1 | Source access: Original indexed abstract with block design, population and results | References: https://pubmed.ncbi.nlm.nih.gov/42896234/ | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Urology Research
+
+Cochrane — Thulium versus holmium during ureteroscopic stone treatment
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Urology | Subspecialty: Urolithiasis
+First publication or bulletin date: 2026-12-01
+BLUF: The review found little clinically important difference in becoming stone-free. Discuss expected outcomes and access without assuming the laser type is the main determinant of success.
+PICO-T: Population: 2,906 adults across 25 randomized trials of renal or ureteral stones | Intervention: Thulium fiber laser | Control: Holmium laser | Outcomes: Stone freedom, secondary intervention, complications by 3 months and stricture or injury up to 2 years | Trial type: Cochrane systematic review and meta-analysis
+Exact quantitative data (EQD): Stone freedom RR 1.02 (95% CI 1.00–1.04; 23 trials, 2,217 participants; moderate certainty). Unplanned visits RR 0.96 (95% CI 0.33–2.79; 4 trials, 467). Procedure time mean difference −3.20 minutes (95% CI −5.39 to −1.01; I² 98%). Stricture RR 2.18 (95% CI 0.84–5.67; 8 trials, 1,498). Pooled arm risks were not available in the checked abstract.
+Approximate quantitative data (AQD): Stone-free results were very close. Procedure time averaged roughly three minutes shorter with thulium, with substantial heterogeneity.
+Quantitative clinical recall (QCR): In roughly 2,900 participants, thulium produced at most a small improvement in stone-free status, with uncertain evidence about uncommon complications.
+Practice implications and limitations: Compare modality in the context of surgeon experience and access. Ten trials were available only as abstracts. The wide stricture confidence interval leaves safety uncertainty.
+All Med Influence Score: 7.4/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43116751/ | https://doi.org/10.1002/14651858.CD015675.pub2
+Verification: V1 | Source access: Indexed original abstract, certainty ratings and publication metadata | References: https://pubmed.ncbi.nlm.nih.gov/43116751/ | https://doi.org/10.1002/14651858.CD015675.pub2 | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Endocrinology Research
+
+Nature Medicine — Resistance training during tirzepatide treatment for obesity
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Obesity and weight management
+First publication or bulletin date: 2026-11-09
+BLUF: Adding resistance training reduced lean soft tissue loss and improved measured strength during treatment. Discuss how to make strength training feasible at the start of treatment.
+PICO-T: Population: 120 adults with overweight or obesity receiving tirzepatide | Intervention: Resistance training three times weekly | Control: Usual activities with tirzepatide | Outcomes: Fat and lean soft tissue mass, weight and strength over 40 weeks | Trial type: Two-arm randomized trial
+Exact quantitative data (EQD): Lean soft tissue change −3.57 kg with training vs −4.67 kg, between-group difference 1.09 kg (95% CI 0.43–1.75; P<.001). Fat mass −17.98 vs −17.19 kg, difference −0.77 kg (95% CI −2.14 to 0.60; P=.700). Weight −22.28 vs −22.61 kg (P=.694). Knee-extension strength +5.88 vs −4.42 kg (P<.001). Training adherence 91%. Most tolerated titration to 15 mg weekly. No comparative adverse-event counts verified.
+Approximate quantitative data (AQD): Both groups lost about 22 kg in weight. Training preserved about 1 kg of lean soft tissue and improved strength.
+Quantitative clinical recall (QCR): Among 120 adults over about nine months, resistance training preserved about 1 kg of lean soft tissue with similar overall weight loss.
+Practice implications and limitations: Tailor the exercise plan to ability and access. Lean soft tissue is distinct from skeletal muscle mass, and trial measures do not establish fewer falls or disability. This obesity and physical-function decision is distinct from the diabetes pharmacotherapy chapter.
+All Med Influence Score: 8.3/10
+Direct references: https://www.nature.com/articles/s41591-026-04752-5 | https://pubmed.ncbi.nlm.nih.gov/43003902/
+Verification: V1 | Source access: Publisher PDF and article sections, abstract and metadata | References: https://www.nature.com/articles/s41591-026-04752-5 | https://pubmed.ncbi.nlm.nih.gov/43003902/ | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Oncology Research
+
+NEJM — First-line sacituzumab tirumotecan for advanced triple-negative breast cancer
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Oncology | Subspecialty: Breast cancer
+First publication or bulletin date: 2026-12-09
+BLUF: The antibody-drug conjugate prolonged progression-free survival versus chemotherapy in this first-line setting. The result can inform oncology discussions where available, with overall survival still immature.
+PICO-T: Population: 537 adults with untreated unresectable recurrent or metastatic triple-negative breast cancer at 71 Chinese centers | Intervention: Sacituzumab tirumotecan | Control: Investigator-choice chemotherapy | Outcomes: Independently assessed progression-free survival and overall survival, median follow-up 13.2 months | Trial type: Open-label randomized phase 3 trial, first planned interim analysis
+Exact quantitative data (EQD): Randomized 267 vs 270. PD-L1 combined positive score <10 in 536/537 (99.8%). Median progression-free survival 12.1 vs 6.0 months, HR 0.41 (95% CI 0.32–0.52; P<.001), prespecified threshold .0027. Overall survival immature. Grade ≥3 adverse events 53.6% vs 56.3%. Active-arm grade ≥3 neutrophil decrease 36.7% and stomatitis 11.6%. Treatment-related ocular-surface events 31.5% including one grade 3 event (0.4%). Discontinuation from adverse events 1.5% vs 2.3%.
+Approximate quantitative data (AQD): Median time without progression was about six months longer. About one-third of treated patients had an ocular-surface event.
+Quantitative clinical recall (QCR): In about 540 mostly PD-L1-low patients, median progression-free survival increased from about 6 to 12 months, with overall survival still pending.
+Practice implications and limitations: Review eligibility and monitoring with oncology. Low PD-L1 representation predominated, and toxicity profiles, access, alternatives and interim survival data matter. This is distinct from the previously reviewed endometrial cancer trial.
+All Med Influence Score: 8.6/10
+Direct references: https://www.nejm.org/doi/full/10.1056/NEJMoa2611997 | https://pubmed.ncbi.nlm.nih.gov/43158512/
+Verification: V1 | Source access: NEJM original abstract, interim boundaries, safety and publication date; PubMed record | References: https://www.nejm.org/doi/full/10.1056/NEJMoa2611997 | https://pubmed.ncbi.nlm.nih.gov/43158512/ | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Orthopedic Trauma Surgery
+
+Locked plating versus sling care for complex proximal humeral fractures in older adults
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Orthopedics | Subspecialty: Orthopedic trauma
+First publication or bulletin date: 2026-09-21
+BLUF: Functional scores favored plating earlier and conservative care at one year in a small trial. This supports discussing how the timing of recovery and operative burden matter to the individual patient.
+PICO-T: Population: 52 adults aged ≥65 with three- or four-part proximal humeral fractures | Intervention: Locked-plate fixation | Control: Sling immobilization | Outcomes: DASH and Constant scores and complications through 12 months | Trial type: Single-center randomized trial
+Exact quantitative data (EQD): DASH favored surgery at six months and conservative care at 12 months. At 12 months Constant score also favored conservative care (reported P<.05 for the longer-term differences). Total complication proportion 13.4%, with 5.7% and 7.7% of the total attributed to conservative and operative groups, respectively. Arm-level continuous scores and confidence intervals were not verified.
+Approximate quantitative data (AQD): About 50 participants and roughly 13 complications per 100 overall, with functional direction changing between six and 12 months.
+Quantitative clinical recall (QCR): In about 50 older adults, functional scores favored different strategies at six months and at one year.
+Practice implications and limitations: Include time horizon in the orthopedic discussion, and check the fracture pattern and goals. This single-center study was small and compares locked plating with sling care, without evidence for arthroplasty or for equal safety.
+All Med Influence Score: 7.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42804936/ | https://doi.org/10.1016/j.injury.2026.113686
+Verification: V1 | Source access: Original indexed abstract with follow-up, score direction and study size | References: https://pubmed.ncbi.nlm.nih.gov/42804936/ | https://doi.org/10.1016/j.injury.2026.113686 | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Psychology, Counseling, Psychoanalysis or Neuropsychology
+
+Guided online written exposure for PTSD symptoms
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Psychology | Subspecialty: Trauma-focused psychotherapy
+First publication or bulletin date: 2026-11-30
+BLUF: A brief guided online program improved PTSD symptoms against minimal contact at one month. This can inform service design where access to established trauma-focused care is limited.
+PICO-T: Population: 95 adults in China with PTSD or subthreshold PTSD | Intervention: Online guided written exposure over 3 weeks | Control: Minimal contact | Outcomes: Interview and checklist PTSD severity at one month, depression and insomnia, intervention-only follow-up at 3 and 6 months | Trial type: Randomized controlled trial
+Exact quantitative data (EQD): Allocated 65 vs 30. Between-arm standardized effect on one-month interview severity d=−0.74 (95% CI −0.98 to −0.51; P<.001) and checklist d=−0.79 (95% CI −1.03 to −0.54; P<.001). Reliable symptom change 42/65 (65%) vs 11/30 (37%), P=.01, calculated absolute difference 28 percentage points from rounded values. No verified adverse-event counts.
+Approximate quantitative data (AQD): About two-thirds vs just over a third experienced reliable improvement at one month.
+Quantitative clinical recall (QCR): In 95 adults, reliable symptom improvement at one month occurred in about 65% with guided writing versus 37% with minimal contact.
+Practice implications and limitations: Weigh access, readiness and ability to follow up. This was not compared against established active therapy, and the six-month outcomes lack a concurrent control.
+All Med Influence Score: 7.3/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43142671/ | https://doi.org/10.1159/000549609
+Verification: V1 | Source access: Publisher abstract plus indexed record and comparative follow-up | References: https://pubmed.ncbi.nlm.nih.gov/43142671/ | https://doi.org/10.1159/000549609 | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Public Health Surveillance — United States
+
+CDC FluView Week 49 — National pediatric reports and hospitalization burden
+CROSS-SETTING | OFFICIAL SURVEILLANCE
+General specialty: Public Health | Subspecialty: Influenza
+First publication or bulletin date: 2026-12-18
+BLUF: CDC reported 10 additional pediatric deaths for the season, increasing the season total from 15 to 25. CDC's estimated national hospitalization burden increased from at least 110,000 to at least 140,000 since the Week 48 bulletin covered December 14.
+PICO-T: Not applicable — national surveillance bulletin
+Exact quantitative data (EQD): Week ending December 12. Clinical-laboratory test positivity was 15.0%, from 16.1% the prior week. NHSN recorded 20,340 admissions with influenza during this week. The 25 season-to-date pediatric deaths are reported counts. CDC lists December 29 as the next bulletin date.
+Approximate quantitative data (AQD): About 20,000 reported weekly admissions and 30,000 more estimated cumulative hospitalizations than in the previous bulletin.
+Quantitative clinical recall (QCR): One week brought 10 new pediatric reports and an updated national estimate of at least 140,000 hospitalizations for the season.
+Practice implications and limitations: Use local activity to plan service capacity and keep prompt assessment and treatment pathways for patients at higher risk. Newly reported deaths may have occurred earlier. Weekly admissions and modeled cumulative burden come from different measures.
+Direct references: https://www.cdc.gov/fluview/surveillance/2026-week-49.html | https://www.cdc.gov/fluview/surveillance/2026-week-48.html
+Verification: V1 | Source access: Official current and prior national surveillance reports | References: https://www.cdc.gov/fluview/surveillance/2026-week-49.html | https://www.cdc.gov/fluview/surveillance/2026-week-48.html | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Medical Humanities
+
+JAMA Medical Humanities — The Stories We Tell Ourselves
+CROSS-SETTING | PROFESSIONAL REFLECTION
+General specialty: Medical Humanities | Subspecialty: Clinician-patient communication
+First publication or bulletin date: 2026-11-23
+BLUF: Joana E. Andoh describes an overnight encounter in which a patient asked the physician to speak plainly about the concern driving the evaluation. Ask how much detail a patient wants and name the decision directly.
+PICO-T: Not applicable — first-person clinical essay
+Exact quantitative data (EQD): No study sample, effect estimates or safety outcomes. The published opening describes one bedside encounter.
+Approximate quantitative data (AQD): No study quantities to round.
+Quantitative clinical recall (QCR): No quantitative clinical recall applies to this essay.
+Practice implications and limitations: In a consequential conversation, pause documentation when feasible, explain what you are worried about, and ask what the patient wants clarified. This is a professional reflection. The publisher preview was the material accessible for review.
+Direct references: https://jamanetwork.com/journals/jama/article-abstract/2857065
+Verification: V1 | Source access: JAMA essay opening and publication record | References: https://jamanetwork.com/journals/jama/article-abstract/2857065 | Review date: 2026-12-19 (Eastern) | Reviewer type: AI source reviewer
+
+Key Takeaways Review
+
+Primary care outreach. The large statin study found about two to three extra people per 100 refilled after a message. The London screening trial found about five extra screened people per 100 late nonresponders contacted. Use the registry to identify who is overdue, check how the patient can be reached, and measure completed refills or screening. If a person has ongoing difficulty, ask directly about affordability, side effects, transportation or other barriers. In pediatric blood pressure follow-up, assign a staff member to repeat the measurement and confirm that the next step actually happened.
+
+Intensive care. About six additional patients per 100 met the early extubation composite with pressure support. The difference primarily reflected earlier extubation. When evaluating a high-risk patient, consider the breathing-trial method alongside airway assessment and the planned post-extubation support. Day-seven reintubation rates did not differ significantly.
+
+Stroke. About five recurrent strokes per 100 patient-years occurred with either an anticoagulant or aspirin after embolic stroke of undetermined source. The pooled analysis supports checking for an independent anticoagulation indication or a newly identified stroke mechanism before changing therapy.
+
+Oncology and obesity care. In advanced triple-negative breast cancer, time without progression was about 12 months versus six, and overall survival remained immature. Ask oncology which monitoring and symptom plan fits the agent. For tirzepatide used for obesity, the resistance training trial found about a kilogram more lean tissue preserved and better measured strength. Start by identifying a feasible program and a strength goal the patient values.
+
+Closing action: At the next visit with an unresolved screening result or refill gap, assign who will follow up and record when completion will be checked.
+
+BEGIN AUDIO NARRATION
+All Medicine Daily Brief for Saturday, December nineteenth, twenty twenty-six. AI reviewed the original article material available for the clinical findings and the official surveillance report. The written edition gives the scope of each source check.
+
+For statin refills, a large integrated health system randomized about twenty-one thousand adults with a recent gap. A digital prompt raised refills within two weeks from twelve percent to about fourteen percent, a statistically significant but modest change. A second contact helped a similar number of initial nonresponders. Changing the type of message did not produce an established extra benefit. The measure was a pharmacy refill. Ask whether people can obtain and tolerate the medication, and whether they have a reason for choosing to pause it. A message is useful when it opens that conversation or resolves a routine barrier.
+
+In a London trial of about thirty-one hundred people who still had not completed bowel cancer screening after eighteen weeks, roughly two in a hundred completed screening under usual care. With an additional text or a telephone navigator, that rose to roughly seven in a hundred by week twenty-six. Both gains were statistically significant, and the difference between the two outreach methods was not. A practical sequence is to use the registry to identify unreturned kits, send a reminder when that is appropriate for the patient, and reserve calls for people who need help with language, questions or logistics. Track actual completed kits, since messages delivered are not the clinical outcome.
+
+In fifty-nine pediatric practices and about nine thousand children, a quality collaborative improved the documented blood pressure measurement steps. Adherence increased from about three in a hundred encounters at baseline to about nineteen in a hundred in the intensified phase. Only one of ten care measures improved significantly. Diagnosis and follow-up did not. When you redesign a pediatric blood pressure workflow, give someone the job of rechecking the reading and someone the job of contacting the family or setting the next visit. Measure whether the second step actually happens.
+
+For hospitalists, a review of thirty-three randomized trials and about twenty-six thousand older adults examined medication-focused work started within seventy-two hours. The pooled result found a statistically significant relative reduction of about one-quarter in short-term drug-related adverse outcomes. The readmission estimate was borderline, and the studies established no clear mortality benefit. The work often involved reconciliation and review by pharmacists or interdisciplinary teams. Start with patients whose admission includes high-risk medications, major changes, or conflicting lists, and communicate why each change was made at discharge.
+
+An eighty-five-year-old taking anticoagulation returned for scalp staple removal. The wound looked closed and there was no active bleeding, but a roughly three-centimeter lump persisted. The ultrasound turning point was internal flow in a roughly one-and-a-half-centimeter focus. CT angiography supported a scalp artery pseudoaneurysm. Compression temporarily thrombosed it, and the patient went home after specialist assessment and later underwent elective embolization. This single report is educational. If a lump is persisting instead of resolving, reassess whether it could be vascular before manipulating it.
+
+After transcatheter aortic valve implantation, a Norwegian randomized trial of about three hundred sixty adults compared a direct oral anticoagulant with aspirin. At one year, CT detected leaflet thickening in about sixteen percent on anticoagulation and twenty-nine percent on aspirin, a statistically significant reduction. The combined safety outcome met the prespecified noninferiority criterion. The trial did not establish fewer strokes, less bleeding by itself, or a survival benefit. The next decision is a discussion with the valve team about the patient's independent reasons for anticoagulation and their bleeding risk.
+
+In critical care, a post hoc analysis of two trials examined about sixteen hundred adults older than sixty-five or with heart or respiratory disease. After the first spontaneous breathing trial, about two-thirds on pressure support versus three-fifths on a T-piece were extubated within a day and remained alive without reintubation through day seven. That composite difference was statistically significant. Reintubation alone did not differ significantly. The analysis supports considering pressure support when a critical care team chooses the first breathing trial. The airway assessment and a plan for respiratory support after extubation still matter.
+
+For type two diabetes, about two hundred Korean adults taking metformin and ten milligrams of empagliflozin were analyzed in a study of anagliptin versus placebo. Over roughly six months, adding anagliptin lowered the average A one C by an additional six tenths of a percentage point, a statistically significant difference. About fifty-six percent versus twenty-six percent reached an A one C of seven percent or lower. No hypoglycemic events were reported, which does not exclude uncommon harms. This is evidence about glucose control with a drug whose availability varies, and the study did not establish cardiovascular or kidney protection.
+
+In acute worsening of idiopathic pulmonary fibrosis, a trial of one hundred patients in eight South Korean hospitals compared a three-day pulse steroid regimen with a lower-dose seven-day regimen. Both groups then tapered. At ninety days, about a quarter in the pulse group and about three in ten in the lower-dose group had died. That difference was not statistically significant. The study was too imprecise to rule out important differences and did not test giving no steroids. Discuss dose and goals of treatment with pulmonology instead of assuming a pulse improves survival.
+
+A neurologic review combined participant-level data from four randomized trials and about fourteen thousand people with embolic stroke of undetermined source. Recurrent stroke was about five events per one hundred patient-years on either an oral anticoagulant or aspirin. There was no statistically significant advantage to anticoagulation. Major bleeding estimates differed considerably across trials, so the safety result is uncertain. Left atrial enlargement showed an exploratory signal that needs confirmation. Keep looking for a cause such as atrial fibrillation when appropriate. The undetermined-source label by itself is not a reason to escalate to empiric anticoagulation.
+
+A blinded operating room trial involved about one hundred ten thousand surgeries. Its principal inpatient analysis asked whether adding active air purification reduced wound infection, related complications or death within thirty days compared with a sham device. About eight in a hundred inpatients had a composite event in either group. The difference was not statistically significant and the study stopped for futility. For a hospital considering supplemental equipment, these results apply to the tested add-on. Keep established ventilation standards and infection-prevention practices in place.
+
+For patients having ureteroscopy, a Cochrane review combined twenty-five trials and about twenty-nine hundred adults. Changing from a holmium to a thulium fiber laser was unlikely to make a clinically important difference in becoming stone-free. The average procedure was about three minutes shorter with thulium, but results varied greatly across studies. The estimate for later ureteral narrowing was imprecise. In shared decision-making, discuss the stone, the operating team's experience, and whether a second procedure might be needed. Laser type alone should not drive the referral.
+
+For obesity treatment, one hundred twenty adults on tirzepatide were assigned to usual activity or resistance training three times a week for roughly nine months. Both groups lost about twenty-two kilograms. The training group retained about one additional kilogram of lean soft tissue and improved strength while the usual-activity group lost strength. The lean tissue and strength differences were statistically significant. Lean tissue is broader than muscle, and the study did not establish fewer falls. Ask what kind of training is actually accessible and set a plan the patient can sustain.
+
+In oncology, about five hundred forty patients in China with untreated advanced triple-negative breast cancer received sacituzumab tirumotecan or a chemotherapy selected by their study team. Almost everyone had a PD-L-one combined positive score below ten. Median time without progression was about a year with sacituzumab tirumotecan and about six months with chemotherapy, a statistically significant difference. Overall survival was still immature. Severe adverse events were frequent in both groups, and the new therapy had important neutrophil, mouth and ocular-surface toxicities. A specialist discussion should cover both eligibility and what symptoms to report early.
+
+For orthopedic trauma, about fifty older adults with complex proximal humeral fractures were randomized to locked-plate surgery or sling care. Disability scores favored surgery at six months, but the direction reversed at one year, when functional measures favored conservative care. The one-year differences were reported as statistically significant, but this was a small study and the available results do not establish equal safety. In referral or shared decision-making, ask how much earlier recovery matters to the patient and discuss fracture anatomy and surgical burden with orthopedics. This comparison did not study shoulder replacement.
+
+In a Chinese trial with about ninety-five adults who had PTSD or symptoms just below the diagnostic threshold, a guided three-week online writing program was compared with minimal contact. At one month, about two-thirds of people in the program had reliable symptom improvement compared with a little over one-third in the comparison group. The difference was statistically significant. Longer follow-up was only in the program group, and no established trauma-focused treatment served as an active comparison. This is an option to discuss when access is poor, with a way to follow symptoms and address worsening.
+
+The CDC's December eighteenth national influenza report added ten pediatric death reports, increasing the season count from fifteen to twenty-five. Some of those deaths may have occurred in earlier weeks. Hospitals reported about twenty thousand admissions with influenza during the week ending December twelfth. The estimated cumulative burden was at least one hundred forty thousand hospitalizations. The figures are preliminary and national. Use local trends to plan appointment and testing access, and make sure patients at greater risk can contact the clinic promptly if they develop influenza symptoms.
+
+The humanities reading describes an overnight bedside conversation. The patient asked the intern to be direct about what was most concerning. Before your next high-stakes update, consider asking how much detail the patient wants. Then say what you are worried about, what is still uncertain, and what decision comes next. Give them room to interrupt or ask you to clarify.
+
+Key Takeaways Review
+
+Think first about the patients who have already received an invitation or a prescription but still haven't completed the next step. The primary care trials found modest, statistically significant gains from targeted outreach. An extra screening reminder meant about five more completed tests for every hundred late nonresponders approached. The statin prompt produced about two to three more refills per hundred. Those are different outcomes in different populations. Use the numbers to plan whom to contact and how to measure completed care. For pediatric blood pressure, the intervention improved the measurement process, but care did not reliably progress through the rest of the pathway. A role for follow-up is as important as a reminder to repeat the measurement.
+
+In critical care, the breathing trial comparison suggests about six additional patients per hundred met the early extubation composite with pressure support. Much of that difference came from being extubated earlier. Reintubation alone was not significantly different. For stroke follow-up, the large combined analysis found about five recurrent strokes per hundred patient-years with either strategy. In an undetermined-source stroke, a new diagnosis such as atrial fibrillation can change the decision. Look for that diagnosis instead of treating the name of the stroke as an automatic medication indication.
+
+In oncology, the first-line study for advanced triple-negative breast cancer found a meaningful gain in time without progression, from about six months to about a year, with overall survival still uncertain. Review safety monitoring and early symptom reporting when discussing the option. For patients starting tirzepatide for obesity, an exercise plan can focus on strength and function during weight loss. In the trial, resistance training added measurable strength benefits and preserved about a kilogram of lean tissue. Ask what training is realistic given pain, mobility, equipment and time.
+
+At the next visit with an unresolved screening result or refill gap, assign who will follow up and record when completion will be checked.
+END AUDIO NARRATION
+
+Verification coverage: V0=0 | V1=18 | V2=0 | V3=0 | V4=0. One AI source reviewer. Abstract-only access limited verification of some arm counts, safety details and follow-up precision. The Medical Humanities review was limited to the publisher preview. A comparable age-normalized citation signal was unavailable.
+Correction history: None as of first publication.
+Publication approval: AUTO-APPROVED

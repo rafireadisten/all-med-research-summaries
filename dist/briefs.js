@@ -690,5 +690,32 @@ window.BRIEFS = [
   ],
   "file": "briefs/monthly-2026-12.txt",
   "audio": null
+},
+{
+  "id": "2026-12-19",
+  "date": "2026-12-19",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 19, 2026",
+  "summary": "Targeted primary care outreach, extubation in high-risk adults, aspirin after embolic stroke of undetermined source, resistance training with tirzepatide, and national influenza surveillance.",
+  "topics": [
+    "Primary care",
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Pulmonary medicine",
+    "Neurology",
+    "General surgery",
+    "Urology",
+    "Endocrinology",
+    "Oncology",
+    "Orthopedics",
+    "Psychology",
+    "Public health",
+    "Medical humanities"
+  ],
+  "file": "briefs/2026-12-19.txt",
+  "audio": null
 }
 ];
