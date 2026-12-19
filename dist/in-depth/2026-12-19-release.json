@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-19",
+  "title": "Closing the statin refill gap: what two reminders can and cannot do",
+  "originating_brief": "../briefs/2026-12-19.txt",
+  "release": "AUTO-APPROVED",
+  "verification": {
+    "level": "V1",
+    "review_date": "2026-12-19",
+    "reviewer": "AI source reviewer; no independent clinical review",
+    "sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42667613/",
+        "citation": "Bhatt AS, Liu VX, Sun B, et al. Digital Outreach to Improve Statin Refills in Patients With Low Statin Adherence: The ADHERE-ASCVD Randomized Clinical Trial. JAMA. 2026;336:1518–1528. doi:10.1001/jama.2026.16372.",
+        "source_access": "Indexed original abstract and citation record; selected publisher text reviewed."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23403978/",
+        "citation": "Derose SF, Green K, Marrett E, et al. Automated Outreach to Increase Primary Adherence to Cholesterol-Lowering Medications. JAMA Intern Med. 2013;173:38–43. doi:10.1001/2013.jamainternmed.717.",
+        "source_access": "Indexed original abstract and selected publisher methods."
+      },
+      {
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.016",
+        "citation": "Blumenthal RS, et al. 2026 ACC/AHA Multisociety Guideline on the Management of Dyslipidemia. J Am Coll Cardiol. 2026. doi:10.1016/j.jacc.2025.11.016.",
+        "source_access": "Official guideline, section 3.5 and supporting discussion."
+      }
+    ]
+  },
+  "narration": {
+    "script": "2026-12-19-narration.txt",
+    "audio_status": "not_available",
+    "requested_provider": "GPT/OpenAI",
+    "reason": "No verified, already-authorized export route."
+  }
+}

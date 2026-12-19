@@ -1,0 +1,19 @@
+Closing the statin refill gap: what two reminders can and cannot do.
+
+This All Medicine In Depth chapter was checked against original study abstracts, selected publisher material, and the official guideline using AI. It has not undergone independent clinician review.
+
+A late statin refill is a signal, not an explanation. A patient may have filled at another pharmacy, changed the dose, stopped because of symptoms, or had trouble with cost or access. Before sending a reminder, check that the treatment is still intended. Give the person a straightforward way to get a refill or ask for help.
+
+In the ADHERE trial, about twenty thousand six hundred adults with cardiovascular disease or high cardiovascular risk had a recent refill gap and could receive the trial's digital messages. They were assigned to portal messaging, text messaging, email, or usual communication. People who did not refill during the first two weeks were randomized again.
+
+In the first stage, roughly fourteen people in a hundred refilled with outreach, compared with twelve in a hundred with usual communication. In those still not filling, a second attempt helped about thirteen in a hundred refill, versus about ten in a hundred. Both gains were statistically significant, but each amounted to only a few additional fills per hundred people. Changing the communication channel was not shown to work better than repeating it. That is not the same as proving that the approaches are equivalent. The two stages enrolled different groups at different points, so do not add the gains together. The trial measured refills over four weeks, not whether people took the medication over time or had fewer cardiovascular events.
+
+An older randomized study asked a different question. About five thousand two hundred adults had not picked up a new statin. With an automated phone call and a letter when needed, about forty-two in a hundred filled it, compared with about twenty-six in a hundred without outreach. That was a meaningful increase in first dispensing. It was not a direct comparison of calls, letters, and digital messages. The patients were at a different stage of treatment and the control group was different.
+
+The cholesterol guideline recommends following lipid response and adherence after treatment starts or changes, and periodically afterward. A refill record complements that follow-up. It cannot tell you on its own whether the medicine was taken or whether it worked.
+
+In practice, confirm what is on the medication list. Use the patient's preferred and permitted channel and make the refill process easy. If no refill appears, consider a second outreach. For a persistent gap, ask someone on the care team to find out why. Track short-term fills separately from longer-term medication use, and remember that the digital trial could not tell us how well this would work for patients without reliable digital access.
+
+The takeaway: verify the gap, make refilling easy, and use the second contact to solve a problem rather than simply sending more messages.
+
+Reference source links for the studies and guideline are available in the written chapter.
