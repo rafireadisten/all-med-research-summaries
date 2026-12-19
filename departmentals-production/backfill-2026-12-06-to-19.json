@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "editions": [
+    {
+      "id": "general-medicine/2026-12-06",
+      "track": "general-medicine",
+      "date": "2026-12-06",
+      "windowStart": "2026-09-08",
+      "windowEnd": "2026-12-06",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "hospital-medicine/2026-12-07",
+      "track": "hospital-medicine",
+      "date": "2026-12-07",
+      "windowStart": "2026-09-09",
+      "windowEnd": "2026-12-07",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "cardiovascular/2026-12-08",
+      "track": "cardiovascular",
+      "date": "2026-12-08",
+      "windowStart": "2026-09-10",
+      "windowEnd": "2026-12-08",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "outpatient-neurology/2026-12-09",
+      "track": "outpatient-neurology",
+      "date": "2026-12-09",
+      "windowStart": "2026-09-11",
+      "windowEnd": "2026-12-09",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "cerebrovascular/2026-12-09",
+      "track": "cerebrovascular",
+      "date": "2026-12-09",
+      "windowStart": "2026-09-11",
+      "windowEnd": "2026-12-09",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "hepatopancreatobiliary/2026-12-09",
+      "track": "hepatopancreatobiliary",
+      "date": "2026-12-09",
+      "windowStart": "2026-09-11",
+      "windowEnd": "2026-12-09",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "pulmonary-sleep/2026-12-10",
+      "track": "pulmonary-sleep",
+      "date": "2026-12-10",
+      "windowStart": "2026-09-12",
+      "windowEnd": "2026-12-10",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "interventional-thoracic/2026-12-10",
+      "track": "interventional-thoracic",
+      "date": "2026-12-10",
+      "windowStart": "2026-09-12",
+      "windowEnd": "2026-12-10",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "vascular-surgery/2026-12-11",
+      "track": "vascular-surgery",
+      "date": "2026-12-11",
+      "windowStart": "2026-09-13",
+      "windowEnd": "2026-12-11",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "general-trauma-surgery/2026-12-11",
+      "track": "general-trauma-surgery",
+      "date": "2026-12-11",
+      "windowStart": "2026-09-13",
+      "windowEnd": "2026-12-11",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "nephrology/2026-12-12",
+      "track": "nephrology",
+      "date": "2026-12-12",
+      "windowStart": "2026-09-14",
+      "windowEnd": "2026-12-12",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "urology/2026-12-12",
+      "track": "urology",
+      "date": "2026-12-12",
+      "windowStart": "2026-09-14",
+      "windowEnd": "2026-12-12",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "hematology/2026-12-13",
+      "track": "hematology",
+      "date": "2026-12-13",
+      "windowStart": "2026-09-15",
+      "windowEnd": "2026-12-13",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "oncology/2026-12-13",
+      "track": "oncology",
+      "date": "2026-12-13",
+      "windowStart": "2026-09-15",
+      "windowEnd": "2026-12-13",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "hospital-medicine/2026-12-14",
+      "track": "hospital-medicine",
+      "date": "2026-12-14",
+      "windowStart": "2026-09-16",
+      "windowEnd": "2026-12-14",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "cardiovascular/2026-12-15",
+      "track": "cardiovascular",
+      "date": "2026-12-15",
+      "windowStart": "2026-09-17",
+      "windowEnd": "2026-12-15",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "outpatient-neurology/2026-12-16",
+      "track": "outpatient-neurology",
+      "date": "2026-12-16",
+      "windowStart": "2026-09-18",
+      "windowEnd": "2026-12-16",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "cerebrovascular/2026-12-16",
+      "track": "cerebrovascular",
+      "date": "2026-12-16",
+      "windowStart": "2026-09-18",
+      "windowEnd": "2026-12-16",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "hepatopancreatobiliary/2026-12-16",
+      "track": "hepatopancreatobiliary",
+      "date": "2026-12-16",
+      "windowStart": "2026-09-18",
+      "windowEnd": "2026-12-16",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "pulmonary-sleep/2026-12-17",
+      "track": "pulmonary-sleep",
+      "date": "2026-12-17",
+      "windowStart": "2026-09-19",
+      "windowEnd": "2026-12-17",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "interventional-thoracic/2026-12-17",
+      "track": "interventional-thoracic",
+      "date": "2026-12-17",
+      "windowStart": "2026-09-19",
+      "windowEnd": "2026-12-17",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "vascular-surgery/2026-12-18",
+      "track": "vascular-surgery",
+      "date": "2026-12-18",
+      "windowStart": "2026-09-20",
+      "windowEnd": "2026-12-18",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "general-trauma-surgery/2026-12-18",
+      "track": "general-trauma-surgery",
+      "date": "2026-12-18",
+      "windowStart": "2026-09-20",
+      "windowEnd": "2026-12-18",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "nephrology/2026-12-19",
+      "track": "nephrology",
+      "date": "2026-12-19",
+      "windowStart": "2026-09-21",
+      "windowEnd": "2026-12-19",
+      "status": "queued",
+      "retrospective": true
+    },
+    {
+      "id": "urology/2026-12-19",
+      "track": "urology",
+      "date": "2026-12-19",
+      "windowStart": "2026-09-21",
+      "windowEnd": "2026-12-19",
+      "status": "queued",
+      "retrospective": true
+    }
+  ]
+}
