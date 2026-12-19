@@ -18605,6 +18605,96 @@
           }
         }
       ]
+    },
+    {
+      "commit": "78446264def18846f7c7cde64c53a5c64f8a4184",
+      "tree": "4df056c0debed13db34fa5be5b0acef3e158c99b",
+      "parents": [
+        "d77df8e180eef96b3aca59ac266019694cf41fe0"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1797715489,
+      "files": [
+        {
+          "path": "dist/departmentals/schedule.mjs",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "b979a3f89c8bc545d6a41817fed9a03f65c0e572",
+            "kind": "blob",
+            "sha256": "cf37f2ac440ded16c376d6a3b647999cff6e348141f6f755bc825558ef70724e",
+            "bytes": 4828
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "0c7d5e8769b152d19c2b8b3c09dbed6cb5f0eefa",
+            "kind": "blob",
+            "sha256": "38141c673150da4ba821c155d49f3decebd81482f1651691b52bcd29deb17282",
+            "bytes": 5366
+          }
+        }
+      ]
+    },
+    {
+      "commit": "9571c85fd131bc7450f0907c3aa5bc1613742437",
+      "tree": "ab7fc2be81f585b04d3a457a8faeb5139891f765",
+      "parents": [
+        "78446264def18846f7c7cde64c53a5c64f8a4184"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1797715497,
+      "files": [
+        {
+          "path": "tests/departmentals-schedule.test.mjs",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "594aeee3601cd44cf632dc089065d4a6c16d1336",
+            "kind": "blob",
+            "sha256": "10419cb881734ba930212f76c8808d3f48f006037ef235d1b03d31193826ae5d",
+            "bytes": 1083
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "95ac88a42605fc06c16c64d5d80ec79c0a29f783",
+            "kind": "blob",
+            "sha256": "21cef2228a6ddf6f240378a2a50bcabbe6387e261327a098a72d445401cfefd1",
+            "bytes": 1222
+          }
+        }
+      ]
+    },
+    {
+      "commit": "a275db33191d73ecf993e9f48094b15fd19a9d06",
+      "tree": "f76aad9a057a6aa43a85b6009691db5d531a2116",
+      "parents": [
+        "9571c85fd131bc7450f0907c3aa5bc1613742437"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1797715505,
+      "files": [
+        {
+          "path": "DEPARTMENTALS.md",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "97804ad52e725f3bdae5abe78a757a16da7e0083",
+            "kind": "blob",
+            "sha256": "1d5cf7e81d37be8294bee20bc5ea33001523d919cf8c85c922735b62f0fc6a46",
+            "bytes": 13253
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "897119efe365665985b3b7a7d208f77ae2c7d3da",
+            "kind": "blob",
+            "sha256": "28995fee0d32190b576425b9fd8e931f9eaa08398c7a008b6c0327f0d09ad810",
+            "bytes": 13870
+          }
+        }
+      ]
     }
   ],
   "workflow_runs": [
@@ -30413,12 +30503,114 @@
       "event": "workflow_run",
       "head_sha": "8048e338bffa955507cd82edde25c03e8a4efd98",
       "head_branch": "main",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-19T20:19:42Z",
       "run_started_at": "2026-12-19T20:19:42Z",
-      "updated_at": "2026-12-19T20:19:51Z",
+      "updated_at": "2026-12-19T20:20:58Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50535060336",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50535060346,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "workflow_run",
+      "head_sha": "8048e338bffa955507cd82edde25c03e8a4efd98",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-19T20:19:42Z",
+      "run_started_at": "2026-12-19T20:19:42Z",
+      "updated_at": "2026-12-19T20:20:23Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50535060346",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50541600983,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "78446264def18846f7c7cde64c53a5c64f8a4184",
+      "head_branch": "feature/departmentals-v0.1",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-19T21:24:52Z",
+      "run_started_at": "2026-12-19T21:24:52Z",
+      "updated_at": "2026-12-19T21:24:58Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50541600983",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50541613220,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "9571c85fd131bc7450f0907c3aa5bc1613742437",
+      "head_branch": "feature/departmentals-v0.1",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-19T21:24:59Z",
+      "run_started_at": "2026-12-19T21:24:59Z",
+      "updated_at": "2026-12-19T21:25:07Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50541613220",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50541629557,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "a275db33191d73ecf993e9f48094b15fd19a9d06",
+      "head_branch": "feature/departmentals-v0.1",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-19T21:25:08Z",
+      "run_started_at": "2026-12-19T21:25:08Z",
+      "updated_at": "2026-12-19T21:25:14Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50541629557",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50541630507,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "workflow_run",
+      "head_sha": "8048e338bffa955507cd82edde25c03e8a4efd98",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-19T21:25:09Z",
+      "run_started_at": "2026-12-19T21:25:09Z",
+      "updated_at": "2026-12-19T21:25:17Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50541630507",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50541643692,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "workflow_run",
+      "head_sha": "8048e338bffa955507cd82edde25c03e8a4efd98",
+      "head_branch": "main",
+      "status": "pending",
+      "conclusion": null,
+      "created_at": "2026-12-19T21:25:16Z",
+      "run_started_at": "2026-12-19T21:25:16Z",
+      "updated_at": "2026-12-19T21:25:16Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50541643692",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
@@ -30718,7 +30910,7 @@
     "audio-humanized-2026-12-14": "ccb8684eeec7b5e0c4742888ccee4468b8ada956",
     "copilot/fix-failing-github-action-recover": "a19c1c74306bdb0e55fd8c38acb536657fdbceba",
     "copilot/fix-recover-job-failure": "d2679b3527057a27ca83e14fb4e8339e66782376",
-    "feature/departmentals-v0.1": "d77df8e180eef96b3aca59ac266019694cf41fe0",
+    "feature/departmentals-v0.1": "a275db33191d73ecf993e9f48094b15fd19a9d06",
     "improve-independent-volume-controls-20261218": "69e1c851c2783839310ea5b7c45c117ff5362181",
     "main": "8048e338bffa955507cd82edde25c03e8a4efd98",
     "qa/commit-and-workflow-ledger": "e40da3099aa47be8e7cda3850278f599f30271c4",
