@@ -792,5 +792,13 @@
     "publication_status": "reviewed",
     "duration_seconds": 2698.4,
     "narration_mode": "monthly-composite"
+  },
+  "2026-12-19": {
+    "file": "audio/2026-12-19-8f998fefe53165a5.mp3",
+    "fingerprint": "8f998fefe53165a5dc2881af67de92d172e076100cba3575090ce08bd61b056c",
+    "source_sha256": "6b24859e514a01f84d5662fd36e45c63d737a58cd1a874fae3e68871ded23319",
+    "provider": "ElevenLabs",
+    "publication_status": "approved",
+    "narration_mode": "humanized-summary"
   }
 }
