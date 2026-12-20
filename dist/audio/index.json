@@ -913,5 +913,65 @@
     "duration_seconds": 936.12,
     "narration_mode": "specialty-pilot",
     "duration_status": "target_met"
+  },
+  "departmental-2026-12-17-interventional-thoracic": {
+    "file": "audio/departmental-2026-12-17-interventional-thoracic-ba7aaa218dcb7687.mp3",
+    "fingerprint": "ba7aaa218dcb768715ab93ff1064cb638e79563a04c63ac146fc060283c9ff06",
+    "source_sha256": "fea528110beae2dca4525884a12da2bcfa544ad4cfe2110112c679b0c71842ca",
+    "script_sha256": "f181441e694c79fe151a3984ba0f81ddef6b080e6ec38e03d0fac8756367f36b",
+    "audio_sha256": "9d0eb18c739acbbfbed6600575b3aaf009d65ecb78468112578c45308e52adcf",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "Original indexed abstract, publisher date, and selected manuscript extracts including eligibility, primary outcome table and limitations.; Publisher full-text methods, results and discussion and original indexed abstract; full individual-level or long-term outcome data unavailable.",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://www.sciencedirect.com/science/article/pii/S0007091226006938",
+        "https://pubmed.ncbi.nlm.nih.gov/42951789/",
+        "https://escholarship.org/uc/item/8nq691md",
+        "https://escholarship.org/content/qt8nq691md/qt8nq691md.pdf#page=9",
+        "https://link.springer.com/article/10.1007/s00464-026-13507-9",
+        "https://pubmed.ncbi.nlm.nih.gov/43132945/",
+        "https://clinicaltrials.gov/study/NCT04923412"
+      ]
+    },
+    "date": "2026-12-17",
+    "type": "Departmental weekly",
+    "department": "Interventional Pulmonology and Thoracic Surgery",
+    "title": "Interventional Pulmonology and Thoracic Surgery \u2022 2026-12-17",
+    "duration_seconds": 959.49,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "target_met"
+  },
+  "departmental-2026-12-17-pulmonary-sleep": {
+    "file": "audio/departmental-2026-12-17-pulmonary-sleep-97b69eade92de02d.mp3",
+    "fingerprint": "97b69eade92de02d252523f5349e410bc337875b7f06ccebceaab61b6b9e4cce",
+    "source_sha256": "61d44f1e19f6cfe2570501d0a5667ec26a40e492488910f74d298544b37105cb",
+    "script_sha256": "941d4d60c1ee6dd9d0662c934c344a37a8ea02a3952124f275438ca03dc7ee7c",
+    "audio_sha256": "979addff64988b64802347b3ddeee92f8213a11e8750f3c5529c373725cd3e5e",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "Issuing society's publisher abstract and recommendation summary, plus original indexed abstract; no independent audit of pooled estimates or supplements.; Publisher online date and abstract, original indexed abstract, and selected publisher methods/discussion excerpts; no complete supplementary adverse-event or cost audit.",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag577/9010894",
+        "https://pubmed.ncbi.nlm.nih.gov/42974958/",
+        "https://jamanetwork.com/journals/jama/article-abstract/2854847",
+        "https://pubmed.ncbi.nlm.nih.gov/42832220/",
+        "https://clinicaltrials.gov/study/NCT04798664"
+      ]
+    },
+    "date": "2026-12-17",
+    "type": "Departmental weekly",
+    "department": "Pulmonary and Sleep Medicine",
+    "title": "Pulmonary and Sleep Medicine \u2022 2026-12-17",
+    "duration_seconds": 941.61,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "target_met"
   }
 }
