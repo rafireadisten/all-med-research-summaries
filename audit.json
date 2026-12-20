@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "head": "b431ae0643f2aeaa3179e0730e64c223c09bc8c1",
+  "head": "90e3954021b6695b3bced8539c02400cc4302cb6",
   "commits": [
     {
       "commit": "7cadf019c924a279d0937b1e59a87fbbc74812c5",
@@ -21210,6 +21210,114 @@
           }
         }
       ]
+    },
+    {
+      "commit": "90e3954021b6695b3bced8539c02400cc4302cb6",
+      "tree": "8ac079e535955e22954dfc575a5ad8d11c00dfcd",
+      "parents": [
+        "b431ae0643f2aeaa3179e0730e64c223c09bc8c1"
+      ],
+      "author": "rafireadisten",
+      "committer": "GitHub",
+      "committed_unix": 1797780350,
+      "files": [
+        {
+          "path": ".github/workflows/prototype-web-app.yml",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "d0fed1615daff8514663b0e655af1476f44d5eb2",
+            "kind": "blob",
+            "sha256": "40e7d42fce25dbc4d59913131d719590c4181efb9ae77c081ae646479e33051c",
+            "bytes": 5970
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "d323861ab20e5e74817aed480302ee992d292fe9",
+            "kind": "blob",
+            "sha256": "1fc5acf6271223051d8eec40fb7e6d41aaaca89ad5c26304c12d136e88dfb99e",
+            "bytes": 6415
+          }
+        },
+        {
+          "path": "dist/background-player.js",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "838fd898edc506e0b99cf5b2ce206e99f5ac5b1a",
+            "kind": "blob",
+            "sha256": "fed5ec7559bb4da4122e8c885c97cd22887da6f5d859151ccfe35d6273a52aa7",
+            "bytes": 3109
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "f23a118dcc936b3c3e979d93f95171be3802f1ab",
+            "kind": "blob",
+            "sha256": "b6d6e3661393b90b0cde1719e09ba0e8ed6df60d4fbce94fe630f673c8702f89",
+            "bytes": 3063
+          }
+        },
+        {
+          "path": "dist/prototype/radio.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "6f6843da53538b824d063d9a3abf5258b7704e0d",
+            "kind": "blob",
+            "sha256": "76673c842962e4302f4e2c44f5af34020a4597f8cae97fcf16b631f8f4043c28",
+            "bytes": 11655
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "a12d6a9562f5d4562e75aa7f416eba51c588c2b9",
+            "kind": "blob",
+            "sha256": "51c753bf8289e0ebb7626b143db9c0bb47b7fb920dc53725c6f956bdf93b9248",
+            "bytes": 10950
+          }
+        },
+        {
+          "path": "scripts/check-music-volume.mjs",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "317a68d88d766309ebe96af34af59488be0af6b0",
+            "kind": "blob",
+            "sha256": "a944b1e35a5f6e3daedc3f33714556b91484138129ae6fcbbbdd2ffb2d3c8aaa",
+            "bytes": 2994
+          }
+        },
+        {
+          "path": "scripts/check-radio-embeds.py",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "3815c8a1df64983d6d1ded846b9ebc55a143cac2",
+            "kind": "blob",
+            "sha256": "6222068bf64a4c5ea5c1df570a53c9e7f9c6a695bcd543b0cbbfbaac849075e0",
+            "bytes": 1899
+          }
+        },
+        {
+          "path": "scripts/stage-pages.mjs",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "388e906871edb24289d10651c9c0f61542a6a219",
+            "kind": "blob",
+            "sha256": "f70f0e591f5103c3a22a448f598c072b6cefbc3235d61cfa9a2c368531d3b7c0",
+            "bytes": 12177
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "e1bb63df7c4e06738c8f54313c3f4884d07f8720",
+            "kind": "blob",
+            "sha256": "95c335f7969ba3152ea72258b37da94560ec95914c3fcfd46126e7b305aef549",
+            "bytes": 12581
+          }
+        }
+      ]
     }
   ],
   "workflow_runs": [
@@ -35783,17 +35891,34 @@
       "triggering_actor": "rafireadisten"
     },
     {
+      "id": 50643348729,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "workflow_run",
+      "head_sha": "b431ae0643f2aeaa3179e0730e64c223c09bc8c1",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-20T15:23:01Z",
+      "run_started_at": "2026-12-20T15:23:01Z",
+      "updated_at": "2026-12-20T15:23:52Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50643348729",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
       "id": 50643352091,
       "run_attempt": 1,
       "name": "Prototype Web App - Dual Audio Engine",
       "event": "pull_request",
       "head_sha": "8556bd1fdc2635543e89401f91eeb4291616947f",
       "head_branch": "fix/independent-background-music-volume",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-20T15:23:03Z",
       "run_started_at": "2026-12-20T15:23:03Z",
-      "updated_at": "2026-12-20T15:23:17Z",
+      "updated_at": "2026-12-20T15:25:11Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50643352091",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
@@ -35806,12 +35931,46 @@
       "event": "pull_request",
       "head_sha": "8556bd1fdc2635543e89401f91eeb4291616947f",
       "head_branch": "fix/independent-background-music-volume",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-20T15:23:03Z",
       "run_started_at": "2026-12-20T15:23:03Z",
-      "updated_at": "2026-12-20T15:23:06Z",
+      "updated_at": "2026-12-20T15:23:34Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50643352104",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50643665000,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "90e3954021b6695b3bced8539c02400cc4302cb6",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T15:25:53Z",
+      "run_started_at": "2026-12-20T15:25:53Z",
+      "updated_at": "2026-12-20T15:26:12Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50643665000",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50643665070,
+      "run_attempt": 1,
+      "name": "Prototype Web App - Dual Audio Engine",
+      "event": "push",
+      "head_sha": "90e3954021b6695b3bced8539c02400cc4302cb6",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T15:25:53Z",
+      "run_started_at": "2026-12-20T15:25:53Z",
+      "updated_at": "2026-12-20T15:26:00Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50643665070",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
@@ -36146,7 +36305,8 @@
     "eebe0d4ec2aacfb4c8284ec30b93768e28091190",
     "0c4588053e288fb07de5ee1bffccd46866926a0a",
     "4402c2d70159a9a05eb906ff85cb23a299d20274",
-    "b431ae0643f2aeaa3179e0730e64c223c09bc8c1"
+    "b431ae0643f2aeaa3179e0730e64c223c09bc8c1",
+    "90e3954021b6695b3bced8539c02400cc4302cb6"
   ],
   "branch_heads": {
     "am-voice-development": "d040f4f0123bc383a49c2d816999034f094a26ca",
@@ -36159,7 +36319,7 @@
     "fix/compact-radio-regression-checks": "c1b3aec367dff06c721ee0f1cc2d913248048e8f",
     "fix/independent-background-music-volume": "8556bd1fdc2635543e89401f91eeb4291616947f",
     "improve-independent-volume-controls-20261218": "69e1c851c2783839310ea5b7c45c117ff5362181",
-    "main": "b431ae0643f2aeaa3179e0730e64c223c09bc8c1",
+    "main": "90e3954021b6695b3bced8539c02400cc4302cb6",
     "native-voice-engine": "b431ae0643f2aeaa3179e0730e64c223c09bc8c1",
     "qa/commit-and-workflow-ledger": "e40da3099aa47be8e7cda3850278f599f30271c4",
     "ui/compact-dual-players-2026-12-18": "4ce6488720517630e68eb0235bbb087bb27abe31"
