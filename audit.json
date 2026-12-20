@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "head": "f74fd33257c52cf2e9fcec2db2176af660a5613c",
+  "head": "28e6123e60321b12d88e3c3047116683c0e1f668",
   "commits": [
     {
       "commit": "7cadf019c924a279d0937b1e59a87fbbc74812c5",
@@ -20382,6 +20382,72 @@
           }
         }
       ]
+    },
+    {
+      "commit": "28e6123e60321b12d88e3c3047116683c0e1f668",
+      "tree": "fb506fce13fbd4a64a9b069c0125be4e89ab4398",
+      "parents": [
+        "f74fd33257c52cf2e9fcec2db2176af660a5613c"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1797761839,
+      "files": [
+        {
+          "path": "dist/in-depth/2026-12-20-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "37f07b0e13d5ed36adb8ae0a12cb669204e752fb",
+            "kind": "blob",
+            "sha256": "1376a72f55dfce603348d81b14ed3d7c2febae82bfe9c87a9eb5860b9349b870",
+            "bytes": 3034
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-20-release.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "b276d96e3576e271baa3367e2f19240c5ed6c029",
+            "kind": "blob",
+            "sha256": "cd82422827ba9fa485d823c453511b6141b69f881cb71cd13e6b299b2441fb20",
+            "bytes": 2377
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-20.html",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "3e4e0064db6ff2ba7d41c3896f477db1e1467965",
+            "kind": "blob",
+            "sha256": "dbf42ea49c35edc55ed1af8a5a7eef37653f3ae70e308f364843b71e26a4ba0d",
+            "bytes": 9488
+          }
+        },
+        {
+          "path": "dist/in-depth/index.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "56b1a8e014065ce4db162fa5394efa904d6039b8",
+            "kind": "blob",
+            "sha256": "09b9b3bb6c949c498ddd0d7895100bbf67658fdf1afa8283c7266ff36e116346",
+            "bytes": 3658
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "0b834f8f9b7f9cf21629810dad3e499eb7f670d1",
+            "kind": "blob",
+            "sha256": "9d18068a2d826f2f2bde7aab631a078e5d1f473c83783b37509bb7f92b8b12d5",
+            "bytes": 3864
+          }
+        }
+      ]
     }
   ],
   "workflow_runs": [
@@ -34326,17 +34392,34 @@
       "triggering_actor": "rafireadisten"
     },
     {
+      "id": 50611045852,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "workflow_run",
+      "head_sha": "f74fd33257c52cf2e9fcec2db2176af660a5613c",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-20T10:04:04Z",
+      "run_started_at": "2026-12-20T10:04:04Z",
+      "updated_at": "2026-12-20T10:05:07Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50611045852",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
       "id": 50611051577,
       "run_attempt": 1,
       "name": "Prototype Web App - Dual Audio Engine",
       "event": "pull_request",
       "head_sha": "3e418693864a8a4bfb80a61cf16fa935a6b4db1e",
       "head_branch": "feature/in-depth-directory-links",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-20T10:04:08Z",
       "run_started_at": "2026-12-20T10:04:08Z",
-      "updated_at": "2026-12-20T10:04:20Z",
+      "updated_at": "2026-12-20T10:06:23Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50611051577",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
@@ -34355,6 +34438,23 @@
       "run_started_at": "2026-12-20T10:04:08Z",
       "updated_at": "2026-12-20T10:04:32Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50611051578",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50612368983,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "28e6123e60321b12d88e3c3047116683c0e1f668",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T10:17:25Z",
+      "run_started_at": "2026-12-20T10:17:25Z",
+      "updated_at": "2026-12-20T10:17:33Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50612368983",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
@@ -34678,7 +34778,8 @@
     "b57a9d3cd64572666ce712752744a2641184355f",
     "d52040529cc6925217684f5bfaf4d37e9e52b549",
     "e9b6138ca48c214f19d1c6a8a244d57e7ebb1214",
-    "f74fd33257c52cf2e9fcec2db2176af660a5613c"
+    "f74fd33257c52cf2e9fcec2db2176af660a5613c",
+    "28e6123e60321b12d88e3c3047116683c0e1f668"
   ],
   "branch_heads": {
     "am-voice-development": "d040f4f0123bc383a49c2d816999034f094a26ca",
@@ -34690,7 +34791,7 @@
     "feature/specialty-weekly-calendar": "e9b6138ca48c214f19d1c6a8a244d57e7ebb1214",
     "fix/compact-radio-regression-checks": "c1b3aec367dff06c721ee0f1cc2d913248048e8f",
     "improve-independent-volume-controls-20261218": "69e1c851c2783839310ea5b7c45c117ff5362181",
-    "main": "f74fd33257c52cf2e9fcec2db2176af660a5613c",
+    "main": "28e6123e60321b12d88e3c3047116683c0e1f668",
     "qa/commit-and-workflow-ledger": "e40da3099aa47be8e7cda3850278f599f30271c4",
     "ui/compact-dual-players-2026-12-18": "4ce6488720517630e68eb0235bbb087bb27abe31"
   },
