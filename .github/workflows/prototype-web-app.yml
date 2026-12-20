@@ -7,12 +7,18 @@ on:
     paths:
       - 'dist/prototype/**'
       - 'dist/briefs-app.js'
+      - 'dist/background-player.js'
+      - 'scripts/check-music-volume.mjs'
+      - 'scripts/check-radio-embeds.py'
       - 'scripts/stage-pages.mjs'
       - '.github/workflows/prototype-web-app.yml'
   pull_request:
     paths:
       - 'dist/prototype/**'
       - 'dist/briefs-app.js'
+      - 'dist/background-player.js'
+      - 'scripts/check-music-volume.mjs'
+      - 'scripts/check-radio-embeds.py'
       - 'scripts/stage-pages.mjs'
       - '.github/workflows/prototype-web-app.yml'
 
@@ -27,6 +33,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Stage approved content
         run: node scripts/stage-pages.mjs
+      - name: Check compact radio embeds after staging
+        run: python3 scripts/check-radio-embeds.py pages-ready
       - name: Check narration integration and released assets
         run: |
           node --check pages-ready/briefs-app.js
@@ -49,6 +57,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check compact radio embeds in source pages
+        run: python3 scripts/check-radio-embeds.py dist
+      - name: Check music volume with and without native volume support
+        run: node scripts/check-music-volume.mjs
       - name: Validate playlist, navigation and generated audio
         run: |
           node --check dist/prototype/playlist.js
@@ -61,7 +73,6 @@ jobs:
           const home=readFileSync(dir+'index.html','utf8');
           const player=readFileSync(dir+'radio.html','utf8');
           const page=readFileSync(dir+'music.html','utf8');
-          assert.match(home,/src="prototype\/radio\.html\?v=[\w-]+(?:&amp;mini=1)?"/);
           for(const html of [home,player,page]){
             for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(m[1]);
           }
@@ -97,7 +108,6 @@ jobs:
             assert.deepEqual(readFileSync(dir+decodeURIComponent(t.file)),readFileSync(dir+decodeURIComponent(t.originalFile)));
             if(t.sha256)assert.equal(createHash('sha256').update(readFileSync(dir+decodeURIComponent(t.file))).digest('hex'),t.sha256);
           }
-          assert.match(home,/radio\.html\?v=[\w-]+/);
           assert.match(player,/ALLMED_CATALOG/);
           assert.match(page,/ALLMED_CATALOG/);
           for(const track of context.window.ALLMED_PLAYLIST){
