@@ -798,12 +798,9 @@ audio[controls] {
   list-style: none; cursor: pointer;
 }
 .site-menu nav summary::-webkit-details-marker { display: none; }
-.site-menu nav summary::after {
-  content: ""; width: 6px; height: 6px; flex: none;
-  border-right: 1px solid currentColor; border-bottom: 1px solid currentColor;
-  transform: rotate(-45deg); margin-right: .3rem; opacity: .55;
-}
-.site-menu nav details[open] > summary::after { transform: rotate(45deg); }
+.site-menu nav summary::after,
+.site-menu nav details[open] > summary::after { content: none; display: none; }
+.site-menu nav summary::marker { content: ""; }
 .site-menu nav .am-nav-sub { padding: 0 0 .35rem .85rem; }
 .site-menu nav .am-nav-sub a { font-size: .84rem; font-weight: 400; min-height: 38px; line-height: 1.35; color: var(--muted); padding: .25rem 0; }
 .site-menu nav a[aria-current="page"], .site-menu nav details:has(a[aria-current="page"]) > summary,
