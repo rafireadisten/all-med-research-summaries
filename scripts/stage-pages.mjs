@@ -131,8 +131,8 @@ function installNavigation(dir) {
   const active=relative==="specialty-weekly.html"?amCategories.indexOf("LISTEN"):amPaths.indexOf(relative);
   const link=(label,p,i)=>'<a href="'+prefix+'/'+p+'"'+(i===active&&i>=0?' aria-current="page"':'')+'>'+label+'</a>';
   const footer=amCategories.map((c,i)=>link(c,amPaths[i],i)).join("");
-  const drawer=amCategories.map((c,i)=>'<div class="am-nav-group">'+link(c,amPaths[i],i)+(amSubs[c]?'<details><summary>Browse '+c.toLowerCase()+'</summary>'+amSubs[c].map(([t,p])=>link(t,p,-1)).join("")+'</details>':'')+'</div>').join("");
-  html=html.replace(/(<nav\b[^>]*aria-label="All Medicine menu"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+drawer+b).replace(/(<nav\b[^>]*aria-label="Site navigation"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+footer+b).replace(/site\.js(?:\?[^"']*)?/g,"site.js?v=nav08").replace(/styles\.css(?:\?[^"']*)?/g,"styles.css?v=nav08");
+  const drawer=amCategories.map((c,i)=>amSubs[c]?'<details class="am-nav-group" name="am-drawer"><summary>'+c+'</summary><div class="am-nav-sub">'+link(c==="ABOUT"?"Overview":"All "+c.toLowerCase(),amPaths[i],i)+amSubs[c].filter(([t,p])=>p!==amPaths[i]).map(([t,p])=>link(t,p,-1)).join("")+'</div></details>':'<div class="am-nav-group">'+link(c,amPaths[i],i)+'</div>').join("");
+  html=html.replace(/(<nav\b[^>]*aria-label="All Medicine menu"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+drawer+b).replace(/(<nav\b[^>]*aria-label="Site navigation"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+footer+b).replace(/site\.js(?:\?[^"']*)?/g,"site.js?v=nav08").replace(/styles\.css(?:\?[^"']*)?/g,"styles.css?v=drawer09");
   writeFileSync(file,html);
  }
 }
