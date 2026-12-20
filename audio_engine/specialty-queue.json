@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "pilot_start": "2026-12-06",
+  "pilot_end": "2026-12-19",
+  "entries": [
+    {
+      "id": "departmental-2026-12-19-urology",
+      "date": "2026-12-19",
+      "source": "briefs/departmental-2026-12-19-urology.md",
+      "department": "Urology",
+      "title": "Urology • 2026-12-19",
+      "script": "specialty-narrations/departmental-2026-12-19-urology.txt",
+      "status": "validated",
+      "target_minutes": 15,
+      "source_sha256": "2569448bdc243bf4ac1b0d5c8db777532977d5199da5c122c5d50adf91394849",
+      "script_sha256": "ef541ddcad3be6a1d47ce39c25a79e52efc2a211da44cccf6dc6922076acc217",
+      "verification": {
+        "level": "V1",
+        "source_access": "original indexed JCO abstract; full article and amended protocol not checked; original NEJM and PubMed abstracts; FDA approval summary and label excerpt",
+        "review_date": "2026-12-20",
+        "reviewer": "AI source reviewer",
+        "references": [
+          "https://pubmed.ncbi.nlm.nih.gov/43159681/",
+          "https://pubmed.ncbi.nlm.nih.gov/42929692/"
+        ]
+      },
+      "script_review": "Extracted existing narration-ready clinical discussion; checked written approval, source footer, no URL/statistical notation, and length. No independent clinical review."
+    },
+    {
+      "id": "departmental-2026-12-19-nephrology",
+      "date": "2026-12-19",
+      "source": "briefs/departmental-2026-12-19-nephrology.md",
+      "department": "Nephrology",
+      "title": "Nephrology • 2026-12-19",
+      "script": "specialty-narrations/departmental-2026-12-19-nephrology.txt",
+      "status": "validated",
+      "target_minutes": 15,
+      "source_sha256": "66bf7d7467bd23b4b1eea38764e73cd1b3960b34504b8002c38b2aafa04c07d7",
+      "script_sha256": "c5f53948a768bddb8f77dbe5d4f69cb2705bc918a532b192bbb60994b909ef54",
+      "verification": {
+        "level": "V1",
+        "source_access": "full author article via University of Hull repository, discussion and adverse-events table checked; indexed abstract checked; original full text methods/results and PubMed abstract checked",
+        "review_date": "2026-12-20",
+        "reviewer": "AI source reviewer",
+        "references": [
+          "https://hull-repository.worktribe.com/OutputFile/5914557",
+          "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857488"
+        ]
+      },
+      "script_review": "Extracted existing narration-ready clinical discussion; checked written approval, source footer, no URL/statistical notation, and length. No independent clinical review."
+    },
+    {
+      "id": "departmental-2026-12-18-general-trauma-surgery",
+      "date": "2026-12-18",
+      "source": "briefs/departmental-2026-12-18-general-trauma-surgery.md",
+      "department": "General, Trauma and Surgical Critical Care",
+      "title": "General, Trauma and Surgical Critical Care • 2026-12-18",
+      "script": "specialty-narrations/departmental-2026-12-18-general-trauma-surgery.txt",
+      "status": "validated",
+      "target_minutes": 15,
+      "source_sha256": "212438336c9e0b3aeb4a2c0fe78371d2fa7ac5d903badb853c7c9c04c8c17497",
+      "script_sha256": "5c0df6125ecaffef1cf7de6bc49b205aa93ff8cad49da051c100635879122f78",
+      "verification": {
+        "level": "V1",
+        "source_access": "indexed original abstract and online publication metadata; indexed original abstract and online publication metadata; indexed original abstract and online publication metadata",
+        "review_date": "2026-12-20",
+        "reviewer": "AI source reviewer",
+        "references": [
+          "https://pubmed.ncbi.nlm.nih.gov/42896234/",
+          "https://pubmed.ncbi.nlm.nih.gov/42896534/",
+          "https://pubmed.ncbi.nlm.nih.gov/43026015/"
+        ]
+      },
+      "script_review": "Extracted existing narration-ready clinical discussion; checked written approval, source footer, no URL/statistical notation, and length. No independent clinical review."
+    },
+    {
+      "id": "departmental-2026-12-18-vascular-surgery",
+      "date": "2026-12-18",
+      "source": "briefs/departmental-2026-12-18-vascular-surgery.md",
+      "department": "Vascular Surgery",
+      "title": "Vascular Surgery • 2026-12-18",
+      "script": "specialty-narrations/departmental-2026-12-18-vascular-surgery.txt",
+      "status": "validated",
+      "target_minutes": 15,
+      "source_sha256": "bafdb9c4dfc1f746d3b19a9c2e32b0481684becb7c723ff1475da950659f1cbe",
+      "script_sha256": "a31e360115e517cb18b1789d5320fce54cc110a6a019a07a3f8ffe3de0e23bb8",
+      "verification": {
+        "level": "V1",
+        "source_access": "indexed original abstract and online publication metadata; indexed original abstract and online publication metadata",
+        "review_date": "2026-12-20",
+        "reviewer": "AI source reviewer",
+        "references": [
+          "https://pubmed.ncbi.nlm.nih.gov/43085635/",
+          "https://pubmed.ncbi.nlm.nih.gov/43003206/"
+        ]
+      },
+      "script_review": "Extracted existing narration-ready clinical discussion; checked written approval, source footer, no URL/statistical notation, and length. No independent clinical review."
+    },
+    {
+      "id": "departmental-2026-12-17-interventional-thoracic",
+      "date": "2026-12-17",
+      "source": "briefs/departmental-2026-12-17-interventional-thoracic.md",
+      "department": "Interventional Pulmonology and Thoracic Surgery",
+      "title": "Interventional Pulmonology and Thoracic Surgery • 2026-12-17",
+      "script": "specialty-narrations/departmental-2026-12-17-interventional-thoracic.txt",
+      "status": "validated",
+      "target_minutes": 15,
+      "source_sha256": "fea528110beae2dca4525884a12da2bcfa544ad4cfe2110112c679b0c71842ca",
+      "script_sha256": "7d5c32eac0bc9e9bc163362c8afe54c30ed79087c2c238885ebd1590fe5af721",
+      "verification": {
+        "level": "V1",
+        "source_access": "Original indexed abstract, publisher date, and selected manuscript extracts including eligibility, primary outcome table and limitations.; Publisher full-text methods, results and discussion and original indexed abstract; full individual-level or long-term outcome data unavailable.",
+        "review_date": "2026-12-20",
+        "reviewer": "AI source reviewer",
+        "references": [
+          "https://www.sciencedirect.com/science/article/pii/S0007091226006938",
+          "https://pubmed.ncbi.nlm.nih.gov/42951789/",
+          "https://escholarship.org/uc/item/8nq691md",
+          "https://escholarship.org/content/qt8nq691md/qt8nq691md.pdf#page=9",
+          "https://link.springer.com/article/10.1007/s00464-026-13507-9",
+          "https://pubmed.ncbi.nlm.nih.gov/43132945/",
+          "https://clinicaltrials.gov/study/NCT04923412"
+        ]
+      },
+      "script_review": "Extracted existing narration-ready clinical discussion; checked written approval, source footer, no URL/statistical notation, and length. No independent clinical review."
+    },
+    {
+      "id": "departmental-2026-12-17-pulmonary-sleep",
+      "date": "2026-12-17",
+      "source": "briefs/departmental-2026-12-17-pulmonary-sleep.md",
+      "department": "Pulmonary and Sleep Medicine",
+      "title": "Pulmonary and Sleep Medicine • 2026-12-17",
+      "script": "specialty-narrations/departmental-2026-12-17-pulmonary-sleep.txt",
+      "status": "validated",
+      "target_minutes": 15,
+      "source_sha256": "61d44f1e19f6cfe2570501d0a5667ec26a40e492488910f74d298544b37105cb",
+      "script_sha256": "37ba9b11ad0f4d84efe953abbaf72544aefe3af99f6c935c25c80db16d8a61af",
+      "verification": {
+        "level": "V1",
+        "source_access": "Issuing society's publisher abstract and recommendation summary, plus original indexed abstract; no independent audit of pooled estimates or supplements.; Publisher online date and abstract, original indexed abstract, and selected publisher methods/discussion excerpts; no complete supplementary adverse-event or cost audit.",
+        "review_date": "2026-12-20",
+        "reviewer": "AI source reviewer",
+        "references": [
+          "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag577/9010894",
+          "https://pubmed.ncbi.nlm.nih.gov/42974958/",
+          "https://jamanetwork.com/journals/jama/article-abstract/2854847",
+          "https://pubmed.ncbi.nlm.nih.gov/42832220/",
+          "https://clinicaltrials.gov/study/NCT04798664"
+        ]
+      },
+      "script_review": "Extracted existing narration-ready clinical discussion; checked written approval, source footer, no URL/statistical notation, and length. No independent clinical review."
+    },
+    {
+      "id": "departmental-2026-12-16-hepatopancreatobiliary",
+      "date": "2026-12-16",
+      "source": "briefs/departmental-2026-12-16-hepatopancreatobiliary.md",
+      "department": "Hepatopancreatobiliary Medicine and Surgery",
+      "title": "Hepatopancreatobiliary Medicine and Surgery • 2026-12-16",
+      "script": "specialty-narrations/departmental-2026-12-16-hepatopancreatobiliary.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-16-cerebrovascular",
+      "date": "2026-12-16",
+      "source": "briefs/departmental-2026-12-16-cerebrovascular.md",
+      "department": "Neurovascular Medicine and Cerebrovascular Surgery",
+      "title": "Neurovascular Medicine and Cerebrovascular Surgery • 2026-12-16",
+      "script": "specialty-narrations/departmental-2026-12-16-cerebrovascular.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-15-cardiovascular",
+      "date": "2026-12-15",
+      "source": "briefs/departmental-2026-12-15-cardiovascular.md",
+      "department": "Cardiovascular Medicine and Surgery",
+      "title": "Cardiovascular Medicine and Surgery • 2026-12-15",
+      "script": "specialty-narrations/departmental-2026-12-15-cardiovascular.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-14-hospital-medicine",
+      "date": "2026-12-14",
+      "source": "briefs/departmental-2026-12-14-hospital-medicine.md",
+      "department": "Hospital and Acute Care",
+      "title": "Hospital and Acute Care • 2026-12-14",
+      "script": "specialty-narrations/departmental-2026-12-14-hospital-medicine.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-13-oncology",
+      "date": "2026-12-13",
+      "source": "briefs/departmental-2026-12-13-oncology.md",
+      "department": "Oncology",
+      "title": "Oncology • 2026-12-13",
+      "script": "specialty-narrations/departmental-2026-12-13-oncology.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-13-hematology",
+      "date": "2026-12-13",
+      "source": "briefs/departmental-2026-12-13-hematology.md",
+      "department": "Hematology",
+      "title": "Hematology • 2026-12-13",
+      "script": "specialty-narrations/departmental-2026-12-13-hematology.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-12-urology",
+      "date": "2026-12-12",
+      "source": "briefs/departmental-2026-12-12-urology.md",
+      "department": "Urology",
+      "title": "Urology • 2026-12-12",
+      "script": "specialty-narrations/departmental-2026-12-12-urology.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-12-nephrology",
+      "date": "2026-12-12",
+      "source": "briefs/departmental-2026-12-12-nephrology.md",
+      "department": "Nephrology",
+      "title": "Nephrology • 2026-12-12",
+      "script": "specialty-narrations/departmental-2026-12-12-nephrology.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-11-general-trauma-surgery",
+      "date": "2026-12-11",
+      "source": "briefs/departmental-2026-12-11-general-trauma-surgery.md",
+      "department": "General, Trauma and Surgical Critical Care",
+      "title": "General, Trauma and Surgical Critical Care • 2026-12-11",
+      "script": "specialty-narrations/departmental-2026-12-11-general-trauma-surgery.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-11-vascular-surgery",
+      "date": "2026-12-11",
+      "source": "briefs/departmental-2026-12-11-vascular-surgery.md",
+      "department": "Vascular Surgery",
+      "title": "Vascular Surgery • 2026-12-11",
+      "script": "specialty-narrations/departmental-2026-12-11-vascular-surgery.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-10-interventional-thoracic",
+      "date": "2026-12-10",
+      "source": "briefs/departmental-2026-12-10-interventional-thoracic.md",
+      "department": "Interventional Pulmonology and Thoracic Surgery",
+      "title": "Interventional Pulmonology and Thoracic Surgery • 2026-12-10",
+      "script": "specialty-narrations/departmental-2026-12-10-interventional-thoracic.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-10-pulmonary-sleep",
+      "date": "2026-12-10",
+      "source": "briefs/departmental-2026-12-10-pulmonary-sleep.md",
+      "department": "Pulmonary and Sleep Medicine",
+      "title": "Pulmonary and Sleep Medicine • 2026-12-10",
+      "script": "specialty-narrations/departmental-2026-12-10-pulmonary-sleep.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-09-hepatopancreatobiliary",
+      "date": "2026-12-09",
+      "source": "briefs/departmental-2026-12-09-hepatopancreatobiliary.md",
+      "department": "Hepatopancreatobiliary Medicine and Surgery",
+      "title": "Hepatopancreatobiliary Medicine and Surgery • 2026-12-09",
+      "script": "specialty-narrations/departmental-2026-12-09-hepatopancreatobiliary.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-09-outpatient-neurology",
+      "date": "2026-12-09",
+      "source": "briefs/departmental-2026-12-09-outpatient-neurology.md",
+      "department": "Office Neurology",
+      "title": "Office Neurology • 2026-12-09",
+      "script": "specialty-narrations/departmental-2026-12-09-outpatient-neurology.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-08-cardiovascular",
+      "date": "2026-12-08",
+      "source": "briefs/departmental-2026-12-08-cardiovascular.md",
+      "department": "Cardiovascular Medicine and Surgery",
+      "title": "Cardiovascular Medicine and Surgery • 2026-12-08",
+      "script": "specialty-narrations/departmental-2026-12-08-cardiovascular.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-07-hospital-medicine",
+      "date": "2026-12-07",
+      "source": "briefs/departmental-2026-12-07-hospital-medicine.md",
+      "department": "Hospital and Acute Care",
+      "title": "Hospital and Acute Care • 2026-12-07",
+      "script": "specialty-narrations/departmental-2026-12-07-hospital-medicine.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    },
+    {
+      "id": "departmental-2026-12-06-general-medicine",
+      "date": "2026-12-06",
+      "source": "briefs/departmental-2026-12-06-general-medicine.md",
+      "department": "General Medicine",
+      "title": "General Medicine • 2026-12-06",
+      "script": "specialty-narrations/departmental-2026-12-06-general-medicine.txt",
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
+    }
+  ],
+  "target_minutes": 15,
+  "batch_credit_cap": 45000,
+  "pilot_authorized": true,
+  "batch_character_cap": 90000
+}
