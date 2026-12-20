@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "head": "90e3954021b6695b3bced8539c02400cc4302cb6",
+  "head": "60b8774fecbaf472546d3f4eff535bea64744472",
   "commits": [
     {
       "commit": "7cadf019c924a279d0937b1e59a87fbbc74812c5",
@@ -21366,6 +21366,54 @@
           }
         }
       ]
+    },
+    {
+      "commit": "60b8774fecbaf472546d3f4eff535bea64744472",
+      "tree": "8ee1308667004d4ee18344b5232ae7605af56d8b",
+      "parents": [
+        "90e3954021b6695b3bced8539c02400cc4302cb6"
+      ],
+      "author": "rafireadisten",
+      "committer": "GitHub",
+      "committed_unix": 1797781597,
+      "files": [
+        {
+          "path": "dist/prototype/radio.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "a12d6a9562f5d4562e75aa7f416eba51c588c2b9",
+            "kind": "blob",
+            "sha256": "51c753bf8289e0ebb7626b143db9c0bb47b7fb920dc53725c6f956bdf93b9248",
+            "bytes": 10950
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "4f8662006264e2409ca1d93f5a4502a9b02a5f73",
+            "kind": "blob",
+            "sha256": "77283a995165586f1f80f45dcf590ac5a0c0fe436fd2d08db2863dec71b6ba27",
+            "bytes": 11136
+          }
+        },
+        {
+          "path": "scripts/check-music-volume.mjs",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "317a68d88d766309ebe96af34af59488be0af6b0",
+            "kind": "blob",
+            "sha256": "a944b1e35a5f6e3daedc3f33714556b91484138129ae6fcbbbdd2ffb2d3c8aaa",
+            "bytes": 2994
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "8170ca8cb28dec074e3bc45130eb42e84a0e8b80",
+            "kind": "blob",
+            "sha256": "baf241d7ab43e75e20b1eaebb226e4eee6b0afd1ff1750eb77743c0f92b3d8e5",
+            "bytes": 3676
+          }
+        }
+      ]
     }
   ],
   "workflow_runs": [
@@ -36064,11 +36112,11 @@
       "event": "pull_request",
       "head_sha": "8bec0f7c3b151b32ec6d8a0687d85c563a4f4b2f",
       "head_branch": "fix/iphone-music-slider-gain",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-20T15:43:35Z",
       "run_started_at": "2026-12-20T15:43:35Z",
-      "updated_at": "2026-12-20T15:43:43Z",
+      "updated_at": "2026-12-20T15:46:21Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50645571905",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
@@ -36081,12 +36129,63 @@
       "event": "pull_request",
       "head_sha": "8bec0f7c3b151b32ec6d8a0687d85c563a4f4b2f",
       "head_branch": "fix/iphone-music-slider-gain",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-20T15:43:35Z",
       "run_started_at": "2026-12-20T15:43:35Z",
-      "updated_at": "2026-12-20T15:43:39Z",
+      "updated_at": "2026-12-20T15:44:12Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50645572001",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50645575017,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "workflow_run",
+      "head_sha": "90e3954021b6695b3bced8539c02400cc4302cb6",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-20T15:43:37Z",
+      "run_started_at": "2026-12-20T15:43:37Z",
+      "updated_at": "2026-12-20T15:44:22Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50645575017",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50645899004,
+      "run_attempt": 1,
+      "name": "Prototype Web App - Dual Audio Engine",
+      "event": "push",
+      "head_sha": "60b8774fecbaf472546d3f4eff535bea64744472",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T15:46:40Z",
+      "run_started_at": "2026-12-20T15:46:40Z",
+      "updated_at": "2026-12-20T15:46:47Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50645899004",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50645899040,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "60b8774fecbaf472546d3f4eff535bea64744472",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T15:46:40Z",
+      "run_started_at": "2026-12-20T15:46:40Z",
+      "updated_at": "2026-12-20T15:46:47Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50645899040",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
@@ -36422,7 +36521,8 @@
     "0c4588053e288fb07de5ee1bffccd46866926a0a",
     "4402c2d70159a9a05eb906ff85cb23a299d20274",
     "b431ae0643f2aeaa3179e0730e64c223c09bc8c1",
-    "90e3954021b6695b3bced8539c02400cc4302cb6"
+    "90e3954021b6695b3bced8539c02400cc4302cb6",
+    "60b8774fecbaf472546d3f4eff535bea64744472"
   ],
   "branch_heads": {
     "am-voice-development": "d040f4f0123bc383a49c2d816999034f094a26ca",
@@ -36436,7 +36536,7 @@
     "fix/independent-background-music-volume": "8556bd1fdc2635543e89401f91eeb4291616947f",
     "fix/iphone-music-slider-gain": "8bec0f7c3b151b32ec6d8a0687d85c563a4f4b2f",
     "improve-independent-volume-controls-20261218": "69e1c851c2783839310ea5b7c45c117ff5362181",
-    "main": "90e3954021b6695b3bced8539c02400cc4302cb6",
+    "main": "60b8774fecbaf472546d3f4eff535bea64744472",
     "native-voice-engine": "b431ae0643f2aeaa3179e0730e64c223c09bc8c1",
     "qa/commit-and-workflow-ledger": "e40da3099aa47be8e7cda3850278f599f30271c4",
     "ui/compact-dual-players-2026-12-18": "4ce6488720517630e68eb0235bbb087bb27abe31"
