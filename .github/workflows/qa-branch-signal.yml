@@ -2,7 +2,7 @@ name: QA Branch Push Signal
 
 on:
   push:
-    branches-ignore: [main, qa-ledger]
+    branches-ignore: [qa-ledger]
 
 permissions: {}
 
@@ -13,4 +13,4 @@ jobs:
     timeout-minutes: 2
     steps:
       - name: Signal repository commit audit
-        run: echo 'Branch push received. The default-branch audit will verify its Git objects.'
+        run: echo 'Branch push received. The daily audit will verify its Git objects.'
