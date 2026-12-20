@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "head": "60b8774fecbaf472546d3f4eff535bea64744472",
+  "head": "416f0c49d570764048af753d2f7d3564555e57a0",
   "commits": [
     {
       "commit": "7cadf019c924a279d0937b1e59a87fbbc74812c5",
@@ -21414,6 +21414,30 @@
           }
         }
       ]
+    },
+    {
+      "commit": "416f0c49d570764048af753d2f7d3564555e57a0",
+      "tree": "d06efda293a5fdd79ad2f73883acfe377c846d71",
+      "parents": [
+        "60b8774fecbaf472546d3f4eff535bea64744472"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1797785660,
+      "files": [
+        {
+          "path": "artwork-review/2026-12-20-selection-manifest.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "645ac4189d7e1553d5861280fbd2df986630c12a",
+            "kind": "blob",
+            "sha256": "428b13eb6bf6dd6cdade9a0b20fda78b1aeee1ed5491f8c386a1c841fb77e884",
+            "bytes": 74895
+          }
+        }
+      ]
     }
   ],
   "workflow_runs": [
@@ -36225,18 +36249,52 @@
       "triggering_actor": "rafireadisten"
     },
     {
+      "id": 50652483502,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "workflow_run",
+      "head_sha": "60b8774fecbaf472546d3f4eff535bea64744472",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-20T16:47:51Z",
+      "run_started_at": "2026-12-20T16:47:51Z",
+      "updated_at": "2026-12-20T16:48:35Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50652483502",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
       "id": 50652483559,
       "run_attempt": 1,
       "name": "Deploy static content to Pages",
       "event": "workflow_run",
       "head_sha": "60b8774fecbaf472546d3f4eff535bea64744472",
       "head_branch": "main",
-      "status": "queued",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-20T16:47:51Z",
       "run_started_at": "2026-12-20T16:47:51Z",
-      "updated_at": "2026-12-20T16:47:54Z",
+      "updated_at": "2026-12-20T16:49:08Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50652483559",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50653159230,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "416f0c49d570764048af753d2f7d3564555e57a0",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T16:54:22Z",
+      "run_started_at": "2026-12-20T16:54:22Z",
+      "updated_at": "2026-12-20T16:54:38Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50653159230",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
@@ -36573,7 +36631,8 @@
     "4402c2d70159a9a05eb906ff85cb23a299d20274",
     "b431ae0643f2aeaa3179e0730e64c223c09bc8c1",
     "90e3954021b6695b3bced8539c02400cc4302cb6",
-    "60b8774fecbaf472546d3f4eff535bea64744472"
+    "60b8774fecbaf472546d3f4eff535bea64744472",
+    "416f0c49d570764048af753d2f7d3564555e57a0"
   ],
   "branch_heads": {
     "am-voice-development": "d040f4f0123bc383a49c2d816999034f094a26ca",
@@ -36587,7 +36646,7 @@
     "fix/independent-background-music-volume": "8556bd1fdc2635543e89401f91eeb4291616947f",
     "fix/iphone-music-slider-gain": "8bec0f7c3b151b32ec6d8a0687d85c563a4f4b2f",
     "improve-independent-volume-controls-20261218": "69e1c851c2783839310ea5b7c45c117ff5362181",
-    "main": "60b8774fecbaf472546d3f4eff535bea64744472",
+    "main": "416f0c49d570764048af753d2f7d3564555e57a0",
     "native-voice-engine": "b431ae0643f2aeaa3179e0730e64c223c09bc8c1",
     "qa/commit-and-workflow-ledger": "e40da3099aa47be8e7cda3850278f599f30271c4",
     "ui/compact-dual-players-2026-12-18": "4ce6488720517630e68eb0235bbb087bb27abe31"
