@@ -48,13 +48,16 @@ def load_jobs(root):
             raise ValueError("Written-only statistical notation or URL: "+ident)
         if re.search(r"(?i)(?:references?|source links?)\s+(?:are available|are listed|can be found)",script):
             raise ValueError("Duplicate reference notice: "+ident)
+        if len(script.split()) > 2100 or len(script) > 12600:
+            print("HOLD — exceeds 15-minute script budget:", ident)
+            continue
         jobs.append((item,script+"\n\n"+REFERENCE_CLOSE))
     return jobs
 
 def inspect_audio(target):
     validate_mp3(target)
     seconds = mp3_duration(target)
-    if not 0 < seconds <= 3600 or target.stat().st_size == 0:
+    if not 0 < seconds <= 960 or target.stat().st_size == 0:
         raise ValueError("Empty or overlong audio")
     p = subprocess.run(["ffmpeg","-nostdin","-i",str(target),"-af","volumedetect","-f","null","-"],capture_output=True,text=True,check=True)
     m = re.search(r"max_volume:\s*(-?[\d.]+|-\s*inf)\s*dB",p.stderr)
@@ -77,7 +80,7 @@ def record(item,script,fp,target,provider,duration):
             "provider":provider,"publication_status":"draft","verification":item["verification"],
             "date":item["date"],"type":"Departmental weekly","department":item["department"],
             "title":item["title"],"duration_seconds":duration,"narration_mode":"specialty-pilot",
-            "duration_status":"target_met" if 2700 <= duration <= 3600 else "short_pilot"}
+            "duration_status":"target_met" if 780 <= duration <= 960 else "outside_target"}
 
 def run(root=ROOT,check_only=False,primary_enabled=True,backup_enabled=True,synth=generate):
     jobs=load_jobs(root)
