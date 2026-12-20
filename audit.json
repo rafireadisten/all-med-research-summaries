@@ -18839,6 +18839,48 @@
           }
         }
       ]
+    },
+    {
+      "commit": "c1b3aec367dff06c721ee0f1cc2d913248048e8f",
+      "tree": "dabbf20947f93138855cfbd0da240dcaeff5f3d9",
+      "parents": [
+        "8048e338bffa955507cd82edde25c03e8a4efd98"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1797727912,
+      "files": [
+        {
+          "path": ".github/workflows/prototype-web-app.yml",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "da1dbf477e75807fdb3428db566f09aeab03b266",
+            "kind": "blob",
+            "sha256": "b58d338846406c8036a91ce130987f32c68bc28e58aec7c8596c29bd34c47a45",
+            "bytes": 5974
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "87e1b07c05f8c2e07e9dc8ecdf07cd382b2b035c",
+            "kind": "blob",
+            "sha256": "78e5c25d2fe75d8a937e0ca11391935ac23468f5022ceb7ba4699550be64b495",
+            "bytes": 6140
+          }
+        },
+        {
+          "path": "scripts/check-radio-embeds.py",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "3815c8a1df64983d6d1ded846b9ebc55a143cac2",
+            "kind": "blob",
+            "sha256": "6222068bf64a4c5ea5c1df570a53c9e7f9c6a695bcd543b0cbbfbaac849075e0",
+            "bytes": 1899
+          }
+        }
+      ]
     }
   ],
   "workflow_runs": [
@@ -30970,12 +31012,80 @@
       "event": "workflow_run",
       "head_sha": "8048e338bffa955507cd82edde25c03e8a4efd98",
       "head_branch": "main",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-20T00:35:47Z",
       "run_started_at": "2026-12-20T00:35:47Z",
-      "updated_at": "2026-12-20T00:35:55Z",
+      "updated_at": "2026-12-20T00:36:45Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50560162358",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50560162456,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "workflow_run",
+      "head_sha": "8048e338bffa955507cd82edde25c03e8a4efd98",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-20T00:35:47Z",
+      "run_started_at": "2026-12-20T00:35:47Z",
+      "updated_at": "2026-12-20T00:36:34Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50560162456",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50561696972,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "c1b3aec367dff06c721ee0f1cc2d913248048e8f",
+      "head_branch": "fix/compact-radio-regression-checks",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-20T00:52:03Z",
+      "run_started_at": "2026-12-20T00:52:03Z",
+      "updated_at": "2026-12-20T00:52:10Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50561696972",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50561720232,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "pull_request",
+      "head_sha": "c1b3aec367dff06c721ee0f1cc2d913248048e8f",
+      "head_branch": "fix/compact-radio-regression-checks",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T00:52:18Z",
+      "run_started_at": "2026-12-20T00:52:18Z",
+      "updated_at": "2026-12-20T00:52:21Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50561720232",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50561720247,
+      "run_attempt": 1,
+      "name": "Prototype Web App - Dual Audio Engine",
+      "event": "pull_request",
+      "head_sha": "c1b3aec367dff06c721ee0f1cc2d913248048e8f",
+      "head_branch": "fix/compact-radio-regression-checks",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T00:52:18Z",
+      "run_started_at": "2026-12-20T00:52:18Z",
+      "updated_at": "2026-12-20T00:52:26Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50561720247",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
@@ -31276,6 +31386,7 @@
     "copilot/fix-failing-github-action-recover": "a19c1c74306bdb0e55fd8c38acb536657fdbceba",
     "copilot/fix-recover-job-failure": "d2679b3527057a27ca83e14fb4e8339e66782376",
     "feature/departmentals-v0.1": "db297e4a69a9826c969f29aaff0720171a6b10e8",
+    "fix/compact-radio-regression-checks": "c1b3aec367dff06c721ee0f1cc2d913248048e8f",
     "improve-independent-volume-controls-20261218": "69e1c851c2783839310ea5b7c45c117ff5362181",
     "main": "8048e338bffa955507cd82edde25c03e8a4efd98",
     "qa/commit-and-workflow-ledger": "e40da3099aa47be8e7cda3850278f599f30271c4",
