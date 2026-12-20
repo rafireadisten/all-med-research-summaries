@@ -808,5 +808,110 @@
     "provider": "ElevenLabs",
     "publication_status": "approved",
     "narration_mode": "humanized-summary"
+  },
+  "departmental-2026-12-19-urology": {
+    "file": "audio/departmental-2026-12-19-urology-217b83d1542be89d.mp3",
+    "fingerprint": "217b83d1542be89d6ad8f42d9a1bf7bd6701b67dd27d47a570111b6c40647997",
+    "source_sha256": "2569448bdc243bf4ac1b0d5c8db777532977d5199da5c122c5d50adf91394849",
+    "script_sha256": "b89dd65b2064c328f68808492708d3a28d18002088bc5e6e054d672dfe22f5d7",
+    "audio_sha256": "cbf72c543c5807d445e07371418c5fa8fbf6b06de6939c5adf24a0aa25b61ca7",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "original indexed JCO abstract; full article and amended protocol not checked; original NEJM and PubMed abstracts; FDA approval summary and label excerpt",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/43159681/",
+        "https://pubmed.ncbi.nlm.nih.gov/42929692/"
+      ]
+    },
+    "date": "2026-12-19",
+    "type": "Departmental weekly",
+    "department": "Urology",
+    "title": "Urology \u2022 2026-12-19",
+    "duration_seconds": 910.99,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "target_met"
+  },
+  "departmental-2026-12-19-nephrology": {
+    "file": "audio/departmental-2026-12-19-nephrology-ac2ac0e4f484e387.mp3",
+    "fingerprint": "ac2ac0e4f484e387e1472c53c454dd190ce3097ef6060b20f4e0ebce4e42170c",
+    "source_sha256": "66bf7d7467bd23b4b1eea38764e73cd1b3960b34504b8002c38b2aafa04c07d7",
+    "script_sha256": "67788f1a36388fcd2e807cb5987369e58c67f459d09e85ac38f37e1f38c2d4b6",
+    "audio_sha256": "df69166c9f178e613c9ef6b5ae3efc76dae3b10d738376f7c6602da261b6a748",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "full author article via University of Hull repository, discussion and adverse-events table checked; indexed abstract checked; original full text methods/results and PubMed abstract checked",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://hull-repository.worktribe.com/OutputFile/5914557",
+        "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857488"
+      ]
+    },
+    "date": "2026-12-19",
+    "type": "Departmental weekly",
+    "department": "Nephrology",
+    "title": "Nephrology \u2022 2026-12-19",
+    "duration_seconds": 910.43,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "target_met"
+  },
+  "departmental-2026-12-18-general-trauma-surgery": {
+    "file": "audio/departmental-2026-12-18-general-trauma-surgery-fc390dc67c3f802b.mp3",
+    "fingerprint": "fc390dc67c3f802b96d63394927fa5d5cf010837c7ac84626be3d585f849d64c",
+    "source_sha256": "212438336c9e0b3aeb4a2c0fe78371d2fa7ac5d903badb853c7c9c04c8c17497",
+    "script_sha256": "9ffd4b36fe64e36b6ec9cd2509205e6037b108419d4decb5f8dc89993fbc608a",
+    "audio_sha256": "39939aa8561bc90a4caf9c57dd582a5eb89724aa63c0d4bd3e310251c22d2595",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "indexed original abstract and online publication metadata; indexed original abstract and online publication metadata; indexed original abstract and online publication metadata",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/42896234/",
+        "https://pubmed.ncbi.nlm.nih.gov/42896534/",
+        "https://pubmed.ncbi.nlm.nih.gov/43026015/"
+      ]
+    },
+    "date": "2026-12-18",
+    "type": "Departmental weekly",
+    "department": "General, Trauma and Surgical Critical Care",
+    "title": "General, Trauma and Surgical Critical Care \u2022 2026-12-18",
+    "duration_seconds": 922.55,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "target_met"
+  },
+  "departmental-2026-12-18-vascular-surgery": {
+    "file": "audio/departmental-2026-12-18-vascular-surgery-c44c4c9c3baedcab.mp3",
+    "fingerprint": "c44c4c9c3baedcabe695613bfb35143b93ca542c45bece3f0f7bec34263aa3aa",
+    "source_sha256": "bafdb9c4dfc1f746d3b19a9c2e32b0481684becb7c723ff1475da950659f1cbe",
+    "script_sha256": "de50e8cb921cf426021f20c9d8afeaa649d890a6a5c6a5cc060ff95a2de55dc4",
+    "audio_sha256": "5054b0287b688e077709f5b2c63333bb7bc209d9ea22240522264d597fc61acb",
+    "provider": "ElevenLabs",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "indexed original abstract and online publication metadata; indexed original abstract and online publication metadata",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/43085635/",
+        "https://pubmed.ncbi.nlm.nih.gov/43003206/"
+      ]
+    },
+    "date": "2026-12-18",
+    "type": "Departmental weekly",
+    "department": "Vascular Surgery",
+    "title": "Vascular Surgery \u2022 2026-12-18",
+    "duration_seconds": 936.12,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "target_met"
   }
 }

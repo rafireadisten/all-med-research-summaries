@@ -98,5 +98,170 @@
     "publication_status": "approved",
     "narration_mode": "offline-fallback-humanized",
     "duration_seconds": 832.84
+  },
+  "departmental-2026-12-19-urology": {
+    "file": "audio/departmental-2026-12-19-urology-fallback-a86191c56c23adf9.mp3",
+    "fingerprint": "a86191c56c23adf9f89ed3d78cdc8988c84e86be671524bfa3486975a8277948",
+    "source_sha256": "2569448bdc243bf4ac1b0d5c8db777532977d5199da5c122c5d50adf91394849",
+    "script_sha256": "b89dd65b2064c328f68808492708d3a28d18002088bc5e6e054d672dfe22f5d7",
+    "audio_sha256": "9ac6739ff084a2153aac7e24bd36bd6edec20de332aa63e8ff9f27a3ddbc4434",
+    "provider": "eSpeak NG (offline fallback)",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "original indexed JCO abstract; full article and amended protocol not checked; original NEJM and PubMed abstracts; FDA approval summary and label excerpt",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/43159681/",
+        "https://pubmed.ncbi.nlm.nih.gov/42929692/"
+      ]
+    },
+    "date": "2026-12-19",
+    "type": "Departmental weekly",
+    "department": "Urology",
+    "title": "Urology \u2022 2026-12-19",
+    "duration_seconds": 743.75,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "outside_target"
+  },
+  "departmental-2026-12-19-nephrology": {
+    "file": "audio/departmental-2026-12-19-nephrology-fallback-d6881b062872c8a5.mp3",
+    "fingerprint": "d6881b062872c8a57dc1b8881b6a47b390d5b07ab0e86a9ab1f284792d2177b0",
+    "source_sha256": "66bf7d7467bd23b4b1eea38764e73cd1b3960b34504b8002c38b2aafa04c07d7",
+    "script_sha256": "67788f1a36388fcd2e807cb5987369e58c67f459d09e85ac38f37e1f38c2d4b6",
+    "audio_sha256": "f1741b729bee6d1249f2d6ae4f562b23209ad78bbf6a3ed6527bf9c36ed7e3a9",
+    "provider": "eSpeak NG (offline fallback)",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "full author article via University of Hull repository, discussion and adverse-events table checked; indexed abstract checked; original full text methods/results and PubMed abstract checked",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://hull-repository.worktribe.com/OutputFile/5914557",
+        "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857488"
+      ]
+    },
+    "date": "2026-12-19",
+    "type": "Departmental weekly",
+    "department": "Nephrology",
+    "title": "Nephrology \u2022 2026-12-19",
+    "duration_seconds": 767.01,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "outside_target"
+  },
+  "departmental-2026-12-18-general-trauma-surgery": {
+    "file": "audio/departmental-2026-12-18-general-trauma-surgery-fallback-6d6157c206c807e2.mp3",
+    "fingerprint": "6d6157c206c807e2e4797be65d62320e5515c4d80a3f507259c845d84851872e",
+    "source_sha256": "212438336c9e0b3aeb4a2c0fe78371d2fa7ac5d903badb853c7c9c04c8c17497",
+    "script_sha256": "9ffd4b36fe64e36b6ec9cd2509205e6037b108419d4decb5f8dc89993fbc608a",
+    "audio_sha256": "97ab6a133c1bce58db910d8e714bf1696d2348bb527e26b0b3e1f5afd128cd09",
+    "provider": "eSpeak NG (offline fallback)",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "indexed original abstract and online publication metadata; indexed original abstract and online publication metadata; indexed original abstract and online publication metadata",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/42896234/",
+        "https://pubmed.ncbi.nlm.nih.gov/42896534/",
+        "https://pubmed.ncbi.nlm.nih.gov/43026015/"
+      ]
+    },
+    "date": "2026-12-18",
+    "type": "Departmental weekly",
+    "department": "General, Trauma and Surgical Critical Care",
+    "title": "General, Trauma and Surgical Critical Care \u2022 2026-12-18",
+    "duration_seconds": 763.37,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "outside_target"
+  },
+  "departmental-2026-12-18-vascular-surgery": {
+    "file": "audio/departmental-2026-12-18-vascular-surgery-fallback-8d464017d2725807.mp3",
+    "fingerprint": "8d464017d272580775ec05136d197e96a3ad28532d6288f73ab814bda6afcadc",
+    "source_sha256": "bafdb9c4dfc1f746d3b19a9c2e32b0481684becb7c723ff1475da950659f1cbe",
+    "script_sha256": "de50e8cb921cf426021f20c9d8afeaa649d890a6a5c6a5cc060ff95a2de55dc4",
+    "audio_sha256": "f8b5a70b4d6e0076dbca5a9816019f099936643c98a91302c05c47c3f5698e67",
+    "provider": "eSpeak NG (offline fallback)",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "indexed original abstract and online publication metadata; indexed original abstract and online publication metadata",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/43085635/",
+        "https://pubmed.ncbi.nlm.nih.gov/43003206/"
+      ]
+    },
+    "date": "2026-12-18",
+    "type": "Departmental weekly",
+    "department": "Vascular Surgery",
+    "title": "Vascular Surgery \u2022 2026-12-18",
+    "duration_seconds": 766.98,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "outside_target"
+  },
+  "departmental-2026-12-17-interventional-thoracic": {
+    "file": "audio/departmental-2026-12-17-interventional-thoracic-fallback-e529e37dc95e352f.mp3",
+    "fingerprint": "e529e37dc95e352f55bd0f1a02e2cd701a476d2cfb6bd3c3d97de5dd86f16832",
+    "source_sha256": "fea528110beae2dca4525884a12da2bcfa544ad4cfe2110112c679b0c71842ca",
+    "script_sha256": "f181441e694c79fe151a3984ba0f81ddef6b080e6ec38e03d0fac8756367f36b",
+    "audio_sha256": "82138889f6cdc18cee7707b1e429838367df1898dcfda207d14ab1408a9d8426",
+    "provider": "eSpeak NG (offline fallback)",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "Original indexed abstract, publisher date, and selected manuscript extracts including eligibility, primary outcome table and limitations.; Publisher full-text methods, results and discussion and original indexed abstract; full individual-level or long-term outcome data unavailable.",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://www.sciencedirect.com/science/article/pii/S0007091226006938",
+        "https://pubmed.ncbi.nlm.nih.gov/42951789/",
+        "https://escholarship.org/uc/item/8nq691md",
+        "https://escholarship.org/content/qt8nq691md/qt8nq691md.pdf#page=9",
+        "https://link.springer.com/article/10.1007/s00464-026-13507-9",
+        "https://pubmed.ncbi.nlm.nih.gov/43132945/",
+        "https://clinicaltrials.gov/study/NCT04923412"
+      ]
+    },
+    "date": "2026-12-17",
+    "type": "Departmental weekly",
+    "department": "Interventional Pulmonology and Thoracic Surgery",
+    "title": "Interventional Pulmonology and Thoracic Surgery \u2022 2026-12-17",
+    "duration_seconds": 795.13,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "target_met"
+  },
+  "departmental-2026-12-17-pulmonary-sleep": {
+    "file": "audio/departmental-2026-12-17-pulmonary-sleep-fallback-6e062cc64e09d326.mp3",
+    "fingerprint": "6e062cc64e09d3263f3c329431fbd3f9e4d630c0f767864a559b4e49ff7a1de0",
+    "source_sha256": "61d44f1e19f6cfe2570501d0a5667ec26a40e492488910f74d298544b37105cb",
+    "script_sha256": "941d4d60c1ee6dd9d0662c934c344a37a8ea02a3952124f275438ca03dc7ee7c",
+    "audio_sha256": "cc8b26f8bbf4891d62dc01188ace34f9c85748f5c84cfbb7cffdc20c5d312c0f",
+    "provider": "eSpeak NG (offline fallback)",
+    "publication_status": "draft",
+    "verification": {
+      "level": "V1",
+      "source_access": "Issuing society's publisher abstract and recommendation summary, plus original indexed abstract; no independent audit of pooled estimates or supplements.; Publisher online date and abstract, original indexed abstract, and selected publisher methods/discussion excerpts; no complete supplementary adverse-event or cost audit.",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source reviewer",
+      "references": [
+        "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag577/9010894",
+        "https://pubmed.ncbi.nlm.nih.gov/42974958/",
+        "https://jamanetwork.com/journals/jama/article-abstract/2854847",
+        "https://pubmed.ncbi.nlm.nih.gov/42832220/",
+        "https://clinicaltrials.gov/study/NCT04798664"
+      ]
+    },
+    "date": "2026-12-17",
+    "type": "Departmental weekly",
+    "department": "Pulmonary and Sleep Medicine",
+    "title": "Pulmonary and Sleep Medicine \u2022 2026-12-17",
+    "duration_seconds": 780.6,
+    "narration_mode": "specialty-pilot",
+    "duration_status": "target_met"
   }
 }
