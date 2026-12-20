@@ -16,12 +16,15 @@ function element() {
   };
 }
 
-for (const { nativeVolume, ios } of [
+for (const { nativeVolume, ios, background = false } of [
   { nativeVolume: true, ios: false },
   { nativeVolume: false, ios: false },
-  { nativeVolume: true, ios: true }
+  { nativeVolume: true, ios: true },
+  { nativeVolume: false, ios: true, background: true },
+  { nativeVolume: true, ios: false, background: true }
 ]) {
-  const usesGain = ios || !nativeVolume;
+  const deviceVolumeOnly = background && (ios || !nativeVolume);
+  const usesGain = !background && (ios || !nativeVolume);
   const elements = Object.fromEntries(ids.map(id => [id, element()]));
   const music = elements.radio;
   let mediaVolume = 1;
@@ -30,6 +33,8 @@ for (const { nativeVolume, ios } of [
   let resumes = 0;
   let volumeAtPlay;
   Object.assign(music, {
+    currentTime: 0,
+    duration: 180,
     getAttribute: () => music.src,
     play() {
       volumeAtPlay = usesGain ? music.volume * graph.gain.value : music.volume;
@@ -40,7 +45,10 @@ for (const { nativeVolume, ios } of [
     get: () => mediaVolume,
     set: value => { if (nativeVolume) mediaVolume = value; }
   });
-  const storage = new Map([['allmed-radio-volume', '0.25']]);
+  const storage = new Map([['allmed-radio-volume', '0.25'],['allmed-radio-position-v1',JSON.stringify({id:'AM-test',genre:'All',time:37})]]);
+  const handlers = new Map();
+  const mediaSession = {setActionHandler: (key, fn) => handlers.set(key, fn)};
+  const events = new Map();
   const audio = {
     state: 'suspended',
     destination: {},
@@ -56,38 +64,47 @@ for (const { nativeVolume, ios } of [
   };
   vm.runInNewContext(script, {
     window: {
-      ALLMED_CATALOG: [{ title: 'Music test', group: 'Test', file: 'test.mp3' }],
+      ALLMED_CATALOG: [{ id:'AM-test', title: 'Music test', group: 'Test', file: 'test.mp3' }],
       AudioContext: function () { return audio; }
     },
     Option: function () {},
     URLSearchParams,
-    navigator: { userAgent: ios ? 'Mozilla/5.0 (iPhone)' : 'Desktop', maxTouchPoints: 0 },
+    navigator: { userAgent: ios ? 'Mozilla/5.0 (iPhone)' : 'Desktop', maxTouchPoints: 0, mediaSession },
     document: { getElementById: id => elements[id], createElement: element },
     localStorage: { getItem: k => storage.get(k), setItem: (k, v) => storage.set(k, v) },
-    location: { search: '?mini=1', origin: 'https://example.invalid' },
+    location: { search: background ? '?background=1' : '?mini=1', origin: 'https://example.invalid' },
     parent: { postMessage() {} },
-    addEventListener() {}
+    addEventListener(name,fn) {events.set(name,fn)}
   });
-  assert.equal(elements.details.hidden, true);
+  assert.equal(!!elements.details.hidden, !background);
   assert.equal(graph, undefined, 'The audio graph must wait for a playback gesture');
-  assert.equal(elements['music-volume-level'].textContent, '25%');
+  assert.equal(elements['music-volume-level'].textContent, deviceVolumeOnly?'—':'25%');
   await elements.play.onclick();
-  assert.equal(volumeAtPlay, initialVolume, 'Apply the saved level before playback');
+  assert.equal(volumeAtPlay, deviceVolumeOnly?1:initialVolume, 'Apply the saved level before playback where supported');
+  music.onloadedmetadata();
+  assert.equal(music.currentTime,37,'Resume the last saved position only after playback starts');
+  music.currentTime=44;music.ontimeupdate();
+  assert.equal(JSON.parse(storage.get('allmed-radio-position-v1')).time,44);
+  music.currentTime=46;events.get('pagehide')();
+  assert.equal(JSON.parse(storage.get('allmed-radio-position-v1')).time,46);
+  assert.equal(events.has('visibilitychange'),false,'No visibility-based pause');
+  assert.equal(handlers.has('play'),background,'Only standalone tab registers lock screen controls');
+  if(background)assert.equal(mediaSession.playbackState,'playing');
   assert.equal(voice, usesGain ? music : undefined);
   assert.equal(resumes, usesGain ? 1 : 0);
   for (let i = 0; i < 5; i++) elements.down.onclick();
   assert.equal(elements['music-volume-level'].textContent, '0%');
   assert.equal(music.muted, true);
-  assert.equal(usesGain ? graph.gain.value : music.volume, 0);
+  assert.equal(usesGain ? graph.gain.value : music.volume, deviceVolumeOnly?1:0);
   elements.up.onclick();
-  assert.equal(usesGain ? graph.gain.value : music.volume, .05);
+  assert.equal(usesGain ? graph.gain.value : music.volume, deviceVolumeOnly?1:.05);
   assert.equal(storage.get('allmed-radio-volume'), '0.05');
-  assert.equal(elements['music-volume-level'].textContent, '5%');
+  assert.equal(elements['music-volume-level'].textContent, deviceVolumeOnly?'—':'5%');
   assert.equal(music.muted, false);
   for (const level of [.35, .7, 1]) {
     elements.volume.value = String(level);
     elements.volume.oninput();
-    assert.ok(Math.abs((usesGain ? music.volume * graph.gain.value : music.volume) - level) < 1e-6);
+    assert.ok(Math.abs((usesGain ? music.volume * graph.gain.value : music.volume) - (deviceVolumeOnly?1:level)) < 1e-6);
   }
 }
-console.log('Music-only volume passed with writable and read-only volume and the iOS gain path');
+console.log('Music-only volume, native background mode, media-session isolation and resume checkpoint checks passed');
