@@ -27,6 +27,7 @@ function schedule(date){
 }
 function datesFor(end){return Array.from({length:14},(_,i)=>shift(end,i-13))}
 function classify(id, meta){
+ const explicit=meta.map(x=>x.department_id).find(k=>Object.hasOwn(DEPTS,k));if(explicit)return explicit;
  const s=[id,...meta.flatMap(x=>[x.department_id,x.department,x.specialty,x.title])].filter(Boolean).join(" ").toLowerCase();
  if(/office[- ]neurology|movement neurology|neurodegenerative/.test(s))return "office-neurology";
  if(/neurovascular|cerebrovascular|vascular neurology/.test(s))return "neurovascular";
@@ -62,6 +63,8 @@ const $=id=>document.getElementById(id), root=new URL("./",location.href);
 const mode=new URLSearchParams(location.search).get("mode")==="read"?"read":"listen";
 const latest=shift(easternToday(),-1);
 let end=latest,rows=[],failed=false,loading=true,selected="";
+const linkedDate=location.hash.match(/^#(\d{4}-\d{2}-\d{2})-/)?.[1];
+if(linkedDate&&linkedDate<=latest&&Number.isFinite(dateOf(linkedDate).getTime())){const offset=Math.floor((dateOf(latest)-dateOf(linkedDate))/86400000/14);end=shift(latest,-14*offset)}
 const make=(tag,text,parent)=>{const n=document.createElement(tag);n.textContent=text||"";if(parent)parent.append(n);return n};
 const fmt=(s,opts)=>new Intl.DateTimeFormat("en-US",{timeZone:"UTC",...opts}).format(dateOf(s));
 function safePath(r){if(!r?.file||/hold|pending|unpublished/i.test(r.publication_status||""))return null;try{const u=new URL(r.file,root);return u.origin===root.origin&&u.pathname.startsWith(root.pathname)&&!u.username&&!u.password?u.href:null}catch{return null}}
@@ -114,7 +117,7 @@ function draw(){
  const chosen=slots.find(s=>s.key===requested)||slots.find(s=>s.key===selected)||slots.find(usable)||slots[0];
  if(chosen)detail(chosen);else $("ser-detail").textContent="No scheduled items in this period.";
 }
-async function readIndex(path){try{const r=await fetch(new URL(path,root),{cache:"no-cache"});if(!r.ok)throw Error();return await r.json()}catch{failed=true;return {}}}
+async function readIndex(path){try{const r=await fetch(new URL(path,root),{cache:"no-cache"});if(!r.ok)throw Error();const data=await r.json();if(!data||typeof data!=="object"||Array.isArray(data))throw Error();return data}catch{failed=true;return {}}}
 $("ser-prev").onclick=()=>{end=shift(end,-14);selected="";history.replaceState(null,"",location.pathname+location.search);draw()};
 $("ser-next").onclick=()=>{end=shift(end,14);if(end>latest)end=latest;selected="";history.replaceState(null,"",location.pathname+location.search);draw()};
 $("ser-current").onclick=()=>{end=latest;selected="";history.replaceState(null,"",location.pathname+location.search);draw()};
