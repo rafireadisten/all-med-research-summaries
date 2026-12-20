@@ -44,26 +44,29 @@ function refreshTracks(){const value=index;select.replaceChildren();const groups
 refreshGenres();refreshTracks();
 function setLoop(enabled){a.loop=enabled;by("loop").setAttribute("aria-pressed",String(enabled));by("loop").textContent=enabled?"↻ On":"↻ Loop";try{localStorage.setItem("allmed-radio-loop",String(enabled))}catch{}}
 let loopSaved=false;try{loopSaved=localStorage.getItem("allmed-radio-loop")==="true"}catch{}setLoop(loopSaved);by("loop").onclick=()=>setLoop(!a.loop);
-// iPhone Safari can ignore media-element volume. In that case route only
-// this iframe's music element through a gain node, created on Play.
+// iOS can report a changed media volume while leaving output unchanged.
+// Route this music element through Web Audio on iOS and when the setter fails.
 const note=by('volume-note');
 const AudioContextClass=window.AudioContext||window.webkitAudioContext;
 let musicLevel=.25,wantsPlayback=false,context,gain,gainFailed=false;
+const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||
+  (navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 try{a.volume=.5}catch{}
-const needsGain=Math.abs(a.volume-.5)>.01;
+const needsGain=ios||Math.abs(a.volume-.5)>.01;
+if(needsGain){try{a.volume=1}catch{}}
 
 function volume(n){
   if(!Number.isFinite(n))return;
-  musicLevel=Math.max(0,Math.min(1,n));
+  musicLevel=Math.round(Math.max(0,Math.min(1,n))*100)/100;
+  a.muted=musicLevel===0;
   if(gain)gain.gain.value=musicLevel;
   else if(!needsGain)a.volume=musicLevel;
 
   const unavailable=needsGain&&(!AudioContextClass||gainFailed);
   v.value=musicLevel;
-  by('music-volume-level').textContent=unavailable?'—':Math.round(musicLevel*100)+'%';
-  note.textContent=unavailable?'Independent music volume is unavailable in this browser.':'';
+  by('music-volume-level').textContent=unavailable&&musicLevel>0?'—':Math.round(musicLevel*100)+'%';
+  note.textContent=unavailable?'Use device volume for audible levels. The 0% setting still mutes music.':'';
   note.hidden=!note.textContent;
-  v.disabled=by('down').disabled=by('up').disabled=unavailable;
   try{localStorage.setItem('allmed-radio-volume',String(musicLevel))}catch{}
 }
 function prepareMusicGain(){

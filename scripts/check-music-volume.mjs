@@ -16,7 +16,12 @@ function element() {
   };
 }
 
-for (const nativeVolume of [true, false]) {
+for (const { nativeVolume, ios } of [
+  { nativeVolume: true, ios: false },
+  { nativeVolume: false, ios: false },
+  { nativeVolume: true, ios: true }
+]) {
+  const usesGain = ios || !nativeVolume;
   const elements = Object.fromEntries(ids.map(id => [id, element()]));
   const music = elements.radio;
   let mediaVolume = 1;
@@ -26,7 +31,10 @@ for (const nativeVolume of [true, false]) {
   let volumeAtPlay;
   Object.assign(music, {
     getAttribute: () => music.src,
-    play() { volumeAtPlay = nativeVolume ? music.volume : graph.gain.value; }
+    play() {
+      volumeAtPlay = usesGain ? music.volume * graph.gain.value : music.volume;
+    },
+    pause() { assert.fail('Changing volume must never pause the track'); }
   });
   Object.defineProperty(music, 'volume', {
     get: () => mediaVolume,
@@ -53,6 +61,7 @@ for (const nativeVolume of [true, false]) {
     },
     Option: function () {},
     URLSearchParams,
+    navigator: { userAgent: ios ? 'Mozilla/5.0 (iPhone)' : 'Desktop', maxTouchPoints: 0 },
     document: { getElementById: id => elements[id], createElement: element },
     localStorage: { getItem: k => storage.get(k), setItem: (k, v) => storage.set(k, v) },
     location: { search: '?mini=1', origin: 'https://example.invalid' },
@@ -64,14 +73,21 @@ for (const nativeVolume of [true, false]) {
   assert.equal(elements['music-volume-level'].textContent, '25%');
   await elements.play.onclick();
   assert.equal(volumeAtPlay, initialVolume, 'Apply the saved level before playback');
-  assert.equal(voice, nativeVolume ? undefined : music);
-  assert.equal(resumes, nativeVolume ? 0 : 1);
-  elements.volume.value = '0';
-  elements.volume.oninput();
-  assert.equal(nativeVolume ? music.volume : graph.gain.value, 0);
+  assert.equal(voice, usesGain ? music : undefined);
+  assert.equal(resumes, usesGain ? 1 : 0);
+  for (let i = 0; i < 5; i++) elements.down.onclick();
+  assert.equal(elements['music-volume-level'].textContent, '0%');
+  assert.equal(music.muted, true);
+  assert.equal(usesGain ? graph.gain.value : music.volume, 0);
   elements.up.onclick();
-  assert.equal(nativeVolume ? music.volume : graph.gain.value, .05);
+  assert.equal(usesGain ? graph.gain.value : music.volume, .05);
   assert.equal(storage.get('allmed-radio-volume'), '0.05');
   assert.equal(elements['music-volume-level'].textContent, '5%');
+  assert.equal(music.muted, false);
+  for (const level of [.35, .7, 1]) {
+    elements.volume.value = String(level);
+    elements.volume.oninput();
+    assert.ok(Math.abs((usesGain ? music.volume * graph.gain.value : music.volume) - level) < 1e-6);
+  }
 }
-console.log('Music-only volume passed with writable and read-only media element volume');
+console.log('Music-only volume passed with writable and read-only volume and the iOS gain path');
