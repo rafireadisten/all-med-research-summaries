@@ -1,0 +1,29 @@
+{
+  "daily": {
+    "minutes": 60,
+    "monthly_editions": 30
+  },
+  "in_depth": {
+    "minutes": 30,
+    "monthly_editions": 30
+  },
+  "specialty": {
+    "minutes": 15,
+    "monthly_editions_estimate": 49
+  },
+  "monthly": {
+    "minutes": 50,
+    "monthly_editions": 1
+  },
+  "pilot": {
+    "minutes": 15,
+    "editions": 23
+  },
+  "planning": {
+    "credits_per_character": 0.5,
+    "characters_per_minute": 840,
+    "scale_monthly_credits": 1800000,
+    "upgrade_confirmed": false
+  },
+  "note": "Planning targets only; not a shared enforced credit ledger. Daily and in-depth producer integration pending."
+}
