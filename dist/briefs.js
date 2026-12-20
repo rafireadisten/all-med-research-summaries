@@ -717,5 +717,30 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-19.txt",
   "audio": null
+},
+{
+  "id": "2026-12-20",
+  "date": "2026-12-20",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 20, 2026",
+  "summary": "Community hypertension follow-up, targeted inpatient C. difficile prevention, defibrillator decisions with myocardial scar, bladder preservation, relapsed myeloma and WHO surveillance.",
+  "topics": [
+    "Primary care",
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Vascular surgery",
+    "Neurotrauma",
+    "Hepatopancreatobiliary surgery",
+    "Urologic oncology",
+    "Hematology",
+    "Rehabilitation",
+    "Psychology",
+    "Public health"
+  ],
+  "file": "briefs/2026-12-20.txt",
+  "audio": null
 }
 ];

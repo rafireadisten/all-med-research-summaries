@@ -1,0 +1,320 @@
+All Medicine Daily Brief
+Sunday, December 20, 2026 | America/New_York
+Research window: August 22–December 20, 2026, based on first publication. Sunday WHO window: December 6–20.
+AI source review used the original article material and official bulletins specified per item. All 54 indexed prepublication archive files were checked by DOI, PMID, normalized title, source URL and related finding. Holdings outside the catalogue could not be verified.
+The general-medicine mix was two outpatient items and one inpatient item. One Hospital Medicine review cleared the threshold. Additional relevant studies were omitted where already covered, dated outside the window, or unable to support a concrete decision.
+The single All Med Influence Score applies the How page clinical rubric (35% evidence strength, 30% actionability, 20% applicability, 15% magnitude and precision). Comparable publication-age-normalized citation data were unavailable.
+This shorter edition has 1548 words in the main narration and 366 in the recap and closing.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+Community health workers maintained blood pressure control in rural Lesotho
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Hypertension
+First publication or bulletin date: 2026-11-13
+BLUF: In villages with limited clinic access, a trained community health worker pathway that included protocol-based prescribing maintained blood pressure control at 12 months within the trial's noninferiority margin.
+PICO-T: Population: 807 adults with treated, controlled hypertension in rural Lesotho | Intervention: Community health worker follow-up and prescribing supported by decision software | Control: Nurse-led facility care | Outcomes: Blood pressure below 140/90 mm Hg at 12 months and serious adverse events | Trial type: Cluster-randomized noninferiority trial
+Exact quantitative data (EQD): Randomized 390 vs 417. Control assessed in 300/386 (77.7%) vs 303/412 (73.5%). Adjusted risk difference 5.1 percentage points (95% CI −0.9 to 11.2), meeting the −10-point noninferiority margin. Adjusted OR 1.29 (95% CI 0.93–1.80). Serious adverse events were similar, with no excess attributed to the intervention. Exact event counts were unavailable in the abstract.
+Approximate quantitative data (AQD): Roughly three in four maintained target blood pressure in both groups.
+Quantitative clinical recall (QCR): In about 800 adults with already controlled hypertension, the community pathway maintained 12-month control in about 78% versus 74% with facility care.
+Practice implications and limitations: Consider community-based monitoring and protocolized follow-up where travel limits access. Prescribing authority, supervision and escalation need local review. The study enrolled patients who already had controlled pressure and did not establish superiority.
+All Med Influence Score: 8.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43025432/ | https://doi.org/10.1016/j.langlo.2026.104096
+Verification: V1 | Source access: Indexed original abstract and publication record | References: https://pubmed.ncbi.nlm.nih.gov/43025432/ | https://doi.org/10.1016/j.langlo.2026.104096 | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+Specialist medication review in primary care for adults at high cardiometabolic risk
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Preventive cardiology and lipid disorders
+First publication or bulletin date: 2026-10-07
+BLUF: Two specialist visits embedded in primary care increased guideline-directed medication initiation or intensification at six months. The trial measured prescribing, with clinical event benefit still unproven.
+PICO-T: Population: 138 high-risk adults from 15 English primary care sites | Intervention: Specialist review at baseline and approximately three months | Control: Usual care | Outcomes: New or intensified guideline-directed medication by six months | Trial type: Pragmatic randomized open-label blinded-endpoint trial
+Exact quantitative data (EQD): 42/68 (61.8%) vs 16/70 (22.9%) had a medication initiation or increase. Reported OR 5.4 (95% CI 2.5–12.3), P<.0001, absolute difference 38.9 points (95% CI 23.7–54.1). Calculated approximately three referrals for one additional prescribing endpoint, rather than one clinical event prevented. Comparative adverse-event counts were unavailable in the checked extract.
+Approximate quantitative data (AQD): About six in ten versus just over two in ten had medication added or increased.
+Quantitative clinical recall (QCR): In about 140 high-risk adults, a structured specialist review raised six-month prescribing action by about 39 percentage points.
+Practice implications and limitations: Identify patients with unresolved guideline-directed treatment gaps and assign who will enact and monitor changes. Prescriptions are process outcomes; the small study does not show fewer cardiovascular events or support automatic escalation for every patient.
+All Med Influence Score: 7.8/10
+Direct references: https://academic.oup.com/ehjopen/article/6/5/oeag169/8870900 | https://doi.org/10.1093/ehjopen/oeag169
+Verification: V1 | Source access: Publisher abstract, date, and implementation discussion excerpt | References: https://academic.oup.com/ehjopen/article/6/5/oeag169/8870900 | https://doi.org/10.1093/ehjopen/oeag169 | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+Hospital Medicine Update
+
+JAMA Network Open · Targeted C. difficile admission screening within a prevention bundle
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hospital Medicine | Subspecialty: Healthcare-associated infection prevention
+First publication or bulletin date: 2026-12-07
+BLUF: Hospital-acquired C. difficile infection declined after a hospital introduced targeted admission screening alongside other prevention measures. Consider the bundle where local infection burden warrants evaluation.
+PICO-T: Population: 88,262 eligible adult hospitalizations lasting at least three calendar days | Intervention: Targeted screening for asymptomatic carriage with infection-prevention and stewardship measures | Control: Preintervention hospitalizations | Outcomes: Hospital-acquired C. difficile infection during admission surveillance | Trial type: Single-center retrospective before-during cohort
+Exact quantitative data (EQD): 108/28,889 preintervention hospitalizations (3.7 per 1,000, 95% CI 3.1–4.5) vs 169/59,373 (2.8 per 1,000, 95% CI 2.4–3.3). Adjusted OR 0.76 (95% CI 0.59–0.97). Among 18,532 hospitalizations in intervention wards, 9,251 were screened and 454 of 8,651 valid tests were positive. Authors estimated 183 targeted screens per case avoided under their assumptions. This is a modeled before-during estimate.
+Approximate quantitative data (AQD): About one fewer recorded infection per 1,000 overall hospitalizations, calculated from rounded rates.
+Quantitative clinical recall (QCR): Across 88,262 hospitalizations, reported hospital-acquired infections fell from about four to three per 1,000 after bundle implementation.
+Practice implications and limitations: Review local surveillance trends, eligibility, stewardship and isolation capacity with infection prevention. The design cannot separate screening from co-interventions or secular trends. A positive carriage screen and symptomatic infection are distinct, and this study does not justify treating carriage.
+All Med Influence Score: 7.6/10
+Direct references: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857487 | https://doi.org/10.1001/jamanetworkopen.2026.47509
+Verification: V1 | Source access: Publisher full text including cohort methods and outcome table | References: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857487 | https://doi.org/10.1001/jamanetworkopen.2026.47509 | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+2. Emergency Medicine
+
+Daily Emergency Medicine Case Review · Subcutaneous air obscured the trauma ultrasound
+CROSS-SETTING | EDUCATIONAL CASE
+General specialty: Emergency Medicine | Subspecialty: Chest trauma and point-of-care ultrasound
+First publication or bulletin date: 2026-12-06
+BLUF: A patient with worsening respiratory symptoms after blunt chest trauma had a technically nondiagnostic trauma ultrasound. CT in the initially stable patient revealed intrathoracic injuries that required treatment.
+PICO-T: Not applicable — case report
+Exact quantitative data (EQD): One 45-year-old man after a 1.5-m fall. Diffuse subcutaneous emphysema developed in about 10 minutes with worsening dyspnea and tachypnea. CT showed rib fractures, pulmonary lacerations, pneumothorax, hemothorax, pneumomediastinum and hepatic injury. The team drained the pleural space and decompressed subcutaneous air. Symptoms improved within minutes. The patient did not require mechanical ventilation and was discharged after clinical and radiologic improvement.
+Approximate quantitative data (AQD): An initially localized finding became widespread within roughly ten minutes.
+Quantitative clinical recall (QCR): In one initially stable patient after a roughly five-foot fall, widespread subcutaneous air made the ultrasound uninterpretable within about ten minutes.
+Practice implications and limitations: When air obscures the image, document the examination as nondiagnostic and reassess breathing and hemodynamics. Additional imaging depends on stability and clinical suspicion. A single case cannot establish test performance or a decompression standard.
+Direct references: https://amjcaserep.com/abstract/index/idArt/954000 | https://pubmed.ncbi.nlm.nih.gov/43143608/
+Verification: V1 | Source access: Publisher case abstract and PubMed case details and disposition | References: https://amjcaserep.com/abstract/index/idArt/954000 | https://pubmed.ncbi.nlm.nih.gov/43143608/ | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+3. Cardiology Research
+
+JAMA · CMR GUIDE for defibrillator implantation in mildly reduced LVEF
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Electrophysiology
+First publication or bulletin date: 2026-08-28
+BLUF: An ICD did not significantly reduce the prespecified composite compared with loop monitoring in patients with myocardial scar and LVEF 36% to 50%. Imaging scar alone did not establish a broad new indication.
+PICO-T: Population: 353 adults with imaging-defined myocardial scar and LVEF 36% to 50% | Intervention: Primary-prevention implantable cardioverter-defibrillator | Control: Implantable loop recorder | Outcomes: Sudden cardiac death or hemodynamically significant ventricular arrhythmia, median 6.3 years | Trial type: Randomized clinical trial
+Exact quantitative data (EQD): ICD n=180, loop recorder n=173. Primary composite 14/180 (7.8%) vs 16/173 (9.2%), HR 0.76 (95% CI 0.37–1.58). Sudden cardiac death 3 (1.7%) vs 10 (5.8%), HR 0.26 (95% CI 0.07–0.95). Hemodynamically significant ventricular arrhythmia 12 (6.7%) vs 6 (3.5%), HR 1.77 (95% CI 0.65–4.81). Other major clinical outcomes were similar in the report. Prespecified age interaction P=.01; individual outcomes and subgroups require caution.
+Approximate quantitative data (AQD): About eight vs nine primary events per 100. The smaller sudden-death count warrants follow-up.
+Quantitative clinical recall (QCR): In about 350 patients followed for over six years, the primary outcome occurred in roughly 8% with an ICD vs 9% with a loop recorder, without a statistically demonstrated difference.
+Practice implications and limitations: Review established device indications, scar characteristics and patient preferences with electrophysiology. Few events gave a wide confidence interval. The subgroup and individual endpoint signals do not replace the primary result.
+All Med Influence Score: 8.3/10
+Direct references: https://doi.org/10.1001/jama.2026.17078 | https://pubmed.ncbi.nlm.nih.gov/42663169/
+Verification: V1 | Source access: JAMA original abstract and indexed publication record | References: https://doi.org/10.1001/jama.2026.17078 | https://pubmed.ncbi.nlm.nih.gov/42663169/ | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+4. Intensive Care Research — Critical Care Update
+
+Rechecking fluid tolerance during early septic shock resuscitation
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Sepsis and shock
+First publication or bulletin date: 2026-09-26
+BLUF: A small randomized trial using congestion and fluid-intolerance findings to guide repeat boluses improved short-term oxygenation. The result supports reassessment before repeat fluids while leaving patient-centered outcomes uncertain.
+PICO-T: Population: 36 ventilated adults with septic shock, persistent hypoperfusion, fluid responsiveness and higher risk of fluid harm in three Chilean ICUs | Intervention: Size or defer repeat boluses using signs of intolerance | Control: Standard fluid boluses while eligibility persisted | Outcomes: Change in oxygenation at six hours, perfusion measures and fluid exposure | Trial type: Open-label randomized trial stopped early
+Exact quantitative data (EQD): Analyzed 17 vs 18. Median six-hour change in PaO2/FiO2 +40.5 (IQR 24.0–58.5) vs −37.9 (IQR −69.2 to −12.5), between-group difference +78.3 (95% CI 50.5–110.0), P<.001. Median protocol bolus volume 250 vs 650 mL, reported median difference −500 mL (95% CI −750 to −250). Total fluid exposure difference −150 mL (95% CI −1,470 to 1,250). Changes in lactate and capillary refill did not differ. Event-specific safety counts were unavailable in the checked abstract.
+Approximate quantitative data (AQD): Oxygenation was about 80 points better at six hours by the reported median contrast. Overall fluid exposure remained uncertain.
+Quantitative clinical recall (QCR): In 35 analyzed patients, reviewing tolerance before repeat boluses improved the six-hour oxygenation measure without a demonstrated perfusion benefit.
+Practice implications and limitations: Reassess both perfusion and signs of congestion before repeating fluids when those assessments are available. Treat the strategy as evidence from a small, early-stopped physiological trial. A survival benefit and the optimal thresholds remain uncertain.
+All Med Influence Score: 7.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42995612/ | https://doi.org/10.1186/s13054-026-06316-y
+Verification: V1 | Source access: Indexed original abstract including resuscitation design and results | References: https://pubmed.ncbi.nlm.nih.gov/42995612/ | https://doi.org/10.1186/s13054-026-06316-y | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+5. Diabetes Research
+
+DIABIL-2 · Low-dose interleukin-2 after type 1 diabetes diagnosis
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Type 1 diabetes
+First publication or bulletin date: 2026-10-01
+BLUF: Low-dose interleukin-2 did not preserve stimulated C-peptide at one year. The trial does not support offering it to preserve beta-cell function outside research.
+PICO-T: Population: 141 people aged 6–35 with type 1 diabetes, insulin use under three months and peak C-peptide at least 0.2 pmol/mL | Intervention: Two low-dose IL-2 regimens | Control: Placebo | Outcomes: Change in stimulated C-peptide area under the curve at month 12 and adverse events | Trial type: Multicenter double-blind phase 2b randomized trial
+Exact quantitative data (EQD): Allocated 48 and 46 to IL-2 regimens and 47 to placebo. At month 12 the pooled geometric mean ratio for stimulated C-peptide was 1.06 (95% CI 0.56–2.01), P=.85. Completed study 125/141 (89%). Serious adverse events were reported by 9/94 (10%) on IL-2 and 9/46 (20%) on placebo, one probably treatment-related in each group. These small safety counts do not establish lower risk with IL-2.
+Approximate quantitative data (AQD): About 140 participants. No statistically established difference in residual beta-cell function at one year.
+Quantitative clinical recall (QCR): In about 140 recently diagnosed patients, neither low-dose IL-2 regimen showed a one-year C-peptide benefit.
+Practice implications and limitations: Explain the difference between an immune marker response and preservation of insulin secretion. Maintain established diabetes care and consider trial referral if appropriate. The wide interval and phase 2 design limit precision.
+All Med Influence Score: 7.4/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42822480/ | https://doi.org/10.1016/S2213-8587(26)00191-9
+Verification: V1 | Source access: Indexed original trial abstract and publication record | References: https://pubmed.ncbi.nlm.nih.gov/42822480/ | https://doi.org/10.1016/S2213-8587(26)00191-9 | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+Vascular Surgery Research
+
+Bypass versus endovascular treatment for limb-threatening ischemia in octogenarians
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Vascular Surgery | Subspecialty: Peripheral arterial disease
+First publication or bulletin date: 2026-11-09
+BLUF: In a registry, bypass carried greater short-term cardiac and recovery burdens and was associated with fewer major amputations after adjustment. Present both trade-offs in vascular referral discussions.
+PICO-T: Population: 5,715 patients aged at least 80 undergoing nonemergent revascularization for chronic limb-threatening ischemia | Intervention: Infrainguinal bypass exposure | Control: Endovascular revascularization | Outcomes: Major cardiac events, amputation, sepsis, death and prolonged stay at 30 days | Trial type: Retrospective comparative registry cohort
+Exact quantitative data (EQD): Bypass n=2,614, endovascular n=3,101. Major adverse cardiac events 6.39% vs 3.35%, adjusted OR 1.42, P=.01. Major amputation 3.14% vs 3.58%, adjusted OR 0.64, P<.01. Sepsis 4.09% vs 2.00%, adjusted OR 1.94, P<.01. Stay over seven days 59.1% vs 28.9%, adjusted OR 2.39, P<.01. Mortality 5.85% vs 4.29%, P=.06. Confidence intervals unavailable in checked abstract. Calculated crude cardiac absolute difference 3.04 points.
+Approximate quantitative data (AQD): About six vs three cardiac events per 100, and approximately three to four major amputations per 100 in either group before adjustment.
+Quantitative clinical recall (QCR): Among about 5,700 octogenarians, bypass was associated with about three extra crude cardiac events per 100 and lower adjusted odds of early amputation.
+Practice implications and limitations: Involve vascular surgery promptly and incorporate anatomy, conduit, baseline function and goals. Selection and unmeasured confounding limit the comparison. The 30-day analysis does not establish long-term limb outcomes.
+All Med Influence Score: 7.2/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43003225/ | https://doi.org/10.1016/j.avsg.2026.10.059
+Verification: V1 | Source access: Indexed original abstract with adjusted models and publication record | References: https://pubmed.ncbi.nlm.nih.gov/43003225/ | https://doi.org/10.1016/j.avsg.2026.10.059 | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+Neurotrauma
+
+Basal cisternostomy added to decompression after traumatic brain injury
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Neurosurgery | Subspecialty: Neurotrauma
+First publication or bulletin date: 2026-09-17
+BLUF: Adding basal cisternostomy briefly lowered intracranial pressure but did not establish better functional outcomes. It took longer and increased measured blood loss.
+PICO-T: Population: 50 emergency neurosurgery patients with traumatic brain injury | Intervention: Basal cisternostomy plus decompressive craniectomy | Control: Decompressive craniectomy | Outcomes: Glasgow Outcome Scale–Extended at discharge and through six months, pressure and complications | Trial type: Pragmatic single-center randomized trial
+Exact quantitative data (EQD): 25 assigned to each group. Mean discharge GOS-E 3.40 vs 2.84, P=.31, and six-month GOS-E 4.08 vs 4.20, P=.774. Favorable outcomes 50.0% vs 52.0% at six months. Immediate additional pressure reduction 4.1 ± 2.8 mm Hg, P<.001. End-of-operation pressures 10.24 vs 9.35 mm Hg, P=.387. Additional operating time 78 minutes, P<.001, and blood loss 276 mL, P=.029. Unplanned reoperation 24% vs 12%, hydrocephalus requiring diversion 8% vs 24% and CSF leak 0% vs 12%. Complication estimates are imprecise.
+Approximate quantitative data (AQD): About half had favorable six-month outcomes. The added procedure took about 80 minutes longer.
+Quantitative clinical recall (QCR): In 50 patients, the pressure signal did not translate into a statistically demonstrated functional gain by six months.
+Practice implications and limitations: The trial supports caution about adopting the adjunct based solely on intraoperative physiology. Center experience and the small sample limit application and estimates of uncommon harms.
+All Med Influence Score: 7.4/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42753532/
+Verification: V1 | Source access: Indexed original trial abstract and publication record | References: https://pubmed.ncbi.nlm.nih.gov/42753532/ | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+Hepatopancreatobiliary Surgery Research
+
+Pancreatic neck transection during laparoscopic pancreaticoduodenectomy
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hepatopancreatobiliary Surgery | Subspecialty: Pancreatic surgery
+First publication or bulletin date: 2026-11-05
+BLUF: A randomized comparison found fewer clinically relevant postoperative pancreatic fistulas with the extended transection approach. The finding is relevant to technical review at high-volume centers.
+PICO-T: Population: 141 adults undergoing laparoscopic pancreaticoduodenectomy at four Chinese centers | Intervention: Extended neck transection, 5–10 mm lateral to the left margin of the mesentericoportal axis | Control: Conventional transection anterior to the axis | Outcomes: Clinically relevant pancreatic fistula, infection and other perioperative complications | Trial type: Multicenter open-label randomized modified intention-to-treat analysis
+Exact quantitative data (EQD): 64 vs 77 analyzed. Clinically relevant fistulas 10.9% vs 26.0%, RR 0.42 (95% CI 0.19–0.93), P=.031. Infectious complications were also 10.9% vs 26.0%, P=.031. Other perioperative outcomes did not differ significantly. Calculated absolute difference 15.1 percentage points, about 7 procedures per additional fistula avoided in this sample. Exact endpoint ascertainment duration was not verified in the abstract.
+Approximate quantitative data (AQD): About one in nine versus one in four experienced a clinically relevant fistula.
+Quantitative clinical recall (QCR): In about 140 operations, the extended approach was associated with roughly 15 fewer clinically relevant fistulas per 100.
+Practice implications and limitations: Review applicability by anatomy, indication and center expertise. This open-label technical comparison does not establish equivalent long-term oncologic outcomes.
+All Med Influence Score: 8.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42986422/ | https://doi.org/10.1007/s00464-026-13419-8
+Verification: V1 | Source access: Publisher-linked PubMed original abstract, design and results | References: https://pubmed.ncbi.nlm.nih.gov/42986422/ | https://doi.org/10.1007/s00464-026-13419-8 | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+Urologic Oncology Research
+
+SunRISe-2 · Intravesical gemcitabine plus cetrelimab versus trimodality therapy
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Urology | Subspecialty: Genitourinary oncology
+First publication or bulletin date: 2026-12-09
+BLUF: The investigational combination failed to outperform chemoradiation-based trimodality therapy in patients with muscle-invasive bladder cancer who were not undergoing cystectomy. Keep trimodality therapy in the discussion for suitable patients.
+PICO-T: Population: 450 adults with cT2–T4a N0M0 muscle-invasive bladder cancer ineligible for or declining cystectomy | Intervention: Intravesical gemcitabine delivery plus cetrelimab | Control: Trimodality therapy with concurrent chemoradiation | Outcomes: Bladder-intact event-free survival and response at 18 weeks | Trial type: Phase 3 randomized superiority trial with planned futility analysis
+Exact quantitative data (EQD): 226 vs 224 randomized. Week-18 overall response 70.3% vs 77.6%, complete response 61.5% vs 71.4%. At the futility analysis, bladder-intact event-free survival HR 1.76 (95% CI 1.11–2.77) favoring trimodality therapy. Grade 3 or higher treatment-related adverse events 26.8% vs 32.0%. One treatment-related death with trimodality therapy, zero with the combination. Median time-to-event follow-up was unavailable in the checked abstract.
+Approximate quantitative data (AQD): About six in ten versus seven in ten had a complete response at 18 weeks.
+Quantitative clinical recall (QCR): In 450 patients, the combination failed the superiority strategy, with bladder-intact outcomes favoring trimodality therapy at futility analysis.
+Practice implications and limitations: Discuss established bladder-preserving options with the multidisciplinary team. The early stopping analysis does not settle every stage subgroup or individual outcome.
+All Med Influence Score: 8.5/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43159681/ | https://doi.org/10.1200/JCO-26-01554
+Verification: V1 | Source access: Indexed phase 3 original abstract, interim and safety outcomes | References: https://pubmed.ncbi.nlm.nih.gov/43159681/ | https://doi.org/10.1200/JCO-26-01554 | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+Hematology Research
+
+CERVINO · Etentamig in relapsed or refractory multiple myeloma
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hematology | Subspecialty: Plasma cell disorders
+First publication or bulletin date: 2026-12-11
+BLUF: Etentamig improved response and progression-free survival at interim analysis after exposure to three major treatment classes, with more severe infections and serious treatment-emergent adverse events.
+PICO-T: Population: 393 adults with triple-class-exposed relapsed or refractory multiple myeloma and at least two prior lines | Intervention: Etentamig | Control: Prespecified available regimens | Outcomes: Independent overall response and progression-free survival, median follow-up 11.4 months, plus adverse events | Trial type: Open-label phase 3 randomized interim analysis
+Exact quantitative data (EQD): 196 vs 197 randomized. Response 145/196 (74%) vs 90/197 (46%), reported difference 28.3 points (95% CI 18.48–37.46), P<.0001. Median progression-free survival not reached vs 6.2 months, HR 0.40 (95% CI 0.29–0.54), P<.0001. Grade 3–4 infections 54/195 (28%) vs 37/193 (19%). Serious treatment-emergent adverse events 101/195 (52%) vs 78/193 (40%), serious cytokine release syndrome 31/195 (16%) vs 0. Grade 3–4 neutropenia 38% vs 15%. Grade 3–4 adverse events overall 138/195 (71%) vs 115/193 (60%). Deaths attributed to treatment-emergent events were 5/195 (3%) vs 11/193 (6%).
+Approximate quantitative data (AQD): About 28 extra responses per 100 and roughly nine more severe infections per 100, calculated from rounded rates.
+Quantitative clinical recall (QCR): In roughly 400 patients, response rose from about 46% to 74%, with severe infection in about 28% vs 19%.
+Practice implications and limitations: Review eligibility and local access with hematology. Patients on therapy need a clear fever and infection escalation plan. Interim progression data do not establish overall survival. The comparison was with selected available regimens.
+All Med Influence Score: 8.8/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43172233/
+Verification: V1 | Source access: Indexed original trial abstract, efficacy and safety results | References: https://pubmed.ncbi.nlm.nih.gov/43172233/ | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+Orthopedic Rehabilitation, PM&R, and Physical Therapy
+
+PainSMART while awaiting primary care physiotherapy
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Rehabilitation Medicine | Subspecialty: Musculoskeletal rehabilitation
+First publication or bulletin date: 2026-08-29
+BLUF: Adding a short digital education module did not meaningfully improve pain or confidence in managing pain after physiotherapy began. The program may still help people prepare for their first visit.
+PICO-T: Population: 504 adults seeking primary care physiotherapy for musculoskeletal pain | Intervention: Seven-minute educational film plus brief reflection and usual physiotherapy | Control: Usual physiotherapy | Outcomes: Pain intensity and pain self-efficacy around consultation and at three months | Trial type: Multicenter randomized trial
+Exact quantitative data (EQD): 254 vs 250 randomized. At three months, between-group change in average pain −0.08 on a 0–10 scale (95% CI −0.54 to 0.37) and pain self-efficacy +1.3 on a 0–60 scale (95% CI −1.0 to 3.6). Before consultation, exploratory self-efficacy difference +1.6 (95% CI 0.10–3.0). Arm-level values and exact worsening or adverse event counts were unavailable in the abstract.
+Approximate quantitative data (AQD): Pain at three months differed by less than one-tenth of a point on a ten-point scale.
+Quantitative clinical recall (QCR): In roughly 500 patients, adding brief education did not establish a meaningful three-month improvement.
+Practice implications and limitations: Use brief education to orient patients who find it useful, and keep access to an individualized program central. The early confidence finding was exploratory and did not establish durable benefit.
+All Med Influence Score: 7.1/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42731318/ | https://doi.org/10.1016/j.msksp.2026.103647
+Verification: V1 | Source access: Original indexed abstract, follow-up and publication record | References: https://pubmed.ncbi.nlm.nih.gov/42731318/ | https://doi.org/10.1016/j.msksp.2026.103647 | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+Psychology, Counseling, Psychoanalysis or Neuropsychology
+
+Talking with Voices-II · Dialogical therapy for persistent distressing voices
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Psychology | Subspecialty: Psychosis-focused psychotherapy
+First publication or bulletin date: 2026-11-10
+BLUF: Adding a structured dialogical therapy to usual specialist care improved self-reported personal recovery at eight months. A smaller difference persisted at 14 months.
+PICO-T: Population: 309 adults with severe mental health problems and persistent distressing voices receiving UK community specialist care | Intervention: Up to 26 dialogical therapy sessions over eight months plus usual treatment | Control: Usual treatment | Outcomes: Personal recovery at eight months and outcomes through 14 months | Trial type: Multisite rater-blinded randomized trial
+Exact quantitative data (EQD): 156 vs 153 assigned. Adjusted eight-month recovery score difference +6.97 points (95% CI 5.00–8.95), P<.0001, standardized effect size 0.63. At 14 months +3.55 points (95% CI 0.96–6.14), P=.0073. Serious adverse events 55 in 36 participants vs 60 in 45; none deemed definitely related. Several secondary measures favored therapy without adjustment for multiple comparisons.
+Approximate quantitative data (AQD): About seven points better at eight months and about four at 14 months on the recovery measure.
+Quantitative clinical recall (QCR): In about 310 adults, added therapy improved reported recovery by about seven points at eight months.
+Practice implications and limitations: Consider a specialist therapy referral when distress from voices persists despite usual care. The primary outcome was self-reported and the comparator did not match therapist attention. Maintain ongoing safety assessment and the existing treatment relationship. The index flags a linked erratum. Its full text was unavailable. The publisher abstract and a separate APA report agree on the primary effect estimate.
+All Med Influence Score: 8.1/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43008764/ | https://www.sciencedirect.com/science/article/pii/S2215036626003305 | https://pubmed.ncbi.nlm.nih.gov/43072395/ | https://alert.psychnews.org/talking-with-voices-unique-therapy-for-auditory-hallucinations-found-beneficial?hs_amp=true
+Verification: V1 | Source access: Original abstract, publisher record and APA check of primary estimate; erratum metadata only | References: https://pubmed.ncbi.nlm.nih.gov/43008764/ | https://www.sciencedirect.com/science/article/pii/S2215036626003305 | https://pubmed.ncbi.nlm.nih.gov/43072395/ | https://alert.psychnews.org/talking-with-voices-unique-therapy-for-auditory-hallucinations-found-beneficial?hs_amp=true | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+Public Health Surveillance — WHO
+
+WHO · New Ebola case and death reports in the Democratic Republic of the Congo
+CROSS-SETTING | OFFICIAL SURVEILLANCE
+General specialty: Public Health | Subspecialty: Outbreak surveillance
+First publication or bulletin date: 2026-12-18
+BLUF: The December 18 bulletin added 842 confirmed cases and 501 deaths since WHO's December 4 report. The most affected province remained Ituri.
+PICO-T: Not applicable — WHO Disease Outbreak News
+Exact quantitative data (EQD): Through December 15, WHO reported 13,392 confirmed cases and 6,710 deaths across 69 health zones in eight provinces. The crude reported fatality ratio was 50.1%. Ituri accounted for approximately 64.5% of reported cases nationally.
+Approximate quantitative data (AQD): About 840 newly reported cases and 500 newly reported deaths since the preceding bulletin.
+Quantitative clinical recall (QCR): WHO reported roughly 13,400 cumulative confirmed cases across eight provinces as of December 15.
+Practice implications and limitations: Response access and community care remain priorities in affected areas. For compatible illness with recent relevant travel or exposure, follow local infection-prevention and public health reporting pathways promptly. Counts reflect surveillance and may be revised.
+Direct references: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636
+Verification: V1 | Source access: Official December 18 WHO bulletin including comparison with December 4 | References: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636 | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+WHO · Yellow fever in the African Region
+CROSS-SETTING | OFFICIAL SURVEILLANCE
+General specialty: Public Health | Subspecialty: Travel medicine
+First publication or bulletin date: 2026-12-18
+BLUF: WHO consolidated 2026 reports from ten countries and highlighted active or recent outbreaks in Burkina Faso, Côte d’Ivoire, Ghana and South Sudan. The bulletin is relevant to destination-specific travel counseling.
+PICO-T: Not applicable — WHO Disease Outbreak News
+Exact quantitative data (EQD): WHO reported 164 confirmed cases and at least 43 deaths in ten countries with country data available through December 17. South Sudan reported 11 confirmed cases and eight deaths through December 13 in Yei River and Morobo counties.
+Approximate quantitative data (AQD): About 160 confirmed cases and at least 40 deaths in the regional summary.
+Quantitative clinical recall (QCR): The bulletin described roughly 160 confirmed cases across ten countries during 2026.
+Practice implications and limitations: Review vaccination requirements and recommendations by destination and itinerary during travel counseling. Community surveillance and vaccination activities were ongoing. Country reporting dates varied and case totals may change.
+Direct references: https://www.who.int/southeastasia/outbreaks-and-emergencies/disease-outbreak-news/item/2026-DON637
+Verification: V1 | Source access: Official WHO outbreak bulletin, national summaries and data dates | References: https://www.who.int/southeastasia/outbreaks-and-emergencies/disease-outbreak-news/item/2026-DON637 | Review date: 2026-12-20 (Eastern) | Reviewer type: AI source reviewer
+
+Key Takeaways Review
+
+Primary care. The Lesotho study examined people who already had hypertension controlled before entry and found that the community health worker pathway maintained control within the prespecified margin at one year. The English medication review tackled a different problem, treatment gaps in high-risk adults. About 39 more per 100 had a medication added or increased by six months with the specialist visits. Use these findings to choose a follow-up model that matches the local barrier, then record who can make prescription changes and who checks for adverse effects.
+
+Hospital medicine and critical care. In the hospital bundle study, the difference was approximately one fewer hospital-acquired C. difficile infection per 1,000 admissions. Review your own baseline before deciding whether a bundled pilot is justified. In early septic shock, structured reassessment of fluid tolerance improved short-term oxygenation in a small trial. Consider what the next bolus is meant to improve, reassess whether perfusion still needs it, and look for congestion. Neither study establishes a mortality benefit.
+
+Cardiology and neurotrauma. A defibrillator did not significantly reduce the primary composite in people with myocardial scar and an ejection fraction of 36% to 50%. Discuss the individual risk with electrophysiology. During traumatic brain injury surgery, the brief pressure reduction from adding cisternostomy did not translate into a demonstrated functional improvement through six months. Match the treatment decision to the endpoint that matters to the patient.
+
+Oncology and hematology. When discussing bladder preservation, SunRISe-2 supports keeping trimodality therapy in the options considered for suitable patients. For triple-class-exposed multiple myeloma, CERVINO found significantly higher response and longer progression-free survival with etentamig at interim analysis. The increase in severe infection and serious cytokine release syndrome belongs in the same conversation as the efficacy result. Document who will handle an urgent call and what the patient should do if fever develops.
+
+Closing action: At the next high-risk medication review, name who will follow up and record what will be checked and by when.
+
+BEGIN AUDIO NARRATION
+All Medicine Daily Brief for Sunday, December twentieth, twenty twenty-six. AI checked the available original article material and official WHO surveillance. The written brief gives the scope of each review.
+
+In rural Lesotho, about eight hundred adults with treated, controlled high blood pressure took part in a village-randomized study. At one year, roughly seventy-eight percent maintained control with trained community health workers and roughly seventy-four percent did so with nurse-led facility care. Control meant below one hundred forty over ninety. The community program met the prespecified noninferiority criterion. Superiority was not established. No excess serious adverse events were attributed to the program. The patients already had controlled blood pressure. For practices where travel interrupts routine follow-up, consider how community monitoring could work within local prescribing rules, and decide who handles abnormal readings or symptoms.
+
+In fifteen English primary care practices, about one hundred forty high-risk adults took part in a study of two specialist medication reviews. By six months, guideline-directed medication had started or increased in about six in ten patients assigned to the specialist visits and just over two in ten with usual care. That was statistically significant. The study counted prescribing decisions. It did not establish fewer heart attacks, strokes or other clinical events. For a patient with several conditions and unresolved treatment gaps, decide what the specialist will recommend, who will review those recommendations with the patient, and who will handle monitoring.
+
+A hospital study examined about eighty-eight thousand adult hospitalizations before and during a targeted screening and infection-prevention program for C. difficile. Hospital-acquired infections fell from about four to about three per thousand hospitalizations. The adjusted association was statistically significant. The hospital changed more than one practice, so the study cannot tell us how much of the decline came from screening alone. If hospital-acquired infection is a recurring problem on your ward, examine local rates, diagnostic practices, stewardship and isolation capacity before considering a pilot. Carriage and symptomatic infection are different clinical findings.
+
+A forty-five-year-old man fell about five feet onto his chest. At first his blood pressure was stable, but over about ten minutes he became more short of breath and subcutaneous air spread. The trauma ultrasound could not adequately see the deeper structures. A CT scan identified air and blood in the pleural space, plus other injuries. His team drained the pleural space and decompressed the subcutaneous air. He improved and was discharged without needing mechanical ventilation. The practical cue is to document when an ultrasound is uninterpretable and keep evaluating a deteriorating patient. One case cannot establish a treatment pathway.
+
+About three hundred fifty patients with heart muscle scar and an ejection fraction from thirty-six to fifty percent had either a defibrillator or an implanted rhythm monitor. After a little over six years, the main combined outcome occurred in about eight percent with a defibrillator and nine percent with a monitor. The difference was not statistically significant. Sudden deaths were fewer with the defibrillator, an individual outcome based on small numbers. Keep that signal in view when discussing the case with electrophysiology, and base the decision on established indications, the person's risk and their preferences.
+
+In three Chilean intensive care units, about thirty-five patients on ventilators with septic shock were analyzed in a study of repeat fluids. The team considered bedside signs that patients might not tolerate another bolus. Over six hours the oxygenation measure improved by about eighty points more with the structured strategy. That difference was statistically significant. Changes in lactate and capillary refill did not differ, and the study stopped early. The result is a reason to reassess both perfusion and congestion before another bolus in this kind of high-risk patient. It does not show that the strategy improves survival.
+
+A study in about one hundred forty young people with recently diagnosed type one diabetes tested two low-dose interleukin two schedules against placebo. At one year neither schedule showed a statistically significant improvement in stimulated C-peptide, a measure of residual insulin secretion. Serious adverse events occurred in both groups, and one in each group was considered probably related to treatment. The immune measurements changed, but preservation of insulin secretion was not established. This distinction matters when counseling someone who asks about an investigational immune treatment.
+
+A registry of about fifty-seven hundred patients age eighty or older compared bypass and endovascular treatment for limb-threatening ischemia. Major cardiac events occurred in about six in a hundred after bypass and about three in a hundred after endovascular treatment. After adjustment, bypass was associated with fewer early major amputations. Mortality did not differ significantly. The treatment groups could have differed in ways the registry could not capture, and follow-up was only thirty days. Discuss cardiac risk and recovery burden alongside limb goals, anatomy, and the possibility of a durable bypass.
+
+A surgical trial in fifty people with traumatic brain injury compared decompression alone with decompression plus basal cisternostomy. Opening the cisterns produced a statistically significant immediate pressure drop, but there was no significant difference in functional scores at discharge or six months. Roughly half had favorable results at six months in either group. The added procedure took about eighty minutes longer, involved more blood loss, and had more unplanned reoperations in this small sample. The physiological result and the recovery result answer different questions. Surgical teams should consider the outcomes that matter after discharge before changing practice.
+
+At four high-volume centers in China, about one hundred forty people undergoing laparoscopic pancreaticoduodenectomy were included in a comparison of two sites for dividing the pancreatic neck. Clinically relevant fistulas occurred in about one in nine with the extended approach and about one in four with the conventional approach. The difference was statistically significant, and infections were also less common in the extended group. This is a technical decision for pancreatic surgical teams. The published result does not establish that the approach is suitable for all anatomy or that it changes long-term cancer outcomes.
+
+In about four hundred fifty adults with muscle-invasive bladder cancer who were unable or unwilling to have bladder removal, a study compared an intravesical gemcitabine system plus cetrelimab with trimodality therapy. Complete response at about four months was roughly six in ten with the combination and seven in ten with trimodality therapy. The trial stopped for futility, and the bladder-intact composite favored trimodality therapy at that analysis. Severe treatment-related events occurred in both groups, and there was one treatment-related death in the trimodality group. When patients want bladder preservation, review established options in a multidisciplinary setting.
+
+In relapsed or refractory multiple myeloma, about four hundred participants had already received medicines from three major classes. About three quarters responded to etentamig, compared with fewer than half on the available comparison regimens. Progression-free survival also improved significantly at the interim analysis. Severe infections were more frequent, at roughly twenty-eight percent versus nineteen percent, and about one in six patients on etentamig had serious cytokine release syndrome. The trial provides a treatment option to discuss with hematology alongside safety planning. Primary care teams can check that patients know whom to call for fever or early signs of infection. Deaths from treatment-emergent adverse events occurred in both groups. The interim findings do not establish an overall survival benefit.
+
+About five hundred adults awaiting physiotherapy for musculoskeletal pain took part in a trial of a short video and a guided reflection. After three months, average pain differed by less than a tenth of a point on a ten-point scale. The difference was not statistically significant. An exploratory confidence measure briefly improved before the first visit, but there was no established sustained gain. The video may help orient someone to the first appointment. The decision is how to improve access to assessment and individualized therapy, and how to measure whether any added education helps.
+
+In a United Kingdom trial of about three hundred ten adults with persistent distressing voices, a structured therapy was added to usual specialist care. The patient-reported recovery score was about seven points better at eight months, a statistically significant difference. At fourteen months, a smaller difference of about four points persisted. Serious adverse events occurred in both groups, with none judged definitely related to the study therapy. The study compared the intervention with usual care and did not match the extra therapist time. The result can inform a referral for patients who want help managing the distress caused by voices while continuing their usual treatment.
+
+The World Health Organization reported about eight hundred forty additional confirmed Ebola cases and about five hundred additional deaths in the Democratic Republic of the Congo since its previous bulletin. By December fifteenth, about thirteen thousand four hundred cases had been reported across eight provinces. Ituri still accounted for the largest share. These are surveillance reports and may be revised. For a compatible illness and a relevant recent travel or exposure history, follow the local infection-prevention and public health notification pathway promptly.
+
+A separate World Health Organization bulletin reported about one hundred sixty confirmed yellow fever cases and at least forty deaths across ten African countries this year. It highlighted recent or ongoing outbreaks in Burkina Faso, Côte d’Ivoire, Ghana and South Sudan. The figures combine country reports from different dates. In travel medicine, check the recommendations and entry requirements for the specific itinerary and review prior vaccination.
+
+Key Takeaways Review
+
+Start with the primary care problem. If patients already have their blood pressure controlled but cannot travel reliably to the clinic, a supervised community pathway may help them maintain control. If patients can attend appointments but their medicines have not caught up with changes in their risk, a focused treatment review may be more useful. In the Lesotho study about three in four maintained control. In the English study about six in ten had a medication started or increased with specialist review, compared with a little over two in ten without it. Those results measure different things. For the next patient you review, identify the barrier and decide which team member can act on it.
+
+In hospital medicine, about one fewer hospital-acquired C. difficile infection per thousand hospitalizations was recorded after a prevention bundle was introduced. Consider your local rate and diagnostic practices before dedicating resources to screening. In critical care, the small septic shock study offered a reason to reassess fluid tolerance before another bolus in a high-risk patient. The improved oxygenation measure was a short-term result. It is worth knowing why you are giving more fluid, what improvement you would expect, and what would make you stop.
+
+Two decisions illustrate why the main clinical outcome matters. For patients with myocardial scar and an ejection fraction between thirty-six and fifty percent, the defibrillator study did not find a significant difference in the main composite. A signal for sudden death is worth discussing with electrophysiology alongside the overall finding. In emergency brain surgery, opening the basal cisterns reduced pressure immediately but did not show better recovery. The added time and bleeding matter when interpreting that pressure change.
+
+For bladder preservation, keep trimodality therapy in the discussion with the specialist team. The newer combination studied in SunRISe Two did not improve the main outcome. In relapsed or refractory myeloma, etentamig produced significantly more responses, and serious infection and cytokine release were important trade-offs. In primary care, check that the patient has an escalation plan and a number to call if they develop fever or feel abruptly unwell.
+
+At the next high-risk medication review, name who will follow up and record what will be checked and by when.
+END AUDIO NARRATION
+
+Verification coverage: V0=0 | V1=16 | V2=0 | V3=0 | V4=0. One AI source reviewer. Abstract limitations include some comparative adverse-event counts, arm-level values and follow-up details. Talking with Voices-II erratum metadata only.
+Correction history: No corrections to this edition at first publication.
+Publication approval: AUTO-APPROVED
