@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "head": "0ec360361073b1e6a1b6559b0f575d4c0cb19169",
+  "head": "d6225395905c24ab9af21f552393c41d708467b4",
   "commits": [
     {
       "commit": "7cadf019c924a279d0937b1e59a87fbbc74812c5",
@@ -19109,6 +19109,174 @@
           }
         }
       ]
+    },
+    {
+      "commit": "d6225395905c24ab9af21f552393c41d708467b4",
+      "tree": "0b8d1dbd504379dfe0083c13abacc25f12af715d",
+      "parents": [
+        "0ec360361073b1e6a1b6559b0f575d4c0cb19169"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1797744588,
+      "files": [
+        {
+          "path": "dist/am-landing.js",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "435ae2832857e4a5d17c81ecd530f4d81278e819",
+            "kind": "blob",
+            "sha256": "24882e127271fae8bb28c8817a964a3d3a991a5319f97b6cb721c5815b4c739a",
+            "bytes": 6680
+          }
+        },
+        {
+          "path": "dist/discover.html",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "eccd2a5cee032cd295e14981937d7dc6192d1759",
+            "kind": "blob",
+            "sha256": "75ef2520ec0c181dc7c4f0ce98fb6afa7c1c65c7a60440af8263357d03c67161",
+            "bytes": 3775
+          }
+        },
+        {
+          "path": "dist/index.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "a937920b4de81a40e51588e0372500541a87a468",
+            "kind": "blob",
+            "sha256": "4b9e0ad63f89f6db0b17d7cd5f80de518688a99098f55189f1aa3270eee35e95",
+            "bytes": 6024
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "cc328baca98af008530571e4c2c88a2f972594e3",
+            "kind": "blob",
+            "sha256": "042cf2a08aa9d5c8dd649c33ee6538d9c4bb2c5bddb9982e9d0c08f852b7ef8f",
+            "bytes": 7383
+          }
+        },
+        {
+          "path": "dist/listen.html",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "9082daf1dd089b4aee9523342029023414d2ee69",
+            "kind": "blob",
+            "sha256": "82027c8498c7eebd6f8d6638072a837836cf5b2872a101ef0921ed3587718a8b",
+            "bytes": 3769
+          }
+        },
+        {
+          "path": "dist/read.html",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "8d9985568af39c06a1eb7595acbd81832cea328a",
+            "kind": "blob",
+            "sha256": "ee04d0a301795614f58c76c22f759bce8bfc3014d1088fc30370b937be36ee7c",
+            "bytes": 3763
+          }
+        },
+        {
+          "path": "dist/recently.html",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "d348f07d468bb2374edcb14e04018fa0d0df9c71",
+            "kind": "blob",
+            "sha256": "4c616d597549229b00c1b75b259388f09d3942be0f911ad2e49e43cfe8d18def",
+            "bytes": 3775
+          }
+        },
+        {
+          "path": "dist/site.js",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "0c64efe3977f9e3f61e92e61fb7eab8e6c4f3b02",
+            "kind": "blob",
+            "sha256": "8e22a93b1083e132e4cdb6ab1b62140c65c7288c8fa28000d1b342db5df61dc0",
+            "bytes": 6165
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "2bed97510c60b3244b09ff17554db45b4eb6f2ca",
+            "kind": "blob",
+            "sha256": "27d1074b6af5d29a2d7c784fbc1d269298b809ee8cd0787e7ce2c2db8e5d590a",
+            "bytes": 5474
+          }
+        },
+        {
+          "path": "dist/styles.css",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "7bfd57a68fc83dae6283be4d009f7f3eed2c59d2",
+            "kind": "blob",
+            "sha256": "31cdf80f9098cd996eff2253e9e3f0fda11e9b15a069ed23ff9498d4f1b41ecd",
+            "bytes": 23836
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "a5b8d44ea034283f948d9f332d9a63c2a81b6733",
+            "kind": "blob",
+            "sha256": "0150da2621760734fd3e95f08b05f839957eafd910b42669ec86cd43c44c3ca8",
+            "bytes": 24531
+          }
+        },
+        {
+          "path": "dist/today.html",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0deba06458a8efbf356f194a42eb94ea144cd45f",
+            "kind": "blob",
+            "sha256": "d2643d60ea9f1bdfd3551efd6f32a09e9c51021a559b0fe66bb34235b2b75c8a",
+            "bytes": 3766
+          }
+        },
+        {
+          "path": "dist/view.html",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "48d69cf6ec72a7707d5b10ab2903da9834e4ed20",
+            "kind": "blob",
+            "sha256": "b133c4547d19c0c4287a485af5eb5668d510f19a6a87c79483ade7d005375b69",
+            "bytes": 3763
+          }
+        },
+        {
+          "path": "scripts/stage-pages.mjs",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "a56a3fe20020748c0537f423d19ef4fc40127f92",
+            "kind": "blob",
+            "sha256": "6c0b1f66422b92c057b06879ddde7d5b5dde3c051928eef9c07247435e867d1d",
+            "bytes": 7239
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "b536e68c7674fb92f598ab5b9e68e5e0e21088a4",
+            "kind": "blob",
+            "sha256": "a6af5937ee5d203b2b49619fea49ef45e39512f570a12f1d512e7626e108a64f",
+            "bytes": 10135
+          }
+        }
+      ]
     }
   ],
   "workflow_runs": [
@@ -31478,11 +31646,11 @@
       "event": "push",
       "head_sha": "088070f5a132bafd4802294c046ccce7d69976c4",
       "head_branch": "main",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-20T05:17:03Z",
       "run_started_at": "2026-12-20T05:17:03Z",
-      "updated_at": "2026-12-20T05:17:11Z",
+      "updated_at": "2026-12-20T05:18:26Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50585098983",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
@@ -31682,11 +31850,11 @@
       "event": "push",
       "head_sha": "0ec360361073b1e6a1b6559b0f575d4c0cb19169",
       "head_branch": "main",
-      "status": "pending",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-20T05:17:18Z",
       "run_started_at": "2026-12-20T05:17:18Z",
-      "updated_at": "2026-12-20T05:17:18Z",
+      "updated_at": "2026-12-20T05:19:46Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50585120538",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
@@ -31699,12 +31867,46 @@
       "event": "push",
       "head_sha": "0ec360361073b1e6a1b6559b0f575d4c0cb19169",
       "head_branch": "main",
-      "status": "pending",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-20T05:17:18Z",
       "run_started_at": "2026-12-20T05:17:18Z",
-      "updated_at": "2026-12-20T05:17:18Z",
+      "updated_at": "2026-12-20T05:18:20Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50585120572",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50586194895,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "d6225395905c24ab9af21f552393c41d708467b4",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T05:29:51Z",
+      "run_started_at": "2026-12-20T05:29:51Z",
+      "updated_at": "2026-12-20T05:30:00Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50586194895",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50586194909,
+      "run_attempt": 1,
+      "name": "Prototype Web App - Dual Audio Engine",
+      "event": "push",
+      "head_sha": "d6225395905c24ab9af21f552393c41d708467b4",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T05:29:51Z",
+      "run_started_at": "2026-12-20T05:29:51Z",
+      "updated_at": "2026-12-20T05:30:10Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50586194909",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
@@ -32006,7 +32208,8 @@
     "e2f7266beed4ff17380af9656b1cf313eed3698e",
     "8950e5b67af7732a761b859a1a87a2aed97cb256",
     "27e6eca5bb5c27de240853cf4b9fe83f05b8a29b",
-    "0ec360361073b1e6a1b6559b0f575d4c0cb19169"
+    "0ec360361073b1e6a1b6559b0f575d4c0cb19169",
+    "d6225395905c24ab9af21f552393c41d708467b4"
   ],
   "branch_heads": {
     "am-voice-development": "d040f4f0123bc383a49c2d816999034f094a26ca",
@@ -32016,7 +32219,7 @@
     "feature/departmentals-v0.1": "db297e4a69a9826c969f29aaff0720171a6b10e8",
     "fix/compact-radio-regression-checks": "c1b3aec367dff06c721ee0f1cc2d913248048e8f",
     "improve-independent-volume-controls-20261218": "69e1c851c2783839310ea5b7c45c117ff5362181",
-    "main": "0ec360361073b1e6a1b6559b0f575d4c0cb19169",
+    "main": "d6225395905c24ab9af21f552393c41d708467b4",
     "qa/commit-and-workflow-ledger": "e40da3099aa47be8e7cda3850278f599f30271c4",
     "ui/compact-dual-players-2026-12-18": "4ce6488720517630e68eb0235bbb087bb27abe31"
   },
