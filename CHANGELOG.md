@@ -1,5 +1,9 @@
 # All Medicine — Change log
 
+## 2026-12-20 — Specialty Weekly written backfill
+
+Added 23 retrospective written Departmentals covering December 6–19. Each review includes source links, exact study data, plain-language results and a V1 source-access disclosure. Audio was not generated.
+
 ## 2026-12-20 — Specialty Weekly calendar
 
 - Added a rolling 14-day departmental calendar, audio and text modes, and a navigable site map.
