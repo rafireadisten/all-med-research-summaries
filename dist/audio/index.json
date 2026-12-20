@@ -800,5 +800,13 @@
     "provider": "ElevenLabs",
     "publication_status": "approved",
     "narration_mode": "humanized-summary"
+  },
+  "2026-12-20": {
+    "file": "audio/2026-12-20-2a50d4aaa23b9a4a.mp3",
+    "fingerprint": "2a50d4aaa23b9a4a0abe9306690420be49ad1e1445e342a93ca8350b49ae20d7",
+    "source_sha256": "ea64e438c50e374206c1bfae422109dcc6fab644fccf62bf730fa40e033c4c42",
+    "provider": "ElevenLabs",
+    "publication_status": "approved",
+    "narration_mode": "humanized-summary"
   }
 }
