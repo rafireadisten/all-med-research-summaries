@@ -16,7 +16,7 @@ function element() {
   };
 }
 
-for (const { nativeVolume, ios, background = false, screenOff = false, savedScreenOff = false } of [
+for (const { nativeVolume, ios, background = false, screenOff = false, savedScreenOff = false, hostPage = false } of [
   { nativeVolume: true, ios: false },
   { nativeVolume: false, ios: false },
   { nativeVolume: true, ios: true },
@@ -24,13 +24,18 @@ for (const { nativeVolume, ios, background = false, screenOff = false, savedScre
   { nativeVolume: true, ios: false, background: true },
   { nativeVolume: false, ios: true, screenOff: true },
   { nativeVolume: true, ios: false, screenOff: true },
-  { nativeVolume: false, ios: true, savedScreenOff: true }
+  { nativeVolume: false, ios: true, savedScreenOff: true },
+  { nativeVolume: false, ios: true, screenOff: true, hostPage: true },
+  { nativeVolume: true, ios: false, screenOff: true, hostPage: true },
+  { nativeVolume: true, ios: true, hostPage: true }
 ]) {
   const nativeMode=background||screenOff||savedScreenOff;
   const deviceVolumeOnly = nativeMode && (ios || !nativeVolume);
   const usesGain = !nativeMode && (ios || !nativeVolume);
   const elements = Object.fromEntries(ids.map(id => [id, element()]));
-  const music = elements.radio;
+  const hostOwned=hostPage&&nativeMode&&!background;
+  const music = hostOwned?element():elements.radio;
+  let attached=null,removed=false;
   let mediaVolume = 1;
   let voice;
   let graph;
@@ -45,7 +50,8 @@ for (const { nativeVolume, ios, background = false, screenOff = false, savedScre
     play() {
       volumeAtPlay = usesGain ? music.volume * graph.gain.value : music.volume;
     },
-    pause() { pauses++; }
+    pause() { pauses++; },
+    remove() {removed=true;attached=null;}
   });
   Object.defineProperty(music, 'volume', {
     get: () => mediaVolume,
@@ -58,6 +64,12 @@ for (const { nativeVolume, ios, background = false, screenOff = false, savedScre
   const events = new Map();
   const documentEvents = new Map();
   const audioSession = {type:'auto'};
+  const hostSession = {type:'auto'};
+  const parentWindow={postMessage(){}};
+  if(hostPage)Object.assign(parentWindow,{
+    location:{origin:'https://example.invalid'},navigator:{audioSession:hostSession},
+    document:{getElementById:()=>null,createElement:tag=>{assert.equal(tag,'audio');return music},body:{appendChild:node=>{attached=node}}}
+  });
   const doc={getElementById:id=>elements[id],createElement:element,visibilityState:'visible',addEventListener:(name,fn)=>documentEvents.set(name,fn)};
   const search=background?'?background=1':screenOff?'?mini=1&screenoff=1':'?mini=1';
   const audio = {
@@ -84,17 +96,21 @@ for (const { nativeVolume, ios, background = false, screenOff = false, savedScre
     document: doc,
     localStorage: { getItem: k => storage.get(k), setItem: (k, v) => storage.set(k, v) },
     location: { search, href:'https://example.invalid/radio.html'+search, origin: 'https://example.invalid', replace: href=>{replacedUrl=href} },
-    parent: { postMessage() {} },
+    parent: parentWindow,
     addEventListener(name,fn) {events.set(name,fn)}
   });
   assert.equal(!!elements.details.hidden, !background);
   assert.equal(graph, undefined, 'The audio graph must wait for a playback gesture');
   assert.equal(elements['screen-off'].textContent,'Screen-Off Listening: '+(nativeMode?'On':'Off'));
   assert.equal(audioSession.type,'auto','Do not take audio focus before Play');
+  assert.equal(hostSession.type,'auto');
+  assert.equal(attached,hostOwned?music:null,'Only native embedded mode creates a main-page media element');
   assert.equal(elements['music-volume-level'].textContent, deviceVolumeOnly?'—':'25%');
   await elements.play.onclick();
   assert.equal(volumeAtPlay, deviceVolumeOnly?1:initialVolume, 'Apply the saved level before playback where supported');
-  assert.equal(audioSession.type,nativeMode?'playback':'auto');
+  assert.equal(audioSession.type,nativeMode&&!hostOwned?'playback':'auto');
+  assert.equal(hostSession.type,hostOwned?'playback':'auto');
+  assert.equal(music.src,hostOwned?'https://example.invalid/test.mp3':'test.mp3');
   music.onloadedmetadata();
   assert.equal(music.currentTime,37,'Resume the last saved position only after playback starts');
   music.currentTime=44;music.ontimeupdate();
@@ -130,6 +146,7 @@ for (const { nativeVolume, ios, background = false, screenOff = false, savedScre
     assert.equal(target.searchParams.get('mini'),'0');
     assert.equal(storage.get('allmed-radio-screen-off-v1'),String(!nativeMode));
     assert.equal(JSON.parse(storage.get('allmed-radio-position-v1')).time,46);
+    if(hostOwned)assert.equal(removed,true,'Remove host audio on explicit mode change');
   }
 }
-console.log('Music volume, embedded screen-off mode, visibility transitions, media-session isolation and checkpoint tests passed');
+console.log('Music volume, top-level native audio ownership, screen-off mode, visibility transitions, media-session isolation and checkpoint tests passed');
