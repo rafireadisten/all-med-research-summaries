@@ -10,7 +10,8 @@
       "department": "General Medicine",
       "title": "General Medicine • 2026-12-06",
       "script": "specialty-narrations/departmental-2026-12-06-general-medicine.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-07-hospital-medicine",
@@ -19,7 +20,8 @@
       "department": "Hospital and Acute Care",
       "title": "Hospital and Acute Care • 2026-12-07",
       "script": "specialty-narrations/departmental-2026-12-07-hospital-medicine.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-08-cardiovascular",
@@ -28,7 +30,8 @@
       "department": "Cardiovascular Medicine and Surgery",
       "title": "Cardiovascular Medicine and Surgery • 2026-12-08",
       "script": "specialty-narrations/departmental-2026-12-08-cardiovascular.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-09-outpatient-neurology",
@@ -37,7 +40,8 @@
       "department": "Office Neurology",
       "title": "Office Neurology • 2026-12-09",
       "script": "specialty-narrations/departmental-2026-12-09-outpatient-neurology.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-09-hepatopancreatobiliary",
@@ -46,7 +50,8 @@
       "department": "Hepatopancreatobiliary Medicine and Surgery",
       "title": "Hepatopancreatobiliary Medicine and Surgery • 2026-12-09",
       "script": "specialty-narrations/departmental-2026-12-09-hepatopancreatobiliary.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-10-pulmonary-sleep",
@@ -55,7 +60,8 @@
       "department": "Pulmonary and Sleep Medicine",
       "title": "Pulmonary and Sleep Medicine • 2026-12-10",
       "script": "specialty-narrations/departmental-2026-12-10-pulmonary-sleep.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-10-interventional-thoracic",
@@ -64,7 +70,8 @@
       "department": "Interventional Pulmonology and Thoracic Surgery",
       "title": "Interventional Pulmonology and Thoracic Surgery • 2026-12-10",
       "script": "specialty-narrations/departmental-2026-12-10-interventional-thoracic.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-11-vascular-surgery",
@@ -73,7 +80,8 @@
       "department": "Vascular Surgery",
       "title": "Vascular Surgery • 2026-12-11",
       "script": "specialty-narrations/departmental-2026-12-11-vascular-surgery.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-11-general-trauma-surgery",
@@ -82,7 +90,8 @@
       "department": "General, Trauma and Surgical Critical Care",
       "title": "General, Trauma and Surgical Critical Care • 2026-12-11",
       "script": "specialty-narrations/departmental-2026-12-11-general-trauma-surgery.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-12-nephrology",
@@ -91,7 +100,8 @@
       "department": "Nephrology",
       "title": "Nephrology • 2026-12-12",
       "script": "specialty-narrations/departmental-2026-12-12-nephrology.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-12-urology",
@@ -100,7 +110,8 @@
       "department": "Urology",
       "title": "Urology • 2026-12-12",
       "script": "specialty-narrations/departmental-2026-12-12-urology.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-13-hematology",
@@ -109,7 +120,8 @@
       "department": "Hematology",
       "title": "Hematology • 2026-12-13",
       "script": "specialty-narrations/departmental-2026-12-13-hematology.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-13-oncology",
@@ -118,7 +130,8 @@
       "department": "Oncology",
       "title": "Oncology • 2026-12-13",
       "script": "specialty-narrations/departmental-2026-12-13-oncology.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-14-hospital-medicine",
@@ -127,7 +140,8 @@
       "department": "Hospital and Acute Care",
       "title": "Hospital and Acute Care • 2026-12-14",
       "script": "specialty-narrations/departmental-2026-12-14-hospital-medicine.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-15-cardiovascular",
@@ -136,7 +150,8 @@
       "department": "Cardiovascular Medicine and Surgery",
       "title": "Cardiovascular Medicine and Surgery • 2026-12-15",
       "script": "specialty-narrations/departmental-2026-12-15-cardiovascular.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-16-cerebrovascular",
@@ -145,7 +160,8 @@
       "department": "Neurovascular Medicine and Cerebrovascular Surgery",
       "title": "Neurovascular Medicine and Cerebrovascular Surgery • 2026-12-16",
       "script": "specialty-narrations/departmental-2026-12-16-cerebrovascular.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-16-hepatopancreatobiliary",
@@ -154,7 +170,8 @@
       "department": "Hepatopancreatobiliary Medicine and Surgery",
       "title": "Hepatopancreatobiliary Medicine and Surgery • 2026-12-16",
       "script": "specialty-narrations/departmental-2026-12-16-hepatopancreatobiliary.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-17-pulmonary-sleep",
@@ -163,7 +180,8 @@
       "department": "Pulmonary and Sleep Medicine",
       "title": "Pulmonary and Sleep Medicine • 2026-12-17",
       "script": "specialty-narrations/departmental-2026-12-17-pulmonary-sleep.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-17-interventional-thoracic",
@@ -172,7 +190,8 @@
       "department": "Interventional Pulmonology and Thoracic Surgery",
       "title": "Interventional Pulmonology and Thoracic Surgery • 2026-12-17",
       "script": "specialty-narrations/departmental-2026-12-17-interventional-thoracic.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-18-vascular-surgery",
@@ -181,7 +200,8 @@
       "department": "Vascular Surgery",
       "title": "Vascular Surgery • 2026-12-18",
       "script": "specialty-narrations/departmental-2026-12-18-vascular-surgery.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-18-general-trauma-surgery",
@@ -190,7 +210,8 @@
       "department": "General, Trauma and Surgical Critical Care",
       "title": "General, Trauma and Surgical Critical Care • 2026-12-18",
       "script": "specialty-narrations/departmental-2026-12-18-general-trauma-surgery.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-19-nephrology",
@@ -199,7 +220,8 @@
       "department": "Nephrology",
       "title": "Nephrology • 2026-12-19",
       "script": "specialty-narrations/departmental-2026-12-19-nephrology.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     },
     {
       "id": "departmental-2026-12-19-urology",
@@ -208,7 +230,9 @@
       "department": "Urology",
       "title": "Urology • 2026-12-19",
       "script": "specialty-narrations/departmental-2026-12-19-urology.txt",
-      "status": "awaiting_validated_script"
+      "status": "awaiting_validated_script",
+      "target_minutes": 15
     }
-  ]
+  ],
+  "target_minutes": 15
 }
