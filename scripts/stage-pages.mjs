@@ -40,21 +40,20 @@ const releaseAudio = Object.fromEntries(Object.entries(recorded).flatMap(([id, i
     && item.verification?.source_access && item.verification?.reviewer
     && Array.isArray(item.verification.references);
   if (!writtenIds.has(id) && !draft) return [];
-  const { date, type, title } = source.brief;
-  return [[id, { ...item, date, type, title }]];
+  const { date, type, title, department, specialty } = source.brief;
+  return [[id, { ...item, date, type, title, department, specialty }]];
 }));
 const backupIndexPath = path.join(releaseDir, "audio", "backup-index.json");
 const backups = existsSync(backupIndexPath) ? JSON.parse(readFileSync(backupIndexPath, "utf8")) : {};
 const releaseBackups = Object.fromEntries(Object.entries(backups).flatMap(([id, item]) => {
   const source = sourceBriefs.get(id);
-  if (!source || !writtenIds.has(id) || source.brief.type !== "Daily brief" ||
-      source.brief.id !== source.brief.date || item.provider !== "eSpeak NG (offline fallback)" ||
+  if (!source || !writtenIds.has(id) || !((source.brief.type === "Daily brief" && source.brief.id === source.brief.date) || /^(?:specialty|department(?:al)?|am-ser)\b/i.test(source.brief.type || "") || /^(?:specialty|department(?:al)?|am-ser)[-_]/i.test(id)) || item.provider !== "eSpeak NG (offline fallback)" ||
       item.publication_status !== "approved" || item.source_sha256 !== source.hash ||
       !/^audio\/[\w-]+-fallback-[a-f0-9]{16}\.mp3$/.test(item.file) ||
       !existsSync(path.join(releaseDir, item.file)) ||
       createHash("sha256").update(readFileSync(path.join(releaseDir, item.file))).digest("hex") !== item.audio_sha256) return [];
-  const { date, title, file: written } = source.brief;
-  return [[id, { ...item, date, title, written }]];
+  const { date, type, title, department, specialty, file: written } = source.brief;
+  return [[id, { ...item, date, type, title, department, specialty, written }]];
 }));
 writeFileSync(backupIndexPath, JSON.stringify(releaseBackups, null, 2) + "\n");
 const releasedPaths = new Set([...Object.values(releaseAudio), ...Object.values(releaseBackups)].map(item => item.file));
@@ -67,7 +66,7 @@ writeFileSync(audioIndexPath, JSON.stringify(releaseAudio, null, 2) + "\n");
 // Version the filtered index so caches cannot serve the unchecked archive list.
 const index = readFileSync(path.join(releaseDir, "briefs.js"));
 const fingerprint = createHash("sha256").update(index).digest("hex").slice(0, 12);
-for (const page of ["index.html", "archive.html", "texts.html", "prototype/index.html"].filter(page => existsSync(path.join(releaseDir, page)))) {
+for (const page of ["index.html", "archive.html", "texts.html", "prototype/index.html", "listen.html", "read.html", "recently.html", "today.html"].filter(page => existsSync(path.join(releaseDir, page)))) {
   const htmlFile = path.join(releaseDir, page);
   writeFileSync(htmlFile, readFileSync(htmlFile, "utf8").replace(/src="briefs\.js(?:\?v=[\w-]+)?"/, `src="briefs.js?v=${fingerprint}"`));
 }
@@ -138,3 +137,9 @@ function installNavigation(dir) {
  }
 }
 installNavigation(releaseDir);
+// Invalidate landing script caches after specialty UI changes.
+const landingVersion = createHash("sha256").update(readFileSync(path.join(releaseDir,"am-landing.js"))).digest("hex").slice(0,12);
+for(const page of ["listen.html","read.html","recently.html","today.html","view.html","discover.html"]) {
+ const file=path.join(releaseDir,page); if(!existsSync(file))continue;
+ writeFileSync(file,readFileSync(file,"utf8").replace(/src="am-landing\.js(?:\?[^"]*)?"/g,`src="am-landing.js?v=${landingVersion}"`));
+}
