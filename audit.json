@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "head": "25ac069e1f2f6aa68192fbec73f203037a7d7705",
+  "head": "d0be91fc14c7208151d14bbacf2871fdd9319c4a",
   "commits": [
     {
       "commit": "7cadf019c924a279d0937b1e59a87fbbc74812c5",
@@ -20508,6 +20508,348 @@
           }
         }
       ]
+    },
+    {
+      "commit": "d0be91fc14c7208151d14bbacf2871fdd9319c4a",
+      "tree": "098c9d48ca9bbbe245b68c859c8725275ad83a4e",
+      "parents": [
+        "25ac069e1f2f6aa68192fbec73f203037a7d7705"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1797769896,
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "e67d836d4185ac7b92aaf0f5717c761c478dc52d",
+            "kind": "blob",
+            "sha256": "074f9aa0a073352cc557317030738c32adc30ae0c58ee88459de02161ec20606",
+            "bytes": 5067
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "eb201603ebde7e1b941c418eefdbbb397f477396",
+            "kind": "blob",
+            "sha256": "dba3a416f71c92c8bd934099304799b7591563ae386862003c2ce6ec97bb7dc7",
+            "bytes": 5328
+          }
+        },
+        {
+          "path": "dist/briefs.js",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "fbac051e8127e6cf396f83c8d421cc8245ef4fe3",
+            "kind": "blob",
+            "sha256": "e1670a59d1fe2db34b8c807ffd370df46cfd96d4d00bec03f6738b66efde7d10",
+            "bytes": 32013
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "22498f865e6768af057ee0b1af967e037258ec7f",
+            "kind": "blob",
+            "sha256": "be92e6b007a91ccbd804fea0e92734c23e18086fa1aa20f359526f9a63f2b3b0",
+            "bytes": 43545
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-06-general-medicine.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "a34be41ce03a43f8b0c45fc04d7c3d1d5d0d65a6",
+            "kind": "blob",
+            "sha256": "d0f307b6599dc0b6d6a2a10604081c2538de984ef8e5caee61b84315897b775d",
+            "bytes": 21520
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-07-hospital-medicine.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "c0bd339b1757a4882ec5a43a68d2f84937d786e7",
+            "kind": "blob",
+            "sha256": "825e7d65bd914a86cb56a6c45fba16f9ed5d64286806b1a01fa0e2e9b73b4b1b",
+            "bytes": 21821
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-08-cardiovascular.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "6ca6fd48ab762c86cc294f13649e7ee7b6fb43bf",
+            "kind": "blob",
+            "sha256": "acda908fdd3ba42f3a3678871c4a9ea395785b9e74ba019408ffc424162cd696",
+            "bytes": 21521
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-09-hepatopancreatobiliary.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "5b606c585412528849a62245bc865ff2a28d3221",
+            "kind": "blob",
+            "sha256": "906a2b5eb06324173fd122910445a783a6bd4f3008ce8cdfe785e272059a290d",
+            "bytes": 24511
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-09-outpatient-neurology.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "bd029270de69c346bdbd644b6b59b30e9bebd332",
+            "kind": "blob",
+            "sha256": "2d96f15448a6bbd78ff400b815e197233a1f6a27d2809da6421aa460333526f7",
+            "bytes": 24219
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-10-interventional-thoracic.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "e4ebb2b5545f3ac59d7067dccaed1d458f60c557",
+            "kind": "blob",
+            "sha256": "54d93d0b99f39b110ffab9fea9cbd1234b484bd02cd03a7ffb71988efd4bbdc8",
+            "bytes": 22708
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-10-pulmonary-sleep.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "1b04889bc612e8d83c74bd611fbb692d011ef735",
+            "kind": "blob",
+            "sha256": "1f125d297d62ceda7583c40232012297c5951b5d0c217b494d961ba238cca5c6",
+            "bytes": 23769
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-11-general-trauma-surgery.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "71ec2ebede9cd94948b8ead974cffdea689cbad2",
+            "kind": "blob",
+            "sha256": "d136c7a95be3007b297f50e7eeae00fefeb2d98faec8871a6e18c434578386f6",
+            "bytes": 23220
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-11-vascular-surgery.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "ddcc37f8372577ba6cee86d102e94722647a1058",
+            "kind": "blob",
+            "sha256": "df77b5ea155ab8ade67f9f0a0d0b6c98c960bdf95cc3ab5b96887881e83c8e3c",
+            "bytes": 20599
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-12-nephrology.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "db0a39f59c3569b114a0d48f7301cb11fc6e15d5",
+            "kind": "blob",
+            "sha256": "0b5636ef9c6f149528df7d80912fd5081acc18d6cf091679740d79346ccbafd7",
+            "bytes": 19292
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-12-urology.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "cb960ea6c1dedabcffae58993910095123f2d437",
+            "kind": "blob",
+            "sha256": "e599de7d040612b8a4666959341ca19e55339d2422d528b1ba76ac5d65a9943e",
+            "bytes": 20201
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-13-hematology.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "2bf7219fee2955571226acd305842acb2bea6039",
+            "kind": "blob",
+            "sha256": "d2efac299f6d0c3962939ecd92632708e70d0cdd17b4052dd7c65cacba301e2a",
+            "bytes": 17743
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-13-oncology.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "c218a57f97808817fa78b5d89e6ca548e06c3cf1",
+            "kind": "blob",
+            "sha256": "e0f7e9de03df4213ae5ed59746053a15303385a791a71315409c43e7bc923e13",
+            "bytes": 17494
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-14-hospital-medicine.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "c5101ba1b6201aa9136676397f51b83dc2bfbc13",
+            "kind": "blob",
+            "sha256": "b19baa2f1eee3be2c5195a5180b005f5a088816027aa8553688f05ead846f1e2",
+            "bytes": 21384
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-15-cardiovascular.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "73df5a5745bdaa525a9b5e04d2fcc958c416326f",
+            "kind": "blob",
+            "sha256": "c3ca2d09a27183a100be93398772313f85c7c9e455919bf81094a3a31ac2df5e",
+            "bytes": 21953
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-16-cerebrovascular.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "301266357d880f4419fe5e8676a18be8e28358e5",
+            "kind": "blob",
+            "sha256": "19d1ab583d2633d47a33175a91ec9acb2ffc3c84c5ae91157877fc096752b539",
+            "bytes": 23739
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-16-hepatopancreatobiliary.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "8d48b0a0bd6c95f17fd40740fa4ca6b05c786d50",
+            "kind": "blob",
+            "sha256": "5d723c8dcaca6b7066539c7dc7ecf036940540f6549648b53aa6313685b06a7c",
+            "bytes": 24422
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-17-interventional-thoracic.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "10dca63987e21f75a328aa036d9a39e04c46d6bc",
+            "kind": "blob",
+            "sha256": "fea528110beae2dca4525884a12da2bcfa544ad4cfe2110112c679b0c71842ca",
+            "bytes": 23338
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-17-pulmonary-sleep.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "65d2d39f8a074d8ad4e278ecad55db15d4e6bb86",
+            "kind": "blob",
+            "sha256": "61d44f1e19f6cfe2570501d0a5667ec26a40e492488910f74d298544b37105cb",
+            "bytes": 23018
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-18-general-trauma-surgery.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "96afce97f7acca98f32da618719bdc6a4cb6688a",
+            "kind": "blob",
+            "sha256": "212438336c9e0b3aeb4a2c0fe78371d2fa7ac5d903badb853c7c9c04c8c17497",
+            "bytes": 23667
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-18-vascular-surgery.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "eb4e96c014068d72c74f42c4a710603af884a7a9",
+            "kind": "blob",
+            "sha256": "bafdb9c4dfc1f746d3b19a9c2e32b0481684becb7c723ff1475da950659f1cbe",
+            "bytes": 21277
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-19-nephrology.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "fa7a02aaa2a9c991aa37e70dcede3a9b2998757e",
+            "kind": "blob",
+            "sha256": "66bf7d7467bd23b4b1eea38764e73cd1b3960b34504b8002c38b2aafa04c07d7",
+            "bytes": 20051
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-19-urology.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "fdf75d30ca8689c15061de5c96e6cf5db44804d4",
+            "kind": "blob",
+            "sha256": "2569448bdc243bf4ac1b0d5c8db777532977d5199da5c122c5d50adf91394849",
+            "bytes": 20241
+          }
+        },
+        {
+          "path": "dist/navigation-test/changelog.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "c49b2760f54e7247d0e598953e5764813137507f",
+            "kind": "blob",
+            "sha256": "e72c95353049fe7f72fdb0083c17189c0b6bfe8c83f2f85595a464d9026581a0",
+            "bytes": 1064
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "706dfad14b497b66477d535d510521016e059635",
+            "kind": "blob",
+            "sha256": "30782352c28f0984fbe2c2c6ec61a7fad4d9174252337ec264323361cdfba6a1",
+            "bytes": 1500
+          }
+        }
+      ]
     }
   ],
   "workflow_runs": [
@@ -34656,18 +34998,69 @@
       "triggering_actor": "rafireadisten"
     },
     {
+      "id": 50624466310,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "workflow_run",
+      "head_sha": "25ac069e1f2f6aa68192fbec73f203037a7d7705",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-20T12:21:39Z",
+      "run_started_at": "2026-12-20T12:21:39Z",
+      "updated_at": "2026-12-20T12:22:27Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50624466310",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
       "id": 50624466334,
       "run_attempt": 1,
       "name": "Deploy static content to Pages",
       "event": "workflow_run",
       "head_sha": "25ac069e1f2f6aa68192fbec73f203037a7d7705",
       "head_branch": "main",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-20T12:21:39Z",
       "run_started_at": "2026-12-20T12:21:39Z",
-      "updated_at": "2026-12-20T12:21:48Z",
+      "updated_at": "2026-12-20T12:22:46Z",
       "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50624466334",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50625508207,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "d0be91fc14c7208151d14bbacf2871fdd9319c4a",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T12:31:45Z",
+      "run_started_at": "2026-12-20T12:31:45Z",
+      "updated_at": "2026-12-20T12:31:54Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50625508207",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 50625508258,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "push",
+      "head_sha": "d0be91fc14c7208151d14bbacf2871fdd9319c4a",
+      "head_branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-20T12:31:45Z",
+      "run_started_at": "2026-12-20T12:31:45Z",
+      "updated_at": "2026-12-20T12:31:53Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/50625508258",
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
@@ -34994,7 +35387,8 @@
     "f74fd33257c52cf2e9fcec2db2176af660a5613c",
     "28e6123e60321b12d88e3c3047116683c0e1f668",
     "1569466d51bb018566c9b41599a919effad1eeaa",
-    "25ac069e1f2f6aa68192fbec73f203037a7d7705"
+    "25ac069e1f2f6aa68192fbec73f203037a7d7705",
+    "d0be91fc14c7208151d14bbacf2871fdd9319c4a"
   ],
   "branch_heads": {
     "am-voice-development": "d040f4f0123bc383a49c2d816999034f094a26ca",
@@ -35006,7 +35400,7 @@
     "feature/specialty-weekly-calendar": "e9b6138ca48c214f19d1c6a8a244d57e7ebb1214",
     "fix/compact-radio-regression-checks": "c1b3aec367dff06c721ee0f1cc2d913248048e8f",
     "improve-independent-volume-controls-20261218": "69e1c851c2783839310ea5b7c45c117ff5362181",
-    "main": "25ac069e1f2f6aa68192fbec73f203037a7d7705",
+    "main": "d0be91fc14c7208151d14bbacf2871fdd9319c4a",
     "qa/commit-and-workflow-ledger": "e40da3099aa47be8e7cda3850278f599f30271c4",
     "ui/compact-dual-players-2026-12-18": "4ce6488720517630e68eb0235bbb087bb27abe31"
   },
