@@ -52,13 +52,15 @@ def load_jobs(root):
             print("HOLD — exceeds 15-minute script budget:", ident)
             continue
         jobs.append((item,script+"\n\n"+REFERENCE_CLOSE))
+    if queue.get("pilot_authorized") is not True or len(jobs) > 6 or sum(len(script) for _,script in jobs) > 90000:
+        raise ValueError("Six-edition pilot authorization or character cap failed")
     return jobs
 
 def inspect_audio(target):
     validate_mp3(target)
     seconds = mp3_duration(target)
-    if not 0 < seconds <= 960 or target.stat().st_size == 0:
-        raise ValueError("Empty or overlong audio")
+    if not 0 < seconds <= 1800 or target.stat().st_size == 0:
+        raise ValueError("Empty or grossly overlong audio")
     p = subprocess.run(["ffmpeg","-nostdin","-i",str(target),"-af","volumedetect","-f","null","-"],capture_output=True,text=True,check=True)
     m = re.search(r"max_volume:\s*(-?[\d.]+|-\s*inf)\s*dB",p.stderr)
     if not m or "inf" in m.group(1) or float(m.group(1)) < -50:
@@ -85,6 +87,8 @@ def record(item,script,fp,target,provider,duration):
 def run(root=ROOT,check_only=False,primary_enabled=True,backup_enabled=True,synth=generate):
     jobs=load_jobs(root)
     print("Eligible scripts:",len(jobs))
+    if check_only and len(jobs) != 6:
+        raise ValueError("Expected exactly six eligible pilot scripts")
     if check_only or not jobs:
         return
     out=root/"dist/audio"
