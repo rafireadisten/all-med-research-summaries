@@ -8,9 +8,9 @@
   <meta property="og:description" content="Search clinical evidence briefs and publication reviews, with PICO-T summaries and original sources.">
   <meta name="theme-color" content="#101212">
   <title>All Medicine: Open Medicine Publication Reviews</title>
-  <link rel="stylesheet" href="styles.css?v=compact-players-1">
+  <link rel="stylesheet" href="styles.css?v=nav08">
   <script src="briefs.js?v=1861d8573f27" defer></script>
-  <script src="site.js?v=playlists-nav-2" defer></script>
+  <script src="site.js?v=nav08" defer></script>
   <script src="briefs-app.js?v=in-depth-1" defer></script>
   <script type="module" src="artwork.js?v=regional-scenery-1"></script>
   <style>
@@ -23,7 +23,7 @@
   <header class="site-header" id="top">
     <div class="page-width header-inner">
       <button class="brand" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-menu">All Medicine</button>
-      <div style="display:flex;align-items:center;gap:1rem"><a class="header-link" href="playlists.html">Playlists</a><a class="header-link" href="prototype/">Prototype</a><a class="header-link" href="how.html">How</a></div>
+      <a class="header-link" href="today.html">Today</a>
     </div>
   </header>
 
@@ -32,21 +32,7 @@
       <h2 id="site-menu-title">All Medicine</h2>
       <button class="dialog-close" type="button" aria-label="Close menu" autofocus>Close</button>
     </div>
-    <nav aria-label="All Medicine menu">
-      <a href="#top">Home</a>
-      <a href="#daily-audio">Audio</a>
-      <a href="playlists.html">Playlists</a>
-      <a href="backup.html">Backup</a>
-      <a href="prototype/">Prototype</a>
-      <a href="texts.html">Texts</a>
-      <a href="monthly.html">Monthly</a>
-      <a href="in-depth/">In Depth</a>
-      <a href="archive.html">Archive</a>
-      <a href="how.html">How</a>
-      <a href="join.html">Join</a>
-      <a href="join.html#contact">Contact</a>
-      <a href="about.html">About</a>
-    </nav>
+    <nav aria-label="All Medicine menu"><div class="am-nav-group"><a class="am-nav-primary" href="index.html" aria-current="page">HOME</a></div><div class="am-nav-group"><a class="am-nav-primary" href="today.html">TODAY</a></div><div class="am-nav-group"><a class="am-nav-primary" href="recently.html">RECENTLY</a></div><div class="am-nav-group"><a class="am-nav-primary" href="listen.html">LISTEN</a><details><summary>Browse listen</summary><a href="listen.html#daily">DAILY AUDIO</a><a href="listen.html#daily">Today's Audio</a><a href="listen.html#depth">Today's In-Depth</a><a href="listen.html#weekly">Weekly Playlist</a><a href="playlists.html">Entire Playlist</a><a href="listen.html#specialty">Specialty Weekly</a><a href="monthly.html">Monthly Review</a><a href="prototype/music.html">Music Library</a><a href="archive.html">Archive</a></details></div><div class="am-nav-group"><a class="am-nav-primary" href="read.html">READ</a><details><summary>Browse read</summary><a href="read.html#daily">Daily Text</a><a href="read.html#weekly">Weekly Publications</a><a href="texts.html">Entire Publication Collection</a><a href="read.html#specialty">Specialty Weekly</a><a href="navigation-test/monthly-text.html">Monthly Review</a><a href="archive.html">Archive</a></details></div><div class="am-nav-group"><a class="am-nav-primary" href="view.html">VIEW</a><details><summary>Browse view</summary><a href="navigation-test/in-progress.html">In Progress</a><a href="prototype/">Prototype</a><a href="archive.html">Archive</a></details></div><div class="am-nav-group"><a class="am-nav-primary" href="discover.html">DISCOVER</a><details><summary>Browse discover</summary><a href="navigation-test/theoretical-cures.html">Theoretical Cures (in progress)</a><a href="in-depth/">In-Depth</a><a href="navigation-test/foundational-knowledge.html">Foundational Knowledge (in progress)</a><a href="archive.html">Archive</a></details></div><div class="am-nav-group"><a class="am-nav-primary" href="about.html">ABOUT</a><details><summary>Browse about</summary><a href="about.html">About</a><a href="how.html">How</a><a href="navigation-test/changelog.html">Change Log</a><a href="join.html">Join</a><a href="navigation-test/developer.html">Developer</a></details></div></nav>
   </dialog>
 
   <main class="page-width">
@@ -56,7 +42,7 @@
         <h1 id="home-title">Family medicine <span>evidence briefs</span></h1>
         <p class="hero-description">Research and guideline updates for primary care, with practical takeaways, study limitations, and links to the original publications.</p>
         <div class="hero-actions">
-          <a class="hero-brief-link" href="#daily-audio">Today’s audio and written briefs</a>
+          <a class="hero-brief-link" href="today.html">Today’s audio and written briefs</a>
           <a class="hero-brief-link" href="in-depth/">In Depth research reviews</a>
         </div>
       </div>
@@ -99,19 +85,7 @@
 
   </main>
 
-  <nav class="bottom-nav" aria-label="Site navigation">
-    <a href="#top" aria-current="location">Home</a>
-    <a href="#daily-audio">Audio</a>
-    <a href="playlists.html">Playlists</a>
-      <a href="backup.html">Backup</a>
-    <a href="texts.html">Texts</a>
-    <a href="archive.html">Archive</a>
-    <a href="join.html">Join</a>
-    <a href="how.html">How</a>
-    <a href="about.html">About</a>
-    <a href="prototype/">Prototype</a>
-      <a href="in-depth/">In Depth</a>
-    </nav>
+  <nav class="bottom-nav" aria-label="Site navigation"><a href="index.html" aria-current="page">HOME</a><a href="today.html">TODAY</a><a href="recently.html">RECENTLY</a><a href="listen.html">LISTEN</a><a href="read.html">READ</a><a href="view.html">VIEW</a><a href="discover.html">DISCOVER</a><a href="about.html">ABOUT</a></nav>
 <script src="background-player.js?v=2"></script>
 </body>
 </html>

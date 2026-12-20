@@ -763,3 +763,16 @@ audio[controls] {
   .audio-controls audio[controls] { flex-basis: 100%; }
   .audio-controls a[download] { padding-inline: 0; }
 }
+
+/* All Medicine navigation v0.8 */
+.bottom-nav a {font-weight:400;white-space:nowrap;background:transparent;}
+.bottom-nav a:hover {background:transparent;color:var(--accent);}
+.site-menu .am-nav-group {width:100%;}
+.site-menu .am-nav-primary {font-size:1rem;letter-spacing:.035em;}
+.site-menu a[aria-current="page"] {color:var(--accent);}
+.site-menu details {padding-left:1rem;margin-bottom:.4rem;}
+.site-menu summary {color:var(--muted);font-size:.82rem;cursor:pointer;}
+.site-menu details a {font-size:.92rem;min-height:2.2rem;}
+.am-landing main {padding-bottom:10rem;}
+.am-landing section audio {display:block;width:min(100%,42rem);margin:.75rem 0;}
+.am-landing section p {margin:.65rem 0;}

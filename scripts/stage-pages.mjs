@@ -115,3 +115,26 @@ function installBackgroundPlayer(dir) {
   }
 }
 installBackgroundPlayer(releaseDir);
+
+// Shared navigation for standard legacy pages, leaving their content and player scripts intact.
+const amCategories = ["HOME","TODAY","RECENTLY","LISTEN","READ","VIEW","DISCOVER","ABOUT"];
+const amPaths = ["index.html","today.html","recently.html","listen.html","read.html","view.html","discover.html","about.html"];
+const amSubs = {"LISTEN":[["DAILY AUDIO","listen.html#daily"],["Today's Audio","listen.html#daily"],["Today's In-Depth","listen.html#depth"],["Weekly Playlist","listen.html#weekly"],["Entire Playlist","playlists.html"],["Specialty Weekly","listen.html#specialty"],["Monthly Review","monthly.html"],["Music Library","prototype/music.html"],["Archive","archive.html"]],"READ":[["Daily Text","read.html#daily"],["Weekly Publications","read.html#weekly"],["Entire Publication Collection","texts.html"],["Specialty Weekly","read.html#specialty"],["Monthly Review","navigation-test/monthly-text.html"],["Archive","archive.html"]],"VIEW":[["In Progress","navigation-test/in-progress.html"],["Prototype","prototype/"],["Archive","archive.html"]],"DISCOVER":[["Theoretical Cures (in progress)","navigation-test/theoretical-cures.html"],["In-Depth","in-depth/"],["Foundational Knowledge (in progress)","navigation-test/foundational-knowledge.html"],["Archive","archive.html"]],"ABOUT":[["About","about.html"],["How","how.html"],["Change Log","navigation-test/changelog.html"],["Join","join.html"],["Developer","navigation-test/developer.html"]]};
+function installNavigation(dir) {
+ for (const entry of readdirSync(dir,{withFileTypes:true})) {
+  const file=path.join(dir,entry.name);
+  if(entry.isDirectory()){if(entry.name!=="prototype")installNavigation(file);continue;}
+  if(!entry.name.endsWith(".html"))continue;
+  let html=readFileSync(file,"utf8");
+  if(!html.includes('aria-label="All Medicine menu"')&&!html.includes('aria-label="Site navigation"'))continue;
+  const prefix=path.relative(path.dirname(file),releaseDir).split(path.sep).join("/")||".";
+  const relative=path.relative(releaseDir,file).split(path.sep).join("/");
+  const active=amPaths.indexOf(relative);
+  const link=(label,p,i)=>'<a href="'+prefix+'/'+p+'"'+(i===active&&i>=0?' aria-current="page"':'')+'>'+label+'</a>';
+  const footer=amCategories.map((c,i)=>link(c,amPaths[i],i)).join("");
+  const drawer=amCategories.map((c,i)=>'<div class="am-nav-group">'+link(c,amPaths[i],i)+(amSubs[c]?'<details><summary>Browse '+c.toLowerCase()+'</summary>'+amSubs[c].map(([t,p])=>link(t,p,-1)).join("")+'</details>':'')+'</div>').join("");
+  html=html.replace(/(<nav\b[^>]*aria-label="All Medicine menu"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+drawer+b).replace(/(<nav\b[^>]*aria-label="Site navigation"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+footer+b).replace(/site\.js(?:\?[^"']*)?/g,"site.js?v=nav08").replace(/styles\.css(?:\?[^"']*)?/g,"styles.css?v=nav08");
+  writeFileSync(file,html);
+ }
+}
+installNavigation(releaseDir);
