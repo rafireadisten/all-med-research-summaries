@@ -7,6 +7,44 @@ const DEPTS = {
  colorectal:["Colorectal Surgery","Colorectal Surgery"], pulmonary:["Pulmonary / Thoracic","Pulmonary Medicine & Thoracic Surgery"],
  surgery:["Vascular / General Surgery","Vascular Surgery, General Surgery & Surgical Critical Care"], renal:["Nephrology / Urology","Nephrology & Urology"], oncology:["Hematology / Oncology","Hematology & Oncology"]
 };
+// The calendar groups scheduling slots; the archive lists the actual disciplines.
+const TRACKS = {
+ "general-medicine":"General Medicine",
+ "hospital-medicine":"Hospital and Acute Care",
+ cardiovascular:"Cardiovascular Medicine and Surgery",
+ "outpatient-neurology":"Office Neurology",
+ cerebrovascular:"Neurovascular Medicine and Cerebrovascular Surgery",
+ "general-gi":"General Gastroenterology",
+ hepatopancreatobiliary:"Hepatopancreatobiliary Medicine and Surgery",
+ "colorectal-surgery":"Colorectal Surgery",
+ "pulmonary-sleep":"Pulmonary and Sleep Medicine",
+ "interventional-thoracic":"Interventional Pulmonology and Thoracic Surgery",
+ "vascular-surgery":"Vascular Surgery",
+ "general-trauma-surgery":"General, Trauma and Surgical Critical Care",
+ nephrology:"Nephrology",
+ urology:"Urology",
+ hematology:"Hematology",
+ oncology:"Oncology"
+};
+function writtenSpecialtyGroups(entries,resolveWritten){
+ const groups=new Map();
+ for(const entry of entries){
+  if(!entry.w)continue;
+  const url=resolveWritten(entry.w);if(!url)continue;
+  const slug=entry.id.match(/^(?:departmental|department|specialty|am-ser)-\d{4}-\d{2}-\d{2}-(.+)$/i)?.[1];
+  const named=Object.keys(TRACKS).find(k=>TRACKS[k].toLowerCase()===String(entry.w.department||"").toLowerCase());
+  const exact=[entry.w.track_id,slug,named].find(k=>Object.hasOwn(TRACKS,k));
+  const key=exact||(Object.hasOwn(DEPTS,entry.dept)?"group-"+entry.dept:"other");
+  if(!groups.has(key))groups.set(key,{key,label:TRACKS[exact]||DEPTS[entry.dept]?.[1]||"Other specialty reviews",reviews:[]});
+  groups.get(key).reviews.push({...entry,url});
+ }
+ const order=[...Object.keys(TRACKS),...Object.keys(DEPTS).map(k=>"group-"+k),"other"];
+ return order.filter(k=>groups.has(k)).map(k=>{
+  const group=groups.get(k);
+  group.reviews.sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title)||a.id.localeCompare(b.id));
+  return group;
+ });
+}
 const localDrafts=new Set(["2026-12-09-office-neurology","2026-12-09-hpb","2026-12-16-neurovascular","2026-12-16-hpb"]);
 const iso=d=>d.toISOString().slice(0,10);
 const dateOf=s=>new Date(s+"T12:00:00Z");
@@ -71,6 +109,38 @@ function safePath(r){if(!r?.file||/hold|pending|unpublished/i.test(r.publication
 function usable(s){return s.items.some(r=>mode==="read"?safePath(r.w):safePath(r.p)||safePath(r.b))}
 function state(s){if(usable(s))return mode==="read"?"Read":"Listen";if(loading)return "Checking…";if(localDrafts.has(s.key))return "Local draft · not released";if(failed)return "Index unavailable";return "Pending"}
 function anchor(parent,label,href){const a=make("a",label,parent);a.href=href;return a}
+function openWrittenSpecialty(){
+ const hash=location.hash.slice(1);
+ if(!/^specialty-section-[a-z-]+$/.test(hash))return;
+ const entry=$(hash);
+ if(entry?.tagName==="DETAILS"){
+  entry.open=true;
+  requestAnimationFrame(()=>entry.scrollIntoView({block:"start"}));
+ }
+}
+function showWrittenDirectory(){
+ const sections=$("ser-specialty-sections");
+ if(!Array.isArray(window.BRIEFS)){
+  $("ser-directory-summary").textContent="The written review index is unavailable.";
+  return;
+ }
+ const groups=writtenSpecialtyGroups(indexedRows(window.BRIEFS,{},{}),safePath);
+ const count=groups.reduce((n,g)=>n+g.reviews.length,0);
+ $("ser-directory-summary").textContent=count?count+" written reviews across "+groups.length+" specialty sections. Newest first within each section.":"No published written specialty reviews are indexed yet.";
+ for(const group of groups){
+  const box=make("details","",sections);box.id="specialty-section-"+group.key;
+  make("summary",group.label+" ("+group.reviews.length+")",box);
+  const list=make("ul","",box);
+  for(const review of group.reviews){
+   const date=fmt(review.date,{month:"long",day:"numeric",year:"numeric"});
+   const li=make("li","",list);
+   const l=anchor(li,date,review.url);
+   l.setAttribute("aria-label","Read "+group.label+" review for "+date);
+  }
+ }
+ openWrittenSpecialty();
+ addEventListener("hashchange",openWrittenSpecialty);
+}
 function detail(s,focus=false){
  selected=s.key;document.querySelectorAll(".ser-slot").forEach(a=>{if(a.dataset.key===selected)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")});
  const panel=$("ser-detail");panel.replaceChildren();
@@ -124,4 +194,5 @@ $("ser-current").onclick=()=>{end=latest;selected="";history.replaceState(null,"
 $("ser-mode").textContent=mode==="read"?"Switch to audio":"Switch to text only";$("ser-mode").href=mode==="read"?"specialty-weekly.html":"specialty-weekly.html?mode=read";
 if(mode==="read")document.body.classList.add("ser-read");
 draw();
+showWrittenDirectory();
 Promise.all([readIndex("audio/index.json"),readIndex("audio/backup-index.json")]).then(([p,b])=>{if(!Array.isArray(window.BRIEFS))failed=true;rows=indexedRows(Array.isArray(window.BRIEFS)?window.BRIEFS:[],p,b);loading=false;draw()});
