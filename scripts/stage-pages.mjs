@@ -98,19 +98,27 @@ if (existsSync(incomingMusic)) {
 }
 
 // Standard Background Music Player on every published HTML page except its own iframe.
-// Also covers future generated chapter and monthly pages.
+// Include the player and radio content in the version used by shared embeds.
+const backgroundVersion = createHash("sha256")
+  .update(readFileSync(path.join(releaseDir, "background-player.js")))
+  .update(readFileSync(path.join(prototypeDir, "radio.html")))
+  .digest("hex").slice(0, 12);
 function installBackgroundPlayer(dir) {
   for (const item of readdirSync(dir, { withFileTypes: true })) {
     const file = path.join(dir, item.name);
     if (item.isDirectory()) { installBackgroundPlayer(file); continue; }
     if (!item.name.endsWith(".html") || file === path.join(releaseDir, "prototype", "radio.html")) continue;
     const html = readFileSync(file, "utf8");
-    if (/<script\b[^>]*src=["'][^"']*background-player\.js(?:\?[^"']*)?["']/i.test(html)) continue;
+    const backgroundSrc = /(<script\b[^>]*\bsrc=["'][^"']*background-player\.js)(?:\?[^"']*)?(["'])/gi;
+    if (backgroundSrc.test(html)) {
+      writeFileSync(file, html.replace(backgroundSrc, `$1?v=${backgroundVersion}$2`));
+      continue;
+    }
     const baseHref = html.match(/<base\b[^>]*href=["']([^"']+)["']/i)?.[1];
     const baseDir = baseHref ? path.resolve(path.dirname(file), baseHref) : path.dirname(file);
     const scriptPath = path.relative(baseDir, path.join(releaseDir, "background-player.js")).split(path.sep).join("/");
     if (!/<\/body>/i.test(html)) throw new Error("Missing body close: " + file);
-    writeFileSync(file, html.replace(/<\/body>/i, '<script src="' + scriptPath + '?v=2"></script>\n</body>'));
+    writeFileSync(file, html.replace(/<\/body>/i, '<script src="' + scriptPath + '?v=' + backgroundVersion + '"></script>\n</body>'));
   }
 }
 installBackgroundPlayer(releaseDir);
