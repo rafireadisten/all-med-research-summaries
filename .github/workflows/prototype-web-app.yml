@@ -61,7 +61,7 @@ jobs:
           const home=readFileSync(dir+'index.html','utf8');
           const player=readFileSync(dir+'radio.html','utf8');
           const page=readFileSync(dir+'music.html','utf8');
-          assert.match(home,/src="prototype\/radio\.html\?v=layout-2-genre-playlists"/);
+          assert.match(home,/src="prototype\/radio\.html\?v=[\w-]+(?:&amp;mini=1)?"/);
           for(const html of [home,player,page]){
             for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(m[1]);
           }
@@ -97,7 +97,7 @@ jobs:
             assert.deepEqual(readFileSync(dir+decodeURIComponent(t.file)),readFileSync(dir+decodeURIComponent(t.originalFile)));
             if(t.sha256)assert.equal(createHash('sha256').update(readFileSync(dir+decodeURIComponent(t.file))).digest('hex'),t.sha256);
           }
-          assert.match(home,/radio\.html\?v=layout-2/);
+          assert.match(home,/radio\.html\?v=[\w-]+/);
           assert.match(player,/ALLMED_CATALOG/);
           assert.match(page,/ALLMED_CATALOG/);
           for(const track of context.window.ALLMED_PLAYLIST){

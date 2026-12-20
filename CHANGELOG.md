@@ -1,5 +1,12 @@
 # All Medicine — Change log
 
+## 2026-12-20 — Specialty Weekly calendar
+
+- Added a rolling 14-day departmental calendar, audio and text modes, and a navigable site map.
+- Connected home, Listen, Read, Recently, shared release navigation and prototype entry points. Existing publication gates and background player remain unchanged.
+- Owner approved the test design and authorized production deployment. Live deployment verification is separate from merge status.
+
+
 ## 2026-12-18 — Monthly audio metadata regression repair
 
 - Restored the verified December monthly narration duration and monthly-composite mode after a later no-op audio run removed those fields from the audio index.

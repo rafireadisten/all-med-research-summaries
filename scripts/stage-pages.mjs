@@ -40,8 +40,8 @@ const releaseAudio = Object.fromEntries(Object.entries(recorded).flatMap(([id, i
     && item.verification?.source_access && item.verification?.reviewer
     && Array.isArray(item.verification.references);
   if (!writtenIds.has(id) && !draft) return [];
-  const { date, type, title, department, specialty } = source.brief;
-  return [[id, { ...item, date, type, title, department, specialty }]];
+  const { date, type, title, department, specialty, department_id } = source.brief;
+  return [[id, { ...item, date, type, title, department, specialty, department_id }]];
 }));
 const backupIndexPath = path.join(releaseDir, "audio", "backup-index.json");
 const backups = existsSync(backupIndexPath) ? JSON.parse(readFileSync(backupIndexPath, "utf8")) : {};
@@ -52,8 +52,8 @@ const releaseBackups = Object.fromEntries(Object.entries(backups).flatMap(([id, 
       !/^audio\/[\w-]+-fallback-[a-f0-9]{16}\.mp3$/.test(item.file) ||
       !existsSync(path.join(releaseDir, item.file)) ||
       createHash("sha256").update(readFileSync(path.join(releaseDir, item.file))).digest("hex") !== item.audio_sha256) return [];
-  const { date, type, title, department, specialty, file: written } = source.brief;
-  return [[id, { ...item, date, type, title, department, specialty, written }]];
+  const { date, type, title, department, specialty, department_id, file: written } = source.brief;
+  return [[id, { ...item, date, type, title, department, specialty, department_id, written }]];
 }));
 writeFileSync(backupIndexPath, JSON.stringify(releaseBackups, null, 2) + "\n");
 const releasedPaths = new Set([...Object.values(releaseAudio), ...Object.values(releaseBackups)].map(item => item.file));
@@ -66,7 +66,7 @@ writeFileSync(audioIndexPath, JSON.stringify(releaseAudio, null, 2) + "\n");
 // Version the filtered index so caches cannot serve the unchecked archive list.
 const index = readFileSync(path.join(releaseDir, "briefs.js"));
 const fingerprint = createHash("sha256").update(index).digest("hex").slice(0, 12);
-for (const page of ["index.html", "archive.html", "texts.html", "prototype/index.html", "listen.html", "read.html", "recently.html", "today.html"].filter(page => existsSync(path.join(releaseDir, page)))) {
+for (const page of ["index.html", "archive.html", "texts.html", "prototype/index.html", "listen.html", "read.html", "recently.html", "today.html", "specialty-weekly.html"].filter(page => existsSync(path.join(releaseDir, page)))) {
   const htmlFile = path.join(releaseDir, page);
   writeFileSync(htmlFile, readFileSync(htmlFile, "utf8").replace(/src="briefs\.js(?:\?v=[\w-]+)?"/, `src="briefs.js?v=${fingerprint}"`));
 }
@@ -118,7 +118,7 @@ installBackgroundPlayer(releaseDir);
 // Shared navigation for standard legacy pages, leaving their content and player scripts intact.
 const amCategories = ["HOME","TODAY","RECENTLY","LISTEN","READ","VIEW","DISCOVER","ABOUT"];
 const amPaths = ["index.html","today.html","recently.html","listen.html","read.html","view.html","discover.html","about.html"];
-const amSubs = {"LISTEN":[["DAILY AUDIO","listen.html#daily"],["Today's Audio","listen.html#daily"],["Today's In-Depth","listen.html#depth"],["Weekly Playlist","listen.html#weekly"],["Entire Playlist","playlists.html"],["Specialty Weekly","listen.html#specialty"],["Monthly Review","monthly.html"],["Music Library","prototype/music.html"],["Archive","archive.html"]],"READ":[["Daily Text","read.html#daily"],["Weekly Publications","read.html#weekly"],["Entire Publication Collection","texts.html"],["Specialty Weekly","read.html#specialty"],["Monthly Review","navigation-test/monthly-text.html"],["Archive","archive.html"]],"VIEW":[["In Progress","navigation-test/in-progress.html"],["Prototype","prototype/"],["Archive","archive.html"]],"DISCOVER":[["Theoretical Cures (in progress)","navigation-test/theoretical-cures.html"],["In-Depth","in-depth/"],["Foundational Knowledge (in progress)","navigation-test/foundational-knowledge.html"],["Archive","archive.html"]],"ABOUT":[["About","about.html"],["How","how.html"],["Change Log","navigation-test/changelog.html"],["Join","join.html"],["Developer","navigation-test/developer.html"]]};
+const amSubs = {"LISTEN":[["DAILY AUDIO","listen.html#daily"],["Today's Audio","listen.html#daily"],["Today's In-Depth","listen.html#depth"],["Weekly Playlist","listen.html#weekly"],["Entire Playlist","playlists.html"],["Specialty Weekly","specialty-weekly.html"],["Monthly Review","monthly.html"],["Music Library","prototype/music.html"],["Archive","archive.html"]],"READ":[["Daily Text","read.html#daily"],["Weekly Publications","read.html#weekly"],["Entire Publication Collection","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Review","navigation-test/monthly-text.html"],["Archive","archive.html"]],"VIEW":[["In Progress","navigation-test/in-progress.html"],["Prototype","prototype/"],["Archive","archive.html"]],"DISCOVER":[["Theoretical Cures (in progress)","navigation-test/theoretical-cures.html"],["In-Depth","in-depth/"],["Foundational Knowledge (in progress)","navigation-test/foundational-knowledge.html"],["Archive","archive.html"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Change Log","navigation-test/changelog.html"],["Join","join.html"],["Developer","navigation-test/developer.html"]]};
 function installNavigation(dir) {
  for (const entry of readdirSync(dir,{withFileTypes:true})) {
   const file=path.join(dir,entry.name);
@@ -128,7 +128,7 @@ function installNavigation(dir) {
   if(!html.includes('aria-label="All Medicine menu"')&&!html.includes('aria-label="Site navigation"'))continue;
   const prefix=path.relative(path.dirname(file),releaseDir).split(path.sep).join("/")||".";
   const relative=path.relative(releaseDir,file).split(path.sep).join("/");
-  const active=amPaths.indexOf(relative);
+  const active=relative==="specialty-weekly.html"?amCategories.indexOf("LISTEN"):amPaths.indexOf(relative);
   const link=(label,p,i)=>'<a href="'+prefix+'/'+p+'"'+(i===active&&i>=0?' aria-current="page"':'')+'>'+label+'</a>';
   const footer=amCategories.map((c,i)=>link(c,amPaths[i],i)).join("");
   const drawer=amCategories.map((c,i)=>'<div class="am-nav-group">'+link(c,amPaths[i],i)+(amSubs[c]?'<details><summary>Browse '+c.toLowerCase()+'</summary>'+amSubs[c].map(([t,p])=>link(t,p,-1)).join("")+'</details>':'')+'</div>').join("");
@@ -142,4 +142,13 @@ const landingVersion = createHash("sha256").update(readFileSync(path.join(releas
 for(const page of ["listen.html","read.html","recently.html","today.html","view.html","discover.html"]) {
  const file=path.join(releaseDir,page); if(!existsSync(file))continue;
  writeFileSync(file,readFileSync(file,"utf8").replace(/src="am-landing\.js(?:\?[^"]*)?"/g,`src="am-landing.js?v=${landingVersion}"`));
+}
+
+// Version specialty calendar assets and verify shared public navigation targets.
+const specialtyPage = path.join(releaseDir,"specialty-weekly.html");
+const specialtyVersion = createHash("sha256").update(readFileSync(path.join(releaseDir,"specialty-weekly.js"))).update(readFileSync(path.join(releaseDir,"specialty-weekly.css"))).digest("hex").slice(0,12);
+writeFileSync(specialtyPage,readFileSync(specialtyPage,"utf8").replace(/(specialty-weekly\.(?:js|css))(?:\?[^"]*)?"/g, "$1?v="+specialtyVersion+'"'));
+for(const p of ["index.html","listen.html","read.html","recently.html","site-map.html","specialty-weekly.html"]) {
+ const html=readFileSync(path.join(releaseDir,p),"utf8");
+ for(const target of ["specialty-weekly.html","specialty-weekly.html?mode=read"]) if(!html.includes('href="./'+target+'"')) throw new Error("Missing shared specialty navigation on "+p+": "+target);
 }
