@@ -1,0 +1,1488 @@
+{
+  "publicationStatus": "pending individual source and license verification; not a live rotation manifest",
+  "project": "All Medicine",
+  "retainVideos": true,
+  "artwork": [
+    {
+      "id": 0,
+      "name": "Autumn on the Hudson River",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/cropsey-hudson.webp",
+      "source": ""
+    },
+    {
+      "id": 1,
+      "name": "Study for Catskill Creek",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/cole-catskill-creek.webp",
+      "source": ""
+    },
+    {
+      "id": 2,
+      "name": "View on the Hudson in Autumn",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/doughty-hudson-autumn.webp",
+      "source": ""
+    },
+    {
+      "id": 3,
+      "name": "Storm King Mountain",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/storm-king-breakneck.webp",
+      "source": ""
+    },
+    {
+      "id": 4,
+      "name": "Tunnel View Yosemite",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/yosemite-tunnel-view.webp",
+      "source": ""
+    },
+    {
+      "id": 5,
+      "name": "Western bank of Hudson River",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/hudson-west-bank.webp",
+      "source": ""
+    },
+    {
+      "id": 6,
+      "name": "Among the Sierra Nevada",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/bierstadt-sierra-nevada.webp",
+      "source": ""
+    },
+    {
+      "id": 7,
+      "name": "Catskill Early Autumn",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/cole-early-autumn.webp",
+      "source": ""
+    },
+    {
+      "id": 8,
+      "name": "Lauterbrunnen Valley",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/lauterbrunnen-valley.webp",
+      "source": ""
+    },
+    {
+      "id": 9,
+      "name": "Valles Marineris Mars",
+      "group": "Existing core",
+      "existing": true,
+      "keep": false,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/mars-valles-marineris.webp",
+      "source": ""
+    },
+    {
+      "id": 10,
+      "name": "Cold Spring Waterfront",
+      "group": "Existing core",
+      "existing": true,
+      "keep": false,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/cold-spring-waterfront.webp",
+      "source": ""
+    },
+    {
+      "id": 11,
+      "name": "Wadi Rum",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/wadi-rum.webp",
+      "source": ""
+    },
+    {
+      "id": 12,
+      "name": "Sacred Valley Peru",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/peru-sacred-valley.webp",
+      "source": ""
+    },
+    {
+      "id": 13,
+      "name": "Hudson River Scene Kensett",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/kensett-hudson-river.webp",
+      "source": ""
+    },
+    {
+      "id": 14,
+      "name": "Hunza Valley",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/hunza-valley.webp",
+      "source": ""
+    },
+    {
+      "id": 15,
+      "name": "Tarantula Nebula",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/webb-tarantula-nebula.webp",
+      "source": ""
+    },
+    {
+      "id": 16,
+      "name": "Douro Valley",
+      "group": "Existing core",
+      "existing": true,
+      "keep": true,
+      "url": "https://rafireadisten.github.io/all-med-research-summaries/assets/douro-valley.webp",
+      "source": ""
+    },
+    {
+      "id": 17,
+      "name": "Great Falls from above",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maryland_-_Great_Falls_-_NARA_-_23941085_(cropped).jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Maryland_-_Great_Falls_-_NARA_-_23941085_(cropped).jpg"
+    },
+    {
+      "id": 18,
+      "name": "Olmsted Island rapids",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ViewfromOlmstedIslandSouthFootBridge.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:ViewfromOlmstedIslandSouthFootBridge.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Great Falls panorama",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Potomac_Great_Falls_panorama_(from_Maryland).jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Potomac_Great_Falls_panorama_(from_Maryland).jpg"
+    },
+    {
+      "id": 20,
+      "name": "Hains Point",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": false,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hains_Point_seen_from_across_the_Channel.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Hains_Point_seen_from_across_the_Channel.jpg"
+    },
+    {
+      "id": 21,
+      "name": "East Potomac Park 1935",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EastPotomacParkAerial1935.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:EastPotomacParkAerial1935.jpg"
+    },
+    {
+      "id": 22,
+      "name": "Cascades at Great Falls",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Falls_timelapse.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Falls_timelapse.jpg"
+    },
+    {
+      "id": 23,
+      "name": "Great Falls rock ledges",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_falls_wide.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_falls_wide.jpg"
+    },
+    {
+      "id": 24,
+      "name": "Boathouse Row",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": false,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boathouse_Row-wide.JPG?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Boathouse_Row-wide.JPG"
+    },
+    {
+      "id": 25,
+      "name": "Boathouse Row at night",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A358%2C_Philadelphia%2C_Pennsylvania%2C_USA%2C_Boathouse_Row_at_night%2C_2009.JPG?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:A358%2C_Philadelphia%2C_Pennsylvania%2C_USA%2C_Boathouse_Row_at_night%2C_2009.JPG"
+    },
+    {
+      "id": 26,
+      "name": "Lake Carnegie and Cleveland Tower",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carnegie_Lake_filtered.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Carnegie_Lake_filtered.jpg"
+    },
+    {
+      "id": 27,
+      "name": "Princeton Battlefield",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Princeton_Battlefield_State_Park_(Princeton%2C_NJ).JPG?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Princeton_Battlefield_State_Park_(Princeton%2C_NJ).JPG"
+    },
+    {
+      "id": 28,
+      "name": "Downtown Wrightstown",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wrightstown%2C_NJ_(3).jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Wrightstown%2C_NJ_(3).jpg"
+    },
+    {
+      "id": 29,
+      "name": "Wrightstown fields",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2018-05-23_12_05_11_View_north_along_New_Jersey_State_Route_68_between_Juliustown_Road_and_Technology_Drive_in_Wrightstown%2C_Burlington_County%2C_New_Jersey.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:2018-05-23_12_05_11_View_north_along_New_Jersey_State_Route_68_between_Juliustown_Road_and_Technology_Drive_in_Wrightstown%2C_Burlington_County%2C_New_Jersey.jpg"
+    },
+    {
+      "id": 30,
+      "name": "Georgetown Waterfront Park",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georgetown_Waterfront_Park_-_Washington%2C_D.C..jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Georgetown_Waterfront_Park_-_Washington%2C_D.C..jpg"
+    },
+    {
+      "id": 31,
+      "name": "Washington Harbour",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Washington_Harbour_view_(cropped).JPG?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Washington_Harbour_view_(cropped).JPG"
+    },
+    {
+      "id": 32,
+      "name": "New Croton Dam",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New_Croton_Dam_from_below.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:New_Croton_Dam_from_below.jpg"
+    },
+    {
+      "id": 33,
+      "name": "Pocantico River bridge",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pocantico_River_with_stone_bridge_in_Rockefeller_State_Park_Preserve%2C_Sleepy_Hollow%2C_NY.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Pocantico_River_with_stone_bridge_in_Rockefeller_State_Park_Preserve%2C_Sleepy_Hollow%2C_NY.jpg"
+    },
+    {
+      "id": 34,
+      "name": "Lake Mohonk",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohonk_Mountain_House_2011_View_of_Mohonk_Lake_from_One_Hiking_Trail_FRD_3247.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Mohonk_Mountain_House_2011_View_of_Mohonk_Lake_from_One_Hiking_Trail_FRD_3247.jpg"
+    },
+    {
+      "id": 35,
+      "name": "Ashokan Reservoir",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ashokan_Reservoir_and_Burroughs_Range.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Ashokan_Reservoir_and_Burroughs_Range.jpg"
+    },
+    {
+      "id": 36,
+      "name": "Gantry Plaza",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gantry_Plaza_State_Park_Long_Island_City_01_(9431668991).jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Gantry_Plaza_State_Park_Long_Island_City_01_(9431668991).jpg"
+    },
+    {
+      "id": 37,
+      "name": "Flushing Meadows",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flushing_Meadows%E2%80%93Corona_Park.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Flushing_Meadows%E2%80%93Corona_Park.jpg"
+    },
+    {
+      "id": 38,
+      "name": "Brooklyn Bridge Park",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Brooklyn_Bridge_Park_from_Manhattan_Bridge.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Brooklyn_Bridge_Park_from_Manhattan_Bridge.jpg"
+    },
+    {
+      "id": 39,
+      "name": "Prospect Park",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prospect_Park_New_York_October_2015_003.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Prospect_Park_New_York_October_2015_003.jpg"
+    },
+    {
+      "id": 40,
+      "name": "Central Park Pond",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Central_Park_-_The_Pond_(48377220157).jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Central_Park_-_The_Pond_(48377220157).jpg"
+    },
+    {
+      "id": 41,
+      "name": "Bow Bridge",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bow_Bridge_in_Central_Park_on_Thanksgiving_2010.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Bow_Bridge_in_Central_Park_on_Thanksgiving_2010.jpg"
+    },
+    {
+      "id": 42,
+      "name": "Hempstead Lake State Park",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": false,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peninsula_Blvd_in_Hempstead_Lake_State_Park.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Peninsula_Blvd_in_Hempstead_Lake_State_Park.jpg"
+    },
+    {
+      "id": 43,
+      "name": "Hempstead Town Hall",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": false,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TownOfHempsteadHall.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:TownOfHempsteadHall.jpg"
+    },
+    {
+      "id": 44,
+      "name": "Old Westbury Gardens",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Westbury_Gardens_in_winter_2025.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Westbury_Gardens_in_winter_2025.jpg"
+    },
+    {
+      "id": 45,
+      "name": "Coe Hall",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CoeHall5579.JPG?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:CoeHall5579.JPG"
+    },
+    {
+      "id": 46,
+      "name": "Patchogue River boats",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patchogue_River.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Patchogue_River.jpg"
+    },
+    {
+      "id": 47,
+      "name": "Patchogue River fishing",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": false,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fishing_on_Patchogue_River.JPG?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Fishing_on_Patchogue_River.JPG"
+    },
+    {
+      "id": 48,
+      "name": "Montauk Lighthouse",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Montauk_Lighthouse%2C_New_York.png?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Montauk_Lighthouse%2C_New_York.png"
+    },
+    {
+      "id": 49,
+      "name": "Hook Windmill",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Hook_Mill_in_East_Hampton_1.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Hook_Mill_in_East_Hampton_1.jpg"
+    },
+    {
+      "id": 50,
+      "name": "Stony Brook Grist Mill",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stony_Brook_Grist_Mill.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Stony_Brook_Grist_Mill.jpg"
+    },
+    {
+      "id": 51,
+      "name": "West Meadow Beach",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WestMeadowBeach_02.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:WestMeadowBeach_02.jpg"
+    },
+    {
+      "id": 52,
+      "name": "Long Beach aerial",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_photograph_of_Long_Beach%2C_NY_and_environs_from_the_WSW.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Long_Beach%2C_NY_and_environs_from_the_WSW.jpg"
+    },
+    {
+      "id": 53,
+      "name": "Long Beach sunset",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Long_Beach%2C_NY_boardwalk_at_sunset.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Long_Beach%2C_NY_boardwalk_at_sunset.jpg"
+    },
+    {
+      "id": 54,
+      "name": "Far Rockaway rooftops",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": true,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rooftop_view_of_Far_Rockaway.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Rooftop_view_of_Far_Rockaway.jpg"
+    },
+    {
+      "id": 55,
+      "name": "Bayswater Point State Park",
+      "group": "Existing regional",
+      "existing": true,
+      "keep": false,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bayswater_Point_State_Park.jpg?width=480",
+      "source": "https://commons.wikimedia.org/wiki/File:Bayswater_Point_State_Park.jpg"
+    },
+    {
+      "id": 56,
+      "name": "Nassau Hall historical painting",
+      "group": "Princeton University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Memorial_book_of_the_sesquicentennial_celebration_of_the_founding_of_the_College_of_New_Jersey_and_of_the_ceremonies_inaugurating_Princeton_University_(IA_memorialbookofse00harp).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Memorial_book_of_the_sesquicentennial_celebration_of_the_founding_of_the_College_of_New_Jersey_and_of_the_ceremonies_inaugurating_Princeton_University_%28IA_memorialbookofse00harp%29.pdf/page1-500px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 57,
+      "name": "Nassau Hall engraving",
+      "group": "Princeton University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:359_of_%27History_of_Princeton_and_its_institutions._..._Illustrated_with_..._engravings_Second_edition%27_(11131145696).jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/359_of_%27History_of_Princeton_and_its_institutions._..._Illustrated_with_..._engravings_Second_edition%27_%2811131145696%29.jpg/500px-359_of_%27History_of_Princeton_and_its_institutions._..._Illustrated_with_..._engravings_Second_edition%27_%2811131145696%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 58,
+      "name": "Nassau Hall photograph",
+      "group": "Princeton University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexander_Hall,_Princeton_University,_December_2025_(Aerial).jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Alexander_Hall%2C_Princeton_University%2C_December_2025_%28Aerial%29.jpg/500px-Alexander_Hall%2C_Princeton_University%2C_December_2025_%28Aerial%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 59,
+      "name": "Blair Arch autumn",
+      "group": "Princeton University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Quindecennial_record_of_the_class_of_ninety-two_of_Princeton_university_(IA_quindecennialrec02prin).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Quindecennial_record_of_the_class_of_ninety-two_of_Princeton_university_%28IA_quindecennialrec02prin%29.pdf/page1-500px-Quindecennial_record_of_the_class_of_ninety-two_of_Princeton_university_%28IA_quindecennialrec02prin%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 60,
+      "name": "University Chapel",
+      "group": "Princeton University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Princeton_University_Chapel_interior_2024.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Princeton_University_Chapel_interior_2024.jpg/500px-Princeton_University_Chapel_interior_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 61,
+      "name": "Cleveland Tower Graduate College",
+      "group": "Princeton University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:ClevelandTowerWatercolor20060829.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/ClevelandTowerWatercolor20060829.jpg/500px-ClevelandTowerWatercolor20060829.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 62,
+      "name": "Historic campus panorama",
+      "group": "Princeton University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Official_program_for_the_events_of_centennial_week_(IA_ajg9017.0001.001.umich.edu).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Official_program_for_the_events_of_centennial_week_%28IA_ajg9017.0001.001.umich.edu%29.pdf/page1-500px-Official_program_for_the_events_of_centennial_week_%28IA_ajg9017.0001.001.umich.edu%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 63,
+      "name": "Campus gardens",
+      "group": "Princeton University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Princeton_University_Prospect_Garden.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Princeton_University_Prospect_Garden.jpg/500px-Princeton_University_Prospect_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 64,
+      "name": "Lake Carnegie sunset",
+      "group": "Princeton University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Guide_to_Princeton,_the_town,_the_university_(IA_guidetoprinceton19collu).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Guide_to_Princeton%2C_the_town%2C_the_university_%28IA_guidetoprinceton19collu%29.pdf/page1-500px-Guide_to_Princeton%2C_the_town%2C_the_university_%28IA_guidetoprinceton19collu%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 65,
+      "name": "Academic Mall",
+      "group": "Stony Brook University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Stony_Brook_University_Academic_Mall_and_Fine_Arts_Center.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Stony_Brook_University_Academic_Mall_and_Fine_Arts_Center.jpg/500px-Stony_Brook_University_Academic_Mall_and_Fine_Arts_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 66,
+      "name": "Wang Center garden",
+      "group": "Stony Brook University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Oak_leaves_(electronic_resource)_(IA_oakleaves1996bapt).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Oak_leaves_%28electronic_resource%29_%28IA_oakleaves1996bapt%29.pdf/page1-500px-Oak_leaves_%28electronic_resource%29_%28IA_oakleaves1996bapt%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 67,
+      "name": "Historic campus photograph",
+      "group": "Stony Brook University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Narragansett_Bay,_its_historic_and_romantic_associations_and_picturesque_setting,_by_Edgar_Mayhew_Bacon_(IA_narragansettbayi00baco_0).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Narragansett_Bay%2C_its_historic_and_romantic_associations_and_picturesque_setting%2C_by_Edgar_Mayhew_Bacon_%28IA_narragansettbayi00baco_0%29.pdf/page1-500px-Narragansett_Bay%2C_its_historic_and_romantic_associations_and_picturesque_setting%2C_by_Edgar_Mayhew_Bacon_%28IA_narragansettbayi00baco_0%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 68,
+      "name": "Campus aerial",
+      "group": "Stony Brook University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Adoniram_Judson_Gordon,_a_biography_with_letters_and_illustrative_extracts_drawn_from_unpublished_or_uncollected_sermons_and_addresses_(IA_adoniramjudsongo00gorduoft).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Adoniram_Judson_Gordon%2C_a_biography_with_letters_and_illustrative_extracts_drawn_from_unpublished_or_uncollected_sermons_and_addresses_%28IA_adoniramjudsongo00gorduoft%29.pdf/page1-500px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 69,
+      "name": "University Hospital",
+      "group": "Stony Brook University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Stony_Brook_Hospital.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Stony_Brook_Hospital.jpg/500px-Stony_Brook_Hospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 70,
+      "name": "Campus fountain",
+      "group": "Stony Brook University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Rhododendron_(serial)_(IA_rhododendronseri1930appa).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_Rhododendron_%28serial%29_%28IA_rhododendronseri1930appa%29.pdf/page1-500px-The_Rhododendron_%28serial%29_%28IA_rhododendronseri1930appa%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 71,
+      "name": "Times Square campus",
+      "group": "Touro University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Times-Picayune_guide_to_New_Orleans_(IA_timespicayunegui00newo).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/The_Times-Picayune_guide_to_New_Orleans_%28IA_timespicayunegui00newo%29.pdf/page1-500px-The_Times-Picayune_guide_to_New_Orleans_%28IA_timespicayunegui00newo%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 72,
+      "name": "TouroCOM Harlem",
+      "group": "Touro University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Record_Changer_(IA_recordchanger02unse).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/The_Record_Changer_%28IA_recordchanger02unse%29.pdf/page1-500px-The_Record_Changer_%28IA_recordchanger02unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 73,
+      "name": "TouroCOM Middletown Horton Hospital",
+      "group": "Touro University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:List_of_free_employment_agencies_for_use_of_farmers_(IA_CAT31313652).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/List_of_free_employment_agencies_for_use_of_farmers_%28IA_CAT31313652%29.pdf/page1-500px-List_of_free_employment_agencies_for_use_of_farmers_%28IA_CAT31313652%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 74,
+      "name": "Mare Island campus",
+      "group": "Touro University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Federal_Register_1977-03-01-_Vol_42_Iss_40_(IA_sim_federal-register-find_1977-03-01_42_40_1).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Federal_Register_1977-03-01-_Vol_42_Iss_40_%28IA_sim_federal-register-find_1977-03-01_42_40_1%29.pdf/page1-500px-Federal_Register_1977-03-01-_Vol_42_Iss_40_%28IA_sim_federal-register-find_1977-03-01_42_40_1%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 75,
+      "name": "Nevada campus",
+      "group": "Touro University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Touro_University_Nevada_in_Henderson,_Nevada_(September_10,_2026).jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Touro_University_Nevada_in_Henderson%2C_Nevada_%28September_10%2C_2026%29.jpg/500px-Touro_University_Nevada_in_Henderson%2C_Nevada_%28September_10%2C_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 76,
+      "name": "Historic campus photograph",
+      "group": "Touro University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": ""
+    },
+    {
+      "id": 77,
+      "name": "Sunshine Cottage",
+      "group": "New York Medical College",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunshine-Cottage-Munger.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Sunshine-Cottage-Munger.jpg/500px-Sunshine-Cottage-Munger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 78,
+      "name": "Flower and Fifth Avenue Hospital engraving",
+      "group": "New York Medical College",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Medical_directory_of_the_City_of_New_York_(IA_medicaldirectory1905newy).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Medical_directory_of_the_City_of_New_York_%28IA_medicaldirectory1905newy%29.pdf/page1-500px-Medical_directory_of_the_City_of_New_York_%28IA_medicaldirectory1905newy%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 79,
+      "name": "Historical campus photograph",
+      "group": "New York Medical College",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:College_of_pharmacy_of_the_City_of_New_York_(IA_collegeofpharmac1972coll).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/College_of_pharmacy_of_the_City_of_New_York_%28IA_collegeofpharmac1972coll%29.pdf/page1-500px-College_of_pharmacy_of_the_City_of_New_York_%28IA_collegeofpharmac1972coll%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 80,
+      "name": "Valhalla campus autumn",
+      "group": "New York Medical College",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Books_from_the_Library_of_Congress_(IA_internationalref08unse).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Books_from_the_Library_of_Congress_%28IA_internationalref08unse%29.pdf/page1-500px-Books_from_the_Library_of_Congress_%28IA_internationalref08unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 81,
+      "name": "Basic Sciences Building",
+      "group": "New York Medical College",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:NYMC_Basic_Sciences_Entrance.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/NYMC_Basic_Sciences_Entrance.jpg/500px-NYMC_Basic_Sciences_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 82,
+      "name": "Healy Hall watercolor",
+      "group": "Georgetown University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": ""
+    },
+    {
+      "id": 83,
+      "name": "Historic campus engraving",
+      "group": "Georgetown University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:The_University_of_North_Carolina_Record._The_Story_of_Two_Portraits._The_University%27s_Physical_Re-Making._(1921)_(IA_universityofnort189univ).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_University_of_North_Carolina_Record._The_Story_of_Two_Portraits._The_University%27s_Physical_Re-Making._%281921%29_%28IA_universityofnort189univ%29.pdf/page1-500px-The_University_of_North_Carolina_Record._The_Story_of_Two_Portraits._The_University%27s_Physical_Re-Making._%281921%29_%28IA_universityofnort189univ%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 84,
+      "name": "Potomac campus panorama",
+      "group": "Georgetown University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Georgetown_University_Panorama_04_2012_1394.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Georgetown_University_Panorama_04_2012_1394.jpg/500px-Georgetown_University_Panorama_04_2012_1394.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 85,
+      "name": "Historic University Hospital",
+      "group": "Georgetown University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Memorial_of_the_first_centenary_of_Georgetown_college,_D.C.,_comprising_a_history_of_Georgetown_University_(IA_memorialoffirstc00shea).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Memorial_of_the_first_centenary_of_Georgetown_college%2C_D.C.%2C_comprising_a_history_of_Georgetown_University_%28IA_memorialoffirstc00shea%29.pdf/page1-500px-Memorial_of_the_first_centenary_of_Georgetown_college%2C_D.C.%2C_comprising_a_history_of_Georgetown_University_%28IA_memorialoffirstc00shea%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 86,
+      "name": "Hospital exterior 2007",
+      "group": "Georgetown University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:The_centennial_celebration_of_the_foundation_of_the_University_of_Maryland_(IA_centennialcelebr00hemm).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/The_centennial_celebration_of_the_foundation_of_the_University_of_Maryland_%28IA_centennialcelebr00hemm%29.pdf/page1-500px-The_centennial_celebration_of_the_foundation_of_the_University_of_Maryland_%28IA_centennialcelebr00hemm%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 87,
+      "name": "Verstandig Pavilion",
+      "group": "Georgetown University",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Georgetown_Verstandig_Pavilion.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Georgetown_Verstandig_Pavilion.jpg/500px-Georgetown_Verstandig_Pavilion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 88,
+      "name": "Campus autumn",
+      "group": "Georgetown University",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Georgetown_Riverview.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Georgetown_Riverview.jpg/500px-Georgetown_Riverview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 89,
+      "name": "Naval Hospital architectural drawing",
+      "group": "Walter Reed Bethesda",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Report_of_program_activities-_National_Institute_of_Allergy_and_Infectious_Diseases_(IA_reportofprograma1979natio).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Report_of_program_activities-_National_Institute_of_Allergy_and_Infectious_Diseases_%28IA_reportofprograma1979natio%29.pdf/page1-500px-Report_of_program_activities-_National_Institute_of_Allergy_and_Infectious_Diseases_%28IA_reportofprograma1979natio%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 90,
+      "name": "1940s Naval Medical Center photograph",
+      "group": "Walter Reed Bethesda",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Journal_v._28,_no._24,_June_16,_2016_(IA_Journal20160616).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/The_Journal_v._28%2C_no._24%2C_June_16%2C_2016_%28IA_Journal20160616%29.pdf/page1-500px-The_Journal_v._28%2C_no._24%2C_June_16%2C_2016_%28IA_Journal20160616%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 91,
+      "name": "Art Deco tower",
+      "group": "Walter Reed Bethesda",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Seal_of_the_National_Naval_Medical_Center_(2001%E2%80%932011).png",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Seal_of_the_National_Naval_Medical_Center_%282001%E2%80%932011%29.png/500px-Seal_of_the_National_Naval_Medical_Center_%282001%E2%80%932011%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 92,
+      "name": "Modern campus aerial",
+      "group": "Walter Reed Bethesda",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:NATIONAL_NAVAL_MEDICAL_CENTER_HISTORIC_AND_ARCHEOLOGICAL_RESOURCES_PROTECTION_(HARP)_PLAN_(IA_NNMCBethesdaHISTORICANDARCHEOLOGICALRESOURCESPROTECTIONPLAN).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/NATIONAL_NAVAL_MEDICAL_CENTER_HISTORIC_AND_ARCHEOLOGICAL_RESOURCES_PROTECTION_%28HARP%29_PLAN_%28IA_NNMCBethesdaHISTORICANDARCHEOLOGICALRESOURCESPROTECTIONPLAN%29.pdf/page1-500px-NATIONAL_NAVAL_MEDICAL_CENTER_HISTORIC_AND_ARCHEOLOGICAL_RESOURCES_PROTECTION_%28HARP%29_PLAN_%28IA_NNMCBethesdaHISTORICANDARCHEOLOGICALRESOURCESPROTECTIONPLAN%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 93,
+      "name": "Historic hospital postcard",
+      "group": "Walter Reed Bethesda",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:AFIP_Letter_Vol._153,_No._6,_December_1995_(IA_AFIPLetter199512).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/AFIP_Letter_Vol._153%2C_No._6%2C_December_1995_%28IA_AFIPLetter199512%29.pdf/page1-500px-AFIP_Letter_Vol._153%2C_No._6%2C_December_1995_%28IA_AFIPLetter199512%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 94,
+      "name": "Hospital exterior sunset",
+      "group": "Walter Reed Bethesda",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": ""
+    },
+    {
+      "id": 95,
+      "name": "Autumn panorama",
+      "group": "Hudson Valley",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:TroyPanoOakwoodAutumn.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/TroyPanoOakwoodAutumn.jpg/500px-TroyPanoOakwoodAutumn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 96,
+      "name": "West Point Hudson River",
+      "group": "Hudson Valley",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Hudson_River_Valley_from_Fort_Putnam,_West_Point_1927_1.jpeg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hudson_River_Valley_from_Fort_Putnam%2C_West_Point_1927_1.jpeg/500px-Hudson_River_Valley_from_Fort_Putnam%2C_West_Point_1927_1.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 97,
+      "name": "Bear Mountain autumn",
+      "group": "Hudson Valley",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Sugarloaf_Hill_Hudson_Highlands_from_Bear_Mountain_Bridge.JPG",
+      "preview": "https://upload.wikimedia.org/wikipedia/commons/8/82/Sugarloaf_Hill_Hudson_Highlands_from_Bear_Mountain_Bridge.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": 98,
+      "name": "Walkway Over Hudson sunset",
+      "group": "Hudson Valley",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Courier_News_Magazine_of_the_National_Park_Service..._Volume_38,_No._6..._U.S._Department_of_the_Interior..._June_1993_(IA_doi-report_i-299638-6).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Courier_News_Magazine_of_the_National_Park_Service..._Volume_38%2C_No._6..._U.S._Department_of_the_Interior..._June_1993_%28IA_doi-report_i-299638-6%29.pdf/page1-500px-Courier_News_Magazine_of_the_National_Park_Service..._Volume_38%2C_No._6..._U.S._Department_of_the_Interior..._June_1993_%28IA_doi-report_i-299638-6%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 99,
+      "name": "Mohonk Mountain House",
+      "group": "Hudson Valley",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Mohonk_mountain_house_.._(IA_lakemohonkmounta00fu).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lake_Mohonk_mountain_house_.._%28IA_lakemohonkmounta00fu%29.pdf/page1-500px-Lake_Mohonk_mountain_house_.._%28IA_lakemohonkmounta00fu%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 100,
+      "name": "Catskill morning mist",
+      "group": "Hudson Valley",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Catskill_Mountains_.._(IA_catskillmountain03ulst).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/The_Catskill_Mountains_.._%28IA_catskillmountain03ulst%29.pdf/page1-500px-The_Catskill_Mountains_.._%28IA_catskillmountain03ulst%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 101,
+      "name": "Thomas Cole The Oxbow",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Oxbow_(The_Connecticut_River_near_Northampton_1836).jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cole_Thomas_The_Oxbow_%28The_Connecticut_River_near_Northampton_1836%29.jpg/500px-Cole_Thomas_The_Oxbow_%28The_Connecticut_River_near_Northampton_1836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 102,
+      "name": "Frederic Church Morning Looking East over Hudson Valley",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Morning,_Looking_East_over_the_Hudson_Valley_from_Catskill_Mountains.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Morning%2C_Looking_East_over_the_Hudson_Valley_from_Catskill_Mountains.jpg/500px-Morning%2C_Looking_East_over_the_Hudson_Valley_from_Catskill_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 103,
+      "name": "Asher Durand Kindred Spirits",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Asher_Durand_Kindred_Spirits.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Asher_Durand_Kindred_Spirits.jpg/500px-Asher_Durand_Kindred_Spirits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 104,
+      "name": "Frederic Church Heart of the Andes",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_Heart_of_the_Andes.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Church_Heart_of_the_Andes.jpg/500px-Church_Heart_of_the_Andes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 105,
+      "name": "Bierstadt Rocky Mountains Landers Peak",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_The_Rocky_Mountains,_Lander%27s_Peak.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Albert_Bierstadt_-_The_Rocky_Mountains%2C_Lander%27s_Peak.jpg/500px-Albert_Bierstadt_-_The_Rocky_Mountains%2C_Lander%27s_Peak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 106,
+      "name": "Monet Bridge over a Pond of Water Lilies",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Bridge_Over_a_Pond_of_Water_Lilies,_Claude_Monet_1899.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bridge_Over_a_Pond_of_Water_Lilies%2C_Claude_Monet_1899.jpg/500px-Bridge_Over_a_Pond_of_Water_Lilies%2C_Claude_Monet_1899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 107,
+      "name": "Friedrich Wanderer above Sea of Fog",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg/500px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 108,
+      "name": "Constable Dedham Vale",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Dedham_Vale_from_East_Bergholt_-_John_Constable.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/View_of_Dedham_Vale_from_East_Bergholt_-_John_Constable.jpg/500px-View_of_Dedham_Vale_from_East_Bergholt_-_John_Constable.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 109,
+      "name": "Harpignies Landscape 1884",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Henri-Joseph_Harpignies_-_Landscape_-_y1966-215_-_Princeton_University_Art_Museum.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Henri-Joseph_Harpignies_-_Landscape_-_y1966-215_-_Princeton_University_Art_Museum.jpg/500px-Henri-Joseph_Harpignies_-_Landscape_-_y1966-215_-_Princeton_University_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 110,
+      "name": "Diaz de la Pena Landscape 1857",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Narcisse_Virgile_Diaz_de_la_Pena_-_Forest_Landscape_with_Stag_-_1984.32.6_-_Yale_University_Art_Gallery.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Narcisse_Virgile_Diaz_de_la_Pena_-_Forest_Landscape_with_Stag_-_1984.32.6_-_Yale_University_Art_Gallery.jpg/500px-Narcisse_Virgile_Diaz_de_la_Pena_-_Forest_Landscape_with_Stag_-_1984.32.6_-_Yale_University_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 111,
+      "name": "Sarah E Harvey Landscape 1855",
+      "group": "Fine art",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Indianapolis,_Indiana_city_directory_(IA_indianapolisindi1879polk).pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Indianapolis%2C_Indiana_city_directory_%28IA_indianapolisindi1879polk%29.pdf/page1-500px-Indianapolis%2C_Indiana_city_directory_%28IA_indianapolisindi1879polk%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 112,
+      "name": "Arnold Bocklin Landscape",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Landschaft_mit_Burgruine_(1847).jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Arnold_B%C3%B6cklin_-_Landschaft_mit_Burgruine_%281847%29.jpg/500px-Arnold_B%C3%B6cklin_-_Landschaft_mit_Burgruine_%281847%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 113,
+      "name": "Paul Klee Landscape 1905",
+      "group": "Fine art",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Landscape_-_y1952-168_-_Princeton_University_Art_Museum.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Paul_Klee_-_Landscape_-_y1952-168_-_Princeton_University_Art_Museum.jpg/500px-Paul_Klee_-_Landscape_-_y1952-168_-_Princeton_University_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 114,
+      "name": "Hokusai Fine Wind Clear Morning",
+      "group": "Fine art",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai,_published_by_Nishimuraya_Yohachi_(Eijud%C5%8D)_-_Fine_Wind,_Clear_Weather_(Gaif%C5%AB_kaisei),_also_known_as_Red_Fuji,_from_the_series_Thirty-six_Views_o..._-_Google_Art_Project_-_Cropped.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Katsushika_Hokusai%2C_published_by_Nishimuraya_Yohachi_%28Eijud%C5%8D%29_-_Fine_Wind%2C_Clear_Weather_%28Gaif%C5%AB_kaisei%29%2C_also_known_as_Red_Fuji%2C_from_the_series_Thirty-six_Views_o..._-_Google_Art_Project_-_Cropped.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 115,
+      "name": "Hiroshige Lake Hakone",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Hiroshige,_The_lake_in_Hakone,_1858.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hiroshige%2C_The_lake_in_Hakone%2C_1858.jpg/500px-Hiroshige%2C_The_lake_in_Hakone%2C_1858.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 116,
+      "name": "Hokusai Kajikazawa",
+      "group": "Fine art",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Kajikazawa_in_Kai_province.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kajikazawa_in_Kai_province.jpg/500px-Kajikazawa_in_Kai_province.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 117,
+      "name": "Hiroshige Kiso Road snow",
+      "group": "Fine art",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kiso_Gorge_in_the_Snow_MET_DP146845.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kiso_Gorge_in_the_Snow_MET_DP146845.jpg/500px-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kiso_Gorge_in_the_Snow_MET_DP146845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 118,
+      "name": "Swiss Alps alpine lake",
+      "group": "International landscapes",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Swiss_Alps,_View_from_Pilatus.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Swiss_Alps%2C_View_from_Pilatus.jpg/500px-Swiss_Alps%2C_View_from_Pilatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 119,
+      "name": "Scottish Highlands",
+      "group": "International landscapes",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Trees_in_fog_on_the_northern_side_of_Loch_Tay,_Scottish_Highlands,_Scotland.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Trees_in_fog_on_the_northern_side_of_Loch_Tay%2C_Scottish_Highlands%2C_Scotland.jpg/500px-Trees_in_fog_on_the_northern_side_of_Loch_Tay%2C_Scottish_Highlands%2C_Scotland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 120,
+      "name": "Italian Dolomites",
+      "group": "International landscapes",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Passo_Pordoi-bops_01.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Passo_Pordoi-bops_01.jpg/500px-Passo_Pordoi-bops_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 121,
+      "name": "Norwegian fjords",
+      "group": "International landscapes",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Tip_of_the_fjord-Abstract.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Tip_of_the_fjord-Abstract.jpg/500px-Tip_of_the_fjord-Abstract.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 122,
+      "name": "Japanese mountain forest",
+      "group": "International landscapes",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Forest_on_Yakushima_from_Route_592.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Forest_on_Yakushima_from_Route_592.jpg/500px-Forest_on_Yakushima_from_Route_592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 123,
+      "name": "Moraine Lake",
+      "group": "International landscapes",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Moraine_Lake_17092005.jpg/500px-Moraine_Lake_17092005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 124,
+      "name": "Adirondack lake fog",
+      "group": "International landscapes",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:1876_Verplanck_Colvin_Adirondack_Survey_Book_2,_Vol._270,_Series_B1406.pdf",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/1876_Verplanck_Colvin_Adirondack_Survey_Book_2%2C_Vol._270%2C_Series_B1406.pdf/page1-500px-1876_Verplanck_Colvin_Adirondack_Survey_Book_2%2C_Vol._270%2C_Series_B1406.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 125,
+      "name": "Webb Cosmic Cliffs Carina Nebula",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg/500px-NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 126,
+      "name": "Webb Pillars of Creation",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg/500px-Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 127,
+      "name": "Hubble Orion Nebula",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg/500px-Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 128,
+      "name": "Hubble Andromeda Galaxy",
+      "group": "Space",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_Hubble_M31Mosaic_2025_42208x9870.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Andromeda_Galaxy_Hubble_M31Mosaic_2025_42208x9870.jpg/500px-Andromeda_Galaxy_Hubble_M31Mosaic_2025_42208x9870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 129,
+      "name": "Webb Stephans Quintet",
+      "group": "Space",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Stephan%27s_Quintet_taken_by_James_Webb_Space_Telescope.png",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Stephan%27s_Quintet_taken_by_James_Webb_Space_Telescope.png/500px-Stephan%27s_Quintet_taken_by_James_Webb_Space_Telescope.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 130,
+      "name": "Hubble Sombrero Galaxy",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:M104_ngc4594_sombrero_galaxy_hi-res.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/M104_ngc4594_sombrero_galaxy_hi-res.jpg/500px-M104_ngc4594_sombrero_galaxy_hi-res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 131,
+      "name": "Webb Southern Ring Nebula",
+      "group": "Space",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Southern_Ring_Nebula_(NIRCam_and_MIRI_Images_Side_by_Side).png",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Southern_Ring_Nebula_%28NIRCam_and_MIRI_Images_Side_by_Side%29.png/500px-Southern_Ring_Nebula_%28NIRCam_and_MIRI_Images_Side_by_Side%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 132,
+      "name": "Hubble Whirlpool Galaxy",
+      "group": "Space",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Messier51_sRGB.jpg/500px-Messier51_sRGB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 133,
+      "name": "Webb Deep Field SMACS 0723",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Webb%27s_First_Deep_Field.jpg/500px-Webb%27s_First_Deep_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 134,
+      "name": "Apollo 8 Earthrise",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/500px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 135,
+      "name": "Apollo 17 Blue Marble",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/500px-The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 136,
+      "name": "ISS aurora",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Aurora_Australis_From_ISS.JPG",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Aurora_Australis_From_ISS.JPG/500px-Aurora_Australis_From_ISS.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 137,
+      "name": "Earth at night",
+      "group": "Space",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Earth_at_Night_Pavilion_at_Expo_2025.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Earth_at_Night_Pavilion_at_Expo_2025.jpg/500px-Earth_at_Night_Pavilion_at_Expo_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 138,
+      "name": "Himalayas from orbit",
+      "group": "Space",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Himalayas_separate_India_from_Tibet,_China_(iss074e0002506).jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/The_Himalayas_separate_India_from_Tibet%2C_China_%28iss074e0002506%29.jpg/500px-The_Himalayas_separate_India_from_Tibet%2C_China_%28iss074e0002506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 139,
+      "name": "Sahara from orbit",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Africa_and_Europe_from_a_Million_Miles_Away.png",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Africa_and_Europe_from_a_Million_Miles_Away.png/500px-Africa_and_Europe_from_a_Million_Miles_Away.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 140,
+      "name": "Apollo 15 lunar mountains",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Apollo_15_flag,_rover,_LM,_Irwin.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg/500px-Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 141,
+      "name": "Mars Curiosity Mount Sharp",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site_(PIA19920).jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site_%28PIA19920%29.jpg/500px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site_%28PIA19920%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 142,
+      "name": "Cassini Saturn rings",
+      "group": "Space",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg/500px-Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 143,
+      "name": "Juno Jupiter clouds",
+      "group": "Space",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:PIA21972_Jupiter_Blues.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/PIA21972_Jupiter_Blues.jpg/500px-PIA21972_Jupiter_Blues.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 144,
+      "name": "New Horizons Pluto mountains",
+      "group": "Space",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Pluto-01_Stern_03_Pluto_Color_TXT.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pluto-01_Stern_03_Pluto_Color_TXT.jpg/500px-Pluto-01_Stern_03_Pluto_Color_TXT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 145,
+      "name": "Apollo lunar panorama",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Apollo_17_Moon_Panorama.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Apollo_17_Moon_Panorama.jpg/500px-Apollo_17_Moon_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 146,
+      "name": "Apollo 11 lunar module",
+      "group": "Space",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Earth,_Moon_and_Lunar_Module,_AS11-44-6643.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg/500px-Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 147,
+      "name": "Apollo 17 Saturn V night launch",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Apollo_17_The_Last_Moon_Shot_Edit1.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Apollo_17_The_Last_Moon_Shot_Edit1.jpg/500px-Apollo_17_The_Last_Moon_Shot_Edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 148,
+      "name": "Space Shuttle Atlantis orbit",
+      "group": "Space",
+      "existing": false,
+      "keep": false,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:STS-79_rollout.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/STS-79_rollout.jpg/500px-STS-79_rollout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 149,
+      "name": "ISS above Earth",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:STS-135_final_flyaround_of_ISS_1.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/STS-135_final_flyaround_of_ISS_1.jpg/500px-STS-135_final_flyaround_of_ISS_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 150,
+      "name": "Milky Way mountains",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Milky_way_in_Elbrus.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Milky_way_in_Elbrus.jpg/500px-Milky_way_in_Elbrus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 151,
+      "name": "Iceland aurora",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:039_Northern_lights_over_M%C3%BDvatn_(Iceland)_Photo_by_Giles_Laurent.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/039_Northern_lights_over_M%C3%BDvatn_%28Iceland%29_Photo_by_Giles_Laurent.jpg/500px-039_Northern_lights_over_M%C3%BDvatn_%28Iceland%29_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 152,
+      "name": "ESO Paranal Milky Way",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:ESO_-_Milky_Way.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/ESO_-_Milky_Way.jpg/500px-ESO_-_Milky_Way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 153,
+      "name": "Desert star trails",
+      "group": "Space",
+      "existing": false,
+      "keep": true,
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Star_Trails_over_Atacama_Desert_Cacti.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Star_Trails_over_Atacama_Desert_Cacti.jpg/500px-Star_Trails_over_Atacama_Desert_Cacti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+  ]
+}
