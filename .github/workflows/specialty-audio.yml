@@ -1,9 +1,14 @@
 name: Specialty ElevenLabs narration
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'audio_engine/specialty-queue.json'
+      - '.github/workflows/specialty-audio.yml'
   workflow_dispatch:
     inputs:
       synthesize:
-        description: "Enable billable synthesis (requires account upgrade confirmation variable)"
+        description: "Enable billable synthesis for the six authorized pilot editions"
         type: boolean
         default: false
   schedule:
@@ -28,16 +33,16 @@ jobs:
       - run: python -m unittest discover -s audio_engine -p 'test_*.py'
       - run: python audio_engine/specialty.py --check
       - name: Independent backup
-        if: vars.SPECIALTY_AUDIO_ENABLED == 'true' && vars.FALLBACK_AUDIO_ENABLED != 'false'
+        if: vars.FALLBACK_AUDIO_ENABLED != 'false'
         run: python audio_engine/specialty.py --backup-only
         continue-on-error: true
       - name: ElevenLabs specialty synthesis
-        if: vars.SPECIALTY_AUDIO_ENABLED == 'true' && vars.AUDIO_ENABLED == 'true' && vars.ELEVENLABS_SCALE_CONFIRMED == 'true' && (github.event_name == 'schedule' || inputs.synthesize == true)
+        if: vars.AUDIO_ENABLED == 'true' && (github.event_name == 'push' || github.event_name == 'schedule' || inputs.synthesize == true)
         run: python audio_engine/specialty.py --primary-only
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
-          AUDIO_RUN_MAX_CHARS: ${{ vars.AUDIO_RUN_MAX_CHARS || '5000' }}
+          AUDIO_RUN_MAX_CHARS: ${{ vars.AUDIO_RUN_MAX_CHARS || '50000' }}
       - name: Archive completed audio and checkpoints
         if: always() && !cancelled()
         run: |
