@@ -776,3 +776,37 @@ audio[controls] {
 .am-landing main {padding-bottom:10rem;}
 .am-landing section audio {display:block;width:min(100%,42rem);margin:.75rem 0;}
 .am-landing section p {margin:.65rem 0;}
+
+/* Compact drawer v0.9: one row per category, native disclosure, no decorative chrome. */
+.site-menu {
+  width: min(17rem, 82vw);
+  padding: max(1rem, env(safe-area-inset-top)) 1.15rem max(1rem, env(safe-area-inset-bottom));
+  background: #151919;
+  overscroll-behavior: contain;
+}
+.site-menu-heading { gap: .5rem; margin-bottom: .65rem; }
+.site-menu-heading h2 { font-size: 1.15rem; font-weight: 400; letter-spacing: -.025em; margin: 0; }
+.site-menu .dialog-close { min-width: 44px; min-height: 44px; font-size: .78rem; }
+.site-menu nav { display: block; margin-top: .4rem; }
+.site-menu nav .am-nav-group { width: 100%; padding: 0; margin: 0; }
+.site-menu nav .am-nav-group > a,
+.site-menu nav .am-nav-group > summary {
+  display: flex; align-items: center; justify-content: space-between;
+  min-height: 44px; padding: .2rem 0; margin: 0;
+  font-size: .85rem; font-weight: 400; letter-spacing: .065em;
+  color: var(--text); text-decoration: none; background: transparent;
+  list-style: none; cursor: pointer;
+}
+.site-menu nav summary::-webkit-details-marker { display: none; }
+.site-menu nav summary::after {
+  content: ""; width: 6px; height: 6px; flex: none;
+  border-right: 1px solid currentColor; border-bottom: 1px solid currentColor;
+  transform: rotate(-45deg); margin-right: .3rem; opacity: .55;
+}
+.site-menu nav details[open] > summary::after { transform: rotate(45deg); }
+.site-menu nav .am-nav-sub { padding: 0 0 .35rem .85rem; }
+.site-menu nav .am-nav-sub a { font-size: .84rem; font-weight: 400; min-height: 38px; line-height: 1.35; color: var(--muted); padding: .25rem 0; }
+.site-menu nav a[aria-current="page"], .site-menu nav details:has(a[aria-current="page"]) > summary,
+.site-menu nav a:hover, .site-menu nav summary:hover { color: var(--accent); text-decoration: none; }
+.site-menu :is(a,summary,button):focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+@media (pointer: coarse) { .site-menu nav .am-nav-sub a { min-height: 44px; } }
