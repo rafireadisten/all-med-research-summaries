@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "AM-022",
+    "title": "From the Outer Cities to the Skies",
+    "originalTitle": "From the Outter Cities to the Skies",
+    "originalFilename": "From_the_Outter_Cities_to_the_Skies_2026-12-20T181049.mp3",
+    "group": "Grunge Hop Mix Up",
+    "file": "./music/media/grunge-hop-mix-up/am-022-from-the-outer-cities-to-the-skies.mp3",
+    "duration": 240.039125,
+    "source": "Imported MP3",
+    "style": "User-supplied recording",
+    "sha256": "29b8ced165ef8fe001977e2f7dc4072011491a05932319bbbcb3354a1577561a",
+    "gitBlobSha": "d883b845650c08698df7c3c0af4e600d07073d87",
+    "version": null
+  }
+]

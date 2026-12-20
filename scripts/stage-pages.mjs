@@ -78,7 +78,7 @@ const incomingMusic = path.join(prototypeDir, "music", "incoming-2026-12-13.json
 if (existsSync(incomingMusic)) {
   const tracks = JSON.parse(readFileSync(incomingMusic, "utf8"));
   const ready = tracks.filter(t => {
-    if (!/^\.\/music\/media\/[a-z0-9-]+\.mp3$/.test(t.file)) throw new Error("Invalid music media path");
+    if (!/^\.\/music\/media\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\.mp3$/.test(t.file)) throw new Error("Invalid music media path");
     const asset = path.join(prototypeDir, t.file);
     return existsSync(asset) && createHash("sha256").update(readFileSync(asset)).digest("hex") === t.sha256;
   });

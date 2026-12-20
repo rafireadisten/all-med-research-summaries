@@ -100,8 +100,11 @@ jobs:
           vm.runInNewContext(readFileSync(dir+'music/catalog.js','utf8'),context);
           assert.equal(context.window.ALLMED_CATALOG.length,21);
           const all=[...context.window.ALLMED_CATALOG,...JSON.parse(readFileSync(dir+'music/incoming-2026-12-13.json','utf8'))];
-          assert.equal(new Set(all.map(t=>t.id)).size,21);
-          assert.equal(new Set(all.map(t=>t.title.trim().toLowerCase())).size,21);
+          assert.equal(new Set(all.map(t=>t.id)).size,all.length);
+          assert.equal(new Set(all.map(t=>t.title.trim().toLowerCase())).size,all.length);
+          for(const t of all){assert.ok(context.window.ALLMED_GROUPS.includes(t.group),t.group);if(t.sha256&&existsSync(dir+decodeURIComponent(t.file)))assert.equal(createHash('sha256').update(readFileSync(dir+decodeURIComponent(t.file))).digest('hex'),t.sha256);}
+          const newTrack=all.find(t=>t.id==='AM-022');
+          assert.equal(newTrack.group,'Grunge Hop Mix Up');
           for(const [group,count] of [['GPT Synthesized MIDI Instrumentals',8],['Cinematic / Inspirational',6],['Classical',1],['Background / Ambient',3],['Winter Holiday Jazz',3]])assert.equal(context.window.ALLMED_CATALOG.filter(t=>t.group===group).length,count);
           for(const t of context.window.ALLMED_IMPORTED_TRACKS){
             assert.ok(existsSync(dir+decodeURIComponent(t.file)),t.file);
