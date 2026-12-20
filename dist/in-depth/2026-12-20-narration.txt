@@ -1,0 +1,17 @@
+Myocardial scar and the decision to implant a defibrillator.
+
+This All Medicine In Depth chapter was checked with AI against original trial reports and official guidelines. It has not had independent clinician review.
+
+Cardiac magnetic resonance imaging can show areas of myocardial injury or fibrosis. This can help explain the cause of a cardiomyopathy and inform the risk of an abnormal rhythm. But finding a risk marker does not tell us that everyone with the marker will benefit from a defibrillator.
+
+The C M R Guide trial enrolled three hundred fifty-three adults. All had myocardial scar and a left ventricular ejection fraction from thirty-six to fifty percent. They had ischemic or nonischemic cardiomyopathy and were receiving guideline-directed therapy. One group received an implantable defibrillator, which can treat dangerous rhythms. The other group received a loop recorder, which records rhythms but does not treat them.
+
+Over a median of just over six years, about eight in a hundred people with a defibrillator had sudden cardiac death or a ventricular arrhythmia serious enough to affect circulation. In the loop recorder group, about nine in a hundred had that combined outcome. The difference was not statistically significant, and the estimate was too imprecise to conclude that the strategies were equivalent. There were fewer sudden deaths in the defibrillator group, but only a small number occurred overall. The combined result remains the most reliable answer to the main trial question.
+
+The Danish trial gives a different kind of context. It enrolled one thousand one hundred sixteen people with symptomatic nonischemic heart failure and an ejection fraction of thirty-five percent or lower. More than half in each group already received cardiac resynchronization therapy. After a little over five and a half years of median follow-up, about twenty-two in a hundred people in the defibrillator group and twenty-three in a hundred in the control group had died. There was no statistically established difference in overall survival. Sudden cardiac death was lower with the defibrillator. The populations and main outcomes of the two trials were different, so their numbers should not be combined.
+
+Established guidelines still support a defibrillator for selected patients with reduced ejection fraction and the right clinical features. Some inherited cardiomyopathies need their own risk assessment rather than a single ejection fraction cutoff. This trial did not study people who already had a qualifying dangerous rhythm and needed a secondary prevention decision.
+
+The practical takeaway: when the scan shows scar and the ejection fraction is above thirty-five percent, use the result to inform an individualized discussion with the cardiology team. Consider the underlying disease, symptoms, rhythm history, other health risks, and what the patient wants. Scar alone is not a reason to implant routinely.
+
+Reference source links for the studies and guidelines are available in the written chapter.

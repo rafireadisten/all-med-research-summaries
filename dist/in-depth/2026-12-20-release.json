@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-20",
+  "title": "Myocardial scar with an ejection fraction of 36%–50%: is it enough for a defibrillator?",
+  "originating_brief": "../briefs/2026-12-20.txt",
+  "release": "AUTO-APPROVED",
+  "verification": {
+    "level": "V1",
+    "review_date": "2026-12-20",
+    "reviewer": "AI source reviewer; no independent clinical review",
+    "sources": [
+      {
+        "url": "https://jamanetwork.com/journals/jama/article-abstract/2853395",
+        "citation": "Selvanayagam JB, Cleland JGF, Hillis GS, et al. Cardiovascular Magnetic Resonance to Guide Defibrillator Implantation for LVEF of 36% to 50%: The CMR GUIDE Randomized Clinical Trial. JAMA. 2026;336:1734–1744. doi:10.1001/jama.2026.17078.",
+        "source_access": "Publisher abstract and selected original results table."
+      },
+      {
+        "url": "https://www.nejm.org/doi/10.1056/NEJMoa1608029",
+        "citation": "Køber L, Thune JJ, Nielsen JC, et al. Defibrillator Implantation in Patients with Nonischemic Systolic Heart Failure. N Engl J Med. 2016;375:1221–1230. doi:10.1056/NEJMoa1608029.",
+        "source_access": "Publisher abstract and methods/results excerpt."
+      },
+      {
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2021.12.012",
+        "citation": "Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. J Am Coll Cardiol. 2022. doi:10.1016/j.jacc.2021.12.012.",
+        "source_access": "Official recommendation table, section 7.4.1."
+      },
+      {
+        "url": "https://doi.org/10.1093/eurheartj/ehag100",
+        "citation": "European Society of Cardiology. 2026 ESC Guidelines for the management of heart failure. Eur Heart J. 2026. doi:10.1093/eurheartj/ehag100.",
+        "source_access": "Official recommendation table 6."
+      },
+      {
+        "url": "https://academic.oup.com/eurheartj/article/44/37/3503/7246608",
+        "citation": "Arbelo E, Protonotarios A, Gimeno JR, et al. 2023 ESC Guidelines for the management of cardiomyopathies. Eur Heart J. 2023;44:3503–3626. doi:10.1093/eurheartj/ehad194.",
+        "source_access": "Official guideline discussion of dilated cardiomyopathy and sudden-death risk."
+      }
+    ]
+  },
+  "narration": {
+    "script": "2026-12-20-narration.txt",
+    "audio_status": "not_available",
+    "requested_provider": "GPT/OpenAI"
+  }
+}
