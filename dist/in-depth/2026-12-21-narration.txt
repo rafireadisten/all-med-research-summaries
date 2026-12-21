@@ -1,0 +1,17 @@
+All Medicine In Depth. Evolocumab before an artery-opening procedure after a heart attack.
+
+This evidence review was source-checked by AI and was not independently reviewed by a clinician.
+
+The bottom line: starting evolocumab before the procedure and continuing it for a year made it much more likely that patients would hit a combined cholesterol target. It did not show a statistically significant reduction in death or unexpected cardiovascular hospital stays during that year.
+
+The AMUNDSEN trial randomized about twenty-two hundred adults with selected high-risk heart attacks. Half started evolocumab before the procedure, took it about every two weeks for a year, and also received standard care. The other half started with standard care, which allowed the study drug class to be added later when appropriate. At a year, about eight in ten people with a follow-up cholesterol result met the combined target in the early treatment group, versus four in ten with stepwise care. The target required a low LDL level and a drop of at least half from where the patient started. Not everyone had a cholesterol result available. Death or unexpected cardiovascular admission occurred in about fifteen out of a hundred patients in either group. That does not prove the strategies were equivalent. Serious adverse events were described as comparable, but the checked trial abstract did not give enough detail to quantify uncommon harms.
+
+Two earlier trials show why the question matters. In EVOPACS, about three hundred patients hospitalized with an acute coronary syndrome had much greater LDL lowering at eight weeks with early evolocumab added to a statin. That study was about cholesterol, not long-term event prevention. In FOURIER, about twenty-eight thousand patients with established vascular disease on statins had fewer cardiovascular events over a little more than two years when evolocumab was added. Injection-site reactions were slightly more common. Neither study shows that an injection must happen before an emergency heart procedure.
+
+The practical distinction is between avoiding delays in long-term cholesterol treatment and requiring a dose before reperfusion. The former is a useful discharge planning goal. The latter was not established. Set a clear LDL goal, arrange an early repeat lipid panel, make sure somebody owns the follow-up, and confirm the chosen treatment can actually be continued after leaving the hospital.
+
+Reference source links for all cited and reviewed articles are available in the written chapter.
+
+--- END OF SPOKEN SCRIPT; EDITORIAL METADATA (DO NOT NARRATE) ---
+Verification: V1 | Source access: publisher abstracts and selected results, official ACC summaries | References: https://doi.org/10.1001/jama.2026.17302 | https://www.jacc.org/doi/abs/10.1016/j.jacc.2019.08.010 | https://www.nejm.org/doi/full/10.1056/NEJMoa1615664 | https://www.acc.org/About-ACC/Press-Releases/2025/02/28/17/51/ACC-AHA-Issue-New-Acute-Coronary-Syndromes-Guideline | https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/03/13/15/20/ACC-AHA-Release-New-Clinical-Guideline-For-Managing-Dyslipidemia | https://www.acc.org/latest-in-cardiology/articles/2026/10/09/15/06/amundsen | Review date: 2026-12-21 (Eastern time) | Reviewer type: AI source reviewer
+Publication approval: AUTO-APPROVED
