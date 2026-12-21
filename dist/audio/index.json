@@ -973,5 +973,13 @@
     "duration_seconds": 941.61,
     "narration_mode": "specialty-pilot",
     "duration_status": "target_met"
+  },
+  "2026-12-21": {
+    "file": "audio/2026-12-21-7511b4c9b0b5553b.mp3",
+    "fingerprint": "7511b4c9b0b5553b83e2fc1e9f76ad045eff0debd21a010932a61b2a3babe66d",
+    "source_sha256": "c8604666ee06289d30a43005767bd1c5ae99796d1849e1c024ba5e7847ea6289",
+    "provider": "ElevenLabs",
+    "publication_status": "approved",
+    "narration_mode": "humanized-summary"
   }
 }
