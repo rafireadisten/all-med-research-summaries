@@ -1,0 +1,340 @@
+All Medicine Daily Brief
+Monday, December 21, 2026 | America/New_York
+Publication window: August 23–December 21, 2026, by first publication. The CDC update is compared with the earlier dated brief.
+AI source review used the original materials identified per item. All 78 indexed archive files, including departmental editions, were checked by DOI, PMID, normalized title, source URL and related finding. Holdings outside the catalogue could not be verified.
+General medicine selection: two outpatient items and one inpatient item. One Hospital Medicine review qualified. Article scores use the How page rubric: 35% evidence strength, 30% actionability, 20% applicability and 15% magnitude and precision. Comparable age-normalized citation data were unavailable.
+This shorter edition contains 1294 main narration words and 323 recap and closing words.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+ACP · Pharmacologic treatments for menopausal vasomotor symptoms
+OUTPATIENT | PRACTICE-CHANGING
+General specialty: Internal Medicine | Subspecialty: Menopause
+First publication or bulletin date: 2026-10-06
+BLUF: For appropriate candidates seeking medication for bothersome vasomotor symptoms, discuss systemic estrogen first. Uterus status determines whether progestogen is needed.
+PICO-T: Not applicable — GRADE clinical practice guideline
+Exact quantitative data (EQD): Strong recommendations, high-certainty evidence: estrogen plus progestogen when a uterus is present, or estrogen alone when absent. Conditional second line when first-line therapy is unsuitable or not tolerated: desvenlafaxine or venlafaxine, moderate certainty. Conditional alternatives when both earlier lines are unsuitable include escitalopram, paroxetine or gabapentin (low certainty) and elinzanetant or fezolinetant (moderate certainty). The guideline has no single trial N or common absolute effect.
+Approximate quantitative data (AQD): Keep three decision steps in mind: hormone eligibility, uterine status and a nonhormonal alternative if needed.
+Quantitative clinical recall (QCR): The guidance gives three treatment tiers, with strong, high-certainty recommendations for the hormone options in appropriate patients.
+Practice implications and limitations: Review contraindications, the patient’s risk profile and preferences before prescribing. Each nonhormonal option has different contraindications and monitoring. The recommendations concern vasomotor symptoms and do not authorize hormone treatment for unrelated prevention.
+All Med Influence Score: 8.9/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42832802/ | https://www.acponline.org/acp-newsroom/acp-recommends-hormonal-therapy-as-a-first-line-treatment-for-menopausal-vasomotor-symptoms
+Verification: V1 | Source access: Original guideline abstract including all recommendations and ACP guidance | References: https://pubmed.ncbi.nlm.nih.gov/42832802/ | https://www.acponline.org/acp-newsroom/acp-recommends-hormonal-therapy-as-a-first-line-treatment-for-menopausal-vasomotor-symptoms | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+NEJM Evidence · Peer feedback for vitamin D testing
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Family Medicine | Subspecialty: Diagnostic stewardship
+First publication or bulletin date: 2026-08-25
+BLUF: A Swiss trial found fewer vitamin D tests with peer comparison and professional norms. The same approach did not significantly increase generic prescribing.
+PICO-T: Population: Swiss primary care physicians | Intervention: Peer comparison and professional-norm feedback targeting vitamin D testing or generic prescribing | Control: Common control | Outcomes: Vitamin D testing per 100 patients and generic prescribing | Trial type: Nationwide physician-randomized trial
+Exact quantitative data (EQD): Allocated 618 to vitamin D feedback, 597 to generic feedback, and 601 to the common control. Vitamin D testing fell by 3.66 per 100 patients (95% CI −5.42 to −1.89), P<.001. Generic prescribing difference +0.57 percentage points (95% CI −0.68 to 1.81), P=.37. Study ran November 2020 through December 2021. Arm-level testing rates and patient-level safety were unavailable in the checked abstract.
+Approximate quantitative data (AQD): About four fewer tests per 100 patients.
+Quantitative clinical recall (QCR): Across about 1,800 physicians in the three relevant groups, peer feedback reduced testing by roughly four per 100 patients.
+Practice implications and limitations: If auditing low-value testing, choose a measurable indication-specific metric. Preserve testing for patients with a documented indication. Swiss practice context and a process endpoint limit conclusions about clinical outcomes.
+All Med Influence Score: 7.7/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42640164/ | https://doi.org/10.1056/EVIDoa2400308
+Verification: V1 | Source access: Indexed original abstract and electronic publication date | References: https://pubmed.ncbi.nlm.nih.gov/42640164/ | https://doi.org/10.1056/EVIDoa2400308 | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Hospital Medicine Update
+
+Doxycycline or azithromycin with a beta-lactam in hospitalized pneumonia
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hospital Medicine | Subspecialty: Inpatient pneumonia and stewardship
+First publication or bulletin date: 2026-10-26
+BLUF: A matched cohort found no statistically clear 30-day mortality difference. It supports discussing a doxycycline alternative when a macrolide is unsuitable, with comparative uncertainty.
+PICO-T: Population: 23,812 matched adults hospitalized with community-acquired pneumonia | Intervention: Doxycycline plus a beta-lactam | Control: Azithromycin plus a beta-lactam | Outcomes: All-cause mortality at 30, 90 and 180 days, incident sepsis and escalation | Trial type: Retrospective propensity-matched cohort
+Exact quantitative data (EQD): 11,906 per group. Thirty-day mortality HR 1.03 (95% CI 0.95–1.12); 90-day HR 1.06 (0.98–1.14). Exploratory 180-day mortality HR 1.08 (1.02–1.16), P=.014, and 30-day sepsis RR 1.29 (1.03–1.61), P=.024. Escalation RR range 0.59–0.65, P<.001. ICU transfer-related measures and C. difficile infection had no statistically significant difference in the abstract. Arm event risks were unavailable.
+Approximate quantitative data (AQD): Almost 12,000 patients per arm; estimated near-term mortality hazards were close.
+Quantitative clinical recall (QCR): Among about 24,000 matched hospitalizations, 30-day mortality did not significantly differ between the two regimens.
+Practice implications and limitations: Select empiric treatment using illness severity, local guidance, interactions and contraindications. This nonrandomized study does not prove equivalence. Longer-term mortality and sepsis were exploratory and could reflect residual confounding.
+All Med Influence Score: 7.7/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42933334/ | https://www.sciencedirect.com/science/article/pii/S0954611126006244
+Verification: V1 | Source access: Original publisher abstract and indexed electronic date | References: https://pubmed.ncbi.nlm.nih.gov/42933334/ | https://www.sciencedirect.com/science/article/pii/S0954611126006244 | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+2. Emergency Medicine
+
+Daily Emergency Medicine Case Review · Tamponade after cardiac arrest and resuscitation
+CROSS-SETTING | EDUCATIONAL CASE
+General specialty: Emergency Medicine | Subspecialty: Resuscitation and cardiac ultrasound
+First publication or bulletin date: 2026-10-13
+BLUF: Post-resuscitation ultrasound identified tamponade in an anticoagulated dialysis patient. The case illustrates reassessing for reversible causes when circulation remains unstable after resuscitation.
+PICO-T: Not applicable — case report
+Exact quantitative data (EQD): One 66-year-old man taking apixaban and receiving hemodialysis presented in cardiac arrest. After resuscitation, bedside ultrasound identified tamponade. Bedside pericardial drainage removed approximately 1 L of bloody fluid. He died within 24 hours.
+Approximate quantitative data (AQD): Roughly one liter drained, with death within a day.
+Quantitative clinical recall (QCR): In one anticoagulated patient after cardiac arrest, bedside ultrasound identified a major pericardial collection and redirected management.
+Practice implications and limitations: Continue evaluating other causes of shock, including bleeding, pulmonary embolism and myocardial dysfunction. The origin of the blood and benefit of a specific drainage approach cannot be inferred from one fatal case.
+Direct references: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754474/pdf/ | https://pubmed.ncbi.nlm.nih.gov/43014397/
+Verification: V1 | Source access: Original case PDF including online publication date and clinical course | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754474/pdf/ | https://pubmed.ncbi.nlm.nih.gov/43014397/ | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+3. Cardiology Research
+
+JAMA / ACC · AMUNDSEN early evolocumab after myocardial infarction
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Interventional cardiology
+First publication or bulletin date: 2026-08-29
+BLUF: Giving evolocumab before PCI substantially improved one-year LDL target attainment. Death or unplanned cardiovascular hospitalization did not significantly improve over that year.
+PICO-T: Population: 2,161 adults with high-risk STEMI or NSTEMI undergoing PCI | Intervention: Evolocumab before PCI then every two weeks plus standard care | Control: Standard care with later PCSK9 inhibition permitted | Outcomes: LDL-C <55 mg/dL and ≥50% reduction at 12 months; death or unplanned cardiovascular hospitalization | Trial type: Open-label phase 4 randomized blinded-endpoint trial
+Exact quantitative data (EQD): Allocated 1,087 vs 1,074. LDL target outcome 792/970 (82%) vs 370/934 (40%), adjusted OR 5.54 (95% CI 4.50–6.82), P<.001. Six-week median LDL-C 16 vs 56 mg/dL. Clinical composite 159/1,087 (14.6%) vs 165/1,074 (15.4%), adjusted OR 0.94 (95% CI 0.73–1.19), P=.59. Calculated approximately 42 additional LDL target attainments per 100 with evaluable LDL outcomes. Specific adverse-event counts were unavailable in the checked abstract.
+Approximate quantitative data (AQD): About eight in ten versus four in ten reached the combined LDL target.
+Quantitative clinical recall (QCR): In about 2,160 patients after high-risk MI, early evolocumab doubled LDL target attainment, with no demonstrated difference in the one-year clinical composite.
+Practice implications and limitations: Use this for discharge lipid planning with cardiology when standard therapy is unlikely to reach target. The clinical endpoint and laboratory endpoint answer different questions. Some participants lacked a one-year LDL outcome.
+All Med Influence Score: 8.5/10
+Direct references: https://doi.org/10.1001/jama.2026.17302 | https://www.acc.org/latest-in-cardiology/articles/2026/10/09/15/06/amundsen
+Verification: V1 | Source access: JAMA original abstract, first online date and ACC analysis | References: https://doi.org/10.1001/jama.2026.17302 | https://www.acc.org/latest-in-cardiology/articles/2026/10/09/15/06/amundsen | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+4. Intensive Care Research — Critical Care Update
+
+RSI secondary analysis · Blood pressure during ketamine versus etomidate induction
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Mechanical ventilation
+First publication or bulletin date: 2026-12-10
+BLUF: The new analysis isolated measured hypotension. The excess collapse with ketamine was not explained solely by vasopressor administration. The original randomized trial is the parent study and is not counted separately.
+PICO-T: Population: 2,535 emergency intubations in critically ill adults | Intervention: Ketamine for induction | Control: Etomidate | Outcomes: Peri-intubation systolic blood pressure <80 mm Hg, fall >30 mm Hg and cardiovascular collapse | Trial type: Secondary analysis of randomized trial
+Exact quantitative data (EQD): Ketamine n=1,268; etomidate n=1,267. Systolic BP <80 mm Hg 14.6% vs 10.1%; fall >30 mm Hg 23.9% vs 14.7%; collapse 24.1% vs 17.5%. Calculated differences from rounded rates +4.5, +9.2, and +6.6 points. Collapse difference persisted after adjustment for vasopressor administration. Dose and baseline severity subgroup estimates were exploratory; threshold-specific CIs and P values were not quoted in the checked abstract.
+Approximate quantitative data (AQD): About five additional readings below 80 per 100 after ketamine.
+Quantitative clinical recall (QCR): In about 2,500 intubations, measured systolic pressure below 80 occurred in about 15% on ketamine versus 10% on etomidate.
+Practice implications and limitations: For emergency intubation in patients with hemodynamic vulnerability, explicitly plan pressure monitoring and rescue. The secondary analysis informs agent choice and does not establish a dose threshold that avoids hypotension.
+All Med Influence Score: 8.4/10
+Direct references: https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag666/9214386 | https://pubmed.ncbi.nlm.nih.gov/43167986/
+Verification: V1 | Source access: Publisher article abstract and first online date; PubMed index | References: https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag666/9214386 | https://pubmed.ncbi.nlm.nih.gov/43167986/ | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+5. Diabetes Research
+
+Incretin-based injectable regimens versus intensified insulin in type 2 diabetes
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Type 2 diabetes pharmacotherapy
+First publication or bulletin date: 2026-09-26
+BLUF: A randomized-trial synthesis found less hypoglycemia and lower weight with incretin-based strategies. Regimen differences matter when adding treatment to basal insulin or simplifying an existing intensive regimen.
+PICO-T: Population: Adults with type 2 diabetes across 18 randomized trials | Intervention: Incretin-based injectable strategy | Control: Intensified insulin | Outcomes: HbA1c, hypoglycemia, weight and gastrointestinal adverse events over trial-specific follow-up | Trial type: Systematic review and meta-analysis
+Exact quantitative data (EQD): Pooled HbA1c mean difference −0.19 points (95% CI −0.34 to −0.05), P=.01. Any trial-defined hypoglycemia 799/3,367 vs 1,611/3,350, pooled RR 0.48 (95% CI 0.35–0.66), P<.00001, I² 94%. Severe events 20/2,363 vs 66/2,352 in seven estimable trials, pooled RR 0.32 (0.19–0.51), P<.00001. Weight mean difference −4.65 kg (−5.85 to −3.44), P<.00001, I² 97%. GI adverse events were more frequent. HbA1c pooled simplification difference −0.09 points (−0.26 to 0.08), P=.29.
+Approximate quantitative data (AQD): Across the studies reporting hypoglycemia, about 24 in 100 versus 48 in 100 experienced an episode, a crude comparison across differing trial definitions.
+Quantitative clinical recall (QCR): In about 6,700 participants with hypoglycemia data, incretin-based regimens reduced the pooled relative risk of hypoglycemia by about half.
+Practice implications and limitations: Review candidacy, GI tolerability, coverage and glucose monitoring before changing insulin. Heterogeneity limits patient-level prediction and a single NNT across trials.
+All Med Influence Score: 8.6/10
+Direct references: https://doi.org/10.1007/s40200-026-02089-x
+Verification: V1 | Source access: Publisher full text including forest plot metrics and trial counts | References: https://doi.org/10.1007/s40200-026-02089-x | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Vascular Surgery Research
+
+Five-year follow-up of branched thoracic endovascular repair for arch aneurysms
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Vascular Surgery | Subspecialty: Aortic aneurysm and endograft surveillance
+First publication or bulletin date: 2026-11-16
+BLUF: Persistent branch patency and infrequent reintervention coexisted with endoleaks, enlargement and stroke. The study supports keeping long-term surveillance in the handoff after branched arch repair.
+PICO-T: Population: 40 arch aneurysm patients at six centers | Intervention: Branched thoracic endovascular repair in zones 0/1 or 2 | Control: None | Outcomes: Five-year branch patency, reintervention, stroke, endoleak and mortality | Trial type: Prospective nonrandomized feasibility cohorts
+Exact quantitative data (EQD): Zone 0/1 n=9, zone 2 n=31. Median survivor follow-up 60.2 months; 17 completed required five-year clinical and imaging follow-up. Patency 37/39 evaluable (94.8%). Kaplan–Meier reintervention risk 5.1% (95% CI 1.3–19), stroke 19.0% (7.2–43), all-cause mortality 29% (17–46), and sac enlargement 15.0% (5.6–30.3). Type I or III endoleak 3 patients (7.7%). There were no treated-segment ruptures. One aortic-related death arose from ascending aortic rupture.
+Approximate quantitative data (AQD): About 95% branch patency among those evaluable, with wide uncertainty around late events.
+Quantitative clinical recall (QCR): In 40 patients, five-year branch patency was about 95%, while estimated sac enlargement was about 15%.
+Practice implications and limitations: Confirm who owns imaging follow-up after discharge and what findings trigger vascular review. Incomplete follow-up and no comparator prevent relative safety claims.
+All Med Influence Score: 7.4/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43039117/ | https://doi.org/10.1016/j.jvs.2026.10.061
+Verification: V1 | Source access: Original indexed abstract, follow-up measures and published date | References: https://pubmed.ncbi.nlm.nih.gov/43039117/ | https://doi.org/10.1016/j.jvs.2026.10.061 | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Pulmonary Research
+
+Oral glucocorticoids added to therapy for systemic sclerosis-associated interstitial lung disease
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Pulmonary Medicine | Subspecialty: Interstitial lung disease
+First publication or bulletin date: 2026-11-11
+BLUF: Adding oral glucocorticoids to ILD-modifying therapy did not show lung function benefit at about one year. Avoid adding them reflexively for this purpose.
+PICO-T: Population: 443 adults starting ILD-modifying therapy for systemic sclerosis-associated ILD | Intervention: Add oral glucocorticoids at ≤20 mg/day prednisone equivalent | Control: ILD-modifying therapy alone | Outcomes: Change in percent-predicted FVC at approximately 12 months and progression outcomes | Trial type: Registry target-trial emulation
+Exact quantitative data (EQD): 185 exposed and 258 controls; measurement window 9–15 months. Adjusted difference in FVC change −2.10 percentage points (95% CI −4.68 to 0.47), P=.11. Progressive lung fibrosis RR 1.40 (0.83–2.35); isolated DLco decline ≥15% RR 0.81 (0.39–1.69). Treatment-related adverse counts were unavailable in the checked abstract.
+Approximate quantitative data (AQD): No clear improvement; the FVC estimate was about two predicted percentage points lower with steroid exposure.
+Quantitative clinical recall (QCR): Among about 440 adults, add-on oral glucocorticoids failed to show a significant one-year FVC benefit.
+Practice implications and limitations: Review the reason for steroid use with pulmonology and rheumatology. Nonrandom treatment assignment and confounding limit interpretation. The study does not address a separate steroid indication.
+All Med Influence Score: 7.9/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43015978/ | https://doi.org/10.1002/acr.80205
+Verification: V1 | Source access: Indexed original abstract and publication record | References: https://pubmed.ncbi.nlm.nih.gov/43015978/ | https://doi.org/10.1002/acr.80205 | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Daily Neurology Update
+
+Rimegepant dosing in episodic migraine prevention
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Neurology | Subspecialty: Headache medicine
+First publication or bulletin date: 2026-11-19
+BLUF: Both tested schedules reduced migraine days versus placebo. The daily study regimen should be distinguished from the labeled every-other-day preventive schedule.
+PICO-T: Population: 692 adults with at least one year of episodic migraine and 4–14 attacks per month | Intervention: Rimegepant 75 mg daily or every other day | Control: Placebo | Outcomes: Monthly migraine days and adverse events during 12 weeks | Trial type: Double-blind phase 4 randomized controlled study
+Exact quantitative data (EQD): Every other day n=232, daily n=229, placebo n=231. Least-squares differences vs placebo −0.6 migraine days/month (97.5% CI −1.22 to −0.01), P=.0220, and −1.8 (−2.35 to −1.19), P<.0001, respectively. All five key secondary comparisons with placebo were significant for daily dosing. For alternate-day dosing the first in the hierarchy was not significant. Most adverse events were mild or moderate; exact arm counts were unavailable in the abstract.
+Approximate quantitative data (AQD): About half a day fewer per month with alternate-day treatment and about two fewer with the daily study arm, each versus placebo.
+Quantitative clinical recall (QCR): In roughly 700 adults, both schedules beat placebo over 12 weeks; comparisons with placebo are insufficient to establish a direct daily-versus-alternate-day advantage.
+Practice implications and limitations: Use the current approved preventive schedule. Track monthly migraine days and reassess function, tolerability and alternative therapies before any change.
+All Med Influence Score: 7.8/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43056654/ | https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/212728s029lbl.pdf
+Verification: V1 | Source access: Original indexed abstract and FDA prescribing information | References: https://pubmed.ncbi.nlm.nih.gov/43056654/ | https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/212728s029lbl.pdf | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Gastroenterology Research
+
+ACG · Preventive care for patients with cirrhosis
+CROSS-SETTING | PRACTICE-CHANGING
+General specialty: Gastroenterology | Subspecialty: Hepatology
+First publication or bulletin date: 2026-10-05
+BLUF: Use a recurring cirrhosis prevention review with six-monthly liver cancer surveillance for eligible patients and an explicit plan for patients with high-risk varices.
+PICO-T: Not applicable — GRADE clinical practice guideline
+Exact quantitative data (EQD): 18 graded recommendations and six key concepts. Semiannual hepatocellular carcinoma surveillance is strongly recommended for eligible patients, with ultrasound and AFP in the ACG implementation summary. Carvedilol or endoscopic variceal ligation for high-risk esophageal varices is a strong recommendation. Hepatitis A testing and vaccination are also strongly recommended. Lactulose for minimal hepatic encephalopathy is conditional. Much of the evidence was low certainty. No shared study N or absolute effect applies.
+Approximate quantitative data (AQD): The surveillance interval is about twice per year.
+Quantitative clinical recall (QCR): The 18-recommendation guidance calls for HCC surveillance every six months in eligible patients.
+Practice implications and limitations: Set the next surveillance date and clarify variceal prevention and vaccination at discharge or office review. Confirm that surveillance is appropriate for the individual and coordinate with hepatology.
+All Med Influence Score: 8.9/10
+Direct references: https://pmc.ncbi.nlm.nih.gov/articles/PMC13836221/ | https://webfiles.gi.org/GuidelineHighlights/PreventiveCareCirrhosisGH.pdf
+Verification: V1 | Source access: Original guideline text and ACG implementation summary | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13836221/ | https://webfiles.gi.org/GuidelineHighlights/PreventiveCareCirrhosisGH.pdf | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Daily Nephrology Update
+
+AHA / Circulation · Dapagliflozin after heart transplant
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Nephrology | Subspecialty: Cardiorenal care and transplant follow-up
+First publication or bulletin date: 2026-11-08
+BLUF: In stable heart transplant recipients, dapagliflozin improved filtration trajectory between week two and one year. Kidney failure prevention was not established.
+PICO-T: Population: 430 heart transplant recipients | Intervention: Dapagliflozin | Control: Placebo | Outcomes: eGFR change from week two to month 12 and adverse events | Trial type: Randomized clinical trial
+Exact quantitative data (EQD): 217 vs 213 assigned; 424 in full analysis. Baseline mean eGFR 67 ± 22 mL/min/1.73 m²; median time since transplant seven years. eGFR change +2.0 (95% CI 1.0–3.1) vs +0.3 (−0.8 to 1.4), difference +1.7 (0.1–3.3), P=.03. Adverse events including infection were reported as similar, without exact arm-level counts in the checked abstract.
+Approximate quantitative data (AQD): About a two-unit advantage in kidney filtration over the measured interval.
+Quantitative clinical recall (QCR): In about 430 heart transplant recipients, dapagliflozin improved the measured filtration trajectory by about two units through one year.
+Practice implications and limitations: Discuss initiation and laboratory monitoring with transplant and kidney teams. The endpoint is an eGFR trajectory and the population was enrolled a median of seven years post-transplant.
+All Med Influence Score: 8.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42999953/ | https://doi.org/10.1161/CIRCULATIONAHA.126.083760
+Verification: V1 | Source access: Original indexed abstract and publication metadata | References: https://pubmed.ncbi.nlm.nih.gov/42999953/ | https://doi.org/10.1161/CIRCULATIONAHA.126.083760 | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Endocrinology Research
+
+Short-course dexamethasone and fever after a first zoledronate infusion
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Bone and mineral metabolism
+First publication or bulletin date: 2026-11-26
+BLUF: A small trial found less fever with a three-day dexamethasone course after first zoledronate. Consider symptom burden and steroid risks before adding prophylaxis.
+PICO-T: Population: 51 randomized adults receiving their first intravenous zoledronate for osteoporosis | Intervention: Dexamethasone 4 mg on infusion day and the next two days | Control: Zoledronate alone | Outcomes: Temperature change through day three, fever ≥37.8 °C and rescue paracetamol | Trial type: Open-label randomized trial
+Exact quantitative data (EQD): 26 vs 24 analyzed; 62% had diabetes. Mean temperature-change separation 0.35 °C (95% CI 0.19–0.51), P<.001. Fever 26.9% vs 66.7%, P=.01. Authors reported NNT 2.5. Calculated absolute difference 39.8 points; rounded up to three patients per fever prevented. Rescue paracetamol 46.2% vs 79.2%, P=.022. Comparative glycemic safety was not available in the checked abstract.
+Approximate quantitative data (AQD): About three in ten versus seven in ten developed fever after the infusion.
+Quantitative clinical recall (QCR): In 50 analyzed patients, fever fell from about two-thirds to about one-quarter with dexamethasone.
+Practice implications and limitations: Counsel about transient symptoms and individualize prophylaxis. The open-label study was small and gives limited information about steroid-related hyperglycemia or uncommon harm.
+All Med Influence Score: 7.6/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43097007/ | https://doi.org/10.1007/s00198-026-08330-w
+Verification: V1 | Source access: Original indexed abstract, threshold, NNT and publication date | References: https://pubmed.ncbi.nlm.nih.gov/43097007/ | https://doi.org/10.1007/s00198-026-08330-w | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Hematology Research
+
+JAMA Oncology · ADVANCE daratumumab plus KRd in newly diagnosed myeloma
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hematology | Subspecialty: Plasma cell disorders
+First publication or bulletin date: 2026-12-12
+BLUF: Adding daratumumab roughly doubled deep response in a phase 2 induction trial. Progression results favored the combination, with more severe neutropenia and longer-term survival unresolved.
+PICO-T: Population: 288 adults aged 18–75 with newly diagnosed myeloma in the principal comparison | Intervention: Daratumumab plus carfilzomib, lenalidomide and dexamethasone | Control: KRd alone | Outcomes: MRD negativity at 10⁻⁵ with very good partial response or better after up to eight cycles; event-free and progression-free survival | Trial type: Open-label phase 2 randomized trial
+Exact quantitative data (EQD): 148 vs 140 assigned. Primary response 81/148 (54.7%) vs 39/140 (27.9%), aOR 3.18 (95% CI 1.94–5.23), P<.001. Median potential follow-up 26.7 months. EFS adjusted HR 0.56 (0.40–0.77), P<.001; PFS adjusted HR 0.35 (0.16–0.77), P=.009, with 9 vs 21 PFS events. Grade 3–4 neutropenia 29 (19.9%) vs 18 (13.4%); adverse-event discontinuations 6 (4.1%) vs 6 (4.5%). Calculated deep-response difference 26.8 points.
+Approximate quantitative data (AQD): About 55 in 100 versus 28 in 100 achieved the deep-response endpoint.
+Quantitative clinical recall (QCR): In about 290 newly diagnosed patients, about 27 more per 100 achieved deep response with daratumumab added to KRd.
+Practice implications and limitations: Discuss induction options and infection monitoring with hematology. The trial is distinct from the December 20 CERVINO report in relapsed myeloma. Phase 2 design and low progression counts constrain longer-term inference.
+All Med Influence Score: 8.7/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43180180/ | https://doi.org/10.1001/jamaoncol.2026.5351
+Verification: V1 | Source access: Original indexed abstract, response definition, follow-up and safety | References: https://pubmed.ncbi.nlm.nih.gov/43180180/ | https://doi.org/10.1001/jamaoncol.2026.5351 | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Orthopedic Trauma Surgery
+
+Surgery versus functional bracing for closed humeral shaft fractures
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Orthopedics | Subspecialty: Orthopedic trauma
+First publication or bulletin date: 2026-12-01
+BLUF: Fixation reduced nonunion but did not produce a clinically important one-year disability advantage. Discuss the recovery timeline and operative harms with adults choosing between approaches.
+PICO-T: Population: 542 adults with closed humeral shaft fractures from six randomized trials | Intervention: Surgical fixation | Control: Functional bracing | Outcomes: DASH scores at three and 12 months, nonunion, radial nerve palsy and infection | Trial type: Updated systematic review and meta-analysis of randomized trials
+Exact quantitative data (EQD): At 12 months DASH mean difference −1.9 (95% CI −4.5 to 0.6), excluding the minimum clinically important difference. At three months −9.2 (−15.3 to −3.1), low certainty. Nonunion 1.7% vs 16.2%, RR 0.21 (0.07–0.64). Radial palsy 28/258 vs 1/257, pooled RR 5.75 (2.08–15.92). Infection 13/258 (5.0%) in surgery group. Calculated difference between reported nonunion percentages approximately 14.5 points; pooled estimates vary by trial.
+Approximate quantitative data (AQD): About two versus 16 nonunions per 100, with no clinically important one-year disability advantage.
+Quantitative clinical recall (QCR): In six trials totaling about 540 adults, fixation lowered nonunion at the cost of more iatrogenic radial nerve palsy.
+Practice implications and limitations: Use fracture pattern, anticipated adherence to bracing and preferences in orthopedic discussion. Three trials were at high risk of bias. Shaft fractures are distinct from the proximal humerus review on December 19.
+All Med Influence Score: 8.4/10
+Direct references: https://doi.org/10.52965/001c.175676
+Verification: V1 | Source access: Original indexed review abstract, effects and certainty | References: https://doi.org/10.52965/001c.175676 | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Daily Psychiatry Update
+
+Long-acting injectable versus oral antipsychotics in bipolar disorder
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Psychiatry | Subspecialty: Bipolar disorder
+First publication or bulletin date: 2026-09-09
+BLUF: A within-person analysis associated injectable treatment periods with fewer psychiatric and manic admissions, and more early extrapyramidal symptoms.
+PICO-T: Population: 2,086 people with bipolar disorder exposed to both formulations among 17,841 in Hong Kong records | Intervention: Long-acting injectable antipsychotic periods | Control: Oral antipsychotic periods in the same people | Outcomes: Hospital utilization, manic and depressive admissions, extrapyramidal symptoms | Trial type: Self-controlled case series; records from 2004–2023
+Exact quantitative data (EQD): Psychiatric admission adjusted incidence RR 0.67 (95% CI 0.61–0.74), manic admission 0.51 (0.44–0.59), depressive admission 1.34 (0.94–1.93), and early extrapyramidal symptoms 2.95 (1.40–6.22). The latter difference was not significant beyond 90 days. Absolute event rates were unavailable in the checked abstract.
+Approximate quantitative data (AQD): Combined psychiatric admissions were about one-third lower in relative terms during injectable periods.
+Quantitative clinical recall (QCR): In about 2,100 people who used both formulations, injectable periods had lower manic admission rates, with more early movement adverse effects.
+Practice implications and limitations: Discuss long-acting options with psychiatry where recurrent mania and missed doses are issues. Review extrapyramidal symptoms early. Time-varying confounding and prescription-based exposure limit causal inference.
+All Med Influence Score: 8.0/10
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42711749/ | https://doi.org/10.1176/appi.ajp.20250793
+Verification: V1 | Source access: Original indexed abstract, adjusted effects, hazards and publication date | References: https://pubmed.ncbi.nlm.nih.gov/42711749/ | https://doi.org/10.1176/appi.ajp.20250793 | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Public Health Surveillance — CDC
+
+CDC · National measles case update
+CROSS-SETTING | OFFICIAL SURVEILLANCE
+General specialty: Public Health | Subspecialty: Measles surveillance
+First publication or bulletin date: 2026-12-18
+BLUF: The national confirmed count rose to 9,210 as of December 17, up from the 6,943 as of December 3 covered in the December 11 brief.
+PICO-T: Not applicable — national surveillance update
+Exact quantitative data (EQD): CDC reported 9,210 confirmed cases, including 9,191 reported by 47 jurisdictions and 19 in international visitors. Outbreak-associated cases were 8,868/9,210 (96%). CDC reported 44 new outbreaks. Calculated increase from the earlier brief's snapshot 2,267 cases. This is a change in cumulative reports, not a count of onsets over the interval.
+Approximate quantitative data (AQD): About 9,200 confirmed cases, roughly 2,300 more than the earlier cumulative snapshot.
+Quantitative clinical recall (QCR): CDC's December 18 update brings the confirmed year-to-date count to about 9,200.
+Practice implications and limitations: Keep suspected measles triage, separation and prompt health department notification accessible at first contact. Case counts are preliminary and jurisdictional activity differs.
+Direct references: https://www.cdc.gov/measles/data-research/index.html | https://rafireadisten.github.io/all-med-research-summaries/briefs/2026-12-11.txt
+Verification: V1 | Source access: CDC national surveillance page and prior All Medicine brief for the comparison | References: https://www.cdc.gov/measles/data-research/index.html | https://rafireadisten.github.io/all-med-research-summaries/briefs/2026-12-11.txt | Review date: 2026-12-21 (Eastern) | Reviewer type: AI source reviewer
+
+Key Takeaways Review
+
+Menopause and diabetes. For menopausal vasomotor symptoms, establish hormone eligibility and uterus status before choosing a regimen. If hormones are unsuitable, the ACP guidance outlines successive nonhormonal options. For type 2 diabetes, several incretin-based injectable strategies avoided some hypoglycemia compared with intensified insulin. The pooled relative risk was about half as large, and gastrointestinal adverse events were more frequent. Verify what the patient can use and how the insulin plan will be monitored.
+
+Heart attack recovery and airway care. Early evolocumab doubled the chance of reaching the combined LDL target at one year. A clinical event reduction was not established. Set a documented date for a lipid check and a named clinician for medication adjustment. During emergency intubation, the secondary analysis found systolic pressure below 80 mm Hg more often with ketamine than with etomidate. Include baseline circulatory risk in the induction and rescue plan.
+
+Cirrhosis and measles. For an eligible patient with cirrhosis, schedule the next HCC ultrasound and AFP at the six-month interval and clarify who manages variceal prevention. The December CDC update added roughly 2,300 confirmed reports compared with the December 3 snapshot covered previously. Confirm the first-contact isolation and notification process for compatible illness.
+
+Fracture care. A 12-month disability advantage was not established for fixation of a closed humeral shaft fracture, even though early function may improve and nonunion is less frequent. Discuss radial nerve risk and what happens if bracing does not achieve union.
+
+Closing action: Before closing the next transition-of-care visit, assign a named person and a due date for one outstanding surveillance test or medication check.
+
+BEGIN AUDIO NARRATION
+All Medicine Daily Brief for Monday, December twenty-first, twenty twenty-six. AI checked available original articles, prescribing information where cited, and the official national surveillance update. The written brief identifies the material checked for each item.
+
+For a patient seeking medication for bothersome hot flashes or night sweats, the American College of Physicians gives systemic hormone therapy a strong recommendation when appropriate. A patient with a uterus needs a progestogen with estrogen. A patient without a uterus can use estrogen alone if eligible. If hormone therapy is unsuitable or poorly tolerated, the guideline conditionally suggests desvenlafaxine or venlafaxine. There are additional alternatives if those choices are also unsuitable. The strength and certainty vary. Review the individual risks, goals and monitoring needs before choosing a drug.
+
+In Switzerland, about eighteen hundred primary care physicians were assigned to one of two relevant feedback interventions or a shared control. Feedback about vitamin D testing reduced ordering by roughly four tests per hundred patients. That difference was statistically significant. The generic prescribing intervention did not significantly change prescribing. If you use this approach, pick a specific low-value use to audit and keep a route for testing when the patient has a clear indication.
+
+In a matched hospital cohort of nearly twenty-four thousand adults with community-acquired pneumonia, about twelve thousand in each group received a beta-lactam plus either doxycycline or azithromycin. Thirty-day mortality did not differ significantly. Exploratory analyses found more early sepsis and higher six-month mortality with doxycycline. Those signals may reflect differences the matching did not capture. When a macrolide is unsuitable, review the patient’s severity, interactions and the local antibiotic pathway before selecting an alternative.
+
+A sixty-six-year-old receiving dialysis and taking anticoagulation presented in cardiac arrest. After resuscitation, bedside ultrasound identified tamponade. The emergency team drained about a liter of bloody fluid, but the patient died within a day. The lesson is to reassess unexplained instability after resuscitation for reversible causes, including tamponade. The report illustrates the diagnostic decision and does not establish which drainage method should be used.
+
+In about twenty-two hundred people undergoing coronary intervention for a high-risk heart attack, adding evolocumab before the procedure improved the combined cholesterol target at one year. About eight in ten met it with early evolocumab, compared with four in ten with usual care. The difference was statistically significant. The combined outcome of death or an unplanned cardiovascular admission did not differ significantly. If reaching the cholesterol goal is likely to be difficult, discuss the discharge plan and follow-up lipid testing with cardiology.
+
+In about twenty-five hundred emergency intubations, a secondary analysis compared actual blood pressure measurements after ketamine or etomidate. Systolic pressure below eighty occurred in roughly fifteen percent with ketamine and ten percent with etomidate. A pressure drop of more than thirty was also more frequent with ketamine. The difference in the broader collapse outcome persisted when the researchers accounted for vasopressor administration. The key implication is to plan for hemodynamic instability and consider it explicitly when choosing an induction agent.
+
+A synthesis of eighteen randomized trials compared injectable incretin strategies with intensified insulin in adults with type two diabetes. In about sixty-seven hundred people with hypoglycemia data, the pooled relative risk was about half as large with incretin treatment. Average weight was about five kilograms lower and blood sugar control was modestly better overall. Those pooled results were statistically significant. Stomach and bowel side effects were more frequent, and the trials varied substantially. Before changing a regimen, check tolerability, cost, and how the patient will monitor glucose and adjust insulin.
+
+In a feasibility cohort of forty people with branched repair of an aortic arch aneurysm, branch patency was about ninety-five percent among evaluable patients. Reintervention was uncommon, but the investigators estimated that about fifteen percent had enlargement of the aneurysm sac by five years. Late stroke and endoleak also occurred. With no comparator and incomplete follow-up, a comparative safety benefit was not established. Confirm who owns surveillance imaging and who reviews the findings.
+
+In a European registry analysis of about four hundred forty adults with lung disease associated with systemic sclerosis, adding oral steroids to disease-modifying therapy did not significantly improve lung function at about a year. Progression estimates were imprecise. This comparison was not randomized. If someone is already on disease-modifying therapy, ask what separate indication warrants a steroid before adding it routinely.
+
+A twelve-week migraine prevention study enrolled about seven hundred adults. Compared with placebo, the alternate-day rimegepant group had about half a migraine day fewer per month and the daily study group about two fewer. Both differences against placebo were statistically significant. Keep the daily study schedule distinct from the labeled every-other-day preventive schedule. Use a headache diary to decide whether current prevention is helping enough to continue.
+
+The American College of Gastroenterology gives eighteen graded recommendations for preventive care in cirrhosis. For an eligible patient, set the next liver cancer surveillance date at six months. The implementation summary pairs ultrasound with alpha-fetoprotein. Confirm the plan for high-risk varices, including carvedilol or endoscopic ligation as appropriate, and check hepatitis A immunity and vaccination. At the next visit, make sure these elements have owners and due dates.
+
+In about four hundred thirty heart transplant recipients, dapagliflozin improved the kidney filtration trajectory from two weeks to one year by about two units versus placebo. That estimate was statistically significant. The report found similar overall adverse events and infections, but kidney failure prevention was not established. Most participants were well past the immediate transplant period. Discuss the finding and the monitoring plan with the transplant and kidney teams.
+
+In about fifty adults having a first zoledronate infusion, a short dexamethasone course reduced fever from about two-thirds to about one-quarter. The difference was statistically significant. The study was small, open label, and defined fever as thirty-seven point eight degrees Celsius or higher. Before offering the extra medication, weigh symptom burden against steroid effects, especially when blood sugar is a concern.
+
+In about two hundred ninety people with newly diagnosed myeloma, adding daratumumab to a three-drug regimen increased deep response from just over a quarter to just over half. The result was statistically significant. Progression-free survival also favored the combination, but progression events were few and longer-term survival remains uncertain. Severe neutropenia was more frequent. This is a first-treatment question, different from the relapsed myeloma study in the prior edition.
+
+Across six randomized trials and about five hundred forty adults with a closed fracture of the humeral shaft, nonunion was about two in a hundred with fixation versus sixteen in a hundred with bracing. Surgery carried more radial nerve palsy. The review did not find a clinically meaningful disability difference at one year, though recovery may have been quicker early after surgery. Discuss the patient's goals and ability to manage the brace alongside the risks of delayed healing and an operation.
+
+In about twenty-one hundred people with bipolar disorder who used both formulations, psychiatric hospitalization was about one-third less frequent during long-acting injectable treatment periods. Manic admissions were also significantly lower, but depressive admissions did not differ significantly. Movement side effects were more common early after starting the injectable. The study compared periods in the same people, but changes over time can still affect the result. If missed doses and recurrent mania are problems, discuss the formulation and early movement monitoring with psychiatry.
+
+The CDC's December eighteenth measles update reported about ninety-two hundred confirmed cases nationally by December seventeenth. That is about twenty-three hundred more reports than the December third snapshot covered in the earlier brief. Most were associated with outbreaks. This is a change in cumulative reports, and it does not tell us when every new case began. Keep the first-contact process for suspected measles clear so patients can be separated and the health department notified promptly.
+
+Key Takeaways Review
+
+In primary care, the menopause guideline starts with whether a patient has a uterus and whether systemic hormone therapy is appropriate for them. If it is not suitable, discuss a conditional nonhormonal option in the sequence the guideline describes. For type two diabetes, the synthesis found considerably less hypoglycemia with incretin strategies than with intensified insulin. It also found more stomach and bowel effects. The average results varied by regimen. Write down how glucose and medication changes will be monitored for the person in front of you.
+
+For people leaving hospital after a heart attack, the evolocumab study found that about eight in ten reached the cholesterol goal with early therapy, compared with four in ten with standard care. The trial did not show a significant change in the one-year combined clinical outcome. Make the cholesterol follow-up date clear. In emergency airway care, the new blood pressure analysis found a measurement below eighty more often with ketamine than with etomidate. Think through a patient's circulatory reserve before induction and plan for early detection and rescue.
+
+For patients with cirrhosis who qualify for cancer surveillance, write down when the next ultrasound and blood test are due, and check who owns variceal prevention. The national measles update reported roughly twenty-three hundred more confirmed cases than the snapshot covered earlier this month. Make it easy for your team to separate a patient with suspected measles at the first contact and contact public health.
+
+When someone is deciding how to treat a closed humeral shaft fracture, explain both recovery and complications. Fixation reduced the chance that the bone failed to unite, but it did not establish a clinically important disability advantage at one year and carried more radial nerve palsy. Use the patient's goals, fracture pattern and ability to manage bracing to guide the conversation.
+
+Before closing the next transition-of-care visit, assign a named person and a due date for one outstanding surveillance test or medication check.
+END AUDIO NARRATION
+
+Verification coverage: V0=0 | V1=17 | V2=0 | V3=0 | V4=0. One AI source reviewer. Some abstract-only checks could not establish all arm-level event risks, exact safety counts or endpoint-specific precision. Comparable article-age citation data were unavailable.
+Correction history: No corrections at first publication.
+Publication approval: AUTO-APPROVED

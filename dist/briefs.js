@@ -765,5 +765,32 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-20.txt",
   "audio": null
+},
+{
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 21, 2026",
+  "summary": "Menopausal vasomotor treatment, LDL targets after MI, airway hemodynamics, cirrhosis prevention and national measles surveillance.",
+  "topics": [
+    "Primary care",
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Vascular surgery",
+    "Pulmonary medicine",
+    "Neurology",
+    "Gastroenterology",
+    "Nephrology",
+    "Endocrinology",
+    "Hematology",
+    "Orthopedics",
+    "Psychiatry",
+    "Public health"
+  ],
+  "file": "briefs/2026-12-21.txt",
+  "audio": null
 }
 ];
