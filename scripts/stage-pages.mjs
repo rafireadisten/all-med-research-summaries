@@ -160,3 +160,24 @@ for(const p of ["index.html","listen.html","read.html","recently.html","site-map
  const html=readFileSync(path.join(releaseDir,p),"utf8");
  for(const target of ["specialty-weekly.html","specialty-weekly.html?mode=read"]) if(!html.includes('href="./'+target+'"')) throw new Error("Missing shared specialty navigation on "+p+": "+target);
 }
+
+
+// RECENTLY: independently version the scoped assets and verify date-window/media model.
+const recentAssets = ["recently.css","recently.mjs"];
+const recentPage = path.join(releaseDir,"recently.html");
+let recentHtml = readFileSync(recentPage,"utf8");
+for(const asset of recentAssets){
+ const version=createHash("sha256").update(readFileSync(path.join(releaseDir,asset))).digest("hex").slice(0,12);
+ recentHtml=recentHtml.replace(new RegExp(asset.replace(".","\\.")+"(?:\\?[^\"']*)?([\"'])","g"),asset+"?v="+version+"$1");
+}
+writeFileSync(recentPage,recentHtml);
+const {recentModel,easternDay,startOfWindow}=await import("../dist/recently.mjs");
+if(easternDay(new Date("2026-12-20T04:59:00Z"))!=="2026-12-19"||startOfWindow("2026-12-20",7)!=="2026-12-14")throw new Error("RECENTLY date window regression");
+const fixture=recentModel(
+ [{id:"2026-12-20",date:"2026-12-20",type:"Daily brief",title:"Daily",file:"briefs/2026-12-20.txt"},{id:"2026-12-14",date:"2026-12-14",type:"Daily brief",title:"Earlier",file:"briefs/2026-12-14.txt"}],
+ {"2026-12-20":{file:"audio/daily.mp3"},"departmental-2026-12-18-urology":{file:"audio/specialty.mp3",publication_status:"draft",verification:{level:"V1"}},"departmental-2026-12-17-nephrology":{file:"audio/older.mp3"},"2026-12-21":{file:"audio/future.mp3"}},
+ {"2026-12-19":{file:"audio/backup.mp3"}},
+ [{date:"2026-12-15",title:"Chapter",url:"in-depth/2026-12-15.html"}],"2026-12-20");
+if(fixture.daily.map(x=>x.id).join(",")!=="2026-12-20,2026-12-19"||fixture.specialty.length!==1||fixture.specialty[0].w||fixture.specialty[0].p.verification.level!=="V1"||fixture.feed.length!==6||fixture.feed.some(x=>x.date>"2026-12-20"))throw new Error("RECENTLY publication model regression");
+for(const id of ["recent-daily","recent-specialty","recent-feed","recent-monthly"])if(!recentHtml.includes('id="'+id+'"'))throw new Error("Missing RECENTLY section "+id);
+console.log("RECENTLY date windows, backup inclusion, draft labeling and section targets verified.");
