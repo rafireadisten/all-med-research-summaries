@@ -202,8 +202,45 @@ function renderTodayAudio(container, date) {
     ${entry ? ` · <a href="${escapeHtml(resolveContentUrl(entry.file))}">Listen to today’s brief (MP3)</a>` : " · No recording yet"}</p>
     ${["offline-fallback-full-text", "offline-fallback-humanized"].includes(entry?.narration_mode) ? '<p>Backup narration · offline synthetic voice</p>' : ""}
     ${entry ? audioDraftDetails(entry) : ""}
-    ${written ? `<p><a href="${escapeHtml(resolveContentUrl(written.file))}">Read today’s brief</a> · ${inDepthLink(written)}</p>` : ""}`;
+    ${written ? `<p><a class="read-today-brief" href="${escapeHtml(resolveContentUrl(written.file))}" target="_blank" rel="noopener">Read today’s brief</a> · ${inDepthLink(written)}</p>` : ""}`;
+  const readLink = container.querySelector(".read-today-brief");
+  readLink?.addEventListener("click", () => {
+    const reader = document.querySelector("#brief-reader");
+    const frame = document.querySelector("#brief-reader-frame");
+    const status = document.querySelector("#brief-reader-status");
+    if (!reader || !frame || !status) return;
+    reader.hidden = false;
+    reader.setAttribute("aria-busy", "true");
+    status.hidden = false;
+    status.textContent = "Loading today’s brief…";
+    reader.scrollIntoView({ behavior: "smooth", block: "start" });
+    fetch(resolveContentUrl(written.file), { cache: "no-cache" })
+      .then(response => {
+        if (!response.ok) throw new Error("Brief could not be loaded");
+        return response.text();
+      })
+      .then(text => {
+        const safeText = text.replace(/[&<>"']/g, character => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+        })[character]);
+        frame.srcdoc = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>:root{color-scheme:dark;background:#101212;color:#f1f3ef;font:16px/1.65 Arial,Helvetica,sans-serif}*{box-sizing:border-box}body{margin:0;padding:clamp(1rem,3vw,2rem);max-width:76rem}pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;color:inherit}</style></head><body><pre>${safeText}</pre></body></html>`;
+        status.hidden = true;
+        reader.removeAttribute("aria-busy");
+      })
+      .catch(() => {
+        status.textContent = "The written brief could not be loaded here. Use the TXT tab that opened to read it.";
+        reader.removeAttribute("aria-busy");
+      });
+  });
 }
+
+document.querySelector("#brief-reader-close")?.addEventListener("click", () => {
+  const reader = document.querySelector("#brief-reader");
+  const frame = document.querySelector("#brief-reader-frame");
+  if (reader) reader.hidden = true;
+  if (frame) frame.srcdoc = "";
+  document.querySelector(".read-today-brief")?.focus({ preventScroll: true });
+});
 
 function renderAudioEditions() {
   const today = easternDate();

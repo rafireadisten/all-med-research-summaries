@@ -649,6 +649,12 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 #today-audio { margin-top: .5rem; }
 #today-audio, #today-audio a { color: var(--text); }
 #today-audio p + p { margin-top: .25rem; }
+.brief-reader { scroll-margin-top: 1rem; }
+.brief-reader[hidden] { display: none; }
+.brief-reader-heading { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1rem; }
+.brief-reader-heading h2 { margin:0; }
+.brief-reader iframe { display:block; width:100%; height:min(72vh, 56rem); min-height:28rem; border:1px solid var(--line); border-radius:0; background:#101212; }
+@media (max-width: 40rem) { .brief-reader-heading { align-items:flex-start; flex-direction:column; } .brief-reader iframe { height:70vh; min-height:24rem; } }
 
 .home-page main { padding-bottom: calc(16rem + env(safe-area-inset-bottom)); }
 .audio-readalong {

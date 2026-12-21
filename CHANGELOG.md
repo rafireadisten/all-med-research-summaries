@@ -1,5 +1,9 @@
 # All Medicine — Change log
 
+## 2026-12-21 — Homepage written brief reader
+
+- The homepage’s “Read today’s brief” link now opens the original TXT in a new tab and expands an accessible, dark-theme on-page reader with the same text. Added a close control and loading/error status for the embedded reader.
+
 ## 2026-12-20 — Specialty Weekly written backfill
 
 Added 23 retrospective written Departmentals covering December 6–19. Each review includes source links, exact study data, plain-language results and a V1 source-access disclosure. Audio was not generated.
