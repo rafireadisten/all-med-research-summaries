@@ -16,7 +16,7 @@ function element() {
   };
 }
 
-for (const { nativeVolume, ios, background = false, screenOff = false, savedScreenOff = false, hostPage = false } of [
+for (const { nativeVolume, ios, background = false, screenOff = false, savedScreenOff = false, hostPage = false, nativeOnly = false } of [
   { nativeVolume: true, ios: false },
   { nativeVolume: false, ios: false },
   { nativeVolume: true, ios: true },
@@ -27,13 +27,14 @@ for (const { nativeVolume, ios, background = false, screenOff = false, savedScre
   { nativeVolume: false, ios: true, savedScreenOff: true },
   { nativeVolume: false, ios: true, screenOff: true, hostPage: true },
   { nativeVolume: true, ios: false, screenOff: true, hostPage: true },
-  { nativeVolume: true, ios: true, hostPage: true }
+  { nativeVolume: true, ios: true, hostPage: true },
+  { nativeVolume: false, ios: true, background: true, nativeOnly: true }
 ]) {
   const nativeMode=background||screenOff||savedScreenOff;
-  const deviceVolumeOnly = nativeMode && (ios || !nativeVolume);
-  const usesGain = !nativeMode && (ios || !nativeVolume);
+  const deviceVolumeOnly = nativeOnly && (ios || !nativeVolume);
+  const usesGain = !nativeOnly && (ios || !nativeVolume);
   const elements = Object.fromEntries(ids.map(id => [id, element()]));
-  const hostOwned=hostPage&&nativeMode&&!background;
+  const hostOwned=hostPage&&!background;
   const music = hostOwned?element():elements.radio;
   let attached=null,removed=false;
   let mediaVolume = 1;
@@ -71,7 +72,7 @@ for (const { nativeVolume, ios, background = false, screenOff = false, savedScre
     document:{getElementById:()=>null,createElement:tag=>{assert.equal(tag,'audio');return music},body:{appendChild:node=>{attached=node}}}
   });
   const doc={getElementById:id=>elements[id],createElement:element,visibilityState:'visible',addEventListener:(name,fn)=>documentEvents.set(name,fn)};
-  const search=background?'?background=1':screenOff?'?mini=1&screenoff=1':'?mini=1';
+  const search=background?(nativeOnly?'?background=1&devicevolume=1':'?background=1'):screenOff?'?mini=1&screenoff=1':'?mini=1';
   const audio = {
     state: 'suspended',
     destination: {},
@@ -104,12 +105,12 @@ for (const { nativeVolume, ios, background = false, screenOff = false, savedScre
   assert.equal(elements['screen-off'].textContent,'Screen-Off Listening: '+(nativeMode?'On':'Off'));
   assert.equal(audioSession.type,'auto','Do not take audio focus before Play');
   assert.equal(hostSession.type,'auto');
-  assert.equal(attached,hostOwned?music:null,'Only native embedded mode creates a main-page media element');
+  assert.equal(attached,hostOwned?music:null,'Embedded mode creates a main-page media element');
   assert.equal(elements['music-volume-level'].textContent, deviceVolumeOnly?'—':'25%');
   await elements.play.onclick();
   assert.equal(volumeAtPlay, deviceVolumeOnly?1:initialVolume, 'Apply the saved level before playback where supported');
   assert.equal(audioSession.type,nativeMode&&!hostOwned?'playback':'auto');
-  assert.equal(hostSession.type,hostOwned?'playback':'auto');
+  assert.equal(hostSession.type,hostOwned&&nativeMode?'playback':'auto');
   assert.equal(music.src,hostOwned?'https://example.invalid/test.mp3':'test.mp3');
   music.onloadedmetadata();
   assert.equal(music.currentTime,37,'Resume the last saved position only after playback starts');
@@ -149,4 +150,33 @@ for (const { nativeVolume, ios, background = false, screenOff = false, savedScre
     if(hostOwned)assert.equal(removed,true,'Remove host audio on explicit mode change');
   }
 }
-console.log('Music volume, top-level native audio ownership, screen-off mode, visibility transitions, media-session isolation and checkpoint tests passed');
+console.log('Music volume, independent gain in screen-off mode, explicit native fallback, media ownership and checkpoints passed');
+
+const specialtyHTML=readFileSync('dist/all-specialties-playlist.html','utf8');
+const specialtyScript=specialtyHTML.match(/<script>([\s\S]*?)<\/script>/)[1];
+for(const ios of [false,true]){
+  const els=new Map();
+  function el(){const e={children:[],append(...nodes){this.children.push(...nodes);this.firstChild=this.children[0]},setAttribute(){},removeAttribute(){}};return e}
+  const doc={getElementById(id){if(!els.has(id))els.set(id,el());return els.get(id)},createElement:el};
+  const a=doc.getElementById('specialty-audio'),events=new Map(),storage=new Map([['allmed-specialty-narration-volume-v1','0.7'],['allmed-radio-volume','0.25']]);
+  Object.assign(a,{paused:true,load(){},play(){this.paused=false;events.get('play')?.();return Promise.resolve()},pause(){this.paused=true;events.get('pause')?.()},addEventListener(name,fn){events.set(name,fn)}});
+  let native=1;Object.defineProperty(a,'volume',{get:()=>native,set:value=>{if(!ios)native=value}});
+  const musicGain={gain:{value:.25}},nodes=[];
+  const ctx={state:'running',destination:{},createGain(){const node={gain:{value:1},connect(){}};nodes.push(node);return node},createMediaElementSource(source){assert.equal(source,a);return{connect:node=>assert.equal(node,nodes[0])}}};
+  const primary={'specialty-2026-12-20-a':{file:'audio/a.mp3',date:'2026-12-20',title:'A'},'specialty-2026-12-19-b':{file:'audio/b.mp3',date:'2026-12-19',title:'B'}};
+  const win={__allmedMixerContext:ctx,AudioContext:function(){throw Error('Reuse existing mixer context')}};
+  await vm.runInNewContext(specialtyScript,{window:win,document:doc,navigator:{userAgent:ios?'iPhone':'Desktop'},localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},fetch:async path=>({ok:true,json:async()=>path.includes('backup')?{}:primary})});
+  const output=els.get('specialty-volume-level'),input=els.get('specialty-volume');
+  assert.equal(output.textContent,'70%');
+  els.get('specialty-play').onclick();await Promise.resolve();
+  assert.equal(ios?nodes[0].gain.value:a.volume,.7);
+  input.value='.35';input.oninput();
+  assert.equal(ios?nodes[0].gain.value:a.volume,.35);
+  assert.equal(musicGain.gain.value,.25);assert.equal(storage.get('allmed-radio-volume'),'0.25');
+  events.get('ended')();await Promise.resolve();
+  assert.equal(a.src,'audio/b.mp3');assert.equal(ios?nodes[0].gain.value:a.volume,.35);
+  input.value='0';input.oninput();assert.equal(a.muted,true);assert.equal(ios?nodes[0].gain.value:a.volume,0);
+  els.get('specialty-volume-up').onclick();assert.equal(a.muted,false);assert.equal(ios?nodes[0].gain.value:a.volume,.05);
+  assert.equal(nodes.length,ios?1:0);
+}
+console.log('Specialty narration independent volume, mute, shared context and queue continuity passed');

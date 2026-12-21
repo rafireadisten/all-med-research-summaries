@@ -35,7 +35,7 @@ a:hover{text-decoration:underline}
 [hidden]{display:none!important}
 @media(max-width:270px){.selectors{grid-template-columns:1fr}.panel{padding:7px}.row{gap:4px}.music-volume-label{font-size:10px}}
 @media(pointer:coarse){button,select,input[type="range"]{min-height:44px}button{min-width:44px}a{min-height:44px}}
-</style></head><body><section class="panel" id="music-panel"><div class="row head"><div class="identity"><span class="player-title">Background Music Player</span><span id="status" role="status">Ready</span></div><button id="play" aria-label="Play">▶</button><button id="pause" aria-label="Pause">Ⅱ</button><button id="toggle" aria-expanded="true" aria-controls="details" aria-label="Minimize">−</button></div><div class="row volume-row"><label class="music-volume-label" for="volume">Music volume</label><button id="down" aria-label="Music volume down">−</button><input id="volume" type="range" min="0" max="1" step=".01" value=".25" aria-label="Music volume only" aria-describedby="volume-note"><button id="up" aria-label="Music volume up">+</button><output id="music-volume-level" for="volume">25%</output></div><p id="volume-note" role="status" hidden></p><div id="details"><div class="selectors"><select id="genre" aria-label="Select genre playlist"></select><select id="track" aria-label="Select track"></select></div><div class="row transport"><button id="stop" aria-label="Stop music">■</button><button id="next" aria-label="Next track">⏭</button><button id="loop" type="button" aria-pressed="false" aria-label="Loop current track" title="Repeat current track">↻ Loop</button></div><button id="screen-off" type="button" aria-pressed="false">Screen-Off Listening: Off</button><p id="screen-off-note">For background playback, turn this on, then press Play. The main browser page owns the music audio where supported. On iPhone, device volume may be required. Screen-lock playback remains subject to iOS/browser restrictions.</p><div class="row footer-row"><a id="background-link" href="radio.html?background=1" target="_blank" rel="noopener">Background listening</a><a href="music.html" target="_parent">Playlist</a><a href="music-about.html" target="_parent">Credits</a></div></div><p id="background-help" hidden>Keep this tab open while browsing or locking the screen. Press Play to start or resume. Closing the tab or quitting the browser stops playback. Device audio policies may interrupt playback.</p><audio id="radio" preload="none"></audio></section><script>
+</style></head><body><section class="panel" id="music-panel"><div class="row head"><div class="identity"><span class="player-title">Background Music Player</span><span id="status" role="status">Ready</span></div><button id="play" aria-label="Play">▶</button><button id="pause" aria-label="Pause">Ⅱ</button><button id="toggle" aria-expanded="true" aria-controls="details" aria-label="Minimize">−</button></div><div class="row volume-row"><label class="music-volume-label" for="volume">Music volume</label><button id="down" aria-label="Music volume down">−</button><input id="volume" type="range" min="0" max="1" step=".01" value=".25" aria-label="Music volume only" aria-describedby="volume-note"><button id="up" aria-label="Music volume up">+</button><output id="music-volume-level" for="volume">25%</output></div><p id="volume-note" role="status" hidden></p><div id="details"><div class="selectors"><select id="genre" aria-label="Select genre playlist"></select><select id="track" aria-label="Select track"></select></div><div class="row transport"><button id="stop" aria-label="Stop music">■</button><button id="next" aria-label="Next track">⏭</button><button id="loop" type="button" aria-pressed="false" aria-label="Loop current track" title="Repeat current track">↻ Loop</button></div><button id="screen-off" type="button" aria-pressed="false">Screen-Off Listening: Off</button><p id="screen-off-note">Screen-Off mode requests background playback while retaining independent music volume. On iPhone, the independent gain may be suspended during screen lock. For native audio without independent volume, use the separate Native background link.</p><div class="row footer-row"><a id="background-link" href="radio.html?background=1&amp;devicevolume=1" target="_blank" rel="noopener">Native background (device volume)</a><a href="music.html" target="_parent">Playlist</a><a href="music-about.html" target="_parent">Credits</a></div></div><p id="background-help" hidden>Keep this tab open while browsing or locking the screen. Press Play to start or resume. Closing the tab stops playback. Independent volume on iOS may be interrupted by screen lock. Native device-volume mode is available separately.</p><audio id="radio" preload="none"></audio></section><script>
 const by=id=>document.getElementById(id),select=by('track'),status=by('status'),v=by('volume'),tracks=window.ALLMED_CATALOG.slice();
 let a=by('radio'),mediaOwner=navigator,hostAudio=false;
 let index=0,url='',token=0,genre='All';
@@ -46,15 +46,16 @@ let screenOffSaved=false;
 try{screenOffSaved=localStorage.getItem(screenOffKey)==='true'}catch{}
 const screenOffMode=params.has('screenoff')?params.get('screenoff')==='1':screenOffSaved;
 const backgroundMode=standaloneMode||screenOffMode;
-// A same-origin iframe may be suspended separately from its host. In screen-off
-// mode let the top-level page own the actual media element, not the iframe UI.
+const nativeOnly=standaloneMode&&params.get('devicevolume')==='1';
+// Keep the music element and its gain in the host page across listening modes.
+// Only this music element is routed into the music gain; narration is separate.
 if(parent!==window&&!standaloneMode){
   try{
     const host=parent.document;
     if(host?.body&&parent.location.origin===location.origin){
       const old=host.getElementById('am-native-background-audio');
       if(old){old.pause();old.remove()}
-      if(backgroundMode){
+      {
         const media=host.createElement('audio');
         media.id='am-native-background-audio';
         media.preload='none';
@@ -126,52 +127,55 @@ let loopSaved=false;try{loopSaved=localStorage.getItem("allmed-radio-loop")==="t
 // iOS can report a changed media volume while leaving output unchanged.
 // Route this music element through Web Audio on iOS and when the setter fails.
 const note=by('volume-note');
-const AudioContextClass=window.AudioContext||window.webkitAudioContext;
+const audioScope=hostAudio?parent:window;
+const AudioContextClass=audioScope.AudioContext||audioScope.webkitAudioContext||window.AudioContext||window.webkitAudioContext;
 let musicLevel=.25,wantsPlayback=false,context,gain,gainFailed=false;
 const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||
   (navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 try{a.volume=.5}catch{}
 const nativeVolumeUnavailable=ios||Math.abs(a.volume-.5)>.01;
-const needsGain=!backgroundMode&&nativeVolumeUnavailable;
-const deviceVolumeOnly=backgroundMode&&nativeVolumeUnavailable;
+const needsGain=!nativeOnly&&nativeVolumeUnavailable;
+const deviceVolumeOnly=nativeOnly&&nativeVolumeUnavailable;
 if(needsGain||deviceVolumeOnly){try{a.volume=1}catch{}}
 
 function volume(n){
   if(!Number.isFinite(n))return;
   musicLevel=Math.round(Math.max(0,Math.min(1,n))*100)/100;
-  a.muted=musicLevel===0;
+  a.muted=musicLevel===0||(needsGain&&!gain);
   if(gain)gain.gain.value=musicLevel;
   else if(!needsGain&&!deviceVolumeOnly)a.volume=musicLevel;
 
   const unavailable=deviceVolumeOnly||(needsGain&&(!AudioContextClass||gainFailed));
   v.value=musicLevel;
   by('music-volume-level').textContent=unavailable&&musicLevel>0?'—':Math.round(musicLevel*100)+'%';
-  note.textContent=unavailable?'Use device volume for audible levels. The 0% setting still mutes music.':'';
+  note.textContent=unavailable?(deviceVolumeOnly?'Native background mode: use device volume; 0% mutes music only.':'Independent volume unavailable. Music is muted; try Native background mode.'):(needsGain&&backgroundMode?'Independent volume active during playback; iOS may suspend it on screen lock.':'');
   note.hidden=!note.textContent;
   try{localStorage.setItem('allmed-radio-volume',String(musicLevel))}catch{}
 }
 function prepareMusicGain(){
-  if(!needsGain||!AudioContextClass||gainFailed)return;
+  if(!needsGain)return;
+  if(!AudioContextClass||gainFailed){volume(musicLevel);throw new Error('Music gain unavailable')}
   if(!gain){
     try{
-      context=new AudioContextClass();
+      context=audioScope.__allmedMixerContext;
+      if(!context||context.state==='closed'){context=new AudioContextClass();audioScope.__allmedMixerContext=context;}
       const stage=context.createGain();
       stage.gain.value=musicLevel;
       stage.connect(context.destination);
       context.createMediaElementSource(a).connect(stage);
       gain=stage;
+      volume(musicLevel);
     }catch{
       gainFailed=true;
-      if(context)context.close().catch(()=>{});
       volume(musicLevel);
-      return;
+      throw new Error('Music gain unavailable');
     }
   }
   if(context.state!=='running')return context.resume();
 }
 let saved;try{saved=localStorage.getItem('allmed-radio-volume')}catch{}volume(saved!=null&&Number.isFinite(Number(saved))?Number(saved):.25);
 function load(i){savePosition(true);hasPlayed=false;resumeAt=0;lastSavedAt=-10;token++;a.pause();a.removeAttribute('src');a.load();if(url)URL.revokeObjectURL(url);url='';index=(i+tracks.length)%tracks.length;select.value=index;status.textContent='Ready'}
-async function play(){wantsPlayback=true;const current=++token;try{if(backgroundMode&&mediaOwner.audioSession){try{mediaOwner.audioSession.type='playback'}catch{}}if(!a.getAttribute('src')){const t=tracks[index];if(t.file)a.src=hostAudio?new URL(t.file,location.href).href:t.file;else{url=window.makeAllMedDemo({...t,group:t.musicalStyle||t.group});a.src=url}}const gainReady=prepareMusicGain();await Promise.all([a.play(),gainReady]);if(current===token){hasPlayed=true;status.textContent='Playing';updateMediaSession('playing');}}catch{if(current===token){a.pause();wantsPlayback=false;updateMediaSession('paused');status.textContent='Playback unavailable. Press play to retry.';}}}
+async function play(){wantsPlayback=true;const current=++token;try{if(backgroundMode&&mediaOwner.audioSession){try{mediaOwner.audioSession.type='playback'}catch{}}if(!a.getAttribute('src')){const t=tracks[index];if(t.file)a.src=hostAudio?new URL(t.file,location.href).href:t.file;else{url=window.makeAllMedDemo({...t,group:t.musicalStyle||t.group});a.src=url}}const gainReady=prepareMusicGain();await Promise.all([a.play(),gainReady]);if(current===token){hasPlayed=true;status.textContent='Playing';updateMediaSession('playing');}}catch{if(current===token){a.pause();wantsPlayback=false;updateMediaSession('paused');status.textContent=gainFailed||(!AudioContextClass&&needsGain)?'Independent audio unavailable. Try native background mode.':'Playback unavailable. Press play to retry.';}}}
 function pause(){wantsPlayback=false;token++;a.pause();savePosition(true);updateMediaSession('paused');status.textContent='Paused'}
 function stop(){pause();resumeAt=0;try{a.currentTime=0}catch{}savePosition(true);updateMediaSession('none');status.textContent='Stopped'}
 by('play').onclick=play;by('pause').onclick=pause;by('stop').onclick=stop;by('next').onclick=()=>{const active=wantsPlayback;load(nextIndex());if(active)play()};select.onchange=()=>{const active=wantsPlayback;load(Number(select.value));if(active)play()};a.onended=()=>{if(!wantsPlayback)return;if(a.loop){a.currentTime=0;play();return}load(nextIndex());play()};a.onerror=()=>{wantsPlayback=false;updateMediaSession('paused');status.textContent='Audio unavailable'};a.onplay=()=>{status.textContent='Playing';updateMediaSession('playing')};a.onpause=()=>{if(a.paused&&!a.ended){savePosition(true);updateMediaSession('paused');if(wantsPlayback){status.textContent='Playback interrupted or paused';wantsPlayback=false;}}};
