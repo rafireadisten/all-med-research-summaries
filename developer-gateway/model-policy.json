@@ -1,0 +1,30 @@
+{
+  "version": "0.1",
+  "default": "gpt",
+  "execution": "opt-in local inference only",
+  "models": [
+    {
+      "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "task": "code drafting"
+    },
+    {
+      "id": "Qwen/Qwen3-4B",
+      "task": "metadata classification"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "task": "debugging"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+      "task": "architecture review"
+    }
+  ],
+  "rules": [
+    "No patient data or secrets in prompts",
+    "No model can directly commit or deploy",
+    "Human approval and deterministic tests required",
+    "Clinical claims require independent source verification",
+    "No automatic model downloads or paid inference"
+  ]
+}
