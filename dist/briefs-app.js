@@ -203,6 +203,8 @@ function openBriefReader(event, readLink, written) {
   const frame = document.querySelector("#brief-reader-frame");
   const status = document.querySelector("#brief-reader-status");
   if (!reader || !frame || !status || !written) return;
+  const readerAnchor = readLink.closest("#audio-week-player, #today-audio");
+  if (readerAnchor && readerAnchor.nextElementSibling !== reader) readerAnchor.insertAdjacentElement("afterend", reader);
   reader.hidden = false;
   document.querySelectorAll('[aria-controls="brief-reader"]').forEach(link => link.setAttribute("aria-expanded", String(link === readLink)));
   reader.setAttribute("aria-busy", "true");
