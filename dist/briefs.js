@@ -792,5 +792,24 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-21.txt",
   "audio": null
+},
+{
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 22, 2026",
+  "summary": "Risk-based PSA screening, MRSA PCR de-escalation, closed-loop diabetes technology, surgical research, and a CDC advisory on domestic clade Ib mpox.",
+  "topics": [
+    "Family medicine",
+    "Hospital medicine",
+    "Prostate cancer screening",
+    "Diabetes technology",
+    "Cardiology",
+    "Surgery",
+    "Oncology",
+    "CDC surveillance"
+  ],
+  "file": "briefs/2026-12-22.txt",
+  "audio": null
 }
 ];
