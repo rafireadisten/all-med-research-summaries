@@ -1,0 +1,19 @@
+All Medicine In-Depth. When a negative M R S A nasal test can shorten pneumonia treatment.
+
+This evidence review was source-checked by AI and was not independently reviewed by a clinician.
+
+The bottom line: a negative nasal swab can help clinicians stop unnecessary M R S A coverage, but ordering the swab and acting on it are different interventions. Neither is a stand-alone rule for every patient with pneumonia.
+
+The nasal test detects carriage. It does not test the lung. In a study of about four hundred and thirty-five patients, M R S A pneumonia was uncommon, and a negative swab was usually followed by no M R S A in cultures. A positive swab was much less convincing. When the starting probability is higher, a negative result needs more context.
+
+The STOP trial enrolled about seventy-five adults already receiving empiric M R S A treatment at one Italian hospital. The intervention team used a negative test in a stop protocol. The usual-care team made treatment decisions as it normally would. Patients in the protocol group averaged about two days of M R S A coverage, compared with about eleven days in usual care. The difference was statistically significant. Treatment-related problems were reported less often, but the trial was too small to establish whether serious outcomes, including death, were the same.
+
+The STOP Vanc study randomized nearly two hundred and eighty intensive-care patients with suspected community-acquired pneumonia. Adding the swab did not significantly increase the time patients were alive and off vancomycin in the first week. The trial used a different usual-care comparison and measured a different outcome. These studies show why the clinical workflow around a test matters.
+
+In an improving patient with nonsevere community-acquired pneumonia and little residual suspicion for M R S A, a negative screen can support reassessment. With severe illness, a conflicting respiratory culture, or concern for a separate infection, a nasal result should not decide treatment on its own. Keep the decision about M R S A coverage separate from the decision about other pneumonia antibiotics. Agree in advance who reviews the result, when, and what reasons would justify continuing coverage.
+
+Reference source links for all cited and reviewed articles are available in the written chapter.
+
+--- END OF SPOKEN SCRIPT; EDITORIAL METADATA (DO NOT NARRATE) ---
+Verification: V1 | Source access: accepted full text, original diagnostic results, author abstract, and official guideline sections | References: https://link.springer.com/article/10.1186/s12879-026-15049-w | https://pubmed.ncbi.nlm.nih.gov/42227019/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC3910879/ | https://academic.oup.com/ajrccm/article/200/7/e45/8496962 | https://doi.org/10.1164/rccm.202507-1692ST | https://www.idsociety.org/practice-guideline/hap_vap/ | Review date: 2026-12-22 (Eastern time) | Reviewer type: AI source reviewer
+Publication approval: AUTO-APPROVED
