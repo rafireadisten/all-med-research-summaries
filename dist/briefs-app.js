@@ -202,14 +202,16 @@ function renderTodayAudio(container, date) {
     ${entry ? ` · <a href="${escapeHtml(resolveContentUrl(entry.file))}">Listen to today’s brief (MP3)</a>` : " · No recording yet"}</p>
     ${["offline-fallback-full-text", "offline-fallback-humanized"].includes(entry?.narration_mode) ? '<p>Backup narration · offline synthetic voice</p>' : ""}
     ${entry ? audioDraftDetails(entry) : ""}
-    ${written ? `<p><a class="read-today-brief" href="${escapeHtml(resolveContentUrl(written.file))}" target="_blank" rel="noopener">Read today’s brief</a> · ${inDepthLink(written)}</p>` : ""}`;
+    ${written ? `<p><a class="read-today-brief" href="${escapeHtml(resolveContentUrl(written.file))}" aria-controls="brief-reader" aria-expanded="false">Read today’s brief</a> · ${inDepthLink(written)}</p>` : ""}`;
   const readLink = container.querySelector(".read-today-brief");
-  readLink?.addEventListener("click", () => {
+  readLink?.addEventListener("click", event => {
+    event.preventDefault();
     const reader = document.querySelector("#brief-reader");
     const frame = document.querySelector("#brief-reader-frame");
     const status = document.querySelector("#brief-reader-status");
     if (!reader || !frame || !status) return;
     reader.hidden = false;
+    readLink.setAttribute("aria-expanded", "true");
     reader.setAttribute("aria-busy", "true");
     status.hidden = false;
     status.textContent = "Loading today’s brief…";
@@ -238,6 +240,7 @@ document.querySelector("#brief-reader-close")?.addEventListener("click", () => {
   const reader = document.querySelector("#brief-reader");
   const frame = document.querySelector("#brief-reader-frame");
   if (reader) reader.hidden = true;
+  document.querySelector(".read-today-brief")?.setAttribute("aria-expanded", "false");
   if (frame) frame.srcdoc = "";
   document.querySelector(".read-today-brief")?.focus({ preventScroll: true });
 });

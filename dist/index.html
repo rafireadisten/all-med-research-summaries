@@ -69,6 +69,15 @@
         <div id="today-audio" aria-live="polite">
           <p class="audio-empty">Checking for today’s recording…</p>
         </div>
+
+    <section class="content-section brief-reader" id="brief-reader" aria-labelledby="brief-reader-title" hidden>
+      <div class="brief-reader-heading">
+        <h2 id="brief-reader-title">Today’s written brief</h2>
+        <button class="button button-secondary" id="brief-reader-close" type="button">Close text</button>
+      </div>
+      <p id="brief-reader-status" class="audio-empty" role="status" aria-live="polite">Loading today’s brief…</p>
+      <iframe id="brief-reader-frame" title="Today’s written evidence brief" loading="lazy"></iframe>
+    </section>
       </div>
       <div class="week-audio" aria-labelledby="week-audio-title">
         <h3 id="week-audio-title">Weekly audio briefs</h3>
@@ -84,14 +93,7 @@
       </div>
     </section>
 
-    <section class="content-section brief-reader" id="brief-reader" aria-labelledby="brief-reader-title" hidden>
-      <div class="brief-reader-heading">
-        <h2 id="brief-reader-title">Today’s written brief</h2>
-        <button class="button button-secondary" id="brief-reader-close" type="button">Close text</button>
-      </div>
-      <p id="brief-reader-status" class="audio-empty" role="status" aria-live="polite">Loading today’s brief…</p>
-      <iframe id="brief-reader-frame" title="Today’s written evidence brief" loading="lazy"></iframe>
-    </section>
+
 
   </main>
 

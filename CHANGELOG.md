@@ -1,5 +1,10 @@
 # All Medicine — Change log
 
+## 2026-12-22 — Inline homepage brief reader
+
+- The homepage “Read today’s brief” control opens the written narrative directly beneath the daily audio area in the same browser tab. The styled iframe expands in place and can be closed accessibly.
+
+
 ## 2026-12-21 — Homepage written brief reader
 
 - The homepage’s “Read today’s brief” link now opens the original TXT in a new tab and expands an accessible, dark-theme on-page reader with the same text. Added a close control and loading/error status for the embedded reader.
