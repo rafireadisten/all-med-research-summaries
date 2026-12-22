@@ -134,7 +134,7 @@ function renderDayAudio(container, date) {
     ${written ? `<div class="audio-readalong">
       <h4>Highlighted date brief</h4>
       <p>${escapeHtml(written.summary)}</p>
-      <a class="audio-source" href="${escapeHtml(resolveContentUrl(written.file))}" target="_blank" rel="noopener">Read the written brief and references</a>
+      <a class="audio-source read-highlighted-brief" href="${escapeHtml(resolveContentUrl(written.file))}" aria-controls="brief-reader" aria-expanded="false">Read the written brief and references</a>
       ${inDepthLink(written)}
     </div>` : ""}`;
   const player = container.querySelector("audio");
@@ -143,6 +143,8 @@ function renderDayAudio(container, date) {
     unavailable.textContent = "This recording could not be loaded.";
     player.closest(".audio-controls").replaceWith(unavailable);
   }, { once: true });
+  const readLink = container.querySelector(".read-highlighted-brief");
+  readLink?.addEventListener("click", event => openBriefReader(event, readLink, written));
 }
 
 function selectAudioDay(day) {
@@ -195,6 +197,37 @@ currentWeek?.addEventListener("click", () => {
   renderAudioWeek();
 });
 
+function openBriefReader(event, readLink, written) {
+  event.preventDefault();
+  const reader = document.querySelector("#brief-reader");
+  const frame = document.querySelector("#brief-reader-frame");
+  const status = document.querySelector("#brief-reader-status");
+  if (!reader || !frame || !status || !written) return;
+  reader.hidden = false;
+  document.querySelectorAll('[aria-controls="brief-reader"]').forEach(link => link.setAttribute("aria-expanded", String(link === readLink)));
+  reader.setAttribute("aria-busy", "true");
+  status.hidden = false;
+  status.textContent = "Loading today’s brief…";
+  reader.scrollIntoView({ behavior: "smooth", block: "start" });
+  fetch(resolveContentUrl(written.file), { cache: "no-cache" })
+    .then(response => {
+      if (!response.ok) throw new Error("Brief could not be loaded");
+      return response.text();
+    })
+    .then(text => {
+      const safeText = text.replace(/[&<>"']/g, character => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+      })[character]);
+      frame.srcdoc = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>:root{color-scheme:dark;background:#101212;color:#f1f3ef;font:16px/1.65 Arial,Helvetica,sans-serif}*{box-sizing:border-box}body{margin:0;padding:clamp(1rem,3vw,2rem);max-width:76rem}pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;color:inherit}</style></head><body><pre>${safeText}</pre></body></html>`;
+      status.hidden = true;
+      reader.removeAttribute("aria-busy");
+    })
+    .catch(() => {
+      status.textContent = "The written brief could not be loaded in the page. Please try the link again.";
+      reader.removeAttribute("aria-busy");
+    });
+}
+
 function renderTodayAudio(container, date) {
   const entry = recordingForDay(date);
   const written = briefs.find(brief => brief.type === "Daily brief" && brief.date === date);
@@ -204,45 +237,16 @@ function renderTodayAudio(container, date) {
     ${entry ? audioDraftDetails(entry) : ""}
     ${written ? `<p><a class="read-today-brief" href="${escapeHtml(resolveContentUrl(written.file))}" aria-controls="brief-reader" aria-expanded="false">Read today’s brief</a> · ${inDepthLink(written)}</p>` : ""}`;
   const readLink = container.querySelector(".read-today-brief");
-  readLink?.addEventListener("click", event => {
-    event.preventDefault();
-    const reader = document.querySelector("#brief-reader");
-    const frame = document.querySelector("#brief-reader-frame");
-    const status = document.querySelector("#brief-reader-status");
-    if (!reader || !frame || !status) return;
-    reader.hidden = false;
-    readLink.setAttribute("aria-expanded", "true");
-    reader.setAttribute("aria-busy", "true");
-    status.hidden = false;
-    status.textContent = "Loading today’s brief…";
-    reader.scrollIntoView({ behavior: "smooth", block: "start" });
-    fetch(resolveContentUrl(written.file), { cache: "no-cache" })
-      .then(response => {
-        if (!response.ok) throw new Error("Brief could not be loaded");
-        return response.text();
-      })
-      .then(text => {
-        const safeText = text.replace(/[&<>"']/g, character => ({
-          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
-        })[character]);
-        frame.srcdoc = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>:root{color-scheme:dark;background:#101212;color:#f1f3ef;font:16px/1.65 Arial,Helvetica,sans-serif}*{box-sizing:border-box}body{margin:0;padding:clamp(1rem,3vw,2rem);max-width:76rem}pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;color:inherit}</style></head><body><pre>${safeText}</pre></body></html>`;
-        status.hidden = true;
-        reader.removeAttribute("aria-busy");
-      })
-      .catch(() => {
-        status.textContent = "The written brief could not be loaded here. Use the TXT tab that opened to read it.";
-        reader.removeAttribute("aria-busy");
-      });
-  });
+  readLink?.addEventListener("click", event => openBriefReader(event, readLink, written));
 }
 
 document.querySelector("#brief-reader-close")?.addEventListener("click", () => {
   const reader = document.querySelector("#brief-reader");
   const frame = document.querySelector("#brief-reader-frame");
   if (reader) reader.hidden = true;
-  document.querySelector(".read-today-brief")?.setAttribute("aria-expanded", "false");
+  document.querySelectorAll('[aria-controls="brief-reader"]').forEach(link => link.setAttribute("aria-expanded", "false"));
   if (frame) frame.srcdoc = "";
-  document.querySelector(".read-today-brief")?.focus({ preventScroll: true });
+  document.querySelector(".read-today-brief, .read-highlighted-brief")?.focus({ preventScroll: true });
 });
 
 function renderAudioEditions() {
