@@ -41,10 +41,6 @@
         <p class="publication-name">Open Medicine Publication Reviews</p>
         <h1 id="home-title">Family medicine <span>evidence briefs</span></h1>
         <p class="hero-description">Research and guideline updates for primary care, with practical takeaways, study limitations, and links to the original publications.</p>
-        <div class="hero-actions">
-          <a class="hero-brief-link" href="today.html">Today’s audio and written briefs</a>
-          <a class="hero-brief-link" href="in-depth/">In Depth research reviews</a>
-        </div>
       </div>
       <figure class="hero-art">
         <img src="assets/cropsey-hudson.webp" width="1400" height="772" fetchpriority="high" alt="A sunlit Hudson River Valley framed by autumn trees and distant mountains">
@@ -65,7 +61,12 @@
     <section class="content-section audio-section" id="daily-audio" aria-labelledby="daily-audio-title">
       <div class="audio-intro">
         <h2 id="daily-audio-title">Today’s audio brief</h2>
-        <a href="playlists.html">Playlists · Listen to daily briefs</a>
+        <nav class="home-audio-links" aria-label="Brief and specialty links">
+          <a href="today.html">Today’s audio and written briefs</a>
+          <a href="in-depth/">In Depth research reviews</a>
+          <a href="specialty-weekly.html">Weekly Specialties</a>
+          <a href="playlists.html">Playlists · Listen to daily briefs</a>
+        </nav>
         <div id="today-audio" aria-live="polite">
           <p class="audio-empty">Checking for today’s recording…</p>
         </div>
@@ -89,7 +90,6 @@
         <p id="audio-week-range" class="audio-empty" aria-live="polite"></p>
         <div id="audio-week-days" class="audio-week-days" role="group" aria-label="Choose a day of the week"></div>
         <div id="audio-week-player" class="today-audio" aria-live="polite"></div>
-        <p><a href="specialty-weekly.html">Specialty Weekly · Browse 14 days of departmental reviews</a></p>
       </div>
     </section>
 
