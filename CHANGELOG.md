@@ -1,3 +1,7 @@
+## 2026-12-22 — Homepage audio links
+
+Moved the Today, In-Depth, Weekly Specialties, and Playlists links from the hero and weekly audio footer into one compact text row beneath “Today’s audio brief.”
+
 ## 2026-12-22 — Homepage highlighted brief reader
 
 Changed the “Read the written brief and references” link in the highlighted date audio card to load the text in the homepage reader below the audio player. It now stays in the current page and does not open a new tab.
