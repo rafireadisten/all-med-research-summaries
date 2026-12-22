@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All Medicine | Developer gateway</title><style>
+*{box-sizing:border-box}body{font:16px Arial,sans-serif;background:#10151c;color:#e8edf4;margin:0}main{max-width:780px;margin:8vh auto;padding:24px}h1{font-size:28px}p{line-height:1.5;color:#aebbc9}a{color:#dcecff}nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}nav a{display:block;text-decoration:none;padding:18px;border:1px solid #364353;background:#19212c}nav a:hover,nav a:focus{background:#26374a}small{color:#aebbc9}
+</style><main><small>ALL MEDICINE / ENGINEERING</small><h1>Developer gateway</h1><p>Public gateway only. GitHub enforces sign-in and repository permissions for privileged actions. No credentials or private engine data are stored here.</p><nav id="links"></nav><p><a href="https://github.com/login">Sign in to GitHub</a> · <a href="https://rafireadisten.github.io/all-med-research-summaries/">Return to All Medicine</a></p><small>AM DEV v0.1 · No external scripts, fonts or assets.</small></main><script>
+const base='https://github.com/rafireadisten/all-med-research-summaries';
+for(const [label,path] of [['Source code','tree/main'],['Pull requests','pulls'],['Workflow controls','actions'],['Commit audit','commits/main'],['Issue tracker','issues'],['Repository settings','settings']]){
+const a=document.createElement('a');a.textContent=label;a.href=base+'/'+path;document.querySelector('#links').append(a)}
+</script></html>
