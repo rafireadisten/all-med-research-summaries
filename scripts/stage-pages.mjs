@@ -185,5 +185,5 @@ console.log("RECENTLY date windows, backup inclusion, draft labeling and section
 // Main navigation is intentionally limited to six categories; experimental features live under How > Developer > Prototype.
 for(const p of ["index.html","listen.html","read.html","recently.html","today.html","about.html","how.html","site-map.html","view.html","discover.html"]){
  const html=readFileSync(path.join(releaseDir,p),"utf8");
- for(const label of ["All Medicine menu","Site navigation"]){const nav=html.match(new RegExp('<nav\\b[^>]*aria-label="'+label+'"[^>]*>([\\s\\S]*?)<\\/nav>','i'))?.[1];if(!nav||/<(?:a|summary)\\b[^>]*>\\s*(VIEW|DISCOVER)\\s*<\\//i.test(nav))throw new Error("Primary navigation regression: "+p+" "+label);}
+ for(const label of ["All Medicine menu","Site navigation"]){const nav=html.match(new RegExp('<nav\\b[^>]*aria-label="'+label+'"[^>]*>([\\s\\S]*?)<\\/nav>','i'))?.[1];if(!nav||new RegExp('<(?:a|summary)\\b[^>]*>\\s*(VIEW|DISCOVER)\\s*</','i').test(nav))throw new Error("Primary navigation regression: "+p+" "+label);}
 }

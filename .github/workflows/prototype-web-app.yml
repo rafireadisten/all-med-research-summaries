@@ -78,7 +78,9 @@ jobs:
           for(const html of [home,player,page]){
             for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(m[1]);
           }
-          assert.equal((home.match(/href="prototype\/music.html"/g)||[]).length,2);
+          assert.match(home, /href="prototype\/music\.html"[^>]*>Music Library<\/a>/);
+          assert.match(home, /id="classical-radio"/);
+          assert.doesNotMatch(home.match(/<nav[^>]*aria-label="Site navigation"[^>]*>[\s\S]*?<\/nav>/)?.[0]||'', /href="prototype\/music\.html"/);
           assert.doesNotMatch(home,/allmed-radio-pause|syncNarration/);
           assert.doesNotMatch(player,/allmed-radio-pause|Narration playing/);
           assert.doesNotMatch(player,/allmed-radio-unlock|locked/);
