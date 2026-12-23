@@ -1,0 +1,336 @@
+All Medicine Daily Brief
+Wednesday, December 23, 2026 | America/New_York
+Evidence window: August 25–December 23, 2026, by first publication. Surveillance is dated separately.
+AI checked original papers, author abstracts and official materials as identified below. All 80 catalogued archive files were available and searched using DOI, PMID, normalized title, source URL, and related findings. Holdings outside the catalogue were not verified.
+General medicine has two outpatient reviews and one inpatient review, with one qualifying Hospital Medicine review. Scores are editorial clinical influence using evidence quality, actionability, applicability and magnitude or precision. Comparable citation data were unavailable from the accessible Crossref and OpenAlex checks, so citation and weighted composite scores were not calculated.
+The shorter edition contains 2022 main narration words and 366 recap and closing words.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+JAMA Internal Medicine · Electronic prompts and opioid prescribing
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Pain Medicine | Subspecialty: Opioid stewardship
+First publication or surveillance date: 2026-12-21
+Source: Jason N. Doctor and colleagues, JAMA Internal Medicine
+BLUF: Electronic prompts reduced opioid prescribing in primary care. Use the findings when designing a prescribing workflow, with patient outcomes monitored separately.
+PICO-T: Population: Adults seen at 86 California and Illinois primary care clinics | Intervention: EHR prompts with opioid history, justification, accountability and taper commitments | Control: Usual care, with guideline education in both arms | Outcomes: Adjusted clinician-week morphine milligram equivalents and prescription frequency | Trial type: Cluster randomized trial
+Exact quantitative data (EQD): 493 clinicians wrote 151,276 opioid prescriptions for 27,704 patients. Intervention lasted 18 months, followed by 6 months. Control preintervention means were 90.55 MME per clinician-week (95% CI 86.08–95.01) for opioid-naive or recently exposed patients and 322.06 (298.65–345.48) for long-term high-dose encounters. Adjusted differences during intervention and follow-up, respectively: −10.76 (95% CI −13.93 to −5.94) and −12.08 (−14.70 to −7.40) MME for the first population, and −57.60 (−72.04 to −34.25) and −51.43 (−65.98 to −25.71) MME for the second. The article reports 1,059 fewer prescriptions (95% CI 402–1,565) and 938 fewer (544–1,166) during intervention in the respective populations. These are prescribing outcomes. NNT and patient-safety effects cannot be estimated from these data.
+Approximate quantitative data (AQD): The authors equate the main period reductions to about 2 and 12 fewer 5-mg hydrocodone tablets per clinician-week in the two populations.
+Quantitative clinical recall (QCR): Across 86 clinics, prompts reduced weekly clinician prescribing by about 11 MME in opioid-naive or recently exposed encounters and 58 MME in long-term high-dose encounters.
+Practice implications and limitations: For a clinic designing prompts, pair them with patient-specific justification and follow-up. Monitor pain, function and unintended treatment disruption separately. The intervention bundled several components and its results do not establish effects on pain, overdose or withdrawal.
+All Med Influence Score: 8.5/10 · Large pragmatic evaluation of a modifiable primary-care workflow.
+Verification: V1 | Source access: Publisher abstract and key points | References: https://cdn.jamanetwork.com/article-minimal/2858001 | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+Quantitative versus verbal colorectal screening decision aids
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Preventive Medicine | Subspecialty: Cancer screening
+First publication or surveillance date: 2026-12-08
+Source: Patient Education and Counseling randomized trial
+BLUF: Adding numerical risks and icon arrays to a verbally equivalent decision aid did not significantly improve knowledge or preference-concordant screening. This informs which version a clinic needs to maintain.
+PICO-T: Population: Average-risk adults aged 50–75 overdue for colorectal screening at 24 primary-care practices | Intervention: Decision aid with numerical information and icon arrays | Control: Verbally equivalent aid | Outcomes: Immediate knowledge and 6-month concordance of test preference and screening behavior | Trial type: Randomized controlled trial
+Exact quantitative data (EQD): 728 randomized, 364 per arm. 688 viewed the aid, 344 per arm. Verbal vs quantitative: adequate knowledge 84.0% vs 85.0% (P=.71), mean score improvement 3.6 vs 3.9 correct answers (P=.11), direct preference concordance 46% vs 46% (P=.88), score-based concordance 24.4% vs 25.9% (P=.67), and informed concordance by direct preference 40% vs 40% (P=.98) or scoring 22.0% vs 25.0% (P=.38). Calculated knowledge difference +1.0 percentage point with the quantitative aid. CIs and adverse events were not given in the checked abstract. No outcome supports an NNT.
+Approximate quantitative data (AQD): About 85% had adequate knowledge, and fewer than half acted in line with their directly stated test preference at six months.
+Quantitative clinical recall (QCR): In nearly 700 people viewing an aid, about 46% in each format acted on their stated screening preference by six months.
+Practice implications and limitations: Retain a clear verbal decision aid if it is easier to deliver and offer numbers when patients find them helpful. Confirm whether the chosen test was arranged and completed. Both groups used an aid and no no-aid group was studied. The findings do not establish equivalence.
+All Med Influence Score: 7.0/10 · Direct workflow comparison, with a process outcome and narrowly defined population.
+Verification: V1 | Source access: PubMed author abstract and publication record | References: https://pubmed.ncbi.nlm.nih.gov/43166426/ | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+Hospital Medicine Update
+
+Hospital Medicine Update · Intensifying inpatient decongestion in acute heart failure
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Cardiomyopathy and heart failure
+First publication or surveillance date: 2026-09-02
+Source: European Journal of Heart Failure individual-patient data analysis
+BLUF: Inpatient intensification improved early fluid and sodium removal and shortened stay in pooled randomized data. No significant reduction in 90-day death or heart-failure readmission was shown.
+PICO-T: Population: Adults hospitalized with acute decompensated heart failure | Intervention: Acetazolamide, hydrochlorothiazide or natriuresis-guided intensification added to usual diuresis, by trial | Control: Placebo or usual care | Outcomes: Death or HF readmission at 90 days, early diuresis, length of stay and safety | Trial type: Individual-patient data analysis of three randomized trials
+Exact quantitative data (EQD): 1,059 patients, mean age 79 and 42% women, from ADVOR, CLOROTIC and PUSH-AHF. 90-day death or HF readmission: 144/523 (28%) vs 141/536 (26%), adjusted HR 1.03 (95% CI 0.81–1.30, P=.816). Death at 90 days 72 (14%) vs 72 (14%), adjusted HR 0.99 (0.71–1.37, P=.931). In-hospital mortality 20 (4%) vs 35 (7%), adjusted OR 0.55 (0.31–0.96, P=.038), exploratory. Geometric mean stay 9 (95% CI 8–9) vs 10 days (9–10), adjusted P=.002. Diuresis and natriuresis improved at 24 and 48 hours (adjusted P<.001). Creatinine doubling by day 3 did not differ significantly (adjusted P=.123). No stable NNT for the primary endpoint.
+Approximate quantitative data (AQD): Roughly one day less in hospital and about 14 deaths per 100 at 90 days in each arm.
+Quantitative clinical recall (QCR): In about 1,060 patients, intensified inpatient decongestion shortened stay by about a day without a demonstrated 90-day death or HF readmission benefit.
+Practice implications and limitations: Use response to diuretics and laboratory monitoring to decide whether to intensify active decongestion. Preserve discharge medication review and follow-up. Three strategies were pooled, and the inpatient mortality signal was exploratory.
+All Med Influence Score: 8.2/10 · Distinguishes a meaningful ward-level outcome from post-discharge events.
+Verification: V1 | Source access: Publisher full text including outcome tables and online date | References: https://academic.oup.com/eurjhf/article/28/5/954/8780225 | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+2. Daily Emergency Medicine Case Review
+
+Delayed tamponade after pacemaker placement
+INPATIENT | EDUCATIONAL CASE REPORT
+General specialty: Emergency Medicine | Subspecialty: Cardiovascular emergencies
+First publication or surveillance date: 2026-09-20
+Source: Clinical Practice and Cases in Emergency Medicine
+BLUF: In a hypotensive patient who recently received a pacemaker, bedside echocardiography identified tamponade despite unremarkable radiography and interrogation.
+PICO-T: Not applicable — case report
+Exact quantitative data (EQD): N=1. A 66-year-old anticoagulated woman developed profound weakness, nausea and hypotension within days of dual-chamber pacemaker placement. Home BP reached 60/30 mm Hg. Initial evaluation showed atrial fibrillation with rapid ventricular response. Bedside ultrasound revealed a large effusion, right atrial and ventricular collapse and a plethoric inferior vena cava. Urgent pericardiocentesis initially removed 400 mL of bloody fluid with rapid hemodynamic improvement. Imaging showed a 2-mm right atrial lead protrusion suspected to explain the bleeding. About 1.2 L was drained before day-4 drain removal. Anticoagulation was resumed after stabilization, the lead was not revised, and she was discharged in stable condition.
+Approximate quantitative data (AQD): Approximately 400 mL was removed initially and 1.2 liters in total.
+Quantitative clinical recall (QCR): In one patient recently fitted with a pacemaker, a BP as low as 60/30 mm Hg and an echocardiographic effusion with right-sided collapse led to urgent drainage.
+Practice implications and limitations: Escalate new shock after device implantation and consider a procedural complication even when the rhythm or interrogation suggests another explanation. Evaluate competing causes of shock in parallel. The report gives conflicting three- and four-day intervals after implantation, so timing is described as within days. One case cannot determine when to revise a lead or resume anticoagulation.
+Verification: V1 | Source access: Published full case report including disposition | References: https://escholarship.org/content/qt3cw2c4rb/qt3cw2c4rb.pdf | https://doi.org/10.5811/cpcem.63991 | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+3. Cardiology Research
+
+NEJM · Aficamten in symptomatic nonobstructive hypertrophic cardiomyopathy
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Cardiomyopathy and heart failure
+First publication or surveillance date: 2026-08-28
+Source: ACACIA-HCM, New England Journal of Medicine
+BLUF: Aficamten improved both exercise capacity and health status at 36 weeks. Benefits were modest on average and reduced ejection fraction was more frequent.
+PICO-T: Population: Adults with symptomatic nonobstructive HCM | Intervention: Aficamten 5 mg starting dose, up to 20 mg | Control: Placebo | Outcomes: Change in peak oxygen uptake and KCCQ clinical summary score at 36 weeks, safety | Trial type: Multinational double-blind phase 3 randomized trial
+Exact quantitative data (EQD): 517 randomized, 258 vs 259, treatment up to 72 weeks. At week 36, KCCQ-CSS increased 11.4 vs 8.4 points, difference +3.0 (95% CI 0.5–5.5, P=.02). Peak oxygen uptake changed +0.64 vs −0.03 mL/kg/min, difference +0.67 (95% CI 0.22–1.11, P=.003). Reversible LVEF below 50% occurred in 27/258 (10.5%) vs 2/259 (0.8%). Serious adverse events 52/258 (20.2%) vs 38/259 (14.7%). Observed absolute excess of LVEF below 50% was 9.7 points, descriptive calculated NNH about 11.
+Approximate quantitative data (AQD): About 3 extra health status points on a 100-point scale, with about 1 in 10 reaching an ejection fraction below 50% versus fewer than 1 in 100.
+Quantitative clinical recall (QCR): In about 520 symptomatic patients, aficamten yielded small but significant exercise and health-status gains at 36 weeks with about 10 additional reversible low-ejection-fraction events per 100.
+Practice implications and limitations: Discuss persistent symptoms with an HCM specialist. Trial results support a benefit–harm discussion and careful echocardiographic monitoring if therapy is used in an appropriate authorized setting. Outcome and safety uncertainty extend beyond trial follow-up.
+All Med Influence Score: 8.8/10 · Well-controlled trial addresses symptomatic nonobstructive disease with a consequential safety signal.
+Verification: V1 | Source access: PubMed author abstract, including publication date and safety | References: https://pubmed.ncbi.nlm.nih.gov/42663312/ | https://doi.org/10.1056/NEJMoa2603021 | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+4. Intensive Care Research — Critical Care Update
+
+JAMA · VASSPR septic shock vasopressin thresholds
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Sepsis and shock
+First publication or surveillance date: 2026-10-14
+Source: VASSPR investigators, JAMA
+BLUF: A policy to add vasopressin at a lower norepinephrine-equivalent dose increased vasopressin use. It did not significantly reduce 28-day mortality.
+PICO-T: Population: Adults receiving vasopressors for septic shock at 13 Idaho and Utah hospitals | Intervention: Hospital protocol prompting vasopressin at 0.1 micrograms/kg/min norepinephrine equivalent | Control: Protocol prompting at 0.4 micrograms/kg/min | Outcomes: Day-28 mortality and kidney replacement therapy-free days | Trial type: Pragmatic cluster randomized crossover trial
+Exact quantitative data (EQD): 3,959 patients, 1,975 vs 1,984. Day-28 mortality 628/1,975 (31.8%) vs 655/1,984 (33.0%), adjusted marginal OR 0.98 (95% CI 0.87–1.06, P=.62), adjusted risk difference −0.4 percentage points (95% CI −2.7 to +1.3). In those who reached ≥0.07 micrograms/kg/min, vasopressin was given to 1,034/1,521 (68.0%) vs 651/1,526 (42.7%). Median actual pre-initiation dose 0.14 vs 0.34 micrograms/kg/min. Median kidney replacement therapy-free days as coded by the trial: 29 in both strategies, adjusted OR 1.01 (95% CI 0.91–1.14). Exact adverse-event rates unavailable in the checked abstract. No mortality NNT.
+Approximate quantitative data (AQD): About one third died by day 28 under either strategy. Roughly two thirds versus two fifths received vasopressin in the prespecified exposure group.
+Quantitative clinical recall (QCR): In roughly 4,000 patients, changing the suggested vasopressin trigger from 0.4 to 0.1 micrograms/kg/min did not significantly change day-28 mortality.
+Practice implications and limitations: Use the trial for protocol review. Preserve bedside assessment of perfusion, shock progression and pressor requirements. This compared facility strategies with overlapping actual practice, and the confidence interval leaves room for a modest effect.
+All Med Influence Score: 8.7/10 · Large pragmatic trial directly tests a common ICU threshold.
+Verification: V1 | Source access: Journal abstract and PubMed publication record | References: https://cdn.jamanetwork.com/article-minimal/2855462 | https://pubmed.ncbi.nlm.nih.gov/42872917/ | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+5. Diabetes Research
+
+ACHIEVE-4 · Cardiovascular safety of orforglipron versus insulin glargine
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Diabetes management
+First publication or surveillance date: 2026-09-30
+Source: The Lancet
+BLUF: In high-risk type 2 diabetes, oral orforglipron met cardiovascular noninferiority versus insulin glargine, with fewer significant lows and more gastrointestinal events. This adds the randomized comparative data to the December 12 regulatory review.
+PICO-T: Population: Adults with type 2 diabetes, HbA1c 7.0–10.5%, BMI ≥25 and established cardiovascular or kidney disease | Intervention: Daily oral orforglipron | Control: Daily titrated glargine | Outcomes: CV death, nonfatal MI or stroke, or hospitalization for unstable angina, plus safety | Trial type: Open-label event-driven randomized phase 3 noninferiority trial
+Exact quantitative data (EQD): 2,749 randomized, 1,371 vs 1,378. Median follow-up 2 years. MACE-4: 57/1,358 (4.2%) vs 67/1,343 (5.0%), HR 0.84 (95% CI 0.59–1.20, P<.0001 for noninferiority). Prespecified upper HR boundary 1.8. Gastrointestinal events 851/1,371 (62.1%) vs 193/1,355 (14.2%), calculated excess 47.9 points, NNH about 3 using round-up. Clinically significant or severe hypoglycemia 93/1,371 (6.8%) vs 260/1,355 (19.2%), threshold <54 mg/dL for clinically significant events. Calculated reduction 12.4 points, about 9 treated for one fewer patient with this safety outcome. Deaths 19/1,371 vs 43/1,355, descriptive. MACE crude difference −0.8 points, with no demonstrated superiority or valid benefit NNT.
+Approximate quantitative data (AQD): About 4 versus 5 cardiovascular events per 100 over two years, 48 more with GI events and 12 fewer with significant lows per 100 treated.
+Quantitative clinical recall (QCR): In about 2,750 high-risk patients, orforglipron was cardiovascularly noninferior to glargine over two years and traded fewer important lows for substantially more GI adverse events.
+Practice implications and limitations: If either therapy is appropriate at intensification, discuss hypoglycemia, GI tolerance and route. The wide noninferiority margin and active comparator constrain inference. Do not infer cardiovascular protection, mortality superiority or applicability to patients who require insulin.
+All Med Influence Score: 8.8/10 · Large randomized comparison directly informs an intensification decision.
+Verification: V1 | Source access: Author abstract and publication record | References: https://pubmed.ncbi.nlm.nih.gov/42815506/ | https://rafireadisten.github.io/all-med-research-summaries/briefs/2026-12-12.txt | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+6. Vascular Surgery Research
+
+Carotid stenting approach for nonatherosclerotic lesions
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Vascular Surgery | Subspecialty: Carotid disease
+First publication or surveillance date: 2026-11-03
+Source: Vascular Quality Initiative registry analysis
+BLUF: Transcarotid stenting was associated with fewer perioperative strokes and deaths than transfemoral stenting when intervention was already selected for a nonatherosclerotic carotid lesion.
+PICO-T: Population: VQI patients undergoing stenting for nonatherosclerotic carotid disease, 2017–2024 | Intervention: Transcarotid stenting with flow reversal | Control: Transfemoral stenting | Outcomes: Perioperative stroke, death and MI | Trial type: Propensity-matched retrospective cohort
+Exact quantitative data (EQD): 541 transcarotid and 2,348 transfemoral cases, with 527 matched pairs. Matched transcarotid vs transfemoral: stroke 1.7% vs 4.4% (P=.0118), death 0.4% vs 4.4% (P<.001), stroke or death 1.9% vs 7.6% (P<.001), and stroke, death or MI 2.7% vs 8.0% (P<.001). Calculated stroke-or-death gap −5.7 points. No causal NNT. Exact longitudinal follow-up and CI were not in the checked abstract.
+Approximate quantitative data (AQD): About 2 versus 8 strokes or deaths per 100 matched patients perioperatively.
+Quantitative clinical recall (QCR): In about 1,050 matched cases, perioperative stroke or death was about 6 per 100 lower with transcarotid access, with residual confounding possible.
+Practice implications and limitations: If a specialist has determined that stenting is indicated, discuss access options and lesion-specific anatomy. This study cannot determine who needs stenting. The December 12 transcarotid coverage concerned a different carotid comparison.
+All Med Influence Score: 7.8/10 · Relevant access choice with observational limitations.
+Verification: V1 | Source access: PubMed author abstract and publication record | References: https://pubmed.ncbi.nlm.nih.gov/42977075/ | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+7. Pulmonary Research
+
+Azithromycin versus roflumilast after COPD exacerbations on triple therapy
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Pulmonary Medicine | Subspecialty: COPD
+First publication or surveillance date: 2026-12-02
+Source: Medicare active-comparator cohort
+BLUF: Maintenance azithromycin was associated with fewer moderate-to-severe exacerbations than roflumilast in matched Medicare patients. The comparison helps frame a preference-sensitive add-on decision.
+PICO-T: Population: Medicare fee-for-service adults ≥40 with ≥1 moderate-to-severe exacerbation despite triple inhaled therapy | Intervention: Initiation of maintenance azithromycin | Control: Initiation of roflumilast | Outcomes: First moderate-to-severe exacerbation through 1 year, censored at stopping or crossover and other prespecified events | Trial type: Active-comparator propensity-matched observational cohort
+Exact quantitative data (EQD): 2,566 people, 1,283 matched pairs, mean age 71. Exacerbation incidence 1.71 vs 2.06 per person-year, adjusted HR 0.84 (95% CI 0.75–0.94). Calculated incidence difference −0.35 per person-year. P value and comparative adverse-event counts not available in the checked abstract. Rates cannot be converted directly to NNT.
+Approximate quantitative data (AQD): Roughly 35 fewer first events per 100 person-years, with an estimated 16% lower relative hazard.
+Quantitative clinical recall (QCR): In about 2,600 Medicare beneficiaries, azithromycin initiation was associated with fewer exacerbations over up to one year than roflumilast.
+Practice implications and limitations: When escalation is appropriate, assess chronic bronchitis and airflow limitation, smoking, hearing and rhythm risk, interacting drugs, resistance and preferences. The claims study leaves unmeasured confounding and cannot establish comparative long-term safety.
+All Med Influence Score: 7.7/10 · Clinically direct comparator with moderate observational uncertainty.
+Verification: V1 | Source access: Author abstract and bibliographic record | References: https://pubmed.ncbi.nlm.nih.gov/43138560/ | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+8. Daily Neurology Update
+
+Revised McDonald criteria in radiologically isolated syndrome
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Neurology | Subspecialty: Neuroimmunology
+First publication or surveillance date: 2026-11-05
+Source: Neurology multicenter cohort
+BLUF: In a selected radiologically isolated syndrome cohort, applying the revised criteria reclassified two thirds at baseline. Incidental suspicious lesions merit neuroimmunology review before a label is applied.
+PICO-T: Population: 236 people with radiologically isolated syndrome | Intervention: Retrospective application of 2024 McDonald criteria | Control: Pre-existing radiologically isolated classification | Outcomes: Baseline MS classification and lead time before a clinical event | Trial type: Retrospective cohort
+Exact quantitative data (EQD): 236 participants, mean age 38.9, median follow-up 3.0 years (IQR 1.1–6). At baseline 159/236 (67.4%) met revised criteria. Dissemination in space 228/236 (96.6%), radiologic dissemination in time 51/236 (21.6%) and positive CSF in 152/201 (75.6%) with available data. Of 42 with subsequent clinical events, 88.1% would have met criteria earlier, median lead time 2 years (IQR 1.0–5.5). Another 18/236 (7.6%) qualified through radiologic dissemination in time in follow-up. No treatment effects or NNT.
+Approximate quantitative data (AQD): About two thirds met criteria at baseline and almost nine in ten of those who later had an event could have been classified earlier.
+Quantitative clinical recall (QCR): Across about 240 selected people with radiologically isolated syndrome, reclassification was common and preceded a clinical event by a median of about two years in those reclassified earlier.
+Practice implications and limitations: Refer when the MRI pattern and clinical context support demyelination. Criteria must be applied with attention to mimics and the actual imaging and biomarker requirements. Incomplete biomarker assessment, nonstandard imaging and selection preclude extrapolation to nonspecific lesions or conclusions about drug benefit.
+All Med Influence Score: 8.1/10 · Clinically meaningful diagnostic impact in a defined referral population.
+Verification: V1 | Source access: Author abstract and original 2024 criteria paper | References: https://pubmed.ncbi.nlm.nih.gov/42987244/ | https://www.sciencedirect.com/science/article/pii/S1474442225002704 | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+9. Colorectal Surgery Research
+
+COLRAR · Robotic versus laparoscopic rectal cancer surgery at five years
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Colorectal Surgery | Subspecialty: Rectal cancer surgery
+First publication or surveillance date: 2026-10-05
+Source: British Journal of Surgery randomized follow-up
+BLUF: Five-year survival and relapse-free survival did not significantly differ. An apparent local-control benefit after chemoradiation arose in a post-hoc subgroup.
+PICO-T: Population: Adults with cT1–4a Nx M0 rectal adenocarcinoma within 10 cm of the anal verge at three Korean centers | Intervention: Robotic total mesorectal excision | Control: Laparoscopic total mesorectal excision | Outcomes: Five-year overall, relapse-free, local and distant recurrence-free survival | Trial type: Prespecified secondary follow-up of a randomized trial
+Exact quantitative data (EQD): 295 analyzed, 151 robotic and 144 laparoscopic, median 72.6 months. Robotic vs laparoscopic five-year overall survival 92.4% vs 92.6% (P=.838), relapse-free survival 83.0% vs 81.9% (P=.801), local recurrence 1.3% vs 4.9%. Local and distant recurrence-free survival tests P=.076 and P=.655. Post-hoc subgroup of 146 after neoadjuvant chemoradiation: local recurrence-free survival 98.6% vs 90.7% (P=.039). Calculated unadjusted difference in local recurrence −3.6 points, without a reliable NNT. CIs and adverse-event counts were not in the accessible follow-up abstract.
+Approximate quantitative data (AQD): About 92 to 93 per 100 were alive at five years in both arms.
+Quantitative clinical recall (QCR): In roughly 300 analyzed patients, five-year survival exceeded 90% with either platform and an exploratory local-control signal needs confirmation.
+Practice implications and limitations: Base platform selection on anatomy, team expertise and availability. The survival analyses were secondary and a nonsignificant comparison does not establish equivalence. Do not change referral solely because of the subgroup result.
+All Med Influence Score: 7.8/10 · Long randomized follow-up addresses an important surgical choice.
+Verification: V1 | Source access: Author follow-up abstract and bibliographic record | References: https://pubmed.ncbi.nlm.nih.gov/42929021/ | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+10. Daily Nephrology Update
+
+NEJM · ORIGIN final kidney efficacy analysis of atacicept in IgA nephropathy
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Nephrology | Subspecialty: Glomerular disease
+First publication or surveillance date: 2026-10-22
+Source: Jonathan Barratt and colleagues, New England Journal of Medicine
+BLUF: Atacicept slowed eGFR loss over two years in adults with biopsy-confirmed IgA nephropathy. This covers a distinct agent from the sibeprenlimab trial reviewed in the nephrology departmental.
+PICO-T: Population: Adults with biopsy-confirmed IgA nephropathy | Intervention: Weekly atacicept 150 mg subcutaneously | Control: Placebo | Outcomes: Final prespecified secondary eGFR change at week 52, two-year slope, progression and safety | Trial type: Phase 3 randomized placebo-controlled trial
+Exact quantitative data (EQD): 431 randomized, 428 dosed, 214 each. At 52 weeks eGFR change −0.11 vs −5.69 mL/min/1.73 m², difference +5.58 (95% CI +3.68 to +7.48, P<.001). Annualized slopes through 104 weeks −0.60 vs −5.60, difference +5.00 mL/min/1.73 m²/year (95% CI +3.55 to +6.45, P<.001). Progression 11/214 (5.1%) vs 38/214 (17.8%), HR 0.24 (95% CI 0.12–0.48, P<.001). Calculated crude absolute difference −12.6 points, about 8 treated for one fewer composite over observed follow-up. Dialysis, transplantation or death occurred in 0 vs 7. Any adverse event 160/214 (74.8%) vs 167/214 (78.0%) and serious events 7.0% vs 15.4%. One placebo patient died.
+Approximate quantitative data (AQD): About 5 versus 18 progression events per 100 treated, and about 5 extra eGFR units preserved per year on the annualized estimate.
+Quantitative clinical recall (QCR): In about 430 biopsy-confirmed patients, final two-year results showed a substantially slower eGFR decline and about 13 fewer progression events per 100 treated.
+Practice implications and limitations: Quantify proteinuria and eGFR trends and bring progressive biopsy-confirmed disease to nephrology for treatment selection. The study offers placebo-controlled evidence and provides no direct comparison with other targeted therapies. The infrequent hard kidney outcomes warrant continued follow-up.
+All Med Influence Score: 9.0/10 · Controlled final two-year kidney outcomes extend beyond proteinuria.
+Verification: V1 | Source access: Publisher abstract with final efficacy and adverse events, PubMed online date | References: https://doi.org/10.1056/NEJMoa2610103 | https://pubmed.ncbi.nlm.nih.gov/42911181/ | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+11. Hematology Research
+
+JAMA Internal Medicine · Decitabine plus dexamethasone in newly diagnosed ITP
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hematology | Subspecialty: Platelet disorders
+First publication or surveillance date: 2026-12-21
+Source: Yubin Li and colleagues, JAMA Internal Medicine
+BLUF: Combination treatment improved sustained platelet response in adults with newly diagnosed ITP and platelet counts below 30,000/µL. The result supports specialist discussion in appropriately selected patients.
+PICO-T: Population: Adults with newly diagnosed ITP and platelets <30,000/µL at 19 tertiary centers | Intervention: Low-dose IV decitabine plus high-dose dexamethasone | Control: High-dose dexamethasone alone | Outcomes: Sustained bleeding-free platelet response at 24 weeks, 48-week durability and adverse events | Trial type: Open-label phase 3 randomized trial
+Exact quantitative data (EQD): 132 randomized, 127 analyzed after 5 could not start treatment. Response required ≥30,000 platelets/µL and ≥2-fold baseline count without bleeding, sustained at visits. At 24 weeks 43/63 (68.3%) vs 25/64 (39.1%), RD +29.2 points (95% CI +12.6 to +45.8, P=.001), calculated NNT about 4. At 48 weeks 35/63 (55.6%) vs 22/64 (34.4%), RD +21.2 (95% CI +4.3 to +38.1). Reported adverse events were generally transient grade 1–2, with GI events 10/63 (15.9%) vs 8/64 (12.5%).
+Approximate quantitative data (AQD): About 7 in 10 versus 4 in 10 sustained a response through six months, or about 29 additional patients per 100.
+Quantitative clinical recall (QCR): In 127 analyzed patients, adding decitabine delivered about 29 more sustained 24-week responses per 100 treated.
+Practice implications and limitations: Discuss with hematology for newly diagnosed ITP matching trial criteria. Response includes platelet and bleeding criteria, and the study was open label with limited power for uncommon harms and major-bleeding outcomes. Decisions remain sensitive to urgency, access and patient preference.
+All Med Influence Score: 8.7/10 · Direct first-line comparison with substantial sustained response benefit.
+Verification: V1 | Source access: Publisher abstract and efficacy and safety summary | References: https://cdn.jamanetwork.com/article-minimal/2858000 | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+12. Orthopedic Reconstructive and Joint Surgery
+
+Total hip arthroplasty · Anterior versus posterolateral approach
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Orthopedics | Subspecialty: Adult joint reconstruction
+First publication or surveillance date: 2026-11-10
+Source: Clinical Orthopaedics and Related Research
+BLUF: No significant patient-reported outcome advantage was shown for the direct anterior approach over the posterolateral approach. This supports counseling focused on surgeon expertise and patient factors.
+PICO-T: Population: Patients undergoing total hip arthroplasty | Intervention: Direct anterior approach | Control: Posterolateral approach | Outcomes: Acceptable patient-reported symptom states on HOOS subscales at 3 months and complications | Trial type: Randomized controlled trial
+Exact quantitative data (EQD): Through the first postoperative year, symptom and functional measures did not differ significantly. The complications analysis included 128 patients, 65 vs 63. Three-month accepted symptom state for HOOS pain: 30/63 (48%) vs 33/62 (53%), OR 0.90 (95% CI 0.63–1.27, P=.53). Function in daily living: 43/63 (68%) vs 40/62 (65%), OR 1.06 (0.82–1.36, P=.66). Quality of life 46/63 (73%) vs 44/62 (71%), OR 1.03 (0.83–1.28, P=.80). Complications 5/65 (8%) vs 1/63 (2%), OR 3.05 (95% CI 0.51–18.40, P=.21). Calculated crude complication difference about 6 points, too uncertain for an NNH.
+Approximate quantitative data (AQD): Roughly half met the prespecified acceptable pain state. Complications were about 8 versus 2 per 100, with wide uncertainty.
+Quantitative clinical recall (QCR): In about 130 patients evaluated for safety, anterior hip replacement showed no significant patient-reported advantage and complication estimates were imprecise.
+Practice implications and limitations: Explain that an anterior approach has no established symptom advantage from this trial. Review anatomy, risk and the surgical team’s experience. The small trial cannot establish equivalence or exclude a complication difference.
+All Med Influence Score: 7.7/10 · Direct procedure comparison, with useful counseling outcomes and limited safety precision.
+Verification: V1 | Source access: PubMed author abstract and bibliographic record | References: https://pubmed.ncbi.nlm.nih.gov/43008005/ | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+13. Daily Psychiatry Update — General Psychiatry
+
+Prolonged theta-burst versus 10-Hz stimulation for late-life depression
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Psychiatry | Subspecialty: Mood disorders
+First publication or surveillance date: 2026-12-16
+Source: Randomized active-comparator trial of late-life depression
+BLUF: Prolonged intermittent theta-burst stimulation improved four-week symptom scores versus high-frequency rTMS. No participant reached remission.
+PICO-T: Population: Adults aged 61–73 with late-life depression | Intervention: Left-sided prolonged intermittent theta-burst stimulation, 1,800 pulses/session | Control: 10-Hz rTMS, 3,000 pulses/session | Outcomes: Week-four HAMD-17 score, response, remission, safety | Trial type: Assessor-blinded randomized active-comparator trial
+Exact quantitative data (EQD): 80 randomized and all finished 4 weeks. Adjusted HAMD-17 difference −2.70 points (95% CI −3.89 to −1.51, P<.001). Response 72.5% vs 35.0%, RR 2.07 (95% CI 1.30–3.29). Calculated absolute response difference 37.5 points, NNT about 3 for response at four weeks. Remission 0 in both groups. Anxiety P=.569. No serious adverse events reported. Exploratory imaging contrasts did not survive multiplicity correction.
+Approximate quantitative data (AQD): About 7 in 10 versus 1 in 3 responded, with no remissions after one month.
+Quantitative clinical recall (QCR): In 80 participants, prolonged theta-burst improved short-term symptom response but no patient reached remission in either group.
+Practice implications and limitations: When referring an older patient for neuromodulation, ask about available protocols, remission goals and follow-up. This small trial compared two specific active regimens over four weeks and does not establish long-term benefit or superiority over other schedules.
+All Med Influence Score: 7.6/10 · Active comparison with a clinically useful distinction between response and remission.
+Verification: V1 | Source access: PubMed author abstract and first-publication record | References: https://pubmed.ncbi.nlm.nih.gov/43198322/ | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+14. Public Health Surveillance — New York State Department of Health
+
+New York respiratory surveillance · Influenza eased and COVID-19 and RSV admissions rose
+CROSS-SETTING | OFFICIAL SURVEILLANCE
+General specialty: Public Health | Subspecialty: Respiratory disease surveillance
+First publication or surveillance date: Week ending 2026-12-12
+Source: NYS Department of Health statewide summary reproduced by Erie County Department of Health
+BLUF: Influenza remained the largest of the three reported statewide burdens. COVID-19 and RSV admissions rose from the previous week.
+PICO-T: Not applicable — public health surveillance
+Exact quantitative data (EQD): Influenza: 19,701 laboratory-confirmed cases, down 4%, and 1,715 hospitalized patients, down 8%. COVID-19: 5,590 cases, up 4%, and 772 hospitalized patients, up 21%. RSV: 1,969 cases, up 24%, and 207 hospitalized patients, up 42%. These are official weekly changes reported in the county reproduction of NYSDOH figures. No intervention comparison or NNT.
+Approximate quantitative data (AQD): About 1,700 hospitalized with influenza, 770 with COVID-19 and 210 with RSV statewide in one week.
+Quantitative clinical recall (QCR): Influenza admissions eased to about 1,700 while COVID-19 admissions rose by about one fifth and RSV admissions by about two fifths.
+Practice implications and limitations: The previous NY surveillance window and national FluView have already been reviewed. These newer state hospitalization figures inform triage and prevention messaging in New York. Keep all three diagnoses in consideration for high-risk symptomatic patients. Reports count tested patients and do not measure every infection.
+Verification: V1 | Source access: Government PDF including exact statewide weekly table, official NYSDOH surveillance index | References: https://www3.erie.gov/health/sites/www3.erie.gov.health/files/2026-12/weekly-respiratory-report-12.12.26.pdf | https://www.health.ny.gov/diseases/communicable/influenza/surveillance/index.htm | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+15. Health Systems and Health Policy Research
+
+JAMA · Service use in Medicare’s WISeR prior authorization pilot
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Health Policy | Subspecialty: Medicare access and utilization
+First publication or surveillance date: 2026-10-26
+Source: Hannah T. Neprash and Michael L. Barnett, JAMA
+BLUF: Use of targeted services fell after the pilot began. This raises a concrete question for care teams about whether responsibility for pending authorization and follow-up is assigned.
+PICO-T: Population: Traditional Medicare recipients with service encounters in Epic Cosmos | Intervention: Exposure to WISeR prior authorization rollout | Control: States outside the pilot and comparison services, by analysis | Outcomes: Targeted service utilization over the first six months | Trial type: Observational service-use analysis
+Exact quantitative data (EQD): In the first 6 months, epidural steroid injection encounters fell 15.0% relative to baseline in the study comparison, and other targeted encounters fell 19.5%. Delayed-implementation services did not show the same pattern. The publisher summary did not report participant N, confidence intervals, P values or adverse clinical outcomes. No NNT is applicable.
+Approximate quantitative data (AQD): Use declined about one sixth for epidural injections and about one fifth for other targeted services.
+Quantitative clinical recall (QCR): In the first six months, targeted service use fell by roughly 15% to 20%, while appropriateness, delays and patient outcomes remained unresolved.
+Practice implications and limitations: For clinics affected by the pilot, track referrals from authorization submission through approval and completion. The analysis measures utilization and cannot establish if avoided services were unnecessary or if the changes reflect denial, delay or workflow adaptation. AI is one feature of the rollout and its independent effect was not isolated.
+All Med Influence Score: 7.5/10 · Documents workflow-sensitive utilization changes, with outcome and causal limits.
+Verification: V1 | Source access: Publisher article excerpt, bibliographic record and publisher quantitative release | References: https://jamanetwork.com/journals/jama/article-abstract/2855989 | https://media.jamanetwork.com/media-releases/10.1001/jama.2026.21230 | Review date: 2026-12-23 (Eastern) | Reviewer type: AI source reviewer
+
+Key Takeaways Review
+
+Make opioid prescribing prompts support individualized review and follow-up. Intensified inpatient diuresis improves short-term removal and may shorten the stay. Discuss the distinct adverse-event profiles when considering oral orforglipron or glargine. Track eGFR and proteinuria in IgA nephropathy and involve nephrology for progression. Interpret New York respiratory trends with the patient’s symptoms and risk factors.
+
+Closing action: At your next opioid prescribing review, agree on the indication and follow-up plan with the patient and document both before signing the prescription.
+
+BEGIN AUDIO NARRATION
+This is the All Medicine Daily Brief for Wednesday, December twenty-third, twenty twenty-six. AI checked original journal material or official reports at the level available, from author abstracts to full articles and government surveillance tables. The written brief identifies what was checked for each item.
+
+In primary care, a randomized study across eighty-six clinics evaluated electronic prompts for opioid prescribing. Nearly five hundred clinicians prescribed to about twenty-eight thousand patients. The prompts summarized the patient’s opioid history and asked clinicians to explain decisions and plan follow-up or tapering where applicable. Usual care was the comparison, and both groups received guideline education. Over eighteen months, prescriptions fell significantly, with reductions equivalent to around two five-milligram hydrocodone tablets per clinician per week in encounters with new or recent use and roughly twelve in encounters involving long-term high-dose use. The reductions persisted during six months of follow-up. These averages describe clinicians’ prescribing, so they do not tell us how much any patient’s dose changed or whether pain, function or overdose outcomes improved. A clinic using prompts should track those outcomes and check that the workflow supports individualized decisions.
+
+A second primary care study asked whether adding numbers and visual displays to a colorectal cancer screening decision aid helped people act on their preferred test. About seven hundred thirty average-risk adults aged fifty to seventy-five who were overdue for screening were randomized. Nearly seven hundred viewed an aid. One explained benefits and risks in words and the other added numerical information and icon arrays. About eighty-five percent demonstrated adequate knowledge in both groups, and about four in ten made an informed choice and acted on it by six months, using the direct preference measure. None of the main comparisons was statistically significant. A clear verbal aid remains a reasonable option. Ask which test fits the patient and make sure the order, scheduling or kit return actually happens.
+
+For hospital medicine, an individual-patient analysis combined about one thousand sixty patients from three trials of intensified decongestion during admission for acute heart failure. The treatments differed, but they aimed to remove excess fluid faster than usual care. Over the first two days, the patients receiving intensified treatment made more urine and cleared more sodium. Their hospital stays were about one day shorter, a statistically significant difference. Death or heart-failure readmission over ninety days did not differ significantly. There were fewer inpatient deaths in the intensified group, but that was exploratory. Decide whether to escalate diuresis using the patient’s congestion, response and laboratory measurements. Keep the discharge medication and follow-up plan independent of the early improvement.
+
+The emergency case involved a sixty-six-year-old woman taking an anticoagulant. Within days of a new pacemaker she developed weakness and nausea, and her blood pressure at home fell as low as sixty over thirty. The rhythm was fast and irregular, but the chest radiograph and device check did not explain the shock. Bedside echocardiography showed a large collection compressing the right side of the heart. Urgent drainage removed about four hundred milliliters of bloody fluid and circulation improved rapidly. Later imaging suggested a small lead protrusion as the cause. The team eventually removed the drain, resumed anticoagulation after stabilization and discharged her. For urgent care, profound hypotension after a device procedure needs emergency evaluation even when routine device checks look reassuring. The choices about the lead and anticoagulation came from this individual case.
+
+In cardiology, about five hundred twenty adults with symptomatic nonobstructive hypertrophic cardiomyopathy received aficamten or placebo. At thirty-six weeks, people taking aficamten gained about three more points on a hundred-point heart failure health-status scale and had a small improvement in peak oxygen uptake compared with placebo. Both differences were statistically significant. A reversible drop in ejection fraction below fifty percent occurred in about one in ten with aficamten and fewer than one in a hundred with placebo. Serious adverse events were also numerically more frequent. Referral to a hypertrophic cardiomyopathy specialist can help clarify whether the expected symptom benefit justifies treatment and the need for echocardiographic monitoring. This trial describes average benefits in a monitored study, and individual responses and risks will vary.
+
+The intensive care trial compared hospital policies for adding vasopressin in septic shock. About four thousand patients were treated at thirteen hospitals. One policy recommended adding vasopressin at zero point one micrograms per kilogram per minute of norepinephrine or equivalent. The other recommended waiting until zero point four. Use of vasopressin was higher under the lower threshold. About one third of patients died by day twenty-eight in either group, and the difference was not statistically significant. Days free of kidney replacement therapy also did not differ significantly. This is a comparison of two hospital policies, with some overlap in how individual patients were treated. The trial does not establish a survival reason to change every patient’s trigger to the lower dose. Review the protocol and continue to evaluate the individual patient’s perfusion and trajectory.
+
+For diabetes, about two thousand seven hundred fifty adults with type two diabetes and established cardiovascular or kidney disease were assigned oral orforglipron or once-daily insulin glargine. Over a median of two years, about four in a hundred on orforglipron and five in a hundred on glargine had a major cardiovascular event. The trial met its prespecified statistical test for noninferiority, which used a wide margin. A cardiovascular advantage was not established. Stomach and bowel adverse events affected roughly six in ten taking the tablet and about one in seven taking glargine. Clinically significant or severe low blood sugar affected about seven versus nineteen in a hundred. The clinically significant glucose threshold was below fifty-four milligrams per deciliter. This updates the earlier regulatory coverage with direct comparison data. In a patient who could reasonably receive either regimen, discuss route, low blood sugar and gastrointestinal tolerability.
+
+In vascular surgery, a registry comparison examined access for carotid stenting in patients whose lesions came from causes other than atherosclerosis. In about one thousand fifty matched patients who were already selected for stenting, about two in a hundred treated through transcarotid access had a stroke or died around the procedure, compared with about eight in a hundred treated through transfemoral access. The association was statistically significant. Characteristics that could not be measured may account for some of that difference. For a multidisciplinary team already considering stenting, these data support discussing access options based on the lesion, anatomy and available expertise.
+
+For people still having chronic obstructive pulmonary disease exacerbations despite triple inhaled therapy, a Medicare study compared two add-on options: maintenance azithromycin and roflumilast. In about twenty-six hundred matched patients followed for up to a year, starting azithromycin was associated with a statistically significant reduction of about one sixth in the relative hazard of a moderate or severe exacerbation. The observed rates were about one point seven versus two events per person-year. This was a claims analysis, so differences the investigators could not measure may explain some of the result. Treatment choice still depends on the COPD phenotype, hearing and heart rhythm risk, drug interactions and antibiotic stewardship.
+
+In outpatient neurology, researchers reexamined about two hundred forty people who had MRI findings consistent with radiologically isolated syndrome. They applied the revised McDonald criteria and followed the cohort for a median of three years. About two thirds would have met the updated multiple sclerosis criteria at baseline. Among patients who later had a clinical event, almost nine in ten could have been classified earlier, by about two years at the median. This was a retrospective diagnostic study. It did not determine a treatment effect, and biomarker availability and imaging protocols varied. The practical decision is when to refer for a neuroimmunology assessment, particularly when the lesion pattern is suggestive and the significance is unclear.
+
+In colorectal surgery, nearly three hundred patients with rectal cancer were analyzed after robotic or laparoscopic total mesorectal excision. About ninety-two to ninety-three in a hundred were alive after five years in each group. The differences in overall survival and relapse-free survival were not statistically significant. Local recurrence was uncommon. An analysis done after the fact suggested better local control with robotic surgery in patients who had received chemoradiation, but it was exploratory and needs confirmation. Discuss the surgeon’s experience, the patient’s anatomy and treatment plan, and what each approach would mean for recovery and access.
+
+In nephrology, the final analysis of an IgA nephropathy trial followed about four hundred thirty adults with a biopsy-confirmed diagnosis. Weekly atacicept was compared with placebo. Kidney filtration declined about five units less per year over two years with atacicept, a statistically significant difference. By the trial’s definition, kidney disease progressed in about five in a hundred receiving the drug and eighteen in a hundred receiving placebo. That difference was statistically significant. Dialysis, a transplant or death occurred in seven placebo recipients and none receiving atacicept. These individual hard outcomes were uncommon. Serious adverse events were less frequent in the treatment group, though longer observation remains important. For primary care, follow the proteinuria and filtration trends and involve nephrology early when a patient with biopsy-proven disease is progressing. The study compares with placebo, so it cannot tell us which targeted therapy to choose head to head.
+
+In hematology, about one hundred thirty people with newly diagnosed immune thrombocytopenia and platelets below thirty thousand per microliter were randomized. Both groups received high-dose dexamethasone and one also received low-dose intravenous decitabine. A response required at least thirty thousand platelets per microliter, at least double the baseline count and no bleeding. At six months, about seven in ten receiving combination therapy and four in ten receiving dexamethasone alone had a sustained response. That difference was statistically significant. The benefit persisted at about a year. The reported adverse effects were generally mild or moderate and temporary. It was an open-label study and too small to define uncommon harms. This is a treatment discussion for hematology when a newly diagnosed adult matches the trial’s criteria.
+
+For joint reconstruction, about one hundred thirty patients were assessed for complications after hip replacement using an anterior or a posterolateral approach. Around half considered their pain outcome acceptable at three months, with no statistically significant difference. Daily function and quality-of-life comparisons were also inconclusive. Complications were reported in about eight versus two patients per hundred. The numbers were small, and the difference was not statistically significant. Discuss anatomy, individual risk, recovery and the surgeon’s experience when choosing between approaches.
+
+In psychiatry, eighty adults aged sixty-one to seventy-three with late-life depression received four weeks of prolonged intermittent theta-burst stimulation or a conventional high-frequency magnetic stimulation regimen. Depression scores favored theta-burst by about three points, a statistically significant difference. About seven in ten responded compared with about a third. No one in either group reached remission, and no serious adverse events were reported. This study compared specific schedules and followed people for only a month. If you are referring a patient for neuromodulation, ask how the specialist will measure progress toward remission and when they will reassess.
+
+The latest verified statewide figures here are for the week ending December twelfth. New York recorded about nineteen thousand seven hundred influenza cases and seventeen hundred influenza hospitalizations. Both figures fell from the previous week. COVID hospitalizations rose about one fifth to roughly seven hundred seventy, and respiratory syncytial virus hospitalizations rose roughly two fifths to about two hundred ten. These are surveillance counts and depend on testing and reporting. Keep several respiratory viruses in the differential for a symptomatic high-risk patient and plan triage around the patient’s clinical status and risk factors.
+
+In health policy, an analysis of the first six months of a Medicare prior authorization pilot found that use of targeted services fell in participating states. Encounters for epidural steroid injections fell by about fifteen percent and other targeted encounters by about one fifth relative to baseline. The reduction was strongest early. The study cannot determine whether the services that disappeared were unnecessary, delayed or still needed. Clinics affected by such changes can assign responsibility for following a referral through submission, decision and completion. That can help distinguish a deliberate treatment decision from a patient who never receives follow-up.
+
+Key Takeaways Review
+
+Begin with the primary care opioid study. The part a clinic can control is the information available at the decision. Show the prescribing history, allow space for clinical judgment and record what happens next. A program that changes prescribing should also check how patients are doing. If medication is reduced, review pain, function, adverse effects and whether the patient can reach the clinician when they need help.
+
+On a hospital ward, separate getting fluid off today from the outcomes after discharge. Intensifying decongestion improved short-term fluid removal and shortened stay by about a day in the pooled study. The three strategies were different, and the analysis did not establish a reduction in ninety-day death or heart-failure readmission. Plan both aspects of care. Monitor the inpatient response, then make the discharge regimen and follow-up explicit.
+
+In diabetes, the trial provides a cardiovascular safety comparison between orforglipron and glargine in a high-risk population. The trial met its noninferiority test and did not establish that the tablet protects against cardiovascular events. The different patterns of adverse effects can still inform a treatment decision. Ask what the patient would find hardest to manage. Frequent gastrointestinal symptoms may matter more to one person, and the possibility of significant lows may matter more to another.
+
+For progressive IgA nephropathy, the final atacicept analysis shows a two-year difference in kidney filtration and a lower progression rate in the study population. The primary care action is to track the trajectory of filtration and proteinuria and coordinate a timely nephrology review. In newly diagnosed immune thrombocytopenia, the six-month sustained response gain offers a separate question for the treating hematologist, who can weigh the benefit against the burden of intravenous treatment and uncertainty about less common harms.
+
+The New York figures show why a single virus trend should not guide every triage decision. Influenza was still widespread even as its reported weekly hospitalizations fell. COVID and respiratory syncytial virus admissions rose in the same interval. Assess the person in front of you and consider the causes that could change testing, treatment or disposition.
+
+At your next opioid prescribing review, agree on the indication and follow-up plan with the patient and document both before signing the prescription.
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 17 | V2 0 | V3 0 | V4 0. Source access is stated by item. Holdings outside the indexed catalogue, comparable citation counts, and some secondary or full-text details could not be verified.
+Correction history: None.
+Publication approval: AUTO-APPROVED

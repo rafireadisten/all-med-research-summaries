@@ -811,5 +811,22 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-22.txt",
   "audio": null
+},
+{
+  "id": "2026-12-23",
+  "date": "2026-12-23",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 23, 2026",
+  "summary": "Primary care opioid stewardship, vasopressin thresholds in septic shock, type 2 diabetes medication choice, IgA nephropathy, ITP and New York respiratory surveillance.",
+  "topics": [
+    "Family medicine",
+    "Critical care",
+    "Diabetes",
+    "Nephrology",
+    "Hematology",
+    "New York surveillance"
+  ],
+  "file": "briefs/2026-12-23.txt",
+  "audio": null
 }
 ];
