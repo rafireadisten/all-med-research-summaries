@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { installEditorialSchedule } from "./editorial-schedule.mjs";
 import { isReleased, readBriefIndex } from "./brief-release.mjs";
 
 const sourceDir = path.resolve("dist");
@@ -187,3 +188,5 @@ for(const p of ["index.html","listen.html","read.html","recently.html","today.ht
  const html=readFileSync(path.join(releaseDir,p),"utf8");
  for(const label of ["All Medicine menu","Site navigation"]){const nav=html.match(new RegExp('<nav\\b[^>]*aria-label="'+label+'"[^>]*>([\\s\\S]*?)<\\/nav>','i'))?.[1];if(!nav||new RegExp('<(?:a|summary)\\b[^>]*>\\s*(VIEW|DISCOVER)\\s*</','i').test(nav))throw new Error("Primary navigation regression: "+p+" "+label);}
 }
+
+installEditorialSchedule(releaseDir);

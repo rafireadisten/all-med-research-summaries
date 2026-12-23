@@ -1,4 +1,5 @@
 const DEPTS = {
+ gynecology:["Gynecology","Gynecology"], breast:["Breast Medicine / Surgery","Breast Medicine and Surgery"],
  general:["General Medicine","General medicine"], hospital:["Hospital / Acute Care","Hospital Medicine, Critical Care & Emergency Medicine"],
  cardiac:["Cardiovascular","Cardiology, Electrophysiology & Cardiovascular Surgery"],
  "office-neurology":["Office Neurology","Office Neurology, Neurodegenerative Disorders & Movement Neurology"],
@@ -9,6 +10,7 @@ const DEPTS = {
 };
 // The calendar groups scheduling slots; the archive lists the actual disciplines.
 const TRACKS = {
+ gynecology:"Gynecology", "breast-medicine-surgery":"Breast Medicine and Surgery",
  "general-medicine":"General Medicine",
  "hospital-medicine":"Hospital and Acute Care",
  cardiovascular:"Cardiovascular Medicine and Surgery",
@@ -54,6 +56,8 @@ function easternToday(now=new Date()){
  return p.year+"-"+p.month+"-"+p.day;
 }
 function schedule(date){
+ const c=window.ALLMED_EDITORIAL_SCHEDULE,m=window.ALLMED_SCHEDULE_MODEL;
+ if(c&&m&&date>=c.effective)return [...new Set(m.due(c,date).map(t=>t.group))];
  const d=dateOf(date),w=Math.ceil(d.getUTCDate()/7);
  switch(d.getUTCDay()){
  case 0:return w===5?[]:[w%2?"general":"oncology"];
@@ -67,6 +71,8 @@ function datesFor(end){return Array.from({length:14},(_,i)=>shift(end,i-13))}
 function classify(id, meta){
  const explicit=meta.map(x=>x.department_id).find(k=>Object.hasOwn(DEPTS,k));if(explicit)return explicit;
  const s=[id,...meta.flatMap(x=>[x.department_id,x.department,x.specialty,x.title])].filter(Boolean).join(" ").toLowerCase();
+ if(/breast[- ]medicine|breast[- ]surgery/.test(s))return "breast";
+ if(/gynecology|gynaecology/.test(s))return "gynecology";
  if(/office[- ]neurology|movement neurology|neurodegenerative/.test(s))return "office-neurology";
  if(/neurovascular|cerebrovascular|vascular neurology/.test(s))return "neurovascular";
  if(/hepatopancreat|\bhpb\b/.test(s))return "hpb";

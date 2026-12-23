@@ -86,3 +86,301 @@ Issue every scheduled written specialty review irrespective of audio eligibility
 Attach the complete listener-friendly adaptation to the same archived written edition, before its final verification coverage, correction history and publication approval footer. Use exactly one standalone BEGIN AUDIO NARRATION line and one END AUDIO NARRATION line. Export the identical spoken block as a standalone TXT for machine narration. Begin with “Audio draft.” when applicable, then “Welcome to All Medicine Specialty Weekly, Department of [full department name].” State the edition date and actual review limitations. Close the spoken block with “This concludes the All Medicine Specialty Weekly Research Review from the Department of [full department name].” Retain sample sizes, comparators, time horizons, rounded clinical outcomes, effect direction, supported statistical significance and clinically consequential harms/thresholds. Keep raw statistical notation, citation scores and URLs in the written portion; append the shared reference announcement only once at synthesis. Validate spoken fidelity against the written evidence before approval.
 
 Do not overwrite historical recording-linked source files or relabel their verification. Preserve original hashes and publish corrections as versioned artifacts with explicit provenance. Text readiness is independent of audio approval. The controlling audio budget is two rotation-selected editions per Monday–Sunday week, starting December 28, 2026, with a 15-minute target and existing paid account only; no automatic retrospective paid audio or duplicate synthesis. Do not dispatch the legacy six-edition pilot for the new rotation. Fail closed if the budget, eligibility or exact script/source hash cannot be confirmed. This section does not alter daily, monthly or In-Depth production.
+
+
+## Editorial coverage calendar — effective December 23, 2026
+
+The following machine-readable schedule is the canonical publication coverage calendar. Update this JSON block when the owner changes calendar coverage; the public How page and Specialty Weekly calendar are generated from it at deployment. Production tasks must consult this block before selecting due topics and tracks. Earlier conflicting calendar prose is superseded for prospective editions only. Existing archive dates and audio authorizations remain unchanged. Wednesday tracks follow the owner's previously approved first/third and second/fourth ordinal rotation; a selected audio track may add a written edition on its weekday. Daily coverage uses the controlling 120-day daily brief rotation, not the older all-specialties-every-day instructions.
+
+<!-- BEGIN EDITORIAL SCHEDULE -->
+```json
+{
+  "version": 1,
+  "effective": "2026-12-23",
+  "timezone": "America/New_York",
+  "daily": {
+    "time": "03:30",
+    "windowDays": 120,
+    "standing": [
+      "Family Medicine, General Internal Medicine and Hospital Medicine",
+      "Emergency Medicine case review",
+      "Cardiology Research",
+      "Intensive Care Research",
+      "Diabetes Research"
+    ],
+    "rotation": [
+      [
+        "Vascular Surgery",
+        "Neurotrauma",
+        "HPB Surgery (pancreatic focus)",
+        "Urologic Oncology / Urogynecology",
+        "Hematology",
+        "Orthopedic Rehabilitation / PM&R / Physical Therapy",
+        "Psychology / Counseling / Psychoanalysis / Neuropsychology",
+        "WHO surveillance"
+      ],
+      [
+        "Vascular Surgery",
+        "Pulmonary",
+        "Neurology",
+        "Gastroenterology",
+        "Nephrology",
+        "Endocrinology",
+        "Hematology",
+        "Orthopedic Trauma Surgery",
+        "General Psychiatry",
+        "CDC / national surveillance"
+      ],
+      [
+        "Cardiovascular Surgery",
+        "Thoracic Surgery",
+        "Neurosurgery",
+        "General Surgery",
+        "Urology",
+        "Oncology",
+        "Orthopedic Sports Medicine",
+        "Addiction Psychiatry",
+        "CDC / national surveillance",
+        "Medical Humanities"
+      ],
+      [
+        "Vascular Surgery",
+        "Pulmonary",
+        "Neurology",
+        "Colorectal Surgery",
+        "Nephrology",
+        "Hematology",
+        "Orthopedic Reconstructive / Joint Surgery",
+        "General Psychiatry",
+        "NYS Department of Health",
+        "Health Systems / Health Policy"
+      ],
+      [
+        "Cardiovascular Surgery",
+        "Thoracic Surgery",
+        "Neurosurgery",
+        "General Surgery",
+        "Urology",
+        "Oncology",
+        "Orthopedic Sports Medicine",
+        "Addiction Psychiatry",
+        "CDC / national surveillance",
+        "Medical Humanities"
+      ],
+      [
+        "Vascular Surgery",
+        "Pulmonary",
+        "PM&R",
+        "Gastroenterology",
+        "Nephrology",
+        "Hematology",
+        "Orthopedic Trauma Surgery",
+        "General Psychiatry",
+        "NYS Department of Health",
+        "Health Systems / Health Policy"
+      ],
+      [
+        "Pulmonary",
+        "Stroke / Cerebrovascular / Neurovascular",
+        "General Surgery",
+        "Urology",
+        "Endocrinology",
+        "Oncology",
+        "Orthopedic Trauma Surgery",
+        "Psychology / Counseling / Psychoanalysis / Neuropsychology",
+        "CDC / national surveillance",
+        "Medical Humanities"
+      ]
+    ],
+    "optional": "Other independently pivotal specialties and trending research; evidence-gap notices where scheduled coverage has no qualifying study.",
+    "closing": "Key Takeaways Review and one actionable closing takeaway."
+  },
+  "departmentals": {
+    "time": "08:00",
+    "windowDays": 90,
+    "tracks": [
+      {
+        "id": "general-medicine",
+        "label": "General Medicine — Family Medicine, outpatient Internal Medicine and Pediatrics",
+        "group": "general",
+        "day": 0,
+        "ordinals": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "hematology",
+        "label": "Hematology",
+        "group": "oncology",
+        "day": 0,
+        "ordinals": [
+          2,
+          4
+        ]
+      },
+      {
+        "id": "oncology",
+        "label": "Oncology",
+        "group": "oncology",
+        "day": 0,
+        "ordinals": [
+          2,
+          4
+        ]
+      },
+      {
+        "id": "hospital-medicine",
+        "label": "Hospital Medicine, inpatient Internal Medicine, Critical Care and Emergency Medicine",
+        "group": "hospital",
+        "day": 1
+      },
+      {
+        "id": "gynecology",
+        "label": "Gynecology",
+        "group": "gynecology",
+        "day": 1,
+        "from": "2026-12-28"
+      },
+      {
+        "id": "breast-medicine-surgery",
+        "label": "Breast Medicine and Surgery",
+        "group": "breast",
+        "day": 1,
+        "from": "2026-12-28"
+      },
+      {
+        "id": "cardiovascular",
+        "label": "Cardiology, Electrophysiology and Cardiovascular Surgery",
+        "group": "cardiac",
+        "day": 2
+      },
+      {
+        "id": "cerebrovascular",
+        "label": "Stroke, Vascular Neurology and Cerebrovascular Surgery",
+        "group": "neurovascular",
+        "day": 3,
+        "ordinals": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "outpatient-neurology",
+        "label": "Office Neurology, Movement Disorders, Parkinson’s Disease, Cognitive Disorders, Headache and Neuropathy",
+        "group": "office-neurology",
+        "day": 3,
+        "ordinals": [
+          2,
+          4
+        ]
+      },
+      {
+        "id": "general-gi",
+        "label": "General Gastroenterology and GI Surgery",
+        "group": "gi",
+        "day": 3,
+        "ordinals": [
+          1
+        ]
+      },
+      {
+        "id": "hepatopancreatobiliary",
+        "label": "Hepato-Pancreato-Biliary Medicine and Surgery",
+        "group": "hpb",
+        "day": 3,
+        "ordinals": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": "colorectal-surgery",
+        "label": "Colorectal Surgery",
+        "group": "colorectal",
+        "day": 3,
+        "ordinals": [
+          4
+        ]
+      },
+      {
+        "id": "pulmonary-sleep",
+        "label": "General Pulmonary and Sleep Medicine",
+        "group": "pulmonary",
+        "day": 4
+      },
+      {
+        "id": "interventional-thoracic",
+        "label": "Interventional Pulmonary and Thoracic Surgery",
+        "group": "pulmonary",
+        "day": 4
+      },
+      {
+        "id": "vascular-surgery",
+        "label": "Vascular Surgery",
+        "group": "surgery",
+        "day": 5
+      },
+      {
+        "id": "general-trauma-surgery",
+        "label": "General Surgery, Trauma and Surgical Critical Care",
+        "group": "surgery",
+        "day": 5
+      },
+      {
+        "id": "nephrology",
+        "label": "Nephrology",
+        "group": "renal",
+        "day": 6
+      },
+      {
+        "id": "urology",
+        "label": "Urology",
+        "group": "renal",
+        "day": 6
+      }
+    ],
+    "notes": "First/third Wednesday cerebrovascular; second/fourth Wednesday office neurology. GI rotation uses ordinal Wednesdays. Fifth Sunday and fifth Wednesday have no mandatory base specialty editions. Audio-selected tracks may require an additional written edition on their weekday."
+  },
+  "inDepth": {
+    "time": "05:00",
+    "frequency": "Daily"
+  },
+  "monthly": {
+    "time": "12:00",
+    "frequency": "Third Friday of each month",
+    "sections": [
+      "Outpatient Family Medicine",
+      "Hospital Medicine",
+      "Neurology and Neurosurgery",
+      "Cardiology",
+      "Diabetes Mellitus",
+      "Oncology",
+      "Hematology",
+      "Variety",
+      "Osteopathic Medicine"
+    ]
+  },
+  "audio": {
+    "start": "2026-12-28",
+    "perWeek": 2,
+    "targetMinutes": 15,
+    "rotation": [
+      "nephrology",
+      "interventional-thoracic",
+      "pulmonary-sleep",
+      "cardiovascular",
+      "cerebrovascular",
+      "outpatient-neurology",
+      "hematology",
+      "oncology",
+      "general-trauma-surgery",
+      "vascular-surgery",
+      "gynecology",
+      "breast-medicine-surgery"
+    ],
+    "notes": "Two rotation-selected specialties per Monday–Sunday week; written reviews and narration-ready text for all due specialties. Existing paid ElevenLabs account only; backup if primary fails. No automatic paid retrospective narration."
+  }
+}
+```
+<!-- END EDITORIAL SCHEDULE -->
