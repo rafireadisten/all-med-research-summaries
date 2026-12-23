@@ -124,9 +124,9 @@ function installBackgroundPlayer(dir) {
 installBackgroundPlayer(releaseDir);
 
 // Shared navigation for standard legacy pages, leaving their content and player scripts intact.
-const amCategories = ["HOME","TODAY","RECENTLY","LISTEN","READ","VIEW","DISCOVER","ABOUT"];
-const amPaths = ["index.html","today.html","recently.html","listen.html","read.html","view.html","discover.html","about.html"];
-const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["Weekly Playlist","weekly-playlist.html"],["Entire Playlist","playlists.html"],["Specialty Weekly","specialty-weekly.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"VIEW":[["In Progress","navigation-test/in-progress.html"],["Prototype","prototype/"],["Archive","archive.html"]],"DISCOVER":[["Theoretical Cures (in progress)","navigation-test/theoretical-cures.html"],["In-Depth","in-depth/"],["Foundational Knowledge (in progress)","navigation-test/foundational-knowledge.html"],["Archive","archive.html"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Change Log","navigation-test/changelog.html"],["Join","join.html"],["Developer","navigation-test/developer.html"]]};
+const amCategories = ["HOME","TODAY","RECENTLY","LISTEN","READ","ABOUT"];
+const amPaths = ["index.html","today.html","recently.html","listen.html","read.html","about.html"];
+const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["Weekly Playlist","weekly-playlist.html"],["Entire Playlist","playlists.html"],["Specialty Weekly","specialty-weekly.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Change Log","navigation-test/changelog.html"],["Join","join.html"]]};
 function installNavigation(dir) {
  for (const entry of readdirSync(dir,{withFileTypes:true})) {
   const file=path.join(dir,entry.name);
@@ -181,3 +181,9 @@ const fixture=recentModel(
 if(fixture.daily.map(x=>x.id).join(",")!=="2026-12-20,2026-12-19"||fixture.specialty.length!==1||fixture.specialty[0].w||fixture.specialty[0].p.verification.level!=="V1"||fixture.feed.length!==6||fixture.feed.some(x=>x.date>"2026-12-20"))throw new Error("RECENTLY publication model regression");
 for(const id of ["recent-daily","recent-specialty","recent-feed","recent-monthly"])if(!recentHtml.includes('id="'+id+'"'))throw new Error("Missing RECENTLY section "+id);
 console.log("RECENTLY date windows, backup inclusion, draft labeling and section targets verified.");
+
+// Main navigation is intentionally limited to six categories; experimental features live under How > Developer > Prototype.
+for(const p of ["index.html","listen.html","read.html","recently.html","today.html","about.html","how.html","site-map.html","view.html","discover.html"]){
+ const html=readFileSync(path.join(releaseDir,p),"utf8");
+ for(const label of ["All Medicine menu","Site navigation"]){const nav=html.match(new RegExp('<nav\\b[^>]*aria-label="'+label+'"[^>]*>([\\s\\S]*?)<\\/nav>','i'))?.[1];if(!nav||/<(?:a|summary)\\b[^>]*>\\s*(VIEW|DISCOVER)\\s*<\\//i.test(nav))throw new Error("Primary navigation regression: "+p+" "+label);}
+}
