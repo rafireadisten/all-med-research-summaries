@@ -293,5 +293,15 @@
     "publication_status": "approved",
     "narration_mode": "offline-fallback-humanized",
     "duration_seconds": 1056.75
+  },
+  "2026-12-24": {
+    "file": "audio/2026-12-24-fallback-febb1311cd830dc3.mp3",
+    "fingerprint": "febb1311cd830dc3bf08fa06f3ae8e097bcebc8572cec5907e1c935fd2014ce4",
+    "source_sha256": "3c076411712c4f25ca18fd1a9c73f32322ef1f5e6fbb2abd2d4558c2a5aa9c76",
+    "audio_sha256": "9d6ae8a6d00d5af07455a7c49bfc3007ef90d470b9253afd2558bd02daa709e1",
+    "provider": "eSpeak NG (offline fallback)",
+    "publication_status": "approved",
+    "narration_mode": "offline-fallback-humanized",
+    "duration_seconds": 1924.35
   }
 }
