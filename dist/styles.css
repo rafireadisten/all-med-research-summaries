@@ -73,11 +73,7 @@ img { display: block; max-width: 100%; }
 .header-link { color: var(--muted); font-size: 0.9rem; text-decoration: none; }
 
 .hero {
-  display: grid;
-  grid-template-columns: 1.03fr 1fr;
-  align-items: center;
-  gap: clamp(2rem, 6vw, 5.5rem);
-  padding-block: clamp(2.75rem, 6vw, 5.5rem) 2.75rem;
+  padding-block: clamp(1.5rem, 4vw, 4rem) 2.75rem;
 }
 .publication-name {
   margin-bottom: 1rem;
@@ -100,29 +96,6 @@ img { display: block; max-width: 100%; }
   line-height: 1.5;
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.625rem; margin-top: 1.625rem; }
-.hero-art {
-  min-width: 0;
-  border: 1px solid transparent;
-  border-radius: 0;
-  overflow: hidden;
-  background: var(--surface);
-}
-.hero-art :is(img, video) {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1400 / 772;
-  object-fit: cover;
-}
-.hero-art figcaption {
-  display: grid;
-  justify-items: start;
-  gap: 0.25rem;
-  padding: 0.8rem 0.95rem;
-  color: var(--muted);
-  font-size: 0.8125rem;
-  line-height: 1.4;
-}
-.hero-art figcaption a { color: var(--text); text-decoration-color: var(--muted); }
 
 .button {
   display: inline-flex;
@@ -539,14 +512,13 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 }
 @media (max-width: 56rem) {
   :root { --page-gutter: 1.5rem; }
-  .hero { gap: 2rem; }
   .hero h1 { font-size: clamp(2.5rem, 5.35vw, 3.5rem); }
   .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 42rem) {
   :root { --page-gutter: 1rem; }
   .header-inner { min-height: 3.75rem; }
-  .hero { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 2.25rem 1.5rem; }
+  .hero { padding-block: 1rem 1.5rem; }
   .hero h1 { font-size: clamp(2.5rem, 10vw, 4rem); }
   .hero-actions { margin-top: 1.25rem; }
   .search-panel { padding: 0.875rem; }
@@ -575,39 +547,6 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
   .filter-row { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.3fr) 1fr 1fr auto; }
 }
 
-
-/* Let the landscape reach the viewport edge while the caption follows the text grid. */
-.hero {
-  --art-bleed: max(var(--page-gutter), calc((100vw - var(--width)) / 2));
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: "landscape" "introduction";
-  gap: clamp(1.5rem, 4vw, 4rem);
-  padding-block-start: 0;
-}
-.hero-copy { grid-area: introduction; padding-block-start: 0; }
-.hero-art {
-  grid-area: landscape;
-  align-self: start;
-  margin-inline: calc(-1 * var(--art-bleed));
-  border: 0;
-  background: transparent;
-}
-.hero-art :is(img, video) {
-  aspect-ratio: 1.65;
-  object-position: center;
-  height: clamp(13rem, 30vw, 29rem);
-  mask-image: linear-gradient(to right, transparent 0, #000 clamp(0.75rem, 2.5vw, 1.75rem));
-}
-.hero-art figcaption {
-  margin-inline: var(--art-bleed);
-  padding-inline: 0;
-  border-top: 1px solid var(--line);
-}
-@media (max-width: 42rem) {
-  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "landscape" "introduction"; gap: 1rem; }
-  .hero-copy { padding-block-start: 0; }
-  .hero-art :is(img, video) { aspect-ratio: 1.55; }
-}
 
 .audio-week-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0; }
 .audio-week-nav .button { min-height: 2.75rem; padding: .35rem .65rem; }
@@ -730,19 +669,6 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
   .join-page + .site-footer { padding-bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
   .join-page .join-board .join-link { width: 100%; }
   .join-nav { gap: .75rem; }
-}
-
-.hero-art > :is(img, video) { display: block; }
-.hero-art [hidden] { display: none; }
-.artwork-toggle {
-  border: 0;
-  padding: .375rem 0;
-  background: transparent;
-  color: var(--text);
-  font: inherit;
-  text-decoration: underline;
-  text-underline-offset: .18em;
-  cursor: pointer;
 }
 
 /* Compact audio controls: retain the browser's native media interface. */

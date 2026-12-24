@@ -3,6 +3,7 @@ import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, w
 import path from "node:path";
 import { installEditorialSchedule } from "./editorial-schedule.mjs";
 import { isReleased, readBriefIndex } from "./brief-release.mjs";
+import { installArtworkBanners } from "./install-artwork-banners.mjs";
 
 const sourceDir = path.resolve("dist");
 const releaseDir = path.resolve("pages-ready");
@@ -190,3 +191,4 @@ for(const p of ["index.html","listen.html","read.html","recently.html","today.ht
 }
 
 installEditorialSchedule(releaseDir);
+installArtworkBanners(releaseDir);

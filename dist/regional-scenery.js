@@ -312,18 +312,6 @@ export const regionalScenery = [
     "alt": "Peninsula Boulevard at Hempstead Lake State Park, Nassau County NY"
   },
   {
-    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TownOfHempsteadHall.jpg/960px-TownOfHempsteadHall.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/TownOfHempsteadHall.jpg",
-    "title": "Nassau County NY · Hempstead Town Hall",
-    "credit": "Meadowbrook at en.wikipedia",
-    "source": "https://commons.wikimedia.org/wiki/File:TownOfHempsteadHall.jpg",
-    "license": {
-      "label": "Public domain",
-      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
-    },
-    "alt": "Hempstead Town Hall, Nassau County NY"
-  },
-  {
     "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Old_Westbury_Gardens_in_winter_2025.jpg/960px-Old_Westbury_Gardens_in_winter_2025.jpg",
     "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/Old_Westbury_Gardens_in_winter_2025.jpg",
     "title": "Gold Coast NY · Old Westbury Gardens in winter",

@@ -1,6 +1,6 @@
 import { regionalScenery } from "./regional-scenery.js";
 
-const figure = document.querySelector(".hero-art");
+const figure = document.querySelector(".artwork-banner");
 const image = figure.querySelector("img");
 const video = figure.querySelector("video");
 const toggle = figure.querySelector("[data-artwork-toggle]");
@@ -10,7 +10,7 @@ const license = figure.querySelector("[data-artwork-license]");
 const changes = figure.querySelector("[data-artwork-changes]");
 
 const defaultArtwork = {
-  file: image.getAttribute("src"),
+  file: image.src,
   alt: image.alt,
   title: source.textContent,
   credit: credit.textContent,
@@ -145,14 +145,6 @@ const artworks = [
     },
   },
   {
-    file: "assets/mars-valles-marineris.webp",
-    title: "Valles Marineris, Mars",
-    alt: "An orbital mosaic showing the vast Martian canyon system and its branching valleys",
-    credit: "NASA/JPL/ASU · Labels by Jim Secosky",
-    source: "https://commons.wikimedia.org/wiki/File:Valles_Marineris.jpg",
-    license: publicDomain,
-  },
-  {
     file: "assets/cold-spring-waterfront.webp",
     title: "Cold Spring Waterfront, New York",
     alt: "The village waterfront along the Hudson River in Cold Spring, New York",
@@ -227,13 +219,13 @@ const artworks = [
 
 const videoNames = [
   "cold-spring-waterfront", "cole-early-autumn", "hunza-valley",
-  "kensett-hudson-river", "lauterbrunnen-valley", "mars-valles-marineris",
+  "kensett-hudson-river", "lauterbrunnen-valley",
   "wadi-rum", "douro-valley", "peru-sacred-valley", "webb-tarantula-nebula",
 ];
 const videos = videoNames.map(name => ({
   ...artworks.find(artwork => artwork.file === `assets/${name}.webp`),
   video: `assets/banner-video/${name}-10s.mp4`,
-  illustrative: name === "mars-valles-marineris" || name === "webb-tarantula-nebula",
+  illustrative: name === "webb-tarantula-nebula",
 }));
 const slides = artworks.flatMap((artwork, index) => {
   const start = Math.ceil(index * videos.length / artworks.length);
@@ -242,42 +234,63 @@ const slides = artworks.flatMap((artwork, index) => {
 });
 
 const storageKey = "all-medicine.homepage-artwork";
+const mediaUrl = file => new URL(file, import.meta.url).href;
+const slideUrl = slide => mediaUrl(slide.video || slide.file);
 
 function selectBanner() {
   let previous = null;
   try {
-    previous = sessionStorage.getItem(storageKey);
+    const saved = sessionStorage.getItem(storageKey);
+    if (saved) previous = mediaUrl(saved);
   } catch {
     // Storage may be blocked; random selection still works.
   }
-  const candidates = slides.filter(slide => (slide.video || slide.file) !== previous);
+  const candidates = slides.filter(slide => slideUrl(slide) !== previous);
   const pool = candidates.length ? candidates : slides;
   const slide = pool[Math.floor(Math.random() * pool.length)];
   try {
-    sessionStorage.setItem(storageKey, slide.video || slide.file);
+    sessionStorage.setItem(storageKey, slideUrl(slide));
   } catch {
     // Keep the selected slide when storage is unavailable.
   }
   return slide;
 }
 
+function showArtwork(artwork) {
+  image.alt = artwork.alt;
+  source.href = artwork.source;
+  source.textContent = artwork.title;
+  credit.textContent = artwork.credit;
+  license.href = artwork.license.href;
+  license.textContent = artwork.license.label;
+  changes.hidden = artwork === defaultArtwork;
+  changes.textContent = artwork.video
+    ? ` · Animated adaptation${artwork.illustrative ? " (illustrative motion)" : ""}`
+    : " · Resized and cropped for display";
+  image.src = mediaUrl(artwork.file);
+}
+
 const slide = selectBanner();
-if (slide.original) image.addEventListener("error", () => { image.src = slide.original; }, { once: true });
-image.src = slide.file;
-image.alt = slide.alt;
-source.href = slide.source;
-source.textContent = slide.title;
-credit.textContent = slide.credit;
-license.href = slide.license.href;
-license.textContent = slide.license.label;
-changes.hidden = slide === defaultArtwork;
-changes.textContent = slide.video
-  ? ` · Animated adaptation${slide.illustrative ? " (illustrative motion)" : ""}`
-  : " · Resized and cropped for display";
+if (slide !== defaultArtwork) {
+  image.addEventListener("error", () => {
+    const showFallback = () => {
+      video.hidden = true;
+      toggle.hidden = true;
+      showArtwork(defaultArtwork);
+    };
+    if (slide.original) {
+      image.addEventListener("error", showFallback, { once: true });
+      image.src = mediaUrl(slide.original);
+    } else {
+      showFallback();
+    }
+  }, { once: true });
+}
+showArtwork(slide);
 
 if (slide.video) {
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
-  video.poster = slide.file;
+  video.poster = mediaUrl(slide.file);
   video.setAttribute("aria-label", slide.alt);
   toggle.hidden = false;
 
@@ -287,7 +300,7 @@ if (slide.video) {
   };
 
   const playVideo = () => {
-    if (!video.hasAttribute("src")) video.src = slide.video;
+    if (!video.hasAttribute("src")) video.src = mediaUrl(slide.video);
     video.hidden = false;
     image.hidden = true;
     video.play().catch(showStill);

@@ -9,10 +9,11 @@
   <meta name="theme-color" content="#101212">
   <title>All Medicine: Open Medicine Publication Reviews</title>
   <link rel="stylesheet" href="styles.css?v=home-audio-links-1">
+  <link rel="stylesheet" href="artwork.css">
+  <script type="module" src="artwork.js"></script>
   <script src="briefs.js?v=1861d8573f27" defer></script>
   <script src="site.js?v=nav08" defer></script>
   <script src="briefs-app.js?v=reader-placement-2" defer></script>
-  <script type="module" src="artwork.js?v=regional-scenery-1"></script>
   <style>
     /* Homepage-only breathing room above the fixed footer navigation. */
     .home-page main { padding-bottom: calc(clamp(24rem, 55vh, 40rem) + env(safe-area-inset-bottom)); }
@@ -26,6 +27,20 @@
       <a class="header-link" href="today.html">Today</a>
     </div>
   </header>
+  <figure class="artwork-banner">
+    <img src="assets/cropsey-hudson.webp" width="1400" height="772" fetchpriority="high" alt="A sunlit Hudson River Valley framed by autumn trees and distant mountains">
+    <video muted playsinline loop preload="none" hidden></video>
+    <figcaption>
+      <a data-artwork-source href="https://www.nga.gov/artworks/46474-autumn-hudson-river">Autumn – On the Hudson River</a>
+      <span>
+        <span data-artwork-credit>Jasper Francis Cropsey, 1860</span>
+        <span aria-hidden="true"> · </span>
+        <a data-artwork-license href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a>
+        <span data-artwork-changes hidden> · Resized and cropped for display</span>
+      </span>
+      <button type="button" class="artwork-toggle" data-artwork-toggle hidden>Play banner video</button>
+    </figcaption>
+  </figure>
 
   <dialog id="site-menu" class="site-menu" aria-labelledby="site-menu-title">
     <div class="site-menu-heading">
@@ -42,20 +57,6 @@
         <h1 id="home-title">Family medicine <span>evidence briefs</span></h1>
         <p class="hero-description">Research and guideline updates for primary care, with practical takeaways, study limitations, and links to the original publications.</p>
       </div>
-      <figure class="hero-art">
-        <img src="assets/cropsey-hudson.webp" width="1400" height="772" fetchpriority="high" alt="A sunlit Hudson River Valley framed by autumn trees and distant mountains">
-        <video muted playsinline loop preload="none" hidden></video>
-        <figcaption>
-          <a data-artwork-source href="https://www.nga.gov/artworks/46474-autumn-hudson-river">Autumn – On the Hudson River</a>
-          <span>
-            <span data-artwork-credit>Jasper Francis Cropsey, 1860</span>
-            <span aria-hidden="true"> · </span>
-            <a data-artwork-license href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a>
-            <span data-artwork-changes hidden> · Resized and cropped for display</span>
-          </span>
-          <button type="button" class="artwork-toggle" data-artwork-toggle hidden>Play banner video</button>
-        </figcaption>
-      </figure>
     </section>
 
     <section class="content-section audio-section" id="daily-audio" aria-labelledby="daily-audio-title">
