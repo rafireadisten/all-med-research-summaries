@@ -12,29 +12,30 @@ struct AllMedicineApp: App {
     }
 }
 
-private enum Section: String, CaseIterable, Identifiable {
+private enum PublicationPage: String, CaseIterable, Identifiable {
     case today = "Today"
     case recently = "Recently"
     case listen = "Listen"
     case read = "Read"
 
-    static let site = URL(string: "https://rafireadisten.github.io/all-med-research-summaries/")!
     var id: Self { self }
 
     var url: URL {
-        Self.site.appendingPathComponent(rawValue.lowercased() + ".html")
+        NarrationCatalog.site.appendingPathComponent(rawValue.lowercased() + ".html")
     }
 }
 
 private struct BrowserScreen: View {
     @StateObject private var browser = MedicineBrowser()
+    @StateObject private var narration = NarrationPlayer()
+    @State private var showsNarration = false
 
     var body: some View {
         NavigationStack {
             VStack(spacing: 0) {
                 ScrollView(.horizontal) {
                     HStack {
-                        ForEach(Section.allCases) { section in
+                        ForEach(PublicationPage.allCases) { section in
                             Button(section.rawValue) {
                                 browser.load(section.url)
                             }
@@ -45,6 +46,14 @@ private struct BrowserScreen: View {
                     .padding(.vertical, 8)
                 }
                 .scrollIndicators(.hidden)
+
+                Button {
+                    showsNarration = true
+                } label: {
+                    Label(narration.episode == nil ? "Native Narration" : "Now Playing",
+                          systemImage: "headphones")
+                }
+                .padding(.bottom, 8)
 
                 if browser.isLoading {
                     ProgressView().accessibilityLabel("Loading All Medicine")
@@ -84,6 +93,13 @@ private struct BrowserScreen: View {
                     }
                 }
             }
+            .sheet(isPresented: $showsNarration) {
+                NarrationScreen(player: narration) { episode in
+                    browser.webView.pauseAllMediaPlayback {
+                        Task { @MainActor in narration.select(episode) }
+                    }
+                }
+            }
             .task { browser.start() }
         }
     }
@@ -116,7 +132,7 @@ private final class MedicineBrowser: NSObject, ObservableObject, WKNavigationDel
 
     func start() {
         if lastRequestedURL == nil {
-            load(Section.today.url)
+            load(PublicationPage.today.url)
         }
     }
 
@@ -127,7 +143,7 @@ private final class MedicineBrowser: NSObject, ObservableObject, WKNavigationDel
     }
 
     func retry() {
-        load(lastRequestedURL ?? Section.today.url)
+        load(lastRequestedURL ?? PublicationPage.today.url)
     }
 
     private func isPublicationURL(_ url: URL) -> Bool {
