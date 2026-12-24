@@ -828,5 +828,31 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-23.txt",
   "audio": null
+},
+{
+  "id": "2026-12-24",
+  "date": "2026-12-24",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 24, 2026",
+  "summary": "Initial COPD treatment and osteoarthritis guidance, antithrombotic therapy in older adults, CRRT phosphate, diabetic foot ulcer closure, appendicitis and the CDC measles strategy.",
+  "topics": [
+    "Primary care",
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Cardiovascular surgery",
+    "Thoracic surgery",
+    "Neurosurgery",
+    "General surgery",
+    "Urology",
+    "Oncology",
+    "Addiction psychiatry",
+    "Public health",
+    "Medical humanities"
+  ],
+  "file": "briefs/2026-12-24.txt",
+  "audio": null
 }
 ];

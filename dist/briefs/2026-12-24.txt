@@ -1,0 +1,603 @@
+# All Medicine Daily Brief — December 24, 2026
+
+Edition date: Thursday, December 24, 2026 (America/New_York)
+
+Evidence window: August 26 through December 24, 2026, inclusive. The canonical Thursday rotation in the December 23 editorial policy governs this edition.
+
+The research was reviewed using AI against accessible original articles, indexed abstracts and official materials. Each item specifies the source material checked. I checked all 81 indexed archive entries, including available prior daily and specialty editions, for DOI, PMID, normalized title, source URL and companion or related reports. Holdings outside that index were unverified. The December 22 CDC strategy adds policy information after the December 21 measles case update. The general medicine selection contains two outpatient and one hospital item. Meeting the full 3:1 target would have required adding weaker or previously reviewed evidence.
+
+Citation data: Crossref and OpenAlex counts could not be verified consistently on December 24. Citation and combined scores are unavailable. Clinical influence determined ranking.
+
+Read-aloud length: 3,749 main words and 769 recap words, excluding the closing action. I used a shorter script to keep discussion proportionate to the verified findings.
+
+## 1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+### Primary care and general internal medicine
+
+### GOLD 2027 | Initial maintenance inhaler for Group A COPD
+
+OUTPATIENT | PRACTICE-CHANGING | International evidence-based strategy
+
+General specialty: Pulmonary Medicine | Subspecialty: COPD
+
+First publication or official release: 2026-11-18 | Global Initiative for Chronic Obstructive Lung Disease
+
+BLUF: When starting maintenance treatment for Group A COPD, the 2027 GOLD strategy names a long-acting muscarinic antagonist (LAMA). The previous algorithm allowed a bronchodilator more generally.
+
+PICO-T: Not applicable — evidence-based strategy update, initial-treatment algorithm
+
+Exact quantitative data (EQD): The updated Group A pathway is for people new to maintenance therapy with 0 moderate or severe exacerbations in the previous year, with mMRC dyspnea grade 0–1 or CAAT score <10 indicating low symptom burden, depending on the tool used. GOLD continues to use a postbronchodilator FEV1/FVC <0.70 in the appropriate clinical context. With ≥1 moderate or severe exacerbation in the previous year, use the Group E pathway. These are algorithm thresholds. No single trial N, follow-up, comparative effect or NNT applies to this recommendation.
+
+Approximate quantitative data (AQD): For recall, ask about exacerbations over one year. Keep the diagnostic ratio and symptom thresholds exact.
+
+Quantitative clinical recall (QCR): Group A starts with zero moderate or severe exacerbations over 12 months, low symptom burden and a LAMA when initiating maintenance treatment.
+
+Practice implications and limitations: Confirm COPD with spirometry in a compatible clinical context, document the previous year's exacerbations and symptom burden, then check inhaler technique, device fit and coverage when choosing the first maintenance inhaler. Where asthma coexists or is suspected, follow the asthma-based treatment approach specified by GOLD. This is an initial-treatment algorithm, so reconfirm what problem you are trying to solve when considering a change in an established regimen.
+
+Clinical influence score: 9/10. Issuing body changes a common primary care prescribing choice and provides clear entry criteria.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://goldcopd.org/2027-gold-report-and-pocket-guide/ | https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf#page=29 | https://goldcopd.org/wp-content/uploads/2026/03/DOCTORS-EDUCATION-FINAL-updated.pdf#page=71 | https://medjmedia.com/article/gold-2027-copd-report-19-updates-to-definitions-diagnosis-treatment-and-ai
+
+Verification: V1 | Source access: Issuing GOLD report page and pocket-guide initial-treatment figure, compared with official 2026 algorithm, public launch date corroborated by contemporaneous reporting | References: https://goldcopd.org/2027-gold-report-and-pocket-guide/ | https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf#page=29 | https://goldcopd.org/wp-content/uploads/2026/03/DOCTORS-EDUCATION-FINAL-updated.pdf#page=71 | https://medjmedia.com/article/gold-2027-copd-report-19-updates-to-definitions-diagnosis-treatment-and-ai | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+### ACR | Two conditional options in the 2026 osteoarthritis guidance
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Official guideline summary
+
+General specialty: Rheumatology | Subspecialty: Osteoarthritis
+
+First publication or official release: 2026-09-14 | American College of Rheumatology
+
+BLUF: ACR conditionally supports discussing a GLP-1 receptor agonist for weight management in knee OA with obesity and methotrexate for selected erosive hand OA.
+
+PICO-T: Not applicable — official recommendation summary updating the 2019 ACR/Arthritis Foundation guideline
+
+Exact quantitative data (EQD): Two practice-relevant additions are highlighted. GLP-1 receptor agonist for knee OA with obesity alongside diet and exercise: conditional, moderate certainty. Methotrexate for erosive hand OA: conditional, low certainty. Exercise for knee and hip OA: strong, moderate certainty. The summary presents recommendations and certainty, without single-study denominators, doses, follow-up, arm-level harms or NNT/NNH for these choices.
+
+Approximate quantitative data (AQD): One conditional option addresses weight in knee OA with obesity, and another addresses erosive hand OA.
+
+Quantitative clinical recall (QCR): The 2026 ACR summary adds two conditional options here, one supported by moderate-certainty and one by low-certainty evidence.
+
+Practice implications and limitations: For a patient with knee OA and obesity, discuss whether weight-directed pharmacotherapy fits their goals, eligibility and access alongside exercise and dietary support. In persistent symptomatic erosive hand OA, consider rheumatology input on methotrexate, diagnostic fit, contraindications and monitoring. The issuing organization has posted an official summary. The full 2026 guideline manuscript was not available in the materials reviewed. The November 11 retatrutide brief reviewed separate trial findings and the present summary concerns the society's recommendations.
+
+Clinical influence score: 8/10. Official recommendations introduce two specific decisions and give the certainty for both.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://rheumatology.org/osteoarthritis-guideline | https://assets.contentstack.io/v3/assets/bltee37abb6b278ab2c/bltb3d12c34020da842/oa-guideline-summary-2026.pdf
+
+Verification: V1 | Source access: Complete four-page official ACR recommendation summary, guideline status page and dated ACR release | References: https://rheumatology.org/osteoarthritis-guideline | https://assets.contentstack.io/v3/assets/bltee37abb6b278ab2c/bltb3d12c34020da842/oa-guideline-summary-2026.pdf | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+### Hospital Medicine Update
+
+### Home vital-sign monitoring after internal medicine discharge (Greenline H-T)
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+
+General specialty: Hospital Medicine | Subspecialty: Transitions of care
+
+First publication or official release: 2026-12-22 | Journal of Sensor and Actuator Networks (2027 issue)
+
+BLUF: A staffed, five-day home monitoring program reduced recorded 30-day major complications at two Italian hospitals. This is a reason to consider a targeted pilot for high-risk discharges.
+
+PICO-T: Population: Adults leaving internal medicine wards for home with a Blaylock Risk Assessment Screening Score >11 and at least two active comorbidities | Intervention: Wireless vital-sign monitoring staffed 12 hours daily for 5 days | Control: Standard postdischarge care | Outcomes: Major complications at 30 days, early complications, emergency visits, readmissions and death | Trial type: Two-center open-label parallel randomized trial
+
+Exact quantitative data (EQD): 212 randomized, 106 per arm. Thirty-day outcomes available in 100 monitored and 102 control patients. Major complications 16/100 (16.0%) vs 32/102 (31.4%), OR 0.42 (95% CI 0.21–0.82), P=.011. Calculated complete-case absolute reduction 15.37 percentage points, NNT 7 over 30 days. At day 5, 13.0% vs 16.4%, OR 0.76 (95% CI 0.35–1.67), P=.501. Emergency visits 6.3% vs 14.0%, HR 0.45 (95% CI 0.17–1.19), P=.108. Readmissions 7.5% vs 12.9%, HR 0.58 (95% CI 0.23–1.47), P=.251. Mortality about 5% in each arm, HR 1.03 (95% CI 0.30–3.57), P=.960. A separate device-attributable adverse-event rate was not established in the results checked.
+
+Approximate quantitative data (AQD): About 210 randomized. About 16 versus 31 major complications per 100 evaluable patients over a month, or 15 fewer per 100.
+
+Quantitative clinical recall (QCR): Five days of staffed home monitoring was associated with about 15 fewer major complications per 100 high-risk discharges at 30 days, with uncertain effects on readmission and death.
+
+Practice implications and limitations: If piloting this transition model, define who receives the alerts, who can arrange an in-person assessment and what response patients can expect outside coverage hours. This unblinded trial pooled complications and excluded 10 randomized patients from the 30-day analysis despite using an intention-to-treat label. Staffing and community response capacity were integral to the intervention. One hospital medicine item qualified.
+
+Clinical influence score: 7/10. Randomized comparison with a large composite effect and relevant transition decision, tempered by missing outcomes, two centers and limited precision for harder outcomes.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://www.mdpi.com/2224-2708/16/1/1
+
+Verification: V1 | Source access: Publisher full text, including publication date, eligibility, trial flow, monitoring protocol and outcomes | References: https://www.mdpi.com/2224-2708/16/1/1 | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 2. Daily Emergency Medicine Case Review
+
+### Biventricular dysfunction after inadvertent intravenous epinephrine
+
+INPATIENT | EDUCATIONAL CASE REPORT | Perioperative emergency
+
+General specialty: Emergency Medicine | Subspecialty: Toxicology
+
+First publication or official release: 2026-12-04 | Medicine
+
+BLUF: A known medication-route error and global dysfunction of both ventricles changed the working diagnosis in a patient with abrupt shock after elective rhinoplasty.
+
+PICO-T: Not applicable — case report
+
+Exact quantitative data (EQD): N=1. A previously healthy 22-year-old man developed altered mental status, respiratory compromise and chest discomfort after 6 mg of epinephrine intended for topical use was inadvertently administered intravenously. ECG had no ischemic changes. Echocardiography showed global hypokinesis without regional wall-motion abnormalities. The team gave oxygen and cautious fluids, used vasopressin for hypotension and IV furosemide for pulmonary congestion, and monitored him in intensive care. At day 5, left ventricular systolic function had recovered and right ventricular function had improved but remained abnormal. Discharged day 6. Comparative estimates and NNT/NNH do not apply.
+
+Approximate quantitative data (AQD): One patient in his early twenties. Left ventricular function recovered within a week, with incomplete right ventricular recovery on the last reported inpatient echocardiogram.
+
+Quantitative clinical recall (QCR): After accidental intravenous administration of 6 mg of epinephrine, one patient recovered left ventricular function by day 5 and went home on day 6.
+
+Practice implications and limitations: In abrupt postprocedural shock, reconcile drug, concentration, dose and intended route while the emergency team evaluates cardiogenic shock and dangerous alternatives such as hemorrhage, ischemia or pulmonary embolism, guided by the presentation. The report documents the treatment of one patient.
+
+Clinical influence score: 5/10. High-consequence medication-safety lesson from one patient.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43150542/ | https://doi.org/10.1097/MD.0000000000051851
+
+Verification: V1 | Source access: Original peer-reviewed report as indexed in PubMed, including abstract, bibliographic record, treatment and disposition | References: https://pubmed.ncbi.nlm.nih.gov/43150542/ | https://doi.org/10.1097/MD.0000000000051851 | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 3. Cardiology Research
+
+### Edoxaban alone in atrial fibrillation with stable coronary disease at older ages (EPIC-CAD)
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Secondary analysis of a randomized trial
+
+General specialty: Cardiology | Subspecialty: Electrophysiology
+
+First publication or official release: 2026-12-05 | Europace (publisher first-online date; PubMed lists December 2)
+
+BLUF: Among participants aged 75 or older with AF and stable coronary disease, edoxaban alone had fewer net adverse events than edoxaban plus a single antiplatelet. Bleeding drove the difference, and the treatment-by-age interaction was nonsignificant.
+
+PICO-T: Population: Adults with AF and stable coronary disease, analyzed by age | Intervention: Edoxaban alone, dosed per trial criteria | Control: Edoxaban plus aspirin or a P2Y12 inhibitor | Outcomes: 12-month net adverse clinical events, major ischemia and clinically relevant bleeding | Trial type: Age-stratified secondary analysis of randomized EPIC-CAD
+
+Exact quantitative data (EQD): N=1,040 randomized, including 181 <65, 420 aged 65–74 and 439 ≥75. At 12 months in the ≥75 group, net adverse events were 10/206 vs 41/233 (Kaplan–Meier 5.3% vs 18.7%), adjusted HR 0.30 (95% CI 0.16–0.57), P<.001. Calculated absolute reduction 13.4 points, descriptive subgroup NNT 8. At 65–74: 17/226 vs 29/194 (7.8% vs 15.4%), adjusted HR 0.51 (0.29–0.90), P=.020. Under 65: 7/92 vs 9/89 (7.8% vs 10.3%), adjusted HR 0.79 (0.31–2.00), P=.61. Age interaction P=.21. At ≥75, major or clinically relevant nonmajor bleeding was 7/206 vs 38/233 (3.9% vs 17.2%), adjusted HR 0.25 (0.12–0.51), P<.001, and major bleeding was 1/206 vs 11/233 (0.6% vs 4.9%), adjusted HR 0.09 (0.01–0.72), P=.023. Major ischemic events were 3/206 vs 4/233 (1.5% vs 2.0%), adjusted HR 0.92 (0.20–4.26), P=.92.
+
+Approximate quantitative data (AQD): About 1,040 participants, including 440 aged at least 75. At that age, about 5 versus 19 per 100 had a net adverse event over one year.
+
+Quantitative clinical recall (QCR): Among about 440 EPIC-CAD participants aged 75 or older with stable coronary disease, net adverse events were about 5% with edoxaban alone versus 19% with an added antiplatelet at one year.
+
+Practice implications and limitations: During medication reconciliation, confirm why an antiplatelet remains on the list and check coronary stability, time from acute coronary syndrome or PCI and any other active indication before considering withdrawal with the treating clinician. The trial was conducted in South Korea. Ischemic events were sparse and the subgroup findings do not establish that treatment effects differ by age. This review covers the new age-stratified analysis.
+
+Clinical influence score: 8/10. Large bleeding difference in a common decision, with constraints from the secondary analysis and imprecise ischemic estimates.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://academic.oup.com/europace/article/28/12/euag332/9191092 | https://pubmed.ncbi.nlm.nih.gov/43140225/
+
+Verification: V1 | Source access: Publisher full text and age-stratified endpoint table, cross-checked with PubMed date and abstract | References: https://academic.oup.com/europace/article/28/12/euag332/9191092 | https://pubmed.ncbi.nlm.nih.gov/43140225/ | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 4. Intensive Care Research
+
+### Phosphate-containing replacement fluid during continuous renal replacement therapy
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+
+General specialty: Critical Care | Subspecialty: Acute kidney injury and renal replacement
+
+First publication or official release: 2026-11-25 | Renal Failure
+
+BLUF: A phosphate-containing formulation substantially reduced early hypophosphatemia and supplementation during continuous renal replacement therapy (CRRT). More hypoglycemia was reported in the phosphate-containing arm.
+
+PICO-T: Population: Critically ill adults requiring CRRT | Intervention: Phosphate-containing replacement solution | Control: Phosphate-free replacement solution | Outcomes: Hypophosphatemia during 48 hours, supplementation and glucose-related safety | Trial type: Multicenter open-label randomized trial with blinded outcome adjudication
+
+Exact quantitative data (EQD): N=90, 45 per arm. Hypophosphatemia defined as serum phosphate <0.81 mmol/L (2.5 mg/dL), severe <0.32 mmol/L (1.0 mg/dL). At 48 hours: 7/45 (15.6%) vs 31/45 (68.9%), adjusted OR 0.05 (95% CI 0.01–0.18), P<.001. Calculated absolute reduction 53.3 percentage points, reported NNT 2. Severe hypophosphatemia 4.4% vs 11.1%. Median 48-hour supplemental phosphate 0 (IQR 0–0) vs 10 (IQR 0–20) mmol, P<.001. Hypoglycemia 4/45 (8.9%) vs 0/45, P=.042, calculated absolute increase 8.9 percentage points, exploratory point-estimate NNH 12. Any treatment-emergent adverse event 23/45 vs 20/45. The authors also reported transient hyperphosphatemia, especially with high baseline phosphate. No statistically significant creatinine or SOFA difference was established.
+
+Approximate quantitative data (AQD): About 16 versus 69 per 100 developed low phosphate within two days, and about 9 versus 0 per 100 had low glucose.
+
+Quantitative clinical recall (QCR): In 90 CRRT patients, phosphate-containing fluid prevented roughly one early low-phosphate episode per two patients treated, with four hypoglycemia events versus none.
+
+Practice implications and limitations: ICU and nephrology teams can consider a phosphate-containing option when starting CRRT in patients at risk of depletion, with serum phosphate and glucose monitoring and attention to baseline hyperphosphatemia. The fluids also differed in glucose content. The short trial addressed a laboratory endpoint and did not establish effects on kidney recovery, ventilation duration or survival.
+
+Clinical influence score: 8/10. Large absolute effect on a common CRRT complication, with a concrete monitoring decision and a small safety signal.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://pmc.ncbi.nlm.nih.gov/articles/PMC13836536/ | https://pubmed.ncbi.nlm.nih.gov/43094053/
+
+Verification: V1 | Source access: Full peer-reviewed text and outcome table in PubMed Central, plus PubMed online date and DOI | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13836536/ | https://pubmed.ncbi.nlm.nih.gov/43094053/ | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 5. Diabetes Research
+
+### JAMA Network Open | Adjunctive inforatio for selected chronic diabetic foot ulcers
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+
+General specialty: Endocrinology | Subspecialty: Diabetic foot disease
+
+First publication or official release: 2026-11-09 | JAMA Network Open
+
+BLUF: A specialist wound-bed procedure added to standard care increased 20-week closure of selected superficial noninfected diabetic foot ulcers. Patient-reported quality of life and serious outcomes remain uncertain.
+
+PICO-T: Population: Adults with a noninfected Wagner grade 1 diabetic foot ulcer lasting ≥6 weeks, ≥4 mm long and wide, and sufficient granulation tissue | Intervention: Inforatio at approximately 3-week intervals for 12 weeks plus standard wound care | Control: Standard wound care alone | Outcomes: Complete closure by 20 weeks, quality of life and serious adverse events | Trial type: Four-center evaluator-blinded randomized superiority trial
+
+Exact quantitative data (EQD): N=101 randomized, 100 analyzed (49 vs 51). At 20 weeks, closure 24/49 (49.0%) vs 14/51 (27.5%), adjusted OR 3.01 (95% CI 1.20–7.58), P=.02. Calculated absolute improvement from fractions 21.53 points, NNT 5. Serious composite (death, amputation or target-ulcer hospitalization) 7/49 vs 13/51, RR 0.56 (95% CI 0.24–1.29), P=.25. Target-ulcer adverse events 16/49 vs 30/51, exploratory RR 0.56 (95% CI 0.35–0.88), P=.02. Target-limb amputations 3/49 vs 7/51, deaths 1/49 vs 0/51 during trial follow-up. Quality of life: adjusted difference −1 on EQ VAS (95% CI −8 to 6), P=.85, and −0.3 on Wound-QoL (95% CI −0.8 to 0.1), P=.17. Separate one-year chart review found 6 vs 12 amputations and 4 vs 5 deaths. These are descriptive counts. Exclusions included toe systolic pressure <30 mm Hg, infection, osteomyelitis, acute Charcot neuroarthropathy and gangrene. The primary clinical estimates refer to 20 weeks, with separate one-year chart follow-up.
+
+Approximate quantitative data (AQD): About 100 adults. About half versus just over one quarter had complete ulcer closure by 20 weeks, a gain of about 22 per 100.
+
+Quantitative clinical recall (QCR): In about 100 adults with selected uninfected superficial diabetic foot ulcers, adding inforatio increased 20-week closure from about 28% to 49%.
+
+Practice implications and limitations: Refer patients with a chronic ulcer resembling this trial population to a specialist wound team for assessment of offloading, perfusion and possible adjuncts. More urgent pathways apply to infection and threatened perfusion. The small trial addressed closure in a narrow population and offers limited information about limb preservation, recurrence or quality of life.
+
+Clinical influence score: 8/10. Randomized comparison with a substantial absolute difference in closure and explicit clinical selection criteria.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856345 | https://media.jamanetwork.com/media-releases/10.1001/jamanetworkopen.2026.42733 | https://pubmed.ncbi.nlm.nih.gov/43002399/
+
+Verification: V1 | Source access: JAMA Network Open full text and safety table, publisher release date and PubMed abstract | References: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856345 | https://media.jamanetwork.com/media-releases/10.1001/jamanetworkopen.2026.42733 | https://pubmed.ncbi.nlm.nih.gov/43002399/ | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 6. Cardiovascular Surgery Research
+
+### Prophylactic surgical left atrial appendage occlusion without preoperative atrial fibrillation
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Adjusted registry cohort
+
+General specialty: Cardiovascular Surgery | Subspecialty: Cardiac surgery outcomes
+
+First publication or official release: 2026-12-17 | The Annals of Thoracic Surgery
+
+BLUF: In older patients without known preoperative atrial fibrillation, a lower stroke or thromboembolism rate associated with surgical closure was clearest in isolated mitral repair. The estimates varied by operation.
+
+PICO-T: Population: Adults ≥65 without preoperative AF undergoing isolated mitral valve repair, CABG or aortic valve replacement | Intervention: Prophylactic left atrial appendage occlusion | Control: The same operation without occlusion | Outcomes: Stroke or thromboembolism, survival and postoperative events | Trial type: STS registry linked to Medicare claims, with stabilized inverse probability weighting
+
+Exact quantitative data (EQD): N=463,539 from 2011–2023: 18,580 mitral repairs, 377,186 CABG, 67,773 aortic replacements. Mitral repair: 6.2% vs 8.8%, adjusted subdistribution HR 0.78 (95% CI 0.65–0.94). CABG: 9.2% vs 9.1%, adjusted subdistribution HR 1.04 (95% CI 0.96–1.13). Aortic replacement: 8.1% vs 9.3%, adjusted subdistribution HR 0.83 (95% CI 0.69–1.00). Overall survival was similar across the reported cohorts. The abstract did not give a common follow-up interval for these cumulative estimates, P values or arm-level procedure-related harms. NNT/NNH are inappropriate for this observational comparison.
+
+Approximate quantitative data (AQD): About 464,000 patients. After mitral repair, the reported difference was about three fewer events per 100, compared with about nine events per 100 either way for bypass.
+
+Quantitative clinical recall (QCR): Among roughly 19,000 older mitral repair patients without preoperative AF, stroke or thromboembolism was reported in about 6% with appendage occlusion versus 9% without it.
+
+Practice implications and limitations: If a team is considering prophylactic closure in a patient without AF, discuss the evidence for that specific operation and the uncertainty around procedural harms. The mitral finding can inform equipoise and trial enrollment. Claims-based outcomes, potential occult AF and unmeasured treatment selection limit causal inference. The rounded aortic confidence interval reaches 1.00. This population and open surgical intervention differ from catheter closure studies in patients with AF.
+
+Clinical influence score: 7/10. Large operation-specific cohort with a consequential procedural decision and residual confounding.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43205693/ | https://doi.org/10.1016/j.athoracsur.2026.11.029
+
+Verification: V1 | Source access: PubMed record and original journal abstract, including online date, eligibility, linkage, weighting and operation-specific outcomes | References: https://pubmed.ncbi.nlm.nih.gov/43205693/ | https://doi.org/10.1016/j.athoracsur.2026.11.029 | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 7. Thoracic Surgery Research
+
+### Robotic versus video-assisted lobectomy in high-risk adults with lung cancer
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Matched multicenter cohort
+
+General specialty: Thoracic Surgery | Subspecialty: Lung cancer surgery
+
+First publication or official release: 2026-12-21 | Journal of Robotic Surgery
+
+BLUF: Ninety-day pulmonary morbidity was 13.8% with either minimally invasive approach in the matched cohort. The findings inform choice of platform and counseling about its specific complications.
+
+PICO-T: Population: Adults having lobectomy for NSCLC who were ≥75 years old or had prespecified pulmonary, nutritional or functional risk | Intervention: Robotic-assisted lobectomy | Control: Video-assisted thoracoscopic lobectomy | Outcomes: 90-day acute pulmonary morbidity, mortality, air leak and pleural events | Trial type: Multicenter electronic health record cohort, 1:1 propensity matched
+
+Exact quantitative data (EQD): 11,433 eligible, 4,655 matched pairs. Pulmonary morbidity 13.8% in each arm, HR 1.01 (95% CI 0.91–1.13), P=.841. Mortality 1.51% vs 1.55%, HR 0.98 (95% CI 0.71–1.36), P=.913. Air leak recorded on postoperative days 1–90 in 2.9% vs 3.9%, HR 0.74 (95% CI 0.59–0.92), P=.008. Pleural effusion 40.9% vs 37.0%, HR 1.15 (95% CI 1.08–1.23), P<.001. Pleural intervention 7.8% vs 6.3%, HR 1.25 (95% CI 1.07–1.46), P=.004. Postprocedural pneumothorax 10.5% vs 8.8%, HR 1.22 (95% CI 1.07–1.39), P=.004. Among 403 matched pairs receiving neoadjuvant therapy, pulmonary morbidity 13.4% vs 19.1%, HR 0.69 (95% CI 0.48–0.97), P=.030. The association attenuated when follow-up for this outcome began on postoperative day 1. NNT/NNH are inappropriate for this cohort.
+
+Approximate quantitative data (AQD): About 9,300 matched patients. About 14 per 100 had pulmonary morbidity and about 1.5 per 100 died with either approach.
+
+Quantitative clinical recall (QCR): In about 9,300 matched high-risk lobectomy patients, pulmonary complications affected about 14 in 100 with either platform by 90 days.
+
+Practice implications and limitations: For a high-risk candidate suitable for either minimally invasive approach, discuss procedural expertise and expected pleural complications. The primary analysis provides little reason to choose a platform for pulmonary risk alone. Day-zero coding sensitivity, unmeasured selection and the lack of randomized allocation limit the neoadjuvant finding.
+
+Clinical influence score: 7/10. Contemporary high-risk population and actionable platform decision, with unavoidable uncertainty from registry matching.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://link.springer.com/article/10.1007/s11701-026-04396-0
+
+Verification: V1 | Source access: Publisher article, including eligibility, matching, primary result, exploratory subgroup and postoperative safety analyses | References: https://link.springer.com/article/10.1007/s11701-026-04396-0 | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 8. Neurosurgery Research
+
+### Endoscopic versus non-endoscopic lumbar decompression without fusion
+
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | Systematic review of randomized trials
+
+General specialty: Neurosurgery | Subspecialty: Spine surgery
+
+First publication or official release: 2026-10-26 | Orthopedic Reviews
+
+BLUF: A small apparent disability advantage at one year depended heavily on one trial with reporting concerns. The sensitivity analysis leaves uncertainty about a sustained advantage for endoscopy.
+
+PICO-T: Population: Adults with degenerative lumbar stenosis selected for decompression without fusion | Intervention: Endoscopic decompression | Control: Non-endoscopic decompression | Outcomes: 12-month Oswestry Disability Index, pain, reoperation and durotomy | Trial type: Systematic review and random-effects meta-analysis of randomized trials
+
+Exact quantitative data (EQD): 12 trials and 1,212 randomized participants across 16 reports. The planned 12-month disability analysis included 4 trials and 302 participants, mean difference −4.54 Oswestry points (95% CI −5.95 to −3.13). One trial carried 95.1% of the weight. A post hoc exclusion left 3 studies and 234 participants, mean difference −3.74 (95% CI −12.30 to 4.81). Nine trials reported a total of 23 durotomies, RR 0.61 (95% CI 0.23–1.59), very low certainty. The principal estimates are expressed with confidence intervals. No reliable pooled reoperation or arm-level absolute harm rate supports an NNH.
+
+Approximate quantitative data (AQD): About 1,200 enrolled across the evidence base. About 300 informed the principal one-year estimate, with roughly 5 points of disability difference on the 100-point scale before excluding the dominant study.
+
+Quantitative clinical recall (QCR): A pooled one-year disability difference of about five points favored endoscopy in 302 patients, but it was uncertain when the one heavily weighted trial was removed.
+
+Practice implications and limitations: For a patient eligible for decompression without fusion, ask which approach will reliably address the anatomy in the hands of the treating team and what short-term recovery differences are plausible. The review used a retrospectively registered protocol with scope changes, and safety estimates were imprecise. This review addresses surgical approach, a separate question from whether to add fusion.
+
+Clinical influence score: 7/10. Addresses a common choice for lumbar stenosis and identifies fragile evidence supporting one technique.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://orthopedicreviews.openmedicalpublishing.org/article/172721-endoscopic-versus-non-endoscopic-decompression-for-degenerative-lumbar-spinal-stenosis-in-adults-a-systematic-review-and-meta-analysis-of-randomised | https://pubmed.ncbi.nlm.nih.gov/42953881/
+
+Verification: V1 | Source access: Journal full text, including methods and sensitivity estimates, with PubMed first-online metadata | References: https://orthopedicreviews.openmedicalpublishing.org/article/172721-endoscopic-versus-non-endoscopic-decompression-for-degenerative-lumbar-spinal-stenosis-in-adults-a-systematic-review-and-meta-analysis-of-randomised | https://pubmed.ncbi.nlm.nih.gov/42953881/ | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 9. General Surgery Research
+
+### Oral versus intravenous antibiotics after laparoscopic source control for complicated appendicitis
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Noninferiority randomized trial
+
+General specialty: General Surgery | Subspecialty: Appendicitis
+
+First publication or official release: 2026-11-13 | British Journal of Surgery (publisher first-online date; PubMed lists October 31)
+
+BLUF: A three-day oral regimen met the 5-percentage-point noninferiority margin for 30-day intra-abdominal abscess and shortened the hospital stay. More patients in the oral group were readmitted.
+
+PICO-T: Population: Adults undergoing laparoscopic appendectomy for complicated appendicitis at 12 Danish hospitals | Intervention: Three postoperative days of oral antibiotics | Control: Three postoperative days of IV antibiotics | Outcomes: 30-day intra-abdominal abscess, length of stay, readmission and postoperative complications | Trial type: Open-label cluster-randomized cluster-crossover noninferiority trial
+
+Exact quantitative data (EQD): N=1,021 allocated (567 oral, 454 IV). Intention-to-treat abscess counts 39/567 vs 22/454, weighted risks 6.8% vs 4.9%, absolute difference 1.9 percentage points (90% CI −0.4 to 4.2). Per protocol: 19/395 vs 9/294, weighted risks 4.9% vs 3.0%, difference 1.8 points (90% CI −0.3 to 3.9). Both upper bounds fell below the prespecified 5-point margin. Hospital stay differed by −41.1 hours (95% CI −46.7 to −35.6). Readmission risk difference +4.7 points (95% CI 0.5–8.9), calculated point-estimate NNH 22 over 30 days. Separate drug-specific adverse-event rates and P values were not verified in the abstract.
+
+Approximate quantitative data (AQD): About 1,000 adults. Abscess occurred in about 7 versus 5 per 100. Oral treatment saved about 41 inpatient hours and led to about five additional readmissions per 100.
+
+Quantitative clinical recall (QCR): Three postoperative days of oral antibiotics met the prespecified abscess noninferiority margin, shortened admission by about 41 hours and increased readmission by about five per 100.
+
+Practice implications and limitations: Where laparoscopic source control is adequate and the patient is clinically stable, can take oral treatment and can access follow-up, consider an oral pathway with the local stewardship team. Make it easy for patients to seek reassessment if they deteriorate. The design was open label and the margin permits some excess abscess risk. The December 17 review of CASA RELAX addressed a separate decision about antibiotic exposure duration.
+
+Clinical influence score: 8/10. Direct randomized evidence for route and discharge planning at 12 hospitals, with a quantified readmission trade-off.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43021726/ | https://doi.org/10.1093/bjs/znag141 | https://academic.oup.com/bjs/article-abstract/113/11/znag141/9041014
+
+Verification: V1 | Source access: Publisher and PubMed records of the original article, including publication metadata, design and numerical abstract results | References: https://pubmed.ncbi.nlm.nih.gov/43021726/ | https://doi.org/10.1093/bjs/znag141 | https://academic.oup.com/bjs/article-abstract/113/11/znag141/9041014 | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 10. Urology Research
+
+### Timing of catheter removal after bipolar transurethral prostate resection
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+
+General specialty: Urology | Subspecialty: Benign prostatic obstruction
+
+First publication or official release: 2026-09-02 | French Journal of Urology
+
+BLUF: In one randomized center, removal at 24 hours after bipolar transurethral resection shortened hospitalization and reduced costs. Later urinary function and reintervention estimates were imprecise.
+
+PICO-T: Population: Men undergoing bipolar TURP for benign prostatic obstruction | Intervention: Urethral catheter removal at 24 hours | Control: Removal at 72 hours | Outcomes: Urine flow, postvoid residual and symptom scores immediately after catheter removal, at 3 months and at final follow-up, plus hospitalization and secondary treatment | Trial type: Single-center randomized trial
+
+Exact quantitative data (EQD): 88 randomized, 43 early and 45 delayed, median follow-up 20.5 months. Immediate maximum flow comparison P=.851. Early group had higher immediate symptom scores, still in the mild range, P=.031. At 3 months and final follow-up, flow, residual volume and symptom comparisons all P>.05. Secondary treatment or additional intervention 14.0% vs 13.3%, P=.932. Median non-procedure cost $65 vs $87, P=.016, total $240 vs $296, P=.012. The accessible record described a shorter stay with early removal, but numerical stay estimates, outcome confidence intervals and arm-level bleeding and retention counts were not verified in the accessible text. NNT/NNH not established.
+
+Approximate quantitative data (AQD): About 90 participants followed for about 21 months, with one in seven requiring additional treatment in either arm.
+
+Quantitative clinical recall (QCR): A 24-hour compared with 72-hour catheter removal protocol shortened the stay, with additional treatment in about 14% in each arm over a median 20.5 months.
+
+Practice implications and limitations: Consider an early supervised trial of void in a stable patient after uncomplicated bipolar TURP, with a plan to reassess retention or bleeding and re-catheterize as necessary. One center and 88 patients limit inference about uncommon harms. Local cost figures may not transfer.
+
+Clinical influence score: 7/10. Direct comparison for postoperative discharge planning with limited precision on harms.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://www.sciencedirect.com/science/article/abs/pii/S295039302600118X | https://pubmed.ncbi.nlm.nih.gov/42685986/
+
+Verification: V1 | Source access: Publisher abstract and accessible methods and results excerpts, plus PubMed first-publication date | References: https://www.sciencedirect.com/science/article/abs/pii/S295039302600118X | https://pubmed.ncbi.nlm.nih.gov/42685986/ | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 11. Oncology Research
+
+### JAMA Oncology | Consolidation after chemoradiotherapy for unresectable stage III NSCLC (R-ALPS)
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Phase 3 randomized trial
+
+General specialty: Oncology | Subspecialty: Thoracic oncology
+
+First publication or official release: 2026-10-29 | JAMA Oncology
+
+BLUF: Both benmelstobart regimens improved progression-free survival versus placebo. Adding anlotinib to benmelstobart failed to establish incremental progression-free survival and carried more severe and fatal treatment-related events.
+
+PICO-T: Population: Patients with unresectable stage III NSCLC without progression after concurrent or sequential chemoradiotherapy | Intervention: Consolidation benmelstobart plus anlotinib or benmelstobart alone | Control: Matched placebo in stage 1 and benmelstobart alone for the pooled active comparison | Outcomes: Independently assessed progression-free survival and treatment-related toxicity | Trial type: Two-stage double-blind phase 3 randomized trial at 42 centers in China
+
+Exact quantitative data (EQD): N=553 (390 stage 1, 163 additional stage 2). Stage 1 cutoff November 30, 2023. Median PFS 15.1 months (95% CI 9.4–21.7), 9.7 (6.0–34.4) and 4.2 (3.2–6.8) for combination, monotherapy and placebo. HR versus placebo 0.49 (95% CI 0.36–0.66) for combination and 0.53 (0.39–0.72) for monotherapy, both P<.001. Pooled active-arm cutoff July 8, 2024: median PFS 17.4 months (12.5–24.8) vs 11.2 (7.0–20.7), HR 0.82 (0.63–1.08), P=.12. Grade 3–5 treatment-related adverse events 48.8%, 29.4%, 19.7%, respectively, and grade 5 events 7.2%, 1.4%, 1.5%. Calculated crude absolute increases for combination versus monotherapy 19.4 and 5.8 points, respectively. A fixed-time NNH cannot be established from the accessible safety summary because common follow-up and confidence intervals for these crude differences were unavailable.
+
+Approximate quantitative data (AQD): About 550 people. About half on combination and 3 in 10 on monotherapy had a severe or fatal treatment-related event. Fatal treatment-related events affected about 7 versus 1 to 2 in 100.
+
+Quantitative clinical recall (QCR): Among about 550 patients, adding anlotinib did not significantly improve progression-free survival versus benmelstobart alone and was associated with about six additional fatal treatment-related events per 100.
+
+Practice implications and limitations: For someone discussing consolidation after stage III chemoradiotherapy, frame these as placebo-controlled efficacy data and direct evidence of an uncertain benefit and higher toxicity for the add-on. Comparative effects against durvalumab and other biomarker-appropriate consolidation options remain unestablished. Treatment decisions still require review of molecular status, local approval and available direct comparisons.
+
+Clinical influence score: 8/10. Placebo-controlled phase 3 efficacy data and an important quantified harm in the active comparison.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://jamanetwork.com/journals/jamaoncology/fullarticle/2856004 | https://pubmed.ncbi.nlm.nih.gov/42955021/
+
+Verification: V1 | Source access: JAMA Oncology online date and publisher abstract plus PubMed metadata, with verification of both stage analyses and toxicity | References: https://jamanetwork.com/journals/jamaoncology/fullarticle/2856004 | https://pubmed.ncbi.nlm.nih.gov/42955021/ | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 12. Orthopedic Sports Medicine Research
+
+Evidence gap: Recent ACL and rotator cuff studies with practice implications were already in the archive. A six-week blood-flow restriction trial in patellofemoral pain was preliminary for a routine rehabilitation change.
+
+## 13. Addiction Psychiatry Research
+
+### NEJM Evidence | Behavioral support added to e-cigarettes for smoking cessation
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+
+General specialty: Psychiatry | Subspecialty: Addiction medicine
+
+First publication or official release: 2026-10-27 | NEJM Evidence
+
+BLUF: Adult smokers motivated to quit had the highest validated six-month smoking abstinence when a starter kit was paired with multisession telephone support.
+
+PICO-T: Population: UK adults who smoked and wanted to quit | Intervention: E-cigarette starter kit alone, or starter kit plus multisession telephone behavioral support | Control: Automated NHS supportive messages for the kit-only comparison, and kit alone for the added-support comparison | Outcomes: Six-month biochemically validated sustained cigarette abstinence and serious adverse events | Trial type: Three-arm randomized trial
+
+Exact quantitative data (EQD): Registry final enrollment 1,170, with 1:1:1 allocation planned. Six-month validated abstinence 6.4% with messages, 11.3% with kit alone, 21.1% with kit and calls. Kit versus messages RR 1.76 (97.5% CI 1.03–3.01), P=.018. Calls plus kit versus kit alone RR 1.87 (97.5% CI 1.27–2.75), P<.001. Both met the prespecified .025 thresholds. Calculated absolute increases 4.9 points (NNT 21) and 9.8 points (NNT 11), respectively, over six months from rounded rates. Serious adverse events 8.1%, 10.8%, 10.7%, respectively. Four deaths, two in each kit arm. Event attribution and arm counts for the published analysis were not verified in the accessible abstract. Registry validation threshold was exhaled carbon monoxide <8 ppm. Missing or unvalidated follow-up was treated as continued smoking.
+
+Approximate quantitative data (AQD): About 1,170 adults. About 6 in 100 quit with messages, 11 with a starter kit and 21 with the kit and calls.
+
+Quantitative clinical recall (QCR): Among about 1,170 UK smokers, adding telephone support to an e-cigarette starter kit increased validated six-month smoking abstinence from about 11% to 21%.
+
+Practice implications and limitations: When a patient has chosen an e-cigarette-based quit attempt, offer structured telephone support and schedule follow-up. The comparison did not evaluate a standard cessation medication, measure long-term vaping harms, establish death causality or assess sustained abstinence from nicotine itself.
+
+Clinical influence score: 8/10. Validated cessation outcome and direct randomized evidence for adding a readily actionable support component.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://www.nejm.org/doi/full/10.1056/EVIDoa2600065 | https://pubmed.ncbi.nlm.nih.gov/42937426/ | https://www.isrctn.com/ISRCTN61193406
+
+Verification: V1 | Source access: Original NEJM Evidence abstract and publication date, PubMed abstract, and registered enrollment, allocation and outcome definition | References: https://www.nejm.org/doi/full/10.1056/EVIDoa2600065 | https://pubmed.ncbi.nlm.nih.gov/42937426/ | https://www.isrctn.com/ISRCTN61193406 | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 14. Public Health Surveillance — CDC
+
+### CDC | National plan to regain and sustain measles elimination
+
+CROSS-SETTING | OFFICIAL PUBLIC HEALTH UPDATE | United States
+
+General specialty: Public Health | Subspecialty: Measles surveillance
+
+First publication or official release: 2026-12-22 | Centers for Disease Control and Prevention
+
+BLUF: CDC released a national measles elimination strategy. The new material is the response framework and a commitment to publish a detailed action plan in February. Case-count context is in the December 21 edition.
+
+PICO-T: Not applicable — official surveillance and response policy update
+
+Exact quantitative data (EQD): The federal plan sets out 5 pillars. CDC disclosed approximately $100 million in additional state support since August 2026 for measles and other vaccine-preventable diseases, stated as approximate by CDC. Continued transmission for at least 12 months is the criterion CDC cites for loss of elimination status. This policy announcement contains no trial outcomes, comparative effect measures or NNT/NNH.
+
+Approximate quantitative data (AQD): About $100 million in additional funding since August and a detailed plan expected in February.
+
+Quantitative clinical recall (QCR): CDC's five-part national measles strategy includes renewed attention to routine, catch-up and outbreak vaccination and a detailed implementation plan expected in February.
+
+Practice implications and limitations: Clinics can confirm their notification and vaccination coordination contacts with local public health. Community organizations can use local health departments to identify access barriers and connect families with routine or catch-up vaccination. The announcement describes planned work and funding to date, with impact and implementation milestones still to be established. The contemporaneous holiday death-table refresh did not yield a verified new death-count change.
+
+Clinical influence score: 8/10. Current U.S. response announcement with implications for local coordination and outreach.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://www.cdc.gov/media/releases/2026/cdc-releases-plan-to-regain-u-s-measles-elimination-status.html | https://www.cdc.gov/measles-elimination/index.html | https://www.cdc.gov/measles/data-research/
+
+Verification: V1 | Source access: CDC newsroom release and linked strategy, plus archived December 21 edition and CDC holiday update for duplicate screening | References: https://www.cdc.gov/media/releases/2026/cdc-releases-plan-to-regain-u-s-measles-elimination-status.html | https://www.cdc.gov/measles-elimination/index.html | https://www.cdc.gov/measles/data-research/ | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## 15. Medical Humanities
+
+### NEJM Perspective | Bring Back the Storytellers
+
+CROSS-SETTING | MEDICAL HUMANITIES | Perspective
+
+General specialty: Medical Humanities | Subspecialty: Clinical reasoning and narrative
+
+First publication or official release: 2026-12-05 | The New England Journal of Medicine
+
+BLUF: Jerome Kassirer, Abraham Verghese and Ralph Horwitz argue for detailed discussion of individual clinical cases as a way to develop clinical judgment and improve care.
+
+PICO-T: Not applicable — perspective
+
+Exact quantitative data (EQD): No enrolled population, follow-up, event rates or effect estimates in the accessible excerpt.
+
+Approximate quantitative data (AQD): No applicable quantitative observations.
+
+Quantitative clinical recall (QCR): No quantitative clinical recall applies to this perspective.
+
+Practice implications and limitations: Try an explicit case review when a diagnosis or plan is uncertain. Reconstruct the sequence with the patient or team and identify the finding that would most change the next decision. This is an editorial application of the authors’ argument. Its clinical effects were not measured.
+
+Clinical influence score: 6/10. Direct connection to diagnostic reasoning, with evidence limited to a perspective.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Direct references: https://www.nejm.org/doi/abs/10.1056/NEJMp2610481 | https://pubmed.ncbi.nlm.nih.gov/43147047/
+
+Verification: V1 | Source access: Publisher abstract, authorship and online-first history, plus PubMed bibliographic record | References: https://www.nejm.org/doi/abs/10.1056/NEJMp2610481 | https://pubmed.ncbi.nlm.nih.gov/43147047/ | Review date: 2026-12-24 (Eastern) | Reviewer type: AI source reviewer
+
+## Key Takeaways Review
+
+- Initial COPD treatment. Confirm spirometry in context, check the number of moderate or severe exacerbations in the prior year and document symptoms before applying the updated LAMA recommendation to Group A.
+- AF with stable coronary disease. Review continued antiplatelet therapy during medication reconciliation. EPIC-CAD patients aged ≥75 had estimated one-year net event risks of 5.3% with edoxaban alone versus 18.7% with both drugs. The analysis did not establish an age interaction.
+- CRRT. Phosphate-containing replacement fluid lowered early hypophosphatemia from 68.9% to 15.6%. Monitor phosphate and glucose, given four hypoglycemia events versus none and transient high phosphate.
+- Diabetic foot care. In a carefully selected group, inforatio increased complete closure at 20 weeks from 27.5% to 49.0%. Refer suitable chronic ulcers for specialist assessment and prioritize urgent pathways for infection or threatened perfusion.
+- Complicated appendicitis. Oral postoperative therapy met the abscess noninferiority margin and saved about 41 inpatient hours. Readmission increased by 4.7 points.
+- Smoking cessation. Pairing a starter kit with telephone support increased six-month verified cessation from 11.3% to 21.1%.
+- Measles. Use the CDC’s December 22 strategy to confirm local reporting and vaccination coordination. This is a new national response plan, following the count covered December 21.
+
+**Closing action.** If a stable patient leaves on oral antibiotics after laparoscopic source control for complicated appendicitis, document who will reassess them and how they can return promptly if symptoms worsen.
+
+BEGIN AUDIO NARRATION
+
+Welcome to All Medicine for Thursday, December twenty-fourth, twenty twenty-six, Eastern time. This edition focuses on decisions you can use in a clinic, at discharge, in intensive care, or in a specialist consultation. AI checked the accessible source material for these reviews, including original papers, abstracts, and official guidance where available. Some reports were available only as abstracts or excerpts. We begin with two outpatient guideline changes, then move through the Thursday clinical chapters and national public health.
+
+First, the GOLD strategy changes the initial maintenance inhaler for Group A chronic obstructive pulmonary disease. For a person with confirmed COPD who has not started maintenance treatment, check the number of moderate and severe exacerbations in the preceding twelve months. Group A has zero and a low symptom burden. The low-symptom cutoffs shown are a breathlessness grade of zero or one on the modified Medical Research Council scale or a Chronic Airways Assessment Test score below ten, according to the tool used. The new strategy recommends starting a long-acting muscarinic antagonist in that group. The previous guidance allowed a bronchodilator more generally. Confirm the diagnosis in a compatible clinical context with a post-bronchodilator ratio of forced expiratory volume in one second to forced vital capacity below zero point seven. Fit the inhaler to the patient and have them demonstrate its use. When asthma is suspected as well, use the asthma-based approach specified in the strategy. These are guideline recommendations drawn from multiple sources, without a single trial sample size or statistical significance test.
+
+The distinction from Group E matters in ordinary primary care. A patient can be managing well on the day of the visit and still have had a qualifying exacerbation earlier in the year. Ask about treatment at another practice or an emergency visit, and check the record when the history is incomplete. If the exacerbation history places the person in Group E, the initial treatment pathway changes. Likewise, if the patient is already on maintenance therapy, begin with the symptoms or exacerbations still occurring and consult the follow-up algorithm. That keeps this change focused on the people it was written for.
+
+The American College of Rheumatology also issued an osteoarthritis recommendation summary. It includes two conditional options that affect primary care discussions. For people with knee osteoarthritis and obesity, the panel conditionally recommends considering a GLP-one receptor agonist as part of weight management alongside diet and exercise. The panel rated the evidence moderate certainty. For erosive hand osteoarthritis, it conditionally recommends methotrexate based on low-certainty evidence. Discuss the first option in the context of the patient's weight-management goals and access. For the second, an appropriate next step in many clinics is a rheumatology discussion that includes diagnosis, monitoring and contraindications. Exercise remains a strong recommendation for knee and hip osteoarthritis. These are recommendations based on a body of evidence, and no single trial sample size or test of significance applies.
+
+The distinction between the two conditions matters for the conversation. In knee osteoarthritis with obesity, the panel is discussing a weight-management intervention combined with exercise and dietary support. Before making a treatment decision, ask which outcomes matter, such as walking distance, stairs, or the ability to take part in physical activity. For erosive hand disease, the low certainty of the methotrexate recommendation leaves more room for individual circumstances. The official summary is available, while the complete guideline manuscript was outside the source material reviewed.
+
+Hospital Medicine. The Greenline study asks what happens when recently discharged patients can call on a monitoring team that sees their vital signs. About two hundred and ten adults from two Italian internal medicine services were randomized. They had multiple active conditions and an elevated discharge risk score. The active program monitored vital signs during twelve staffed hours a day for the first five days at home. Over thirty days, major complications were recorded in about sixteen of every hundred monitored patients, compared with thirty-one of every hundred in usual care. That difference was statistically significant. Effects on emergency visits, readmission and death were not statistically significant, and the trial was small for those outcomes. Ten of the randomized patients lacked thirty-day data. The decision is whether to pilot this for selected high-risk discharges. The team needs a person who receives an alert, a way to arrange assessment and a clear plan for the hours when the service is closed.
+
+There is another distinction for a discharge team. The finding was a reduction in recorded major complications over a month. The analysis of complications in the first five days was not statistically significant. This makes the period during which alerts were active different from the period over which the main effect was measured. A service evaluating this model can track complications, readmission and emergency visits separately, and can check whether patients and caregivers know whom to call when the monitor is disconnected or when symptoms develop.
+
+The emergency case concerns a medication route error. A previously healthy twenty-two-year-old man had confusion, trouble breathing and chest discomfort after rhinoplasty. Six milligrams of epinephrine prepared for use on tissue had entered an intravenous line. The ECG did not have ischemic changes. Echocardiography showed that both ventricles were contracting poorly throughout, which pointed the team toward diffuse myocardial dysfunction in the setting of the known exposure. The team used oxygen, cautious fluid, a medication to support blood pressure and a diuretic for pulmonary congestion. He was monitored in intensive care. Left ventricular function recovered by day five. Right ventricular function improved, with residual dysfunction at that point. He left hospital the next day. This describes one patient. The takeaway for emergency teams is to reconcile the drug, concentration, dose and intended route as part of investigating sudden deterioration after a procedure.
+
+For a case review, it is worth asking which piece of information moved the team forward. The timing linked the exposure to the deterioration, and the echocardiogram clarified that both sides of the heart were involved. A similar presentation in a different patient still calls for an assessment of other causes of shock that fit the procedure and symptoms. The case also offers a medication-safety teaching point. When the same drug can be prepared for more than one route, the question at the bedside is whether everyone can identify which preparation is meant for which use.
+
+In Cardiology, the EPIC-CAD investigators looked at what happened when adults with atrial fibrillation and stable coronary disease took edoxaban alone, or took it with one antiplatelet drug. This was a secondary analysis of about a thousand forty randomized patients. About four hundred and forty were seventy-five or older. Over one year in that oldest group, the combined measure of serious clinical events affected about five in a hundred patients on edoxaban alone and nineteen in a hundred on both drugs. This difference was statistically significant and driven largely by less bleeding. The analysis did not establish a statistically significant difference in the treatment effect across age groups. Ischemic events were uncommon, so their estimates were uncertain. The practical question is whether both medicines on a stable patient's list still have an indication. Check the timing of any coronary procedure or acute event and whether another indication remains before discussing a medication change.
+
+In adults aged sixty-five to seventy-four, the combined endpoint occurred in about eight in a hundred on edoxaban alone and fifteen in a hundred with the added antiplatelet. That comparison was also statistically significant. The younger group had fewer events and wider uncertainty. When looking at those three results together, the important test is whether the treatment effect reliably differed by age. It did not in this analysis. The stable coronary disease eligibility and the clinical indication for ongoing anticoagulation remain essential to applying these data.
+
+In intensive care, the choice of replacement fluid can change how often phosphate levels fall during continuous kidney replacement therapy. Ninety critically ill adults were randomized, about forty-five per group. Within forty-eight hours, about sixteen in a hundred patients on the phosphate-containing fluid reached the study's low-phosphate threshold, compared with sixty-nine in a hundred on phosphate-free fluid. The difference was statistically significant. The threshold was below two point five milligrams per deciliter. The phosphate-containing group also received less rescue phosphate. Low blood glucose occurred in four patients in that group and in none of the comparison group, a statistically significant secondary finding based on few events. The formulations differed in glucose content as well. Some patients had transient high phosphate. The result can inform which fluid an ICU and nephrology team stocks and chooses at initiation. Plan phosphate and glucose checks and consider the starting phosphate level. Kidney recovery, time on ventilation and survival were outside the conclusions of this short trial.
+
+The phosphate level driving the primary outcome included measurements taken repeatedly in the first two days. The difference was large enough that the reported estimate was one fewer episode for about every two people given the phosphate-containing fluid. That figure refers to a biochemical event. Starting with a patient whose phosphate is already high is a different decision from treating someone who is trending low on replacement therapy. The formulation, baseline lab values and a plan for subsequent measurements belong together in the treatment discussion.
+
+In Diabetes Research, about a hundred adults with a chronic superficial diabetic foot ulcer joined a Danish wound-care trial. They had an uninfected ulcer present for at least six weeks. People with infection, osteomyelitis, gangrene or severely impaired perfusion were excluded. One important cutoff was a systolic toe pressure below thirty millimeters of mercury. A specialist wound-bed procedure called inforatio was added to standard care in one group. By twenty weeks, about half the ulcers had closed compared with just over one quarter in standard care. The difference was statistically significant. Quality-of-life scores and the serious outcome combining death, amputation and hospitalization did not differ significantly. There were three amputations in the intervention group and seven in standard care during the predefined adverse-event follow-up, and one death compared with none. Separate chart review through a year found six amputations compared with twelve, and four deaths compared with five. These small numbers leave the effects on limb preservation and survival uncertain. The practical issue is which patients to discuss with an experienced wound team, alongside offloading, perfusion assessment and infection management.
+
+The participants' ulcers had enough granulation to undergo the study procedure, and patients with acute Charcot changes were excluded as well. This matters when deciding which patient the result resembles. At the next wound review, separate the question of whether the ulcer is still open from the question of whether there are new signs of infection, ischemia or deeper involvement. Those findings change the care pathway. The trial also shows how a healing endpoint and a patient experience endpoint can lead to different levels of confidence in the same intervention.
+
+In cardiac surgery, investigators linked a large surgical registry with Medicare claims to look at prophylactic closure of the left atrial appendage in patients without known atrial fibrillation. Nearly four hundred and sixty-four thousand patients aged sixty-five and older underwent isolated mitral repair, bypass, or aortic valve replacement. With mitral repair, about six in a hundred patients with closure had a stroke or thromboembolic event, compared with about nine in a hundred without closure. That adjusted association was statistically significant. After bypass, the event rates were about nine in a hundred either way. The aortic valve estimate was less conclusive. Residual differences between patients selected for closure and those who were not could explain some of the association. A surgeon considering prophylactic closure can discuss the evidence for the operation being planned and the uncertainty about harm. The finding is a reason to study the mitral group in a trial.
+
+The registry included more than three hundred and seventy thousand bypass operations, so the overall number of surgeries should not be confused with the evidence for a particular valve procedure. The mitral group contained about nineteen thousand operations. The study links the procedures to claims and adjusts for recorded differences, but the reasons an individual surgeon chose to close the appendage could still affect the estimate. The population also had no known atrial fibrillation before surgery, a different clinical question from appendage closure for stroke prevention in a patient with established atrial fibrillation.
+
+For thoracic surgery, a large matched observational study compared robotic and video-assisted lobectomy in people at higher operative risk. This included adults at least seventy-five years old and others with specified risk factors. Among about nine thousand three hundred matched patients, roughly fourteen in a hundred in each group had an acute pulmonary complication within ninety days. Neither that difference nor the mortality difference was statistically significant. Air leak diagnoses from the first postoperative day onward were less frequent after robotic surgery. Pleural effusion and pleural intervention were recorded more often, and those secondary comparisons were statistically significant. A subgroup that had preoperative treatment appeared to do better on the primary measure with robotic surgery, but that finding weakened when the researchers changed the start date for counting events. Fourteen in a hundred is a useful number for counseling patients who resemble those studied. Where both approaches are feasible, surgeon experience and the specific risk profile remain important to the decision.
+
+The pulmonary outcome combined several acute events, including pneumonia and respiratory failure. The study was large, but the two surgical groups can still differ in ways an electronic record does not capture, such as whether a particular patient could reasonably have had either operation. When discussing the risks with someone considering surgery, the results support speaking about the risks of both approaches and asking what the local team sees in comparable patients.
+
+For Neurosurgery, the question was how to perform lumbar decompression without adding fusion. A systematic review assembled about twelve hundred adults across twelve randomized trials. Around three hundred contributed to the main comparison of disability at one year. That comparison favored endoscopic surgery by about five points on a hundred-point scale and was statistically significant. One trial with reporting concerns contributed almost all the weight. In an exploratory analysis that removed that trial, the difference was not statistically significant. The evidence on tears in the membrane surrounding the spinal cord and nerve roots was also uncertain. Ask the surgeon which approach will adequately decompress the affected level and what recovery differences matter to that patient. The results leave insufficient confidence to promise better function at one year on the basis of an endoscopic approach alone.
+
+The review distinguished disability from other outcomes patients may weigh. Those can include relief of leg pain, recovery milestones and the need for another operation. The data for reoperation and for some perioperative harms were sparse or inconsistently measured. For a consult, this means clarifying the main goal of the operation and which outcome has been measured reliably enough to support expectations.
+
+In General Surgery, a Danish trial of about a thousand adults compared the route of antibiotics after laparoscopic surgery for complicated appendicitis. Twelve hospitals switched between three days of oral treatment and three days of intravenous treatment. Over the next month, the weighted abscess rates were about seven per hundred with oral treatment and five per hundred with intravenous treatment. The trial met its prespecified noninferiority criterion. The margin was five extra abscesses per hundred, so some excess risk remained compatible with the data. Oral treatment shortened hospitalization by about forty-one hours. There were also about five additional readmissions per hundred, a statistically significant increase. For a stable adult with adequate source control who can take oral therapy, the study supports discussing an oral plan with the surgical and stewardship team. The discharge plan should say who the patient can contact and how they can return promptly if they worsen. The December seventeenth review discussed how long postoperative antibiotics are used. This study answers the route question.
+
+Both the analysis using the original group assignments and the analysis restricted to patients who followed the protocol met the abscess margin. That supports the route comparison. The stay and readmission results matter separately: a shorter initial admission and more subsequent admissions can both occur. Ask which patients can get back quickly if pain, fever or recovery worsens. The trial compared three postoperative days in each arm after laparoscopic surgery, so its findings stay tied to that setting and duration.
+
+A small urology trial compared removing a urethral catheter the next day with removing it after three days. About ninety men had bipolar transurethral resection for benign obstruction. Early removal shortened hospitalization and lowered the costs recorded at that center. Immediately after removal, symptoms were a little more pronounced in the early group and remained in the mild range. At three months and at the final assessment, around twenty-one months, urinary flow and symptom score differences were not statistically significant. An additional procedure or treatment was needed in about one in seven in either group. An early supervised trial of void may make sense in a stable patient after an uncomplicated operation, with a plan to reassess bleeding or urinary retention. The small study leaves uncertainty about uncommon complications.
+
+The primary functional assessments were repeated at several time points. That gives more reassurance about longer-term symptom and flow trajectories than an assessment just at the time of catheter removal, but the study was still small for important infrequent events. An early-removal pathway can include a supervised assessment of whether the patient empties the bladder and a way to get timely help if they develop difficulty voiding after leaving.
+
+In Oncology, a phase three trial in China studied consolidation after chemoradiotherapy for unresectable stage three non-small-cell lung cancer. About five hundred and fifty patients took part. In the first stage, patients received benmelstobart alone, benmelstobart with anlotinib, or placebo. Progression-free survival was about fifteen months with the combination, ten months with benmelstobart alone and four months with placebo. Each comparison with placebo was statistically significant. The pooled comparison of the two active regimens did not establish a statistically significant improvement from anlotinib. Severe or fatal side effects attributed to treatment occurred in about half of patients with the combination and about three in ten with benmelstobart alone. Fatal effects were reported in about seven per hundred with the combination and one to two per hundred with monotherapy. Clinicians discussing consolidation should keep those toxicity numbers alongside the efficacy estimates. The trial used placebo as the initial control, so choosing among available consolidation treatments still depends on the patient's biomarkers and evidence for the available regimens.
+
+The two stages answer related but different questions. The placebo-controlled stage asked whether the study drugs delayed progression after chemoradiotherapy. The pooled active comparison asked whether adding the second drug offered a reliable extra benefit. A difference between the median times in the latter analysis can look large, but the formal comparison was not statistically significant. The safety findings therefore have to be considered even when a combined regimen appears attractive on the basis of a median alone.
+
+The Sports Medicine chapter has an evidence gap. Earlier briefs already covered the recent major ligament and rotator cuff findings we found. The newer trial of blood-flow restriction was too preliminary to change routine rehabilitation.
+
+In Addiction Psychiatry, a UK trial enrolled about eleven hundred and seventy adults who smoked and wanted to quit. About six in a hundred receiving automated supportive messages had biochemically verified sustained cigarette abstinence at six months. About eleven in a hundred quit with an e-cigarette starter kit alone, and about twenty-one in a hundred with the kit and several telephone support sessions. The two planned comparisons were statistically significant. Serious adverse events were reported by about eight to eleven in a hundred across the groups. There were four deaths, two in each group offered a starter kit. The abstract did not establish that the intervention caused them. For a patient who chooses an e-cigarette-based quit attempt, offer structured support and agree on a follow-up date. This trial examined cigarette abstinence. It leaves the comparative effects of standard cessation medicines and the longer-term harms of vaping unresolved.
+
+A useful follow-up question is what the telephone sessions added to a patient's attempt to stop cigarettes. The support gave participants several chances to talk through barriers during the quit attempt. The trial counted people with missing follow-up or without biochemical validation as continuing smokers. That conservative rule helps interpret the quit rates, which remain much lower than a claim that most people stopped. Ask what contact the patient would use and what support they want in the first weeks.
+
+For national public health, the CDC released a measles elimination strategy on December twenty-second. This is the response update to the case-count discussion in the December twenty-first brief. The agency set out five areas for action: surveillance and diagnosis, working with communities, outbreak readiness, rebuilding immunity and coordination internationally. CDC reported about a hundred million dollars in additional funding to states since August for measles and other vaccine-preventable diseases. It plans to publish implementation steps and milestones in February. The effects of the planned activities have yet to be measured. Clinics can use the announcement to confirm their contact for suspected measles and coordinate routine or catch-up vaccination with their local health department.
+
+The strategy includes finding cases early and rebuilding immunity in communities with limited access. For a community partner, those are different jobs: helping residents find trusted vaccination services and knowing where to direct someone with a possible exposure or symptoms. The December twenty-second release describes a federal plan, while local and state public health departments remain the source for jurisdiction-specific response instructions.
+
+In Medical Humanities, a New England Journal of Medicine Perspective makes the case for discussing individual patients in detail. One way to use that principle is to take a case in which the team is uncertain about the diagnosis or next step and reconstruct the sequence aloud. Ask what the patient noticed first, what changed over time and which observation would actually change the plan. That is a teaching exercise drawn from the authors' argument. The essay offers a teaching principle.
+
+One question for case conference is whether the most compelling explanation fits the timing and the patient's account. The person telling the story may be the patient, caregiver, nurse, or clinician who first saw the case. Ask another team member to summarize the sequence in their own words. A different summary can surface which fact is uncertain and what observation should come next.
+
+Key Takeaways Review
+
+Start with the first visit for a patient with confirmed chronic obstructive pulmonary disease. The revised maintenance recommendation applies to the group with low symptom burden and zero moderate or severe exacerbations in the previous year. The initial choice is a long-acting muscarinic antagonist. A patient who looks well in clinic may have needed treatment elsewhere months earlier. Reconcile that history before assigning the group, and check whether asthma changes the approach. Once the indication and device fit are clear, a demonstration of inhaler use can tell you what still needs to be taught. If shortness of breath persists in someone already on treatment, the initial algorithm answers a different question from the one at that visit.
+
+For long-term antithrombotic management, the finding to carry forward is the size of the difference in older patients with stable coronary disease. In the roughly four hundred and forty participants aged seventy-five and older in the age analysis, five in a hundred patients on edoxaban alone had a net adverse event over one year, compared with nineteen in a hundred on edoxaban and one antiplatelet. The difference was statistically significant and mostly reflected bleeding. There was no statistically significant treatment-by-age interaction, and the ischemic estimates were imprecise. At medication reconciliation, the question is why the antiplatelet is still prescribed. Review the history of coronary procedures and acute events and whether the patient has another ongoing indication. This is particularly useful when a drug has stayed on the list through several transitions of care.
+
+In intensive care, the phosphate study pairs a large benefit with a smaller safety signal. About sixteen in a hundred patients who received phosphate in their replacement fluid developed low phosphate in two days, compared with about sixty-nine in a hundred without phosphate. Four people had hypoglycemia in the phosphate-containing group and none in the comparison group. Those findings were statistically significant, and the safety comparison involved few events. It helps to plan the first two days of lab checks when the treatment is ordered, with both phosphate and glucose on the list and a plan for a patient who starts with high phosphate. The study did not assess whether the formulation changes survival or kidney recovery. It changes confidence about electrolyte management in the short interval it tested.
+
+The diabetes foot study concerns wound closure in a particularly selected population. These were chronic superficial ulcers with no infection and enough granulation tissue for an outpatient specialist procedure. Closure improved from just over one in four to about one in two at twenty weeks when the procedure was added to wound care, a statistically significant difference. The study did not establish a statistically significant difference in serious adverse outcomes or quality of life. For referral, first determine whether a patient's ulcer resembles that trial population. If there is infection, concern about bone involvement, or impaired perfusion, those findings direct the next step. The purpose of the specialist discussion is to decide whether the adjunct belongs in the plan alongside offloading and routine wound care.
+
+After laparoscopic source control for complicated appendicitis, the oral-versus-intravenous trial puts two pieces of discharge data next to each other. A three-day oral regimen met the prespecified criterion for preventing an intra-abdominal abscess, while patients left earlier by about forty-one hours. About five additional patients per hundred were readmitted. The readmission difference was statistically significant. At the bedside, check that the patient can take oral medicines, that there is a workable follow-up plan and that they know the symptom changes that should prompt a return. The route decision and the follow-up decision belong in the same conversation.
+
+For a patient who has decided to try quitting cigarettes with an e-cigarette starter kit, telephone support made a clinically meaningful difference in the trial. About eleven in a hundred on the kit alone and twenty-one in a hundred with the kit and calls had biochemically validated sustained abstinence at six months. The difference was statistically significant. Ask which support the patient is likely to use and when you can review their progress. The study's outcome was cigarette abstinence. Its follow-up does not settle the long-term health effects of vaping or the comparative effect of standard cessation medication.
+
+The national measles update makes a practical connection to local work. The CDC's new strategy addresses outbreak response, detection and community access to vaccination. Detailed implementation milestones are expected in February. Practice managers can review who contacts the local public health department and how patients can reach vaccination services. When you meet someone with a possible exposure or illness, leave them with a clear path to the right local advice.
+
+If a stable patient leaves on oral antibiotics after laparoscopic source control for complicated appendicitis, document who will reassess them and how they can return promptly if symptoms worsen.
+
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 16 | V2 0 | V3 0 | V4 0. The V1 count includes the emergency case, official updates and perspective. Original access was limited to abstracts or excerpts where stated. No complete and comparable citation data or archive holdings outside the indexed collection were verified.
+
+Correction history: None.
+
+Publication approval: AUTO-APPROVED
