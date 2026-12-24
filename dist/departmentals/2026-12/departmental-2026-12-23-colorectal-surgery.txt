@@ -1,0 +1,115 @@
+# All Medicine Specialty Weekly — Department of Colorectal Surgery
+
+Edition 2026-12-23 • Evidence window 2026-09-25 through 2026-12-23 • Retrospective review 2026-12-24 (Eastern)
+
+## What a reassuring anastomosis can still miss
+
+### Bottom line up front
+
+Quantitative fluorescence prompted changes in the operation. Leak management still depended on anatomy, clinical course and the sequence of source control.
+
+Targeted PubMed review of November 2026 records within the edition window. All Med Influence Scores are editorial judgments out of ten weighing study design, decision relevance, applicability and precision. Citation metrics were unavailable. Figures in EQD are reported. Worked examples and case discussions are editorial interpretation.
+
+## 1. Quantitative perfusion assessment using SPY-QP® software after minimally invasive rectal cancer surgery: single-arm phase III trial
+
+All Med Influence Score 7.8/10 • November 2026 • PMID 43209827
+
+### PICOTT
+
+SPECTACLE prospective single-arm trial at 15 Japanese centers. Adults with stage 0–III rectal cancer undergoing minimally invasive resection. Quantitative indocyanine green perfusion algorithm versus historical benchmark for any leak within 30 days.
+
+### Exact quantitative data (EQD)
+
+403 enrolled, 396 analyzed. Grade A–C leaks 15/396 (3.8%, 90% CI 2.3–5.8), P=.001 against benchmark. Grade B/C 2.5%, reoperation 1.0%, additional resection 7.6%.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+Among almost four hundred patients, about eight in a hundred had extra bowel removed after quantitative imaging. About four in a hundred had a leak and one in a hundred required reoperation. The overall rate was favorable against a historical benchmark.
+
+### Interpretation, safety and limitations
+
+An imaging strategy includes the response to its result. The observed leak rate follows both measurement and selective changes in the operation. A historical benchmark cannot separate those effects from center expertise and case selection. The interval reported here uses ninety percent confidence. The clinical cost of extra resection needs its own assessment.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43209827/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## 2. Integrating Endoscopic Vacuum Therapy into a Staged Management Pathway for Colorectal Anastomotic Leak: A Linked Retrospective Cohort Study
+
+All Med Influence Score 6.8/10 • November 2026 • PMID 43025978
+
+### PICOTT
+
+Single-center retrospective series linking early leaks after left-sided or rectal resection with use of endoscopic vacuum therapy. Descriptive follow-up from the operation to restorative outcome, with no randomized comparator or uniform duration given.
+
+### Exact quantitative data (EQD)
+
+422 resections, 38 leaks (9.0%), including 9 grade A, 11 B and 18 C. Vacuum therapy in 17 (10 B, 7 C), 11/17 restorative outcomes. No attributed vacuum complications. Of 26 leak cases with intraoperative colonoscopy, 19 appeared well constructed.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+Thirty-eight early leaks occurred after about four hundred and twenty operations. Seventeen selected patients received vacuum therapy and eleven reached a restorative outcome. Among patients who leaked despite having an intraoperative scope examination, nearly three quarters had appeared technically satisfactory.
+
+### Interpretation, safety and limitations
+
+That last proportion starts with known leaks. It cannot estimate the probability of leaking after a reassuring examination. Grade C cases receiving vacuum therapy were selected after operative source control. The outcomes reflect a sequence of interventions. A small series without attributed complications cannot establish safety for unselected leaks.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43025978/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## Quantitative interpretation
+
+The imaging series reports an overall leak rate of 3.8 percent and a rate of 2.5 percent for grades B and C combined. The calculated gap is about thirteen grade A events per thousand procedures, subject to rounding. A program that records only leaks requiring intervention would report a lower rate even if the underlying patient outcomes were identical. Before comparing centers, ask about the intensity and timing of assessment, especially in patients whose symptoms are subtle.
+
+In the rescue series, eleven restorative outcomes among seventeen treated patients gives about sixty-five percent. Dividing eleven by all thirty-eight patients with leaks would instead describe the fraction of the entire leak cohort known to have that particular pathway and outcome. It would miss restoration through other approaches. To compare treatment success one would need outcomes for clinically comparable patients who were candidates for either strategy, measured from a common point of eligibility.
+
+## Case conference • illustrative scenario
+
+At a case conference the operative report documents satisfactory perfusion and an intact anastomosis. A leak subsequently required reintervention. Ask what was actually assessed, when it was assessed and what changed after the patient left the operating room. Perfusion at a point in time and luminal appearance answer different questions.
+
+Draw the clinical sequence from construction through imaging, any revision, postoperative recognition and source control. Record defect location, extent and access before interpreting selection for vacuum therapy. In the registry, morphology was available for only fourteen treated patients. A result in that subset cannot stand for all leaks.
+
+For quality review, separate the frequency of any detected leak from those requiring intervention, and follow patients through restoration, further procedures and eventual function. A reported restorative outcome alone leaves uncertainty about bowel function and quality of life. The two studies use different operations and surveillance, so subtracting their leak rates would give a misleading estimate of prevention.
+
+## Department of Colorectal Surgery — synthesis
+
+Quantitative fluorescence prompted changes in the operation. Leak management still depended on anatomy, clinical course and the sequence of source control.
+
+Foundational reading • https://en.wikipedia.org/wiki/Anastomosis
+
+BEGIN AUDIO NARRATION
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of Colorectal Surgery.
+
+December 23, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+What a reassuring anastomosis can still miss.
+
+Quantitative fluorescence prompted changes in the operation. Leak management still depended on anatomy, clinical course and the sequence of source control.
+
+Among almost four hundred patients, about eight in a hundred had extra bowel removed after quantitative imaging. About four in a hundred had a leak and one in a hundred required reoperation. The overall rate was favorable against a historical benchmark.
+
+An imaging strategy includes the response to its result. The observed leak rate follows both measurement and selective changes in the operation. A historical benchmark cannot separate those effects from center expertise and case selection. The interval reported here uses ninety percent confidence. The clinical cost of extra resection needs its own assessment.
+
+Thirty-eight early leaks occurred after about four hundred and twenty operations. Seventeen selected patients received vacuum therapy and eleven reached a restorative outcome. Among patients who leaked despite having an intraoperative scope examination, nearly three quarters had appeared technically satisfactory.
+
+That last proportion starts with known leaks. It cannot estimate the probability of leaking after a reassuring examination. Grade C cases receiving vacuum therapy were selected after operative source control. The outcomes reflect a sequence of interventions. A small series without attributed complications cannot establish safety for unselected leaks.
+
+The imaging series reports an overall leak rate of 3.8 percent and a rate of 2.5 percent for grades B and C combined. The calculated gap is about thirteen grade A events per thousand procedures, subject to rounding. A program that records only leaks requiring intervention would report a lower rate even if the underlying patient outcomes were identical. Before comparing centers, ask about the intensity and timing of assessment, especially in patients whose symptoms are subtle.
+
+In the rescue series, eleven restorative outcomes among seventeen treated patients gives about sixty-five percent. Dividing eleven by all thirty-eight patients with leaks would instead describe the fraction of the entire leak cohort known to have that particular pathway and outcome. It would miss restoration through other approaches. To compare treatment success one would need outcomes for clinically comparable patients who were candidates for either strategy, measured from a common point of eligibility.
+
+At a case conference the operative report documents satisfactory perfusion and an intact anastomosis. A leak subsequently required reintervention. Ask what was actually assessed, when it was assessed and what changed after the patient left the operating room. Perfusion at a point in time and luminal appearance answer different questions.
+
+Draw the clinical sequence from construction through imaging, any revision, postoperative recognition and source control. Record defect location, extent and access before interpreting selection for vacuum therapy. In the registry, morphology was available for only fourteen treated patients. A result in that subset cannot stand for all leaks.
+
+For quality review, separate the frequency of any detected leak from those requiring intervention, and follow patients through restoration, further procedures and eventual function. A reported restorative outcome alone leaves uncertainty about bowel function and quality of life. The two studies use different operations and surveillance, so subtracting their leak rates would give a misleading estimate of prevention.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Colorectal Surgery.
+END AUDIO NARRATION
+
+**Verification coverage:** 2 V1. Abstract access only. No independent clinical review.
+
+Correction history — First retrospective release 2026-12-24. Text only.
+
+Publication approval: AUTO-APPROVED

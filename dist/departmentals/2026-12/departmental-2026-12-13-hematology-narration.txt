@@ -1,0 +1,45 @@
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of Hematology.
+
+December 13, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+Among about five hundred older patients, roughly six in ten on the zanubrutinib strategy were alive without progression at about four years, compared with a little under five in ten on bendamustine. The trial established a statistically significant difference in time without progression, but not an overall survival benefit at this interim analysis. Serious adverse events were reported in rather more than half versus just under half, with a longer period of safety observation on the zanubrutinib strategy.
+
+Review the treatment strategy, not just the drug name. This compares continued BTK inhibitor treatment after the combination phase against observation after the control combination. It does not isolate an induction-only effect or prove superiority to every other current first-line regimen.
+
+Choose the right patient. The study directly informs older adults and selected transplant-ineligible patients. It does not answer which regimen is best for a younger, transplant-eligible patient or define benefit in every biologically high-risk subgroup.
+
+Use a two-sided discussion. A longer time before progression matters, but the counseling visit should also cover continuous treatment time, medication and interaction review, feasible follow-up, individual safety risks, and affordability. Use local guidance and the current indication rather than generalizing from a trial abstract. Do not infer equivalent serious-event risk from the roughly similar cumulative grade ≥3 figures.
+
+Quantitative clinical recall: About 6 in 10 versus under 5 in 10 were progression-free at four years; longer survival has not been established.
+
+Among about eight hundred patients in the direct comparison, the median time until worsening or death was about three and a half years with the iberdomide strategy versus about a year and a half with the comparator. That difference favored iberdomide statistically. In the earlier group of about four hundred from the same study, deep responses without detectable residual disease occurred in roughly four in ten versus two in ten. Severe neutropenia occurred in about eight in ten versus about one in ten, whereas severe thrombocytopenia was more common with the bortezomib comparator. Both kinds of harm matter, and the study does not yet establish a longer life.
+
+At relapse, document prior response and refractoriness explicitly. Do not confuse exposure to anti-CD38 treatment with progression refractory to that agent. Confirm whether the candidate resembles the trial population before using this effect estimate.
+
+Supportive care is part of the choice. Put marrow reserve, prior serious infections, baseline cytopenias, and timely access to monitoring and urgent assessment alongside PFS in the discussion. The grade 5 counts are treatment-emergent; classifying every fatal event as drug-caused would be incorrect, just as omitting them would be misleading.
+
+Separate regulatory and trial scopes. In August, the U.S. FDA granted accelerated approval for the triplet after at least one prior line that included a proteasome inhibitor and an immunomodulatory agent. The later PFS result informs the evidence base; consult the current label for exact criteria and do not interpret this article as approval of untested populations.
+
+Quantitative clinical recall: About 3½ vs 1½ years to progression or death by estimated medians, with a substantial increase in severe neutropenia.
+
+In a trial of about two hundred patients, roughly four in ten on mitapivat achieved the study's hemoglobin response, versus very few on placebo. Average pain-crisis rates were around three per year and did not differ statistically. Patient-reported fatigue also did not show a clear improvement. Fewer transfusions in a post hoc comparison may warrant further study, but do not establish that the drug replaces transfusion for established indications.
+
+Separate what treatment aims to improve. A hemoglobin response can matter in chronic anemia; it cannot promise easier pain control, fewer admissions, or organ protection.
+
+Don't convert responders into a new randomized group. Comparing responders with nonresponders after treatment conditions on an outcome measured after randomization. Such a comparison cannot override the randomized pain and fatigue results.
+
+Preserve standard care and specialist follow-up. Do not use these data to stop an existing therapy or change transfusion plans. The trial used a placebo comparison and did not establish superiority to a specific standard drug, or results in younger children.
+
+Quantitative clinical recall: Roughly 4 in 10 reached the Hb response vs very few on placebo; fewer pain crises were not proved.
+
+Progression-free survival and overall survival are distinct. Delaying clinically important progression can be valuable, but maturation, additional therapies, and toxicity may all influence whether a survival benefit appears. Compare an effect only against the randomized control and in the eligibility group that produced it.
+
+Response depth and efficacy need separate ledgers. EXCALIBER has separate randomized comparison results for an MRD endpoint and a larger PFS cohort; don't count these publications as independent trials. RISE UP's anemia response and pain outcome tell different stories; the latter cannot be imputed from the former.
+
+Ask for outcome, time and cost in a treatment discussion. What is the outcome most important to the patient? Over what window was it measured? What monitoring and possible harms come with the benefit? Use each answer to distinguish evidence-based counseling from a claim the trial did not test.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Hematology.

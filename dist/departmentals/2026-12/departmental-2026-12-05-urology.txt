@@ -1,0 +1,115 @@
+# All Medicine Specialty Weekly — Department of Urology
+
+Edition 2026-12-05 • Evidence window 2026-09-07 through 2026-12-05 • Retrospective review 2026-12-24 (Eastern)
+
+## Which outcomes describe recovery after radical prostatectomy?
+
+### Bottom line up front
+
+Intraoperative opioid avoidance left day-one rescue use uncertain. A short pad-use history offers a practical way to follow a separate, longer recovery trajectory.
+
+Targeted PubMed review of November 2026 records within the edition window. All Med Influence Scores are editorial judgments out of ten weighing study design, decision relevance, applicability and precision. Citation metrics were unavailable. Figures in EQD are reported. Worked examples and case discussions are editorial interpretation.
+
+## 1. Opioid-free anaesthesia versus opioid-based anaesthesia for laparoscopic radical prostatectomy: a prespecified analysis of a single-centre randomized controlled trial
+
+All Med Influence Score 7.4/10 • November 2026 • PMID 43043486
+
+### PICOTT
+
+Randomized comparison in men undergoing laparoscopic radical prostatectomy. Dexmedetomidine and ketamine versus remifentanil during surgery with common regional analgesia and postoperative oxycodone access. Primary outcome at 24 hours.
+
+### Exact quantitative data (EQD)
+
+57 analyzed (32 vs 25). Oxycodone location shift −2.0 mg (95% CI −8.0 to 6.0), P=.556. Demand/delivery ratio shift −0.20 (−0.267 to 0.000), P=.006. Creatinine rise shift −7.7 µmol/L (−13.9 to −1.1), P=.034.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+In fifty-seven men, omitting opioids during anesthesia did not clearly reduce oxycodone use on the first day. Pain, nausea, vomiting, slow heart rate and hypotension showed no clear differences. A smaller early creatinine rise was a secondary finding.
+
+### Interpretation, safety and limitations
+
+Both groups had access to the same postoperative opioid and regional block. The trial isolates an intraoperative choice within that package. The button demand ratio can reflect timing and patient understanding as well as pain. A small day-one biochemical change cannot establish kidney protection.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43043486/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## 2. Self-reported verbal assessment in the evaluation of urinary continence after 3D-laparoscopic prostatectomy: a single-centre prospective registered study
+
+All Med Influence Score 7.0/10 • November 2026 • PMID 43006714
+
+### PICOTT
+
+Finnish cohort undergoing three-dimensional laparoscopic prostatectomy. Verbal pad-use categories compared with the EPIC urinary incontinence domain and a visual analogue scale before surgery and at 3, 12 and 24 months.
+
+### Exact quantitative data (EQD)
+
+105 at baseline, 103 with postoperative data. Pad-free proportions 24.8%, 64.1%, 65.7%. Spearman correlations with UI-EPIC-26 −0.84, −0.84, −0.80 and with VAS −0.80, −0.65, −0.66, all P<.001.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+Of just over a hundred men with follow-up, about a quarter used no pads at three months and close to two thirds reported no pads at one and two years. A verbal description of pad use tracked questionnaire scores closely.
+
+### Interpretation, safety and limitations
+
+A safety pad worn for reassurance counts differently from no protection. Correlation measures ranking across patients. It cannot show that a brief question captures the burden of leakage for every individual. The near plateau in group percentages could conceal improvement in some people and worsening in others.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43006714/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## Quantitative interpretation
+
+The estimated shift in oxycodone use favored the opioid-free anesthetic by two milligrams. Its interval stretches from eight milligrams less to six more. A team hoping for a five-milligram saving can see that such a benefit is compatible with the data. So is an increase of similar size. The observed result provides little support for a guarantee about postoperative requirements. Ask whether the local anesthesia pathway includes the same regional block before using this estimate for service planning.
+
+The increase in pad-free prevalence was 39.3 percentage points between three and twelve months, then 1.6 points over the next year. These are calculated changes in group percentages. To counsel someone still using pads at twelve months, the relevant denominator would be those using pads at that visit who also returned at two years. The numerator would be those among them who became dry. A table showing individual transitions would answer a much more personal question than the overall percentage at two years.
+
+## Case conference • illustrative scenario
+
+A man returning to a job with limited toilet access asks whether an uncomplicated first postoperative day predicts his return to work. The analgesia study ends long before the continence cohort's first postoperative measurement. Drawing a line between those endpoints would imply follow-up the investigators never performed.
+
+At the postoperative call ask separately about actual leakage, protective habits and activities avoided. Two men each reporting one pad may have very different experiences. One may keep a dry pad during a commute while the other changes daily plans to stay close to a bathroom. Repeat the same wording at follow-up to make changes interpretable.
+
+At morbidity review, specify whether a reported opioid reduction covers the operating room, recovery unit, ward or home. Record rescue use and discomfort alongside prescribing totals. For longer follow-up, report loss to assessment and the definition of continence. A program using one safety pad as its threshold cannot directly compare its results with these pad-free rates.
+
+## Department of Urology — synthesis
+
+Intraoperative opioid avoidance left day-one rescue use uncertain. A short pad-use history offers a practical way to follow a separate, longer recovery trajectory.
+
+Foundational reading • https://en.wikipedia.org/wiki/Urinary_sphincter
+
+BEGIN AUDIO NARRATION
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of Urology.
+
+December 5, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+Which outcomes describe recovery after radical prostatectomy?.
+
+Intraoperative opioid avoidance left day-one rescue use uncertain. A short pad-use history offers a practical way to follow a separate, longer recovery trajectory.
+
+In fifty-seven men, omitting opioids during anesthesia did not clearly reduce oxycodone use on the first day. Pain, nausea, vomiting, slow heart rate and hypotension showed no clear differences. A smaller early creatinine rise was a secondary finding.
+
+Both groups had access to the same postoperative opioid and regional block. The trial isolates an intraoperative choice within that package. The button demand ratio can reflect timing and patient understanding as well as pain. A small day-one biochemical change cannot establish kidney protection.
+
+Of just over a hundred men with follow-up, about a quarter used no pads at three months and close to two thirds reported no pads at one and two years. A verbal description of pad use tracked questionnaire scores closely.
+
+A safety pad worn for reassurance counts differently from no protection. Correlation measures ranking across patients. It cannot show that a brief question captures the burden of leakage for every individual. The near plateau in group percentages could conceal improvement in some people and worsening in others.
+
+The estimated shift in oxycodone use favored the opioid-free anesthetic by two milligrams. Its interval stretches from eight milligrams less to six more. A team hoping for a five-milligram saving can see that such a benefit is compatible with the data. So is an increase of similar size. The observed result provides little support for a guarantee about postoperative requirements. Ask whether the local anesthesia pathway includes the same regional block before using this estimate for service planning.
+
+The increase in pad-free prevalence was 39.3 percentage points between three and twelve months, then 1.6 points over the next year. These are calculated changes in group percentages. To counsel someone still using pads at twelve months, the relevant denominator would be those using pads at that visit who also returned at two years. The numerator would be those among them who became dry. A table showing individual transitions would answer a much more personal question than the overall percentage at two years.
+
+A man returning to a job with limited toilet access asks whether an uncomplicated first postoperative day predicts his return to work. The analgesia study ends long before the continence cohort's first postoperative measurement. Drawing a line between those endpoints would imply follow-up the investigators never performed.
+
+At the postoperative call ask separately about actual leakage, protective habits and activities avoided. Two men each reporting one pad may have very different experiences. One may keep a dry pad during a commute while the other changes daily plans to stay close to a bathroom. Repeat the same wording at follow-up to make changes interpretable.
+
+At morbidity review, specify whether a reported opioid reduction covers the operating room, recovery unit, ward or home. Record rescue use and discomfort alongside prescribing totals. For longer follow-up, report loss to assessment and the definition of continence. A program using one safety pad as its threshold cannot directly compare its results with these pad-free rates.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Urology.
+END AUDIO NARRATION
+
+**Verification coverage:** 2 V1. Abstract access only. No independent clinical review.
+
+Correction history — First retrospective release 2026-12-24. Text only.
+
+Publication approval: AUTO-APPROVED
