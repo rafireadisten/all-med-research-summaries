@@ -1,0 +1,299 @@
+{
+  "window": {
+    "start": "2026-12-04",
+    "end": "2026-12-24"
+  },
+  "audit_date": "2026-12-24",
+  "audio_authorized": false,
+  "expected": 34,
+  "existing": [
+    {
+      "id": "departmental-2026-12-06-general-medicine",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-07-hospital-medicine",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-08-cardiovascular",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-09-outpatient-neurology",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-09-hepatopancreatobiliary",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-10-pulmonary-sleep",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-10-interventional-thoracic",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-11-vascular-surgery",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-11-general-trauma-surgery",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-12-nephrology",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-12-urology",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-13-hematology",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-13-oncology",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-14-hospital-medicine",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-15-cardiovascular",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-16-cerebrovascular",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-16-hepatopancreatobiliary",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-17-pulmonary-sleep",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-17-interventional-thoracic",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-18-vascular-surgery",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-18-general-trauma-surgery",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-19-nephrology",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    },
+    {
+      "id": "departmental-2026-12-19-urology",
+      "indexed": true,
+      "markdown_inspected": true,
+      "approval": "AUTO-APPROVED (existing historical label)",
+      "standard_narration_markers": false,
+      "txt_access": "unverified",
+      "repair": "pending"
+    }
+  ],
+  "missing": [
+    {
+      "id": "departmental-2026-12-04-vascular-surgery",
+      "indexed": false,
+      "canonical_markdown": "404",
+      "alternate_paths": "unverified",
+      "research": "pending"
+    },
+    {
+      "id": "departmental-2026-12-04-general-trauma-surgery",
+      "indexed": false,
+      "canonical_markdown": "404",
+      "alternate_paths": "unverified",
+      "research": "pending"
+    },
+    {
+      "id": "departmental-2026-12-05-nephrology",
+      "indexed": false,
+      "canonical_markdown": "404",
+      "alternate_paths": "unverified",
+      "research": "pending"
+    },
+    {
+      "id": "departmental-2026-12-05-urology",
+      "indexed": false,
+      "canonical_markdown": "404",
+      "alternate_paths": "unverified",
+      "research": "pending"
+    },
+    {
+      "id": "departmental-2026-12-20-general-medicine",
+      "indexed": false,
+      "canonical_markdown": "404",
+      "alternate_paths": "unverified",
+      "research": "pending"
+    },
+    {
+      "id": "departmental-2026-12-21-hospital-medicine",
+      "indexed": false,
+      "canonical_markdown": "404",
+      "alternate_paths": "unverified",
+      "research": "pending"
+    },
+    {
+      "id": "departmental-2026-12-22-cardiovascular",
+      "indexed": false,
+      "canonical_markdown": "404",
+      "alternate_paths": "unverified",
+      "research": "pending"
+    },
+    {
+      "id": "departmental-2026-12-23-outpatient-neurology",
+      "indexed": false,
+      "canonical_markdown": "404",
+      "alternate_paths": "unverified",
+      "research": "pending"
+    },
+    {
+      "id": "departmental-2026-12-23-colorectal-surgery",
+      "indexed": false,
+      "canonical_markdown": "404",
+      "alternate_paths": "unverified",
+      "research": "pending"
+    },
+    {
+      "id": "departmental-2026-12-24-pulmonary-sleep",
+      "indexed": false,
+      "canonical_markdown": "404",
+      "alternate_paths": "unverified",
+      "research": "pending"
+    },
+    {
+      "id": "departmental-2026-12-24-interventional-thoracic",
+      "indexed": false,
+      "canonical_markdown": "404",
+      "alternate_paths": "unverified",
+      "research": "pending"
+    }
+  ],
+  "publication": "HOLD: main push triggers paid and offline audio; no safe publication route verified",
+  "notes": "Existing approvals are not new clinical verification. No synthesis invoked."
+}
