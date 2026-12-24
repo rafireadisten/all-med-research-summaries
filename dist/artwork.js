@@ -244,15 +244,21 @@ const slides = artworks.flatMap((artwork, index) => {
 const storageKey = "all-medicine.homepage-artwork";
 
 function selectBanner() {
+  let previous = null;
   try {
-    const previous = sessionStorage.getItem(storageKey);
-    const previousIndex = slides.findIndex(slide => (slide.video || slide.file) === previous);
-    const slide = slides[(previousIndex + 1) % slides.length];
-    sessionStorage.setItem(storageKey, slide.video || slide.file);
-    return slide;
+    previous = sessionStorage.getItem(storageKey);
   } catch {
-    return slides[Math.floor(Math.random() * slides.length)];
+    // Storage may be blocked; random selection still works.
   }
+  const candidates = slides.filter(slide => (slide.video || slide.file) !== previous);
+  const pool = candidates.length ? candidates : slides;
+  const slide = pool[Math.floor(Math.random() * pool.length)];
+  try {
+    sessionStorage.setItem(storageKey, slide.video || slide.file);
+  } catch {
+    // Keep the selected slide when storage is unavailable.
+  }
+  return slide;
 }
 
 const slide = selectBanner();
