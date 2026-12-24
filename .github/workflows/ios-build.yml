@@ -24,6 +24,16 @@ jobs:
           xcodebuild -project AllMedicine.xcodeproj -scheme AllMedicine
           -destination 'generic/platform=iOS Simulator'
           -derivedDataPath DerivedData CODE_SIGNING_ALLOWED=NO build
+      - name: Package the Xcode project and sources
+        run: >-
+          /usr/bin/zip -r AllMedicine-Xcode.zip
+          AllMedicine.xcodeproj AllMedicine project.yml README.md
+      - name: Upload the Xcode package
+        uses: actions/upload-artifact@v4
+        with:
+          name: AllMedicine-Xcode
+          path: ios/AllMedicine-Xcode.zip
+          if-no-files-found: error
       - name: Install and launch on an iPhone simulator
         shell: bash
         run: |
