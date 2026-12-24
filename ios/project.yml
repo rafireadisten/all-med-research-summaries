@@ -7,7 +7,9 @@ targets:
     type: application
     platform: iOS
     sources:
-      - AllMedicine
+      - path: AllMedicine
+        excludes:
+          - Info.plist
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: io.allmedopenmed.ios
@@ -15,6 +17,7 @@ targets:
         INFOPLIST_KEY_CFBundleDisplayName: All Medicine
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: AllMedicine/Info.plist
         CURRENT_PROJECT_VERSION: "1"
         MARKETING_VERSION: "0.1.0"
 schemes:
