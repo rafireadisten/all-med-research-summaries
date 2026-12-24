@@ -28,6 +28,52 @@ const shareAlike = {
 const artworks = [
   defaultArtwork,
   ...regionalScenery,
+  ...[
+  {
+    "title": "The Mall, Central Park",
+    "credit": "Maurice Prendergast, 1900–1903 · National Gallery of Art",
+    "source": "https://www.nga.gov/artworks/76216-mall-central-park",
+    "file": "https://api.nga.gov/iiif/9b310ad8-1929-4f07-a2bc-015db9c75eb1/full/%21800%2C800/0/default.jpg",
+    "alt": "The Mall, Central Park",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  {
+    "title": "The Bridge at Argenteuil",
+    "credit": "Claude Monet, 1874 · National Gallery of Art",
+    "source": "https://www.nga.gov/artworks/61374-bridge-argenteuil",
+    "file": "https://api.nga.gov/iiif/7372b15a-3830-43bf-8c41-4836619312b7/full/%21800%2C800/0/default.jpg",
+    "alt": "The Bridge at Argenteuil",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  {
+    "title": "Bridge at Argenteuil on a Gray Day",
+    "credit": "Claude Monet, c. 1876 · National Gallery of Art",
+    "source": "https://www.nga.gov/artworks/52188-bridge-argenteuil-gray-day",
+    "file": "https://api.nga.gov/iiif/823405e0-599f-4fd8-ae71-4d901edc36b0/full/%21800%2C800/0/default.jpg",
+    "alt": "Bridge at Argenteuil on a Gray Day",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  {
+    "title": "Nevada Falls, Yosemite",
+    "credit": "Albert Bierstadt, 1872 or 1873 · Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/10152",
+    "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/10152/35681/main-image",
+    "alt": "Nevada Falls, Yosemite",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
+],
   {
     file: "assets/cole-catskill-creek.webp",
     title: 'Study for "Catskill Creek"',
