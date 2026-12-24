@@ -1,0 +1,24 @@
+name: AllMedicine
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  AllMedicine:
+    type: application
+    platform: iOS
+    sources:
+      - AllMedicine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.allmedopenmed.ios
+        SWIFT_VERSION: "5.0"
+        INFOPLIST_KEY_CFBundleDisplayName: All Medicine
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        GENERATE_INFOPLIST_FILE: YES
+        CURRENT_PROJECT_VERSION: "1"
+        MARKETING_VERSION: "0.1.0"
+schemes:
+  AllMedicine:
+    build:
+      targets:
+        AllMedicine: all
