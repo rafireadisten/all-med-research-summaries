@@ -105,7 +105,7 @@ function slotsFor(date,rows){
 
 const $=id=>document.getElementById(id), root=new URL("./",location.href);
 const mode=new URLSearchParams(location.search).get("mode")==="read"?"read":"listen";
-const latest=shift(easternToday(),-1);
+const latest=easternToday();
 let end=latest,rows=[],failed=false,loading=true,selected="";
 const linkedDate=location.hash.match(/^#(\d{4}-\d{2}-\d{2})-/)?.[1];
 if(linkedDate&&linkedDate<=latest&&Number.isFinite(dateOf(linkedDate).getTime())){const offset=Math.floor((dateOf(latest)-dateOf(linkedDate))/86400000/14);end=shift(latest,-14*offset)}
@@ -185,7 +185,7 @@ function draw(){
  for(const s of ss){
  const a=anchor(cell,"","#"+encodeURIComponent(s.key));a.className="ser-slot";a.dataset.key=s.key;
  make("span",DEPTS[s.dept]?.[0]||s.items[0]?.title||"Specialty",a);
- make("small",state(s),a);if(usable(s))a.classList.add("ser-ready");
+ make("small",s.items.length ? s.items.length+" edition"+(s.items.length===1?"":"s")+" · "+(s.items.filter(r=>safePath(r.w)).length)+" text · "+s.items.filter(r=>safePath(r.p)||safePath(r.b)).length+" audio" : state(s),a);if(usable(s))a.classList.add("ser-ready");
  a.addEventListener("click",e=>{e.preventDefault();history.replaceState(null,"",a.hash);detail(s,true)});
  }
  }
