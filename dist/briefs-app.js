@@ -209,7 +209,7 @@ function openBriefReader(event, readLink, written) {
   document.querySelectorAll('[aria-controls="brief-reader"]').forEach(link => link.setAttribute("aria-expanded", String(link === readLink)));
   reader.setAttribute("aria-busy", "true");
   status.hidden = false;
-  status.textContent = "Loading today’s brief…";
+  status.textContent = "Loading written brief…";
   reader.scrollIntoView({ behavior: "smooth", block: "start" });
   fetch(resolveContentUrl(written.file), { cache: "no-cache" })
     .then(response => {
