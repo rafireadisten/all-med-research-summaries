@@ -707,5 +707,89 @@ export const regionalScenery = [
       "href": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     "alt": "Carmel Dunes"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Spring_Morning_in_the_Heart_of_the_City_MET_DT5572.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Spring_Morning_in_the_Heart_of_the_City_MET_DT5572.jpg",
+    "title": "Spring Morning in the Heart of the City",
+    "credit": "Childe Hassam, 1890 (reworked 1895–99) · Metropolitan Museum of Art",
+    "source": "https://commons.wikimedia.org/wiki/File:Spring_Morning_in_the_Heart_of_the_City_MET_DT5572.jpg",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Spring Morning in the Heart of the City"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Winter_in_Union_Square_MET_DT5571.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Winter_in_Union_Square_MET_DT5571.jpg",
+    "title": "Winter in Union Square",
+    "credit": "Childe Hassam, 1889–90 · Metropolitan Museum of Art",
+    "source": "https://commons.wikimedia.org/wiki/File:Winter_in_Union_Square_MET_DT5571.jpg",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Winter in Union Square"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Childe_Hassam_-_Spring_in_Central_Park_(1908).jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Childe_Hassam_-_Spring_in_Central_Park_(1908).jpg",
+    "title": "Spring in Central Park",
+    "credit": "Childe Hassam, 1908",
+    "source": "https://commons.wikimedia.org/wiki/File:Childe_Hassam_-_Spring_in_Central_Park_(1908).jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Spring in Central Park"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_-_Cotton_Merchants_in_New_Orleans.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_-_Cotton_Merchants_in_New_Orleans.jpg",
+    "title": "Cotton Merchants in New Orleans",
+    "credit": "Edgar Degas, 1873",
+    "source": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Cotton_Merchants_in_New_Orleans.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Cotton Merchants in New Orleans"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Rusling_Meeker_-_Bayou_Teche%2C_Louisiana_-_15-2008_-_Saint_Louis_Art_Museum.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Rusling_Meeker_-_Bayou_Teche%2C_Louisiana_-_15-2008_-_Saint_Louis_Art_Museum.jpg",
+    "title": "Bayou Teche, Louisiana",
+    "credit": "Joseph Rusling Meeker · Saint Louis Art Museum",
+    "source": "https://commons.wikimedia.org/wiki/File:Joseph_Rusling_Meeker_-_Bayou_Teche%2C_Louisiana_-_15-2008_-_Saint_Louis_Art_Museum.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Bayou Teche, Louisiana"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Louisiana_Bayou_by_Alexander_John_Drysdale%2C_oil_wash_on_paper.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Louisiana_Bayou_by_Alexander_John_Drysdale%2C_oil_wash_on_paper.jpg",
+    "title": "Louisiana Bayou",
+    "credit": "Alexander John Drysdale · Oil wash on paper",
+    "source": "https://commons.wikimedia.org/wiki/File:Louisiana_Bayou_by_Alexander_John_Drysdale%2C_oil_wash_on_paper.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Louisiana Bayou"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/'Bayou_Teche'_by_Joseph_Rusling_Meeker%2C_1874.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/'Bayou_Teche'_by_Joseph_Rusling_Meeker%2C_1874.jpg",
+    "title": "Bayou Teche, 1874",
+    "credit": "Joseph Rusling Meeker · Johnson Collection",
+    "source": "https://commons.wikimedia.org/wiki/File:'Bayou_Teche'_by_Joseph_Rusling_Meeker%2C_1874.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Bayou Teche, 1874"
   }
 ];
