@@ -145,3 +145,109 @@ if (menuButton && siteMenu) {
   });
 }
 
+
+/* Shared font controls for embedded text reviews. */
+(() => {
+  const key = "am-reader-font-size";
+  const clamp = n => Math.max(12, Math.min(32, Math.round(Number(n) || 16)));
+  let size = 16;
+  try { size = clamp(localStorage.getItem(key)); } catch {}
+  const controls = new Map();
+  let sequence = 0;
+  function apply(frame) {
+    try {
+      const doc = frame.contentDocument;
+      if (!doc || !doc.body || !doc.body.querySelector("pre")) return;
+      const root = doc.documentElement;
+      root.style.setProperty("font-size", size + "px", "important");
+      doc.body.style.setProperty("font-size", size + "px", "important");
+      doc.body.querySelectorAll("pre").forEach(pre => {
+        pre.style.setProperty("font-size", "inherit", "important");
+        pre.style.whiteSpace = "pre-wrap";
+        pre.style.overflowWrap = "anywhere";
+        pre.style.maxWidth = "100%";
+      });
+    } catch { /* Cross-origin frames cannot be styled. */ }
+  }
+  function change(value) {
+    size = clamp(value);
+    try { localStorage.setItem(key, String(size)); } catch {}
+    for (const [frame, control] of controls) {
+      control.range.value = String(size);
+      control.output.textContent = size + " px";
+      apply(frame);
+    }
+  }
+  function mount(frame) {
+    if (controls.has(frame)) return;
+    const title = frame.title || "";
+    const src = frame.getAttribute("src") || "";
+    if (!frame.matches("#brief-reader-frame, [data-review-reader]") &&
+        !/brief|review|written|reading/i.test(title) &&
+        !/\.txt(?:[?#]|$)/i.test(src)) return;
+    const wrapper = document.createElement("div");
+    wrapper.className = "am-reader-font";
+    wrapper.style.cssText = "margin:0.5rem 0;color:inherit;font:inherit";
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.textContent = "Font adjustment";
+    toggle.style.cssText = "background:none;border:0;color:inherit;text-decoration:underline;padding:0.4rem 0;font:inherit;cursor:pointer";
+    const panel = document.createElement("div");
+    panel.id = "am-font-panel-" + (++sequence);
+    panel.hidden = true;
+    panel.style.cssText = "margin:0.5rem 0;padding:0.75rem;border:1px solid currentColor";
+    toggle.setAttribute("aria-controls", panel.id);
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.addEventListener("click", () => {
+      panel.hidden = !panel.hidden;
+      toggle.setAttribute("aria-expanded", String(!panel.hidden));
+    });
+    const label = document.createElement("label");
+    label.textContent = "Font size ";
+    const range = document.createElement("input");
+    range.type = "range"; range.min = "12"; range.max = "32"; range.step = "1";
+    range.value = String(size);
+    range.style.cssText = "width:min(100%, 16rem);vertical-align:middle";
+    const output = document.createElement("output");
+    output.textContent = size + " px";
+    output.setAttribute("aria-live", "polite");
+    label.append(range, " ", output);
+    range.addEventListener("input", () => change(range.value));
+    const buttons = document.createElement("div");
+    buttons.style.cssText = "display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.5rem";
+    for (const [name, accessible, action] of [
+      ["A−", "Decrease font size", () => change(size - 1)],
+      ["A+", "Increase font size", () => change(size + 1)],
+      ["Reset", "Reset font size", () => change(16)]
+    ]) {
+      const button = document.createElement("button");
+      button.type = "button"; button.textContent = name;
+      button.setAttribute("aria-label", accessible);
+      button.style.cssText = "font:inherit;color:inherit;background:transparent;border:1px solid currentColor;padding:0.35rem 0.7rem;cursor:pointer";
+      button.addEventListener("click", action);
+      buttons.append(button);
+    }
+    panel.append(label, buttons);
+    wrapper.append(toggle, panel);
+    frame.before(wrapper);
+    const onLoad = () => apply(frame);
+    controls.set(frame, {range, output, wrapper, onLoad});
+    frame.addEventListener("load", onLoad);
+    apply(frame);
+  }
+  function scan() {
+    for (const [frame, control] of controls) {
+      if (!frame.isConnected) {
+        frame.removeEventListener("load", control.onLoad);
+        control.wrapper.remove();
+        controls.delete(frame);
+      }
+    }
+    document.querySelectorAll("iframe").forEach(mount);
+  }
+  scan();
+  new MutationObserver(scan).observe(document.body, {
+    childList: true, subtree: true, attributes: true,
+    attributeFilter: ["src", "title", "data-review-reader"]
+  });
+})();
