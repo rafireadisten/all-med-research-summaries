@@ -131,10 +131,12 @@ def main():
     parser.add_argument("--plan", action="store_true")
     parser.add_argument("--smoke", action="store_true")
     args = parser.parse_args()
-    index_path = args.dist / "audio" / "index.json"
-    index = json.loads(index_path.read_text(encoding="utf-8"))
+    audio = args.dist / "audio"
+    index_path = audio / "in-depth-index.json"
+    index = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {}
+    existing = json.loads((audio / "index.json").read_text(encoding="utf-8")) | index
     today = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
-    jobs = list(plan(args.dist, index, today))
+    jobs = list(plan(args.dist, existing, today))
     if args.plan:
         import os
         output = os.getenv("GITHUB_OUTPUT")

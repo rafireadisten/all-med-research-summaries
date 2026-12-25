@@ -31,7 +31,13 @@ for (const brief of published) cpSync(path.join(sourceDir, brief.file), path.joi
 writeFileSync(path.join(releaseDir, "briefs.js"), `window.BRIEFS = ${JSON.stringify(published, null, 2)};\n`);
 
 const audioIndexPath = path.join(releaseDir, "audio", "index.json");
-const recorded = JSON.parse(readFileSync(audioIndexPath, "utf8"));
+const chapterAudioPath = path.join(releaseDir, "audio", "in-depth-index.json");
+const chapterAudio = existsSync(chapterAudioPath) ? JSON.parse(readFileSync(chapterAudioPath, "utf8")) : {};
+const recorded = {
+  ...JSON.parse(readFileSync(audioIndexPath, "utf8")),
+  ...Object.fromEntries(Object.entries(chapterAudio).filter(([id]) => /^in-depth-\d{4}-\d{2}-\d{2}$/.test(id))),
+};
+if (existsSync(chapterAudioPath)) unlinkSync(chapterAudioPath);
 const writtenIds = new Set(published.map(brief => brief.id));
 const releaseAudio = Object.fromEntries(Object.entries(recorded).flatMap(([id, item]) => {
   const chapterDate = id.match(/^in-depth-(\d{4}-\d{2}-\d{2})$/)?.[1];
