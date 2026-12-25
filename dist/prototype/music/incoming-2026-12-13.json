@@ -12,5 +12,19 @@
     "sha256": "29b8ced165ef8fe001977e2f7dc4072011491a05932319bbbcb3354a1577561a",
     "gitBlobSha": "d883b845650c08698df7c3c0af4e600d07073d87",
     "version": null
+  },
+  {
+    "id": "AM-023",
+    "title": "Nineties on the Roadway",
+    "originalTitle": "Ninetiesontheroadway",
+    "originalFilename": "Ninetiesontheroadway.mp3",
+    "group": "Pop Instrumental",
+    "file": "./music/media/pop-instrumental/am-023-nineties-on-the-roadway.mp3",
+    "duration": 180.035917,
+    "source": "Imported MP3",
+    "style": "User-supplied recording",
+    "sha256": "485d7f9f01aa8625b37abc45463c04a05355a73c083e5190749ceb262741daa8",
+    "gitBlobSha": "ee48d8b03be860d297484747d7a652aaa0cf2b93",
+    "version": null
   }
 ]
