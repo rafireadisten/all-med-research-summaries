@@ -26,5 +26,19 @@
     "sha256": "485d7f9f01aa8625b37abc45463c04a05355a73c083e5190749ceb262741daa8",
     "gitBlobSha": "ee48d8b03be860d297484747d7a652aaa0cf2b93",
     "version": null
+  },
+  {
+    "id": "AM-024",
+    "title": "Mexican Indie Electronica",
+    "originalTitle": "Mexicanindielectronica",
+    "originalFilename": "Mexicanindielectronica.mp3",
+    "group": "Mexican Indie Electronica",
+    "file": "./music/media/mexican-indie-electronica/am-024-mexican-indie-electronica.mp3",
+    "duration": 150.961625,
+    "source": "Imported MP3",
+    "style": "User-supplied recording",
+    "sha256": "a7e7acbaa3fa93ed4c65626d0df5a8a991b5fedaad9e3ce83c0d94eccc812eb3",
+    "gitBlobSha": "cd4987c2501b232eac0ebc9755754a763aa5a4dc",
+    "version": null
   }
 ]
