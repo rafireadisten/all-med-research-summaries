@@ -1,4 +1,20 @@
 {
+  "in-depth-2026-12-24": {
+    "file": "audio/in-depth-2026-12-24-63d461349d68f989.mp3",
+    "date": "2026-12-24",
+    "type": "In-Depth",
+    "title": "Atrial fibrillation and stable coronary disease in older adults: when one antithrombotic is enough",
+    "source_sha256": "aadef5b60c4afb8dbc531b553281a0c37d99f5e155e08eea825b4d15aea5df03",
+    "audio_sha256": "63d461349d68f98994a4d957fc992aac3353fadf9a968b9e8c87b3fa28fd3b5e",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-24",
+      "reviewer": "AI source reviewer; no independent clinical review"
+    }
+  },
   "2026-12-08": {
     "file": "audio/2026-12-08-abe0986220c67e7b.mp3",
     "fingerprint": "abe0986220c67e7bd082aeecb6a60ef7ca852af43f0129a9cb08a7cd94075537",

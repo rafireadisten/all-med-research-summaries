@@ -34,6 +34,22 @@ const audioIndexPath = path.join(releaseDir, "audio", "index.json");
 const recorded = JSON.parse(readFileSync(audioIndexPath, "utf8"));
 const writtenIds = new Set(published.map(brief => brief.id));
 const releaseAudio = Object.fromEntries(Object.entries(recorded).flatMap(([id, item]) => {
+  const chapterDate = id.match(/^in-depth-(\d{4}-\d{2}-\d{2})$/)?.[1];
+  if (chapterDate) {
+    const scriptPath = path.join(releaseDir, "in-depth", chapterDate + "-narration.txt");
+    const chapterPath = path.join(releaseDir, "in-depth", chapterDate + ".html");
+    if (item.date !== chapterDate || item.type !== "In-Depth" ||
+        item.publication_status !== "approved" || !generatedPath.test(item.file) ||
+        !item.file.startsWith("audio/" + id + "-") ||
+        !existsSync(scriptPath) || !existsSync(chapterPath)) return [];
+    const asset = path.join(releaseDir, item.file);
+    if (!existsSync(asset)) return [];
+    const hash = bytes => createHash("sha256").update(bytes).digest("hex");
+    const script = readFileSync(scriptPath);
+    if (hash(script) !== item.source_sha256 || hash(readFileSync(asset)) !== item.audio_sha256 ||
+        !/^Publication approval: AUTO-APPROVED\s*$/m.test(script.toString("utf8"))) return [];
+    return [[id, item]];
+  }
   const source = sourceBriefs.get(id);
   if (!source || item.source_sha256 !== source.hash || !generatedPath.test(item.file)
       || !existsSync(path.join(releaseDir, item.file))) return [];
@@ -64,6 +80,23 @@ for (const name of readdirSync(path.join(releaseDir, "audio"))) {
   if (generatedPath.test(file) && !releasedPaths.has(file)) unlinkSync(path.join(releaseDir, file));
 }
 writeFileSync(audioIndexPath, JSON.stringify(releaseAudio, null, 2) + "\n");
+
+const chapterIndexPath = path.join(releaseDir, "in-depth", "index.html");
+for (const item of Object.values(releaseAudio).filter(item => item.type === "In-Depth")) {
+  const chapter = path.join(releaseDir, "in-depth", item.date + ".html");
+  const media = "../" + item.file;
+  const html = readFileSync(chapter, "utf8");
+  const player = '<section id="narration" aria-label="In-Depth narration">' +
+    '<audio controls preload="none" aria-label="In-Depth narration" src="' + media + '"></audio>' +
+    '<p><a download href="' + media + '">Download narration (MP3)</a></p></section>';
+  writeFileSync(chapter, html.replace(/ · (?:GPT-narrated MP3 not available|Narration pending)/i, "")
+    .replace("</header>", player + "</header>"));
+  const index = readFileSync(chapterIndexPath, "utf8");
+  const row = new RegExp('(<li class="chapter" id="' + item.date + '">[^]*?)(</li>)');
+  writeFileSync(chapterIndexPath, index.replace(row, (_, before, close) =>
+    before + ' · <a href="' + item.date + '.html#narration">Listen</a> · <a download href="' +
+    media + '">MP3</a>' + close));
+}
 
 // Version the filtered index so caches cannot serve the unchecked archive list.
 const index = readFileSync(path.join(releaseDir, "briefs.js"));

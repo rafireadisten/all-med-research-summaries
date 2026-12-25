@@ -30,8 +30,13 @@ export function recentModel(briefs,primary,backup,chapters,day) {
  }).sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title)||a.id.localeCompare(b.id));
  const daily=rows.filter(r=>r.isDaily&&inWindow(r.date,day,3)&&(r.p||r.b));
  const specialty=rows.filter(r=>r.specialty&&inWindow(r.date,day,3)&&(r.p||r.b));
- const feed=rows.filter(r=>inWindow(r.date,day,7)&&!/^monthly-/i.test(r.id));
- for(const c of chapters)if(inWindow(c.date,day,7))feed.push({id:"chapter-"+c.date,date:c.date,type:"In-Depth",title:c.title,chapter:c.url});
+ const chapterDates=new Set(chapters.map(chapter=>chapter.date));
+ const feed=rows.filter(r=>inWindow(r.date,day,7)&&!/^monthly-/i.test(r.id)&&
+  !(r.id==="in-depth-"+r.date&&chapterDates.has(r.date)));
+ for(const c of chapters)if(inWindow(c.date,day,7)) {
+  const id="in-depth-"+c.date;
+  feed.push({id,date:c.date,type:"In-Depth",title:c.title,chapter:c.url,p:audio(primary[id]),b:audio(backup[id])});
+ }
  feed.sort((a,b)=>b.date.localeCompare(a.date)||a.type.localeCompare(b.type)||a.title.localeCompare(b.title));
  return {daily,specialty,feed};
 }
@@ -112,7 +117,7 @@ function boot(){
   const primary=p&&typeof p==="object"?p:{},backup=b&&typeof b==="object"?b:{};
   const briefs=Array.isArray(window.BRIEFS)?window.BRIEFS:[];
   if(!Array.isArray(window.BRIEFS))notes.push("briefs.js");
-  const chapters=Array.from(ch?.querySelectorAll("li.chapter a")||[]).flatMap(a=>{const date=a.closest("li").id,href=a.getAttribute("href");return ISO.test(date)&&href?[{date,title:a.textContent,url:new URL(href,new URL("in-depth/index.html",root)).href}]:[]});
+  const chapters=Array.from(ch?.querySelectorAll("li.chapter a:first-of-type")||[]).flatMap(a=>{const date=a.closest("li").id,href=a.getAttribute("href");return ISO.test(date)&&href?[{date,title:a.textContent,url:new URL(href,new URL("in-depth/index.html",root)).href}]:[]});
   const monthly=Array.from(mo?.querySelectorAll("main section a")||[]).flatMap(a=>{const href=a.getAttribute("href")||"",month=href.match(/^monthly\/(\d{4}-\d{2})\/(?:index\.html)?$/)?.[1];return month?[{id:"monthly-"+month,title:a.textContent,url:new URL(href,root).href}]:[]}).sort((a,b)=>b.id.localeCompare(a.id));
   const model=recentModel(briefs,primary,backup,chapters,day);
   queue($("recent-daily"),model.daily,"Recent daily brief playlist");
