@@ -454,5 +454,170 @@ export const regionalScenery = [
       "href": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "alt": "Bayswater Point State Park, Far Rockaway NY"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_Skyline_Panorama.jpg?width=1280",
+    "title": "Boston · Charles River skyline panorama",
+    "credit": "Juneau Wang, 2013",
+    "source": "https://commons.wikimedia.org/wiki/File:Boston_Skyline_Panorama.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Boston · Charles River skyline panorama"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_Public_Garden_panorama.jpg?width=1280",
+    "title": "Boston · Public Garden panorama",
+    "credit": "Rick Harris, 2006",
+    "source": "https://commons.wikimedia.org/wiki/File:Boston_Public_Garden_panorama.jpg",
+    "license": {
+      "label": "CC BY-SA 2.0",
+      "href": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "alt": "Boston · Public Garden panorama"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_Public_Garden_lagoon_and_Back_Bay_skyline%2C_Boston%2C_Massachusetts.jpg?width=1280",
+    "title": "Boston · Public Garden lagoon and Back Bay",
+    "credit": "Christian David, 2026",
+    "source": "https://commons.wikimedia.org/wiki/File:Boston_Public_Garden_lagoon_and_Back_Bay_skyline%2C_Boston%2C_Massachusetts.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Boston · Public Garden lagoon and Back Bay"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Acorn_Street%2C_Beacon_Hill%2C_Boston.jpg?width=1280",
+    "title": "Boston · Acorn Street, Beacon Hill",
+    "credit": "R Boed, 2019",
+    "source": "https://commons.wikimedia.org/wiki/File:Acorn_Street%2C_Beacon_Hill%2C_Boston.jpg",
+    "license": {
+      "label": "CC BY 2.0",
+      "href": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "alt": "Boston · Acorn Street, Beacon Hill"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Beacon_Hill_Boston_(49281584446).jpg?width=1280",
+    "title": "Boston · Historic Beacon Hill",
+    "credit": "Mobilus In Mobili, 2019",
+    "source": "https://commons.wikimedia.org/wiki/File:Beacon_Hill_Boston_(49281584446).jpg",
+    "license": {
+      "label": "CC BY-SA 2.0",
+      "href": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "alt": "Boston · Historic Beacon Hill"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston_skyline_panorama_from_the_Esplanade_near_BU%2C_March_2012.jpg?width=1280",
+    "title": "Boston · Skyline from the Esplanade",
+    "credit": "Pi.1415926535, 2012",
+    "source": "https://commons.wikimedia.org/wiki/File:Boston_skyline_panorama_from_the_Esplanade_near_BU%2C_March_2012.jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "alt": "Boston · Skyline from the Esplanade"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Los_Angeles_from_Griffith_Observatory_2025-03-18_pano_02.jpg?width=1280",
+    "title": "Los Angeles · Griffith Observatory panorama",
+    "credit": "Joe Mabel, 2025",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_from_Griffith_Observatory_2025-03-18_pano_02.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Los Angeles · Griffith Observatory panorama"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Los_Angeles_skyline_from_Griffith_Observatory.jpg?width=1280",
+    "title": "Los Angeles · Skyline from Griffith Observatory",
+    "credit": "Prymden, 2025",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_skyline_from_Griffith_Observatory.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Los Angeles · Skyline from Griffith Observatory"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Venice_Beach_at_sunset.jpg?width=1280",
+    "title": "Venice Beach · Sunset and palms",
+    "credit": "Bob Kupbens, 2018",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice_Beach_at_sunset.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Venice Beach · Sunset and palms"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Venice_Beach%2C_Los_Angeles%2C_CA_11.JPG?width=1280",
+    "title": "Venice Beach · Pacific sunset",
+    "credit": "Blake Everett, 2014",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice_Beach%2C_Los_Angeles%2C_CA_11.JPG",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Venice Beach · Pacific sunset"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG?width=1280",
+    "title": "Venice Beach · Coastline",
+    "credit": "Blake Everett, 2014",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice_Beach%2C_Los_Angeles%2C_CA_08.JPG",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Venice Beach · Coastline"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_at_Venice_Beach.jpg?width=1280",
+    "title": "Venice Beach · Evening landscape",
+    "credit": "Dancorona21, 2014",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Venice_Beach.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Venice Beach · Evening landscape"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Venice_beach_la_sunset.jpg?width=1280",
+    "title": "Venice Beach · Sunset panorama",
+    "credit": "Lorzusa97, 2016",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice_beach_la_sunset.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Venice Beach · Sunset panorama"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Venice_canals_sunset.JPG?width=1280",
+    "title": "Venice · Canals at sunset",
+    "credit": "Satyajitc, 2014",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice_canals_sunset.JPG",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "alt": "Venice · Canals at sunset"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Venice_Beach%2C_Los_Angeles%2C_CA_14.JPG?width=1280",
+    "title": "Venice Beach · Pacific sunset, alternative view",
+    "credit": "Blake Everett, 2014",
+    "source": "https://commons.wikimedia.org/wiki/File:Venice_Beach%2C_Los_Angeles%2C_CA_14.JPG",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Venice Beach · Pacific sunset, alternative view"
   }
 ];
