@@ -1,0 +1,113 @@
+{
+  "edition_date": "2026-12-25",
+  "actual_review_date_eastern": "2026-12-25",
+  "verification": "V1 AI source review; no independent clinician review",
+  "publication_status": "AUTO-APPROVED; public deployment verification pending",
+  "audio_generated": false,
+  "audio_eligibility": "No December 25 tracks selected; existing Kokoro two-per-week rotation starts 2026-12-28",
+  "entries": [
+    {
+      "edition_id": "departmental-2026-12-25-vascular-surgery",
+      "written_path": "dist/briefs/departmental-2026-12-25-vascular-surgery.txt",
+      "narration_path": "dist/briefs/departmental-2026-12-25-vascular-surgery-narration.txt",
+      "written_sha256": "f1858b47379c4a4efff476e846611b78991a3b18bcf59d0dfe4100c5966de0d5",
+      "narration_sha256": "ef678ec5fcceee6d422f73a8428e63c35feb8808dc2a972fac4bf169dcfb8d70",
+      "total_words": 5049,
+      "spoken_words": 2316,
+      "embedded_matches_standalone": true,
+      "archive_scope": "108 public main-indexed written paths successfully retrieved and searched by DOI/PMID/title/trial names; no selected-study matches; unindexed and inaccessible holdings excluded.",
+      "included": [
+        {
+          "pmid": "43216953",
+          "doi": "10.1177/15266028261510339",
+          "level": "V1"
+        },
+        {
+          "pmid": "43159105",
+          "doi": "10.1001/jamasurg.2026.5839",
+          "level": "V1"
+        },
+        {
+          "pmid": "43152936",
+          "doi": "10.1007/s40257-026-01106-2",
+          "level": "V1"
+        },
+        {
+          "pmid": "42977067",
+          "doi": "10.1016/j.ejvs.2026.10.041",
+          "level": "V1"
+        }
+      ],
+      "excluded_duplicates": [
+        {
+          "trial": "SIRONA three-year",
+          "prior": "2026-12-25 Daily"
+        },
+        {
+          "trial": "Maximus arch",
+          "prior": "2026-12-21 Daily"
+        }
+      ]
+    },
+    {
+      "edition_id": "departmental-2026-12-25-general-trauma-surgery",
+      "written_path": "dist/briefs/departmental-2026-12-25-general-trauma-surgery.txt",
+      "narration_path": "dist/briefs/departmental-2026-12-25-general-trauma-surgery-narration.txt",
+      "written_sha256": "09f3c79edbb18e4ff83ee8da90c55364a7837b4a86d9e930cd28b4890c56e7d8",
+      "narration_sha256": "c72852cd5ddd64df7eaf30a29b47eccc262d4dc96f8eb024baf9240acae5ef94",
+      "total_words": 6037,
+      "spoken_words": 2211,
+      "embedded_matches_standalone": true,
+      "archive_scope": "109 unique combined indexed daily/monthly/specialty/In-Depth texts, including narration/script holdings; checked exact DOI/PMID/title strings; unindexed holdings excluded.",
+      "included": [
+        {
+          "pmid": "43188990",
+          "doi": "10.1111/trf.70501",
+          "access": "publisher full-text methods/tables and original abstract",
+          "level": "V1"
+        },
+        {
+          "pmid": "43038681",
+          "doi": "10.1016/j.surg.2026.110772",
+          "access": "original abstract",
+          "level": "V1"
+        },
+        {
+          "pmid": "43145570",
+          "doi": "10.1097/XCS.0000000000002321",
+          "access": "original abstract",
+          "level": "V1"
+        },
+        {
+          "pmid": "43130814",
+          "doi": "10.1007/s10029-026-03890-6",
+          "access": "original abstract and PMC publisher manuscript methods/results/Table 2",
+          "level": "V1"
+        }
+      ],
+      "excluded": [
+        {
+          "pmid": "43216998",
+          "doi": "10.1111/ans.71128",
+          "reason": "Missing exact readmission follow-up horizon, denominators, precision, harms; replaced rather than overclaim."
+        },
+        {
+          "pmid": "43065122",
+          "doi": "10.1111/anae.70462",
+          "reason": "duplicate Daily 2026-12-15"
+        },
+        {
+          "pmid": "43131446",
+          "doi": "10.1093/bjsopen/zrag164",
+          "reason": "duplicate Daily 2026-12-12"
+        }
+      ],
+      "source_notes": [
+        "Adamek Table 2 154 and 77 vs 124 and 2028; Table 1/4 inconsistent n=78, use table 2. Calculated Wilson CI 60.36–72.43% and 93.17–95.15%.",
+        "Anthony time adjusted ratio 1.09, adjusted 11.3 min; no causal interpretation",
+        "Liebowitz 563/29363; claims data 2017; 1yr survival conditional on hospital discharge",
+        "Korayem alternation nonconcealed; 285, 3/141 vs 13/144 burst abdomen; Table 2; 24-month estimates 1.4 vs10.4; HR .38; RR .24; longer closure 30 vs 15 min; SSI no statistically significant difference."
+      ]
+    }
+  ]
+}
