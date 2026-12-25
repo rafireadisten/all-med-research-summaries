@@ -1,4 +1,5 @@
 const DEPTS = {
+ podiatry:["Podiatry","Podiatric Medicine and Surgery"],
  gynecology:["Gynecology","Gynecology"], breast:["Breast Medicine / Surgery","Breast Medicine and Surgery"],
  general:["General Medicine","General medicine"], hospital:["Hospital / Acute Care","Hospital Medicine, Critical Care & Emergency Medicine"],
  cardiac:["Cardiovascular","Cardiology, Electrophysiology & Cardiovascular Surgery"],
@@ -10,6 +11,7 @@ const DEPTS = {
 };
 // The calendar groups scheduling slots; the archive lists the actual disciplines.
 const TRACKS = {
+ podiatry:"Podiatric Medicine and Surgery",
  gynecology:"Gynecology", "breast-medicine-surgery":"Breast Medicine and Surgery",
  "general-medicine":"General Medicine",
  "hospital-medicine":"Hospital and Acute Care",
@@ -63,7 +65,7 @@ function schedule(date){
  case 0:return w===5?[]:[w%2?"general":"oncology"];
  case 1:return ["hospital"];case 2:return ["cardiac"];
  case 3:return w===5?[]:[w%2?"neurovascular":"office-neurology",["gi","hpb","hpb","colorectal"][w-1]];
- case 4:return ["pulmonary"];case 5:return ["surgery"];case 6:return ["renal"];
+ case 4:return ["pulmonary"];case 5:return date>="2027-01-08" && [2,4].includes(w)?["surgery","podiatry"]:["surgery"];case 6:return ["renal"];
  default:return [];
  }
 }
@@ -71,6 +73,7 @@ function datesFor(end){return Array.from({length:14},(_,i)=>shift(end,i-13))}
 function classify(id, meta){
  const explicit=meta.map(x=>x.department_id).find(k=>Object.hasOwn(DEPTS,k));if(explicit)return explicit;
  const s=[id,...meta.flatMap(x=>[x.department_id,x.department,x.specialty,x.title])].filter(Boolean).join(" ").toLowerCase();
+ if(/podiatr/.test(s))return "podiatry";
  if(/breast[- ]medicine|breast[- ]surgery/.test(s))return "breast";
  if(/gynecology|gynaecology/.test(s))return "gynecology";
  if(/office[- ]neurology|movement neurology|neurodegenerative/.test(s))return "office-neurology";

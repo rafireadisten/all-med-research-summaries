@@ -328,6 +328,14 @@ The following machine-readable schedule is the canonical publication coverage ca
         "day": 5
       },
       {
+        "id": "podiatry",
+        "label": "Podiatric Medicine and Surgery",
+        "group": "podiatry",
+        "day": 5,
+        "ordinals": [2, 4],
+        "from": "2027-01-08"
+      },
+      {
         "id": "nephrology",
         "label": "Nephrology",
         "group": "renal",
@@ -340,7 +348,7 @@ The following machine-readable schedule is the canonical publication coverage ca
         "day": 6
       }
     ],
-    "notes": "First/third Wednesday cerebrovascular; second/fourth Wednesday office neurology. GI rotation uses ordinal Wednesdays. Fifth Sunday and fifth Wednesday have no mandatory base specialty editions. Audio-selected tracks may require an additional written edition on their weekday."
+    "notes": "First/third Wednesday cerebrovascular; second/fourth Wednesday office neurology. GI rotation uses ordinal Wednesdays. Fifth Sunday and fifth Wednesday have no mandatory base specialty editions. Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics)."
   },
   "inDepth": {
     "time": "05:00",
@@ -373,6 +381,10 @@ The following machine-readable schedule is the canonical publication coverage ca
 }
 ```
 <!-- END EDITORIAL SCHEDULE -->
+
+## Podiatry Departmental
+
+Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics). Use track_id and department_id podiatry, ID departmental-YYYY-MM-DD-podiatry. Select 3–5 qualifying studies from 90 days using the All Med Influence Score. Cross-check Friday vascular and surgical reviews for overlap. Report evidence gaps without padding. Target 15 minutes of Kokoro narration per approved edition.
 
 ## Controlling specialty audio update — December 25, 2026
 Kokoro CPU only: automatically narrate every current-day scheduled approved specialty when its matching validated text is available. No weekly cap or rotation-only extra editions. No retrospective synthesis, ElevenLabs or GPT fallback. Preserve existing audio, source matching and validation. This supersedes conflicting specialty audio instructions only.
