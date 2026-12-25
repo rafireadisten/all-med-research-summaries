@@ -76,6 +76,20 @@ function drawWeek(){narration.pause();narration.removeAttribute("src");narration
     button.textContent = track.label;
     button.addEventListener("click", () => select(index, true));
     row.append(button);
+    if (track.backup && track.backup !== track.primary) {
+      const backupLink = document.createElement("a");
+      backupLink.textContent = "Backup narration";
+      backupLink.href = track.backup;
+      backupLink.className = "am-backup-link";
+      backupLink.addEventListener("click", event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        select(index, false);
+        if (!usingBackup) { usingBackup = true; loadRecording(false); }
+        narration.play().catch(() => {});
+      });
+      row.append(document.createTextNode(" · "), backupLink);
+    }
     editions.append(row);
   });
   if (queue.length) {
