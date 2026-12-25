@@ -234,10 +234,32 @@ function renderTodayAudio(container, date) {
   const entry = recordingForDay(date);
   const written = briefs.find(brief => brief.type === "Daily brief" && brief.date === date);
   container.innerHTML = `<p><time datetime="${date}">${formatDate(date)}</time>
-    ${entry ? ` · <a href="${escapeHtml(resolveContentUrl(entry.file))}">Listen to today’s brief (MP3)</a>` : " · No recording yet"}</p>
+    ${entry ? ` · <a class="play-today-brief" href="${escapeHtml(resolveContentUrl(entry.file))}"${weekPlayer ? ' aria-controls="audio-week-player"' : ""}>Listen to today’s brief (MP3)</a>` : " · No recording yet"}</p>
     ${["offline-fallback-full-text", "offline-fallback-humanized"].includes(entry?.narration_mode) ? '<p>Backup narration · offline synthetic voice</p>' : ""}
     ${entry ? audioDraftDetails(entry) : ""}
     ${written ? `<p><a class="read-today-brief" href="${escapeHtml(resolveContentUrl(written.file))}" aria-controls="brief-reader" aria-expanded="false">Read today’s brief</a> · ${inDepthLink(written)}</p>` : ""}`;
+  container.querySelector(".play-today-brief")?.addEventListener("click", event => {
+    if (!weekDays || !weekPlayer || event.defaultPrevented ||
+        event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+    const todayButton = `[data-audio-day="${date}"]`;
+    if (!weekDays.querySelector(todayButton)) {
+      visibleAudioWeek = undefined;
+      renderAudioWeek(date);
+    }
+    if (!weekDays.querySelector(`${todayButton}[aria-pressed="true"]`) ||
+        !weekPlayer.querySelector("audio")) {
+      selectAudioDay(date);
+    }
+
+    const player = weekPlayer.querySelector("audio");
+    if (!player) return;
+    event.preventDefault();
+    player.play().catch(() => {
+      player.focus({ preventScroll: true });
+    });
+    player.scrollIntoView({ block: "center" });
+  });
   const readLink = container.querySelector(".read-today-brief");
   readLink?.addEventListener("click", event => openBriefReader(event, readLink, written));
 }
