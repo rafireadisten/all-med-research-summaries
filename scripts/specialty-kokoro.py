@@ -18,16 +18,11 @@ def policy(root):
     chunk=text.split("<!-- BEGIN EDITORIAL SCHEDULE -->")[1].split("<!-- END EDITORIAL SCHEDULE -->")[0]
     return json.loads(re.search(r"```json\s*([\s\S]+?)```",chunk)[1])
 def planned_ids(config, today):
-    audio=config["audio"]
-    start=date.fromisoformat(audio["start"])
-    assert audio["perWeek"]==2 and len(audio["rotation"])==len(set(audio["rotation"]))==12
-    if today < start:
-        return EXCEPTION if date(2026,12,24)<=today<=date(2026,12,27) else set()
-    delta=(today-start).days//7
-    selected={audio["rotation"][(delta*2+i)%12] for i in range(2)}
-    # Only the actual current Eastern date; never roll over unproduced dates.
-    due={t["id"] for t in config["departmentals"]["tracks"] if t["day"]==(today.weekday()+1)%7}
-    return {f"departmental-{today.isoformat()}-{track}" for track in selected & due}
+    # Owner authorized all current-day approved specialties, Kokoro only.
+    return {f"departmental-{today.isoformat()}-{t['id']}" for t in config["departmentals"]["tracks"]
+            if t["day"] == (today.weekday()+1)%7
+            and today.isoformat() >= t.get("from", "0001-01-01")
+            and (not t.get("ordinals") or (today.day+6)//7 in t["ordinals"])}
 def get_rows(root):
     js="const fs=require('fs'),vm=require('vm');const c={window:{}};vm.runInNewContext(fs.readFileSync('dist/briefs.js','utf8'),c,{timeout:1000});console.log(JSON.stringify(c.window.BRIEFS));"
     return json.loads(subprocess.check_output(["node","-e",js], cwd=root))
@@ -55,13 +50,10 @@ def plan(root,today):
     config=policy(root); allowed=planned_ids(config,today)
     audio=root/"dist/audio"
     current=read_json(audio/"index.json")|read_json(audio/"backup-index.json")|read_json(audio/"specialty-kokoro-index.json")
-    monday=today-timedelta(days=today.weekday())
-    counted={i for i in current if (m:=PATTERN.fullmatch(i)) and monday<=date.fromisoformat(m[1])<=monday+timedelta(days=6)}
     jobs=[]
     for row in get_rows(root):
         ident=row.get("id")
         if ident not in allowed or ident in current or ident in {j[0]["id"] for j in jobs}: continue
-        if len(counted|{j[0]["id"] for j in jobs})>=2: break
         try: data=input_data(root,row)
         except (ValueError,OSError) as exc:
             print(f"Held {ident}: {exc}"); continue
