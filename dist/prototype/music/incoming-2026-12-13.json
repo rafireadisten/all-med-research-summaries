@@ -40,5 +40,19 @@
     "sha256": "a7e7acbaa3fa93ed4c65626d0df5a8a991b5fedaad9e3ce83c0d94eccc812eb3",
     "gitBlobSha": "cd4987c2501b232eac0ebc9755754a763aa5a4dc",
     "version": null
+  },
+  {
+    "id": "AM-025",
+    "title": "Variance in Ciudad",
+    "originalTitle": "Varianceinciudad",
+    "originalFilename": "Varianceinciudad.mp3",
+    "group": "Mexican Indie Electronica",
+    "file": "./music/media/mexican-indie-electronica/am-025-variance-in-ciudad.mp3",
+    "duration": 180.035917,
+    "source": "Imported MP3",
+    "style": "User-supplied recording",
+    "sha256": "28d461bc98af85e275b41192ac6e5daca636467fe9a031ee66ade2eca6c760a1",
+    "gitBlobSha": "c575f0436c559c29a686aeb345c898d6e44428a8",
+    "version": null
   }
 ]
