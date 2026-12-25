@@ -983,5 +983,173 @@ export const regionalScenery = [
       "href": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     "alt": "Lalbagh Fort, Dhaka"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Leon_Viorescu_-_Peisaj_bucure%C5%9Ftean.jpg",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Leon_Viorescu_-_Peisaj_bucure%C5%9Ftean.jpg",
+    "title": "Bucharest Cityscape",
+    "credit": "Leon Viorescu, 1927",
+    "source": "https://commons.wikimedia.org/wiki/File:Leon_Viorescu_-_Peisaj_bucure%C5%9Ftean.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Bucharest Cityscape"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucuresti_panoramic_c1850.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Bucuresti_panoramic_c1850.jpg",
+    "title": "Bucharest, circa 1850",
+    "credit": "Unknown artist · Archiv Deutschland und die Welt",
+    "source": "https://commons.wikimedia.org/wiki/File:Bucuresti_panoramic_c1850.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Bucharest, circa 1850"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Sathmari_-_The_City_of_Bucharest.png?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Sathmari_-_The_City_of_Bucharest.png",
+    "title": "The City of Bucharest",
+    "credit": "Carol Szathmari · Illustrated London News, 1 April 1865",
+    "source": "https://commons.wikimedia.org/wiki/File:Sathmari_-_The_City_of_Bucharest.png",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "The City of Bucharest"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/BucharestSkyline.png",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/BucharestSkyline.png",
+    "title": "Bucharest · Floreasca-Pipera panorama",
+    "credit": "Octav208, 2022",
+    "source": "https://commons.wikimedia.org/wiki/File:BucharestSkyline.png",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Bucharest · Floreasca-Pipera panorama"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/40-42_Calea_Victoriei%2C_Bucharest_(01).jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/40-42_Calea_Victoriei%2C_Bucharest_(01).jpg",
+    "title": "Bucharest · Calea Victoriei architecture",
+    "credit": "Neoclassicism Enthusiast, 2023",
+    "source": "https://commons.wikimedia.org/wiki/File:40-42_Calea_Victoriei%2C_Bucharest_(01).jpg",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Bucharest · Calea Victoriei architecture"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins_of_the_Nawab_Baree_Dacca.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins_of_the_Nawab_Baree_Dacca.jpg",
+    "title": "Ruins of the Nawab Bari, Dhaka",
+    "credit": "Frederick William Alexander de Fabeck, 1863 · Victoria and Albert Museum",
+    "source": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_Nawab_Baree_Dacca.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Ruins of the Nawab Bari, Dhaka"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Cityscape_of_Dhaka.PANO.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Cityscape_of_Dhaka.PANO.jpg",
+    "title": "Dhaka · Balughat panorama",
+    "credit": "ComradePS2, 2026",
+    "source": "https://commons.wikimedia.org/wiki/File:Cityscape_of_Dhaka.PANO.jpg",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Dhaka · Balughat panorama"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Dhaka_14th_March_(32624769393).jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Dhaka_14th_March_(32624769393).jpg",
+    "title": "Dhaka · Paltan–Segunbagicha skyline",
+    "credit": "ASaber91, 2017",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhaka_14th_March_(32624769393).jpg",
+    "license": {
+      "label": "CC BY 2.0",
+      "href": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "alt": "Dhaka · Paltan–Segunbagicha skyline"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/City_Nightscape.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/City_Nightscape.jpg",
+    "title": "Dhaka at night",
+    "credit": "Shirin Kona, 2016",
+    "source": "https://commons.wikimedia.org/wiki/File:City_Nightscape.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Dhaka at night"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Cityscape_of_Dhaka_City.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Cityscape_of_Dhaka_City.jpg",
+    "title": "Central Dhaka cityscape",
+    "credit": "S.M.M.Musabbir Uddin, 2026",
+    "source": "https://commons.wikimedia.org/wiki/File:Cityscape_of_Dhaka_City.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Central Dhaka cityscape"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Auguste_Renoir%2C_Pont_Neuf%2C_Paris%2C_1872%2C_NGA_52202.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Auguste_Renoir%2C_Pont_Neuf%2C_Paris%2C_1872%2C_NGA_52202.jpg",
+    "title": "Pont Neuf, Paris",
+    "credit": "Auguste Renoir, 1872 · National Gallery of Art",
+    "source": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir%2C_Pont_Neuf%2C_Paris%2C_1872%2C_NGA_52202.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Pont Neuf, Paris"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille_Pissarro%2C_Boulevard_des_Italiens%2C_Morning%2C_Sunlight%2C_1897%2C_NGA_46673.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille_Pissarro%2C_Boulevard_des_Italiens%2C_Morning%2C_Sunlight%2C_1897%2C_NGA_46673.jpg",
+    "title": "Boulevard des Italiens, Morning, Sunlight",
+    "credit": "Camille Pissarro, 1897 · National Gallery of Art",
+    "source": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro%2C_Boulevard_des_Italiens%2C_Morning%2C_Sunlight%2C_1897%2C_NGA_46673.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Boulevard des Italiens, Morning, Sunlight"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Meryon%2C_Pont-Neuf%2C_Paris%2C_1853_n1.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Meryon%2C_Pont-Neuf%2C_Paris%2C_1853_n1.jpg",
+    "title": "Le Pont-Neuf, Paris",
+    "credit": "Charles Meryon, 1853",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Meryon%2C_Pont-Neuf%2C_Paris%2C_1853_n1.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Le Pont-Neuf, Paris"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Callot_%E2%80%93_View_of_the_Pont_Neuf_%E2%80%93_Gallica_2012.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Callot_%E2%80%93_View_of_the_Pont_Neuf_%E2%80%93_Gallica_2012.jpg",
+    "title": "View of the Pont Neuf",
+    "credit": "Jacques Callot, c. 1629 · Bibliothèque nationale de France",
+    "source": "https://commons.wikimedia.org/wiki/File:Callot_%E2%80%93_View_of_the_Pont_Neuf_%E2%80%93_Gallica_2012.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "View of the Pont Neuf"
   }
 ];
