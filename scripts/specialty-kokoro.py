@@ -1,0 +1,99 @@
+"""Render verified Specialty Weeklies using the existing Kokoro CPU renderer only."""
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
+import argparse, hashlib, importlib.util, json, os, re, subprocess
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+spec = importlib.util.spec_from_file_location("kokoro_renderer", Path(__file__).with_name("in-depth-kokoro.py"))
+renderer = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(renderer)
+NOTICE = "Reference source links for all cited and reviewed articles are available in the AI-written brief text."
+EXCEPTION = {"departmental-2026-12-24-pulmonary-sleep", "departmental-2026-12-24-interventional-thoracic"}
+PATTERN = re.compile(r"departmental-(\d{4}-\d{2}-\d{2})-([a-z0-9-]+)")
+def digest(b): return hashlib.sha256(b).hexdigest()
+def read_json(path): return json.loads(path.read_text()) if path.exists() else {}
+def policy(root):
+    text=(root/"EDITORIAL_POLICY.md").read_text()
+    chunk=text.split("<!-- BEGIN EDITORIAL SCHEDULE -->")[1].split("<!-- END EDITORIAL SCHEDULE -->")[0]
+    return json.loads(re.search(r"```json\s*([\s\S]+?)```",chunk)[1])
+def planned_ids(config, today):
+    audio=config["audio"]
+    start=date.fromisoformat(audio["start"])
+    assert audio["perWeek"]==2 and len(audio["rotation"])==len(set(audio["rotation"]))==12
+    if today < start:
+        return EXCEPTION if date(2026,12,24)<=today<=date(2026,12,27) else set()
+    delta=(today-start).days//7
+    selected={audio["rotation"][(delta*2+i)%12] for i in range(2)}
+    # Only the actual current Eastern date; never roll over unproduced dates.
+    due={t["id"] for t in config["departmentals"]["tracks"] if t["day"]==(today.weekday()+1)%7}
+    return {f"departmental-{today.isoformat()}-{track}" for track in selected & due}
+def get_rows(root):
+    js="const fs=require('fs'),vm=require('vm');const c={window:{}};vm.runInNewContext(fs.readFileSync('dist/briefs.js','utf8'),c,{timeout:1000});console.log(JSON.stringify(c.window.BRIEFS));"
+    return json.loads(subprocess.check_output(["node","-e",js], cwd=root))
+def input_data(root,row):
+    ident=row["id"]; date_str,track=PATTERN.fullmatch(ident).groups()
+    if row.get("date")!=date_str or row.get("publication_status")!="approved": raise ValueError("Written release not approved")
+    if row.get("file") not in (f"briefs/{ident}.txt", f"briefs/{ident}.md") or row.get("narration_file")!=f"briefs/{ident}-narration.txt":
+        raise ValueError("Missing exact narration path")
+    src=root/"dist"/row["file"]; script=root/"dist"/row["narration_file"]
+    source=src.read_bytes(); spoken_bytes=script.read_bytes()
+    lines=source.decode().replace("**","").splitlines()
+    if lines.count("BEGIN AUDIO NARRATION")!=1 or lines.count("END AUDIO NARRATION")!=1: raise ValueError("Invalid markers")
+    begin,end=lines.index("BEGIN AUDIO NARRATION"),lines.index("END AUDIO NARRATION")
+    if begin>=end or lines[-16:].count("Publication approval: AUTO-APPROVED")!=1 or any(re.match(r"^Publication approval:\s*HOLD",l) for l in lines): raise ValueError("Written approval missing")
+    body=spoken_bytes.decode().strip()
+    # Compare using original lines; no rewriting of spoken material.
+    raw_lines=source.decode().splitlines()
+    if "\n".join(raw_lines[begin+1:end]).strip()!=body: raise ValueError("Script mismatch")
+    if not re.search(r"\bV[1-4]\b",source.decode()) or "AI" not in body[:800] or "This concludes the All Medicine Specialty Weekly Research Review from the Department of" not in body[-300:]:
+        raise ValueError("Missing verification or department disclosure")
+    if NOTICE in body or re.search(r"https?://|All Med Influence Score|p\s*[=<]\s*\d",body,re.I): raise ValueError("Narration contains written-only details")
+    if not 1500<=len(body.split())<=3000: raise ValueError("Outside 15-minute narration target envelope")
+    return digest(source),digest(spoken_bytes),body
+def plan(root,today):
+    config=policy(root); allowed=planned_ids(config,today)
+    audio=root/"dist/audio"
+    current=read_json(audio/"index.json")|read_json(audio/"backup-index.json")|read_json(audio/"specialty-kokoro-index.json")
+    monday=today-timedelta(days=today.weekday())
+    counted={i for i in current if (m:=PATTERN.fullmatch(i)) and monday<=date.fromisoformat(m[1])<=monday+timedelta(days=6)}
+    jobs=[]
+    for row in get_rows(root):
+        ident=row.get("id")
+        if ident not in allowed or ident in current or ident in {j[0]["id"] for j in jobs}: continue
+        if len(counted|{j[0]["id"] for j in jobs})>=2: break
+        try: data=input_data(root,row)
+        except (ValueError,OSError) as exc:
+            print(f"Held {ident}: {exc}"); continue
+        jobs.append((row,*data))
+    return jobs
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--root",type=Path,default=Path("."))
+    parser.add_argument("--plan",action="store_true")
+    parser.add_argument("--model-cache",type=Path)
+    args=parser.parse_args(); root=args.root.resolve()
+    today=datetime.now(ZoneInfo("America/New_York")).date()
+    jobs=plan(root,today)
+    if args.plan:
+        print(f"Pending validated specialty editions: {[j[0]['id'] for j in jobs]}")
+        if os.getenv("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"],"a") as f: f.write(f"pending={'true' if jobs else 'false'}\n")
+        return
+    if not jobs: return
+    engine=renderer.model_from_cache(args.model_cache)
+    audio=root/"dist/audio"; index_path=audio/"specialty-kokoro-index.json"; index=read_json(index_path)
+    with TemporaryDirectory(dir=audio) as d:
+        for row,source_hash,script_hash,body in jobs:
+            ident=row["id"]; output=Path(d)/(ident+".mp3")
+            paragraphs=[" ".join(p.split()) for p in re.split(r"\n\s*\n",body)]+[NOTICE]
+            renderer.render_mp3(engine, paragraphs, output)
+            duration=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(output)]))
+            if not 600<=duration<=1500: raise ValueError(f"Unexpected duration {duration}")
+            ah=digest(output.read_bytes()); name=f"{ident}-kokoro-{ah[:16]}.mp3"
+            index[ident]={"file":"audio/"+name,"date":row["date"],"type":"Departmental weekly","title":row["title"],"department":row["department"],"department_id":row.get("department_id"),"source_sha256":source_hash,"script_sha256":script_hash,"audio_sha256":ah,"provider":"Kokoro","voice":renderer.VOICE,"publication_status":"approved","duration_seconds":round(duration,2),"verification":{"level":"V1","review_date":row.get("prepared_date",row["date"]),"reviewer":"AI source review; see written edition for actual verification and sources"}}
+            output.replace(audio/name)
+            print(f"Rendered and decoded {ident}, {duration:.1f} seconds")
+        index_path.write_text(json.dumps(index,indent=2,ensure_ascii=False)+"\n")
+if __name__=="__main__": main()

@@ -27,13 +27,27 @@ cpSync(sourceDir, releaseDir, {
     file !== path.join(sourceDir, "audio", ".narration-progress"),
 });
 mkdirSync(path.join(releaseDir, "briefs"));
-for (const brief of published) cpSync(path.join(sourceDir, brief.file), path.join(releaseDir, brief.file));
+for (const brief of published) {
+  cpSync(path.join(sourceDir, brief.file), path.join(releaseDir, brief.file));
+  if (!brief.narration_file) continue;
+  const expected = "briefs/" + brief.id + "-narration.txt";
+  if (brief.narration_file !== expected || !/^briefs\/[\w-]+-narration\.txt$/.test(expected)) throw new Error("Unsafe narration path");
+  const script = readFileSync(path.join(sourceDir, expected), "utf8").trim();
+  const written = readFileSync(path.join(sourceDir, brief.file), "utf8");
+  const blocks = [...written.matchAll(/^BEGIN AUDIO NARRATION\r?\n([\s\S]*?)\r?\nEND AUDIO NARRATION$/gm)];
+  if (blocks.length !== 1 || blocks[0][1].trim() !== script) throw new Error("Narration mismatch: " + brief.id);
+  cpSync(path.join(sourceDir, expected), path.join(releaseDir, expected));
+}
 writeFileSync(path.join(releaseDir, "briefs.js"), `window.BRIEFS = ${JSON.stringify(published, null, 2)};\n`);
 
 const audioIndexPath = path.join(releaseDir, "audio", "index.json");
 const chapterAudioPath = path.join(releaseDir, "audio", "in-depth-index.json");
 const chapterAudio = existsSync(chapterAudioPath) ? JSON.parse(readFileSync(chapterAudioPath, "utf8")) : {};
+const specialtyAudioPath = path.join(releaseDir, "audio", "specialty-kokoro-index.json");
+const specialtyAudio = existsSync(specialtyAudioPath) ? JSON.parse(readFileSync(specialtyAudioPath, "utf8")) : {};
+if (existsSync(specialtyAudioPath)) unlinkSync(specialtyAudioPath);
 const recorded = {
+  ...Object.fromEntries(Object.entries(specialtyAudio).filter(([id]) => /^departmental-\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/.test(id))),
   ...JSON.parse(readFileSync(audioIndexPath, "utf8")),
   ...Object.fromEntries(Object.entries(chapterAudio).filter(([id]) => /^in-depth-\d{4}-\d{2}-\d{2}$/.test(id))),
 };
@@ -59,6 +73,15 @@ const releaseAudio = Object.fromEntries(Object.entries(recorded).flatMap(([id, i
   const source = sourceBriefs.get(id);
   if (!source || item.source_sha256 !== source.hash || !generatedPath.test(item.file)
       || !existsSync(path.join(releaseDir, item.file))) return [];
+  if (item.provider === "Kokoro" && /^departmental-/.test(id)) {
+    const checksum = bytes => createHash("sha256").update(bytes).digest("hex");
+    const script = source.brief.narration_file;
+    if (!writtenIds.has(id) || !script || item.publication_status !== "approved" ||
+        !existsSync(path.join(releaseDir, script)) ||
+        checksum(readFileSync(path.join(releaseDir, script))) !== item.script_sha256 ||
+        checksum(readFileSync(path.join(releaseDir, item.file))) !== item.audio_sha256 ||
+        !item.file.startsWith("audio/" + id + "-kokoro-")) return [];
+  }
   const draft = item.publication_status === "draft" && item.provider === "ElevenLabs"
     && /^V[0-4]$/.test(item.verification?.level) && item.verification?.review_date
     && item.verification?.source_access && item.verification?.reviewer

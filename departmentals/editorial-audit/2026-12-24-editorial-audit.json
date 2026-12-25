@@ -1,0 +1,76 @@
+{
+  "edition_date": "2026-12-24",
+  "actual_review_date_eastern": "2026-12-24",
+  "archive_scope": {
+    "indexed_entries": 82,
+    "live_downloads_successful": 80,
+    "remaining_files_recovered_from_github": 2,
+    "in_depth_index_titles_checked": true,
+    "unindexed_holdings": "not verified"
+  },
+  "excluded_duplicates": [
+    {
+      "pmid": "42933455",
+      "prior": [
+        "2026-12-10 pulmonary-sleep",
+        "2026-12-11 Daily"
+      ],
+      "replacement_pmid": "43147331"
+    },
+    {
+      "pmid": "42814868",
+      "prior": [
+        "2026-12-22 Daily"
+      ],
+      "replacement_pmid": "43205940"
+    }
+  ],
+  "retained_pmids": [
+    "42911562",
+    "43009707",
+    "42996920",
+    "43138091",
+    "42834183"
+  ],
+  "entries": [
+    {
+      "edition_id": "departmental-2026-12-24-pulmonary-sleep",
+      "written_path": "dist/briefs/departmental-2026-12-24-pulmonary-sleep.txt",
+      "narration_path": "dist/briefs/departmental-2026-12-24-pulmonary-sleep-narration.txt",
+      "original_draft_sha256": "597742ac2db0d00f6470aa424ad5a5d81975bec65cb3e862d93933fdc36f817c",
+      "written_sha256": "0be23de0156a88d602dd7e2c4d538bc463ef7596e322cb04bf36bf122a116076",
+      "narration_sha256": "74a44eb17c56f1fb71dfefc17fbd5e5f1bcd6c674d140dcd5c55b89cb53420e9",
+      "written_words": 3182,
+      "spoken_words": 2241,
+      "verify": "V1 AI source review; no independent clinician review",
+      "written_approval": "AUTO-APPROVED",
+      "deployment": "Owner approved; pending verified Pages deployment",
+      "audio_generated": false,
+      "staged_written_sha256": "71468385b3c890c4ffff4d2eb86a6195f513717be9a795434c1d907c8b9234b0",
+      "audio_provider_authorized": "Kokoro"
+    },
+    {
+      "edition_id": "departmental-2026-12-24-interventional-thoracic",
+      "written_path": "dist/briefs/departmental-2026-12-24-interventional-thoracic.txt",
+      "narration_path": "dist/briefs/departmental-2026-12-24-interventional-thoracic-narration.txt",
+      "original_draft_sha256": "c6cd906394f22250a6ff30ff11cb776f422cb5c87149d35670caf2c881055929",
+      "written_sha256": "7b9fd97ace22e43e57eaecc6e7d775782f1f488880ea5261fbc6ecc605e8b08a",
+      "narration_sha256": "c40a8eedd5fe34867d4e633116b46029bd79ce80727fd4fb5b3eb81d74d47500",
+      "written_words": 3282,
+      "spoken_words": 2211,
+      "verify": "V1 AI source review; no independent clinician review",
+      "written_approval": "AUTO-APPROVED",
+      "deployment": "Owner approved; pending verified Pages deployment",
+      "audio_generated": false,
+      "staged_written_sha256": "dbeb9b9b2bf10ba51ae901fa4575b8d1994cec2755a895d642a1a027388a8426",
+      "audio_provider_authorized": "Kokoro"
+    }
+  ],
+  "release_checks": {
+    "one_embedded_block_and_exact_standalone_match": true,
+    "source_urls_and_influence_scores_written_only": true,
+    "no_synthesis": true,
+    "public_release_hold": "Resolved by owner public approval and scoped Kokoro workflow; release verification pending."
+  },
+  "owner_approved_date_eastern": "2026-12-25"
+}

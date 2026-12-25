@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   generate:
-    if: vars.AUDIO_ENABLED == 'true' || vars.FALLBACK_AUDIO_ENABLED != 'false'
+    if: (vars.AUDIO_ENABLED == 'true' || vars.FALLBACK_AUDIO_ENABLED != 'false') && (github.event_name != 'push' || github.event.head_commit.message != 'Publish December 24 Departmentals and enable Kokoro')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:

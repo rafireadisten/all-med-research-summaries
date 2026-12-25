@@ -1,0 +1,96 @@
+name: Specialty Kokoro narration
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'dist/briefs/departmental-*.txt'
+      - 'dist/briefs.js'
+      - 'EDITORIAL_POLICY.md'
+      - 'scripts/specialty-kokoro.py'
+      - '.github/workflows/specialty-kokoro.yml'
+  schedule:
+    - cron: '10 5,13,17,21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: specialty-kokoro-audio
+  cancel-in-progress: false
+
+jobs:
+  narrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /dist/briefs/
+            /dist/briefs.js
+            /EDITORIAL_POLICY.md
+            /dist/audio/
+            /scripts/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Find eligible validated specialty editions
+        id: plan
+        run: python scripts/specialty-kokoro.py --plan
+      - name: Restore verified model files
+        if: steps.plan.outputs.pending == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/allmed-kokoro
+          key: allmed-kokoro-v1-int8-6e742170-bca610b8
+      - name: Prepare CPU renderer
+        if: steps.plan.outputs.pending == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          model_cache="$RUNNER_TEMP/allmed-kokoro"
+          mkdir -p "$model_cache"
+          model_release=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          if [ ! -f "$model_cache/kokoro.onnx" ]; then
+            curl --fail --location --retry 3 "$model_release/kokoro-v1.0.int8.onnx" -o "$model_cache/kokoro.onnx"
+          fi
+          if [ ! -f "$model_cache/voices.bin" ]; then
+            curl --fail --location --retry 3 "$model_release/voices-v1.0.bin" -o "$model_cache/voices.bin"
+          fi
+          (cd "$model_cache" && sha256sum --check <<'SUMS'
+          6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb  kokoro.onnx
+          bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices.bin
+          SUMS
+          )
+          python -m pip install kokoro-onnx==0.6.1 soundfile==0.13.1
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: Generate and validate specialty MP3s
+        if: steps.plan.outputs.pending == 'true'
+        run: python scripts/specialty-kokoro.py --model-cache "$RUNNER_TEMP/allmed-kokoro"
+      - name: Publish recordings and refresh Pages
+        if: steps.plan.outputs.pending == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          git config user.name "all-medicine-audio[bot]"
+          git config user.email "all-medicine-audio@users.noreply.github.com"
+          git add -- dist/audio/specialty-kokoro-index.json 'dist/audio/departmental-*-kokoro-*.mp3'
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Publish approved Kokoro specialty narrations"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          for attempt in 1 2 3; do
+            if gh api "repos/$GITHUB_REPOSITORY/dispatches" -f event_type=specialty-kokoro-published; then
+              exit 0
+            fi
+            sleep "$((attempt * 3))"
+          done
+          exit 1

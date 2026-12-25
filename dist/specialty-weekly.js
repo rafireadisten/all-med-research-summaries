@@ -142,6 +142,8 @@ function showWrittenDirectory(){
    const li=make("li","",list);
    const l=anchor(li,date,review.url);
    l.setAttribute("aria-label","Read "+group.label+" review for "+date);
+   const transcript=safePath({file:review.w.narration_file,publication_status:review.w.publication_status});
+   if(transcript){li.append(" · ");anchor(li,"Narration TXT",transcript).download="";}
   }
  }
  openWrittenSpecialty();
@@ -167,6 +169,8 @@ function detail(s,focus=false){
  }
  }
  const w=safePath(r.w);if(w){const l=anchor(a,"Read written review",w);l.target="_blank";l.rel="noopener"}else make("p","Written review unavailable or pending.",a);
+ const transcript=safePath({file:r.w?.narration_file,publication_status:r.w?.publication_status});
+ if(transcript){a.append(" · ");anchor(a,"Download narration TXT",transcript).download="";}
  }
  if(focus)heading.focus({preventScroll:true});
 }

@@ -1,60 +1,8 @@
 name: Specialty ElevenLabs narration
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'audio_engine/specialty-queue.json'
-      - '.github/workflows/specialty-audio.yml'
   workflow_dispatch:
-    inputs:
-      synthesize:
-        description: "Enable billable synthesis for the six authorized pilot editions"
-        type: boolean
-        default: false
-  schedule:
-    - cron: '45 1,5,9,13,17,21 * * *'
-permissions:
-  contents: write
-concurrency:
-  group: all-medicine-audio
-  cancel-in-progress: false
 jobs:
-  specialty:
+  retired:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /*
-            !/dist/in-depth/
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
-      - run: python -m unittest discover -s audio_engine -p 'test_*.py'
-      - run: python audio_engine/specialty.py --check
-      - name: Independent backup
-        if: vars.FALLBACK_AUDIO_ENABLED != 'false'
-        run: python audio_engine/specialty.py --backup-only
-        continue-on-error: true
-      - name: ElevenLabs specialty synthesis
-        if: vars.AUDIO_ENABLED == 'true' && (github.event_name == 'push' || github.event_name == 'schedule' || inputs.synthesize == true)
-        run: python audio_engine/specialty.py --primary-only
-        env:
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
-          AUDIO_RUN_MAX_CHARS: ${{ vars.AUDIO_RUN_MAX_CHARS || '50000' }}
-      - name: Archive completed audio and checkpoints
-        if: always() && !cancelled()
-        run: |
-          git config user.name "all-medicine-audio[bot]"
-          git config user.email "all-medicine-audio@users.noreply.github.com"
-          git add dist/audio
-          if ! git diff --cached --quiet; then
-            git commit -m "Archive specialty narration and checkpoints"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+      - run: echo "Historical specialty ElevenLabs pilot retired by owner; use Specialty Kokoro narration."
