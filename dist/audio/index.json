@@ -1,4 +1,52 @@
 {
+  "in-depth-2026-12-23": {
+    "file": "audio/in-depth-2026-12-23-90d096d70dca5380.mp3",
+    "date": "2026-12-23",
+    "type": "In-Depth",
+    "title": "Aficamten in nonobstructive hypertrophic cardiomyopathy: modest functional gains, meaningful systolic risk",
+    "source_sha256": "6e0f41d33af194919a0d442ea542de1ff818640f54e5dcc77563281f67f0b659",
+    "audio_sha256": "90d096d70dca5380517961d21ffa7f9f929daa58ec91ff1bf886d75825022948",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-23",
+      "reviewer": "AI source reviewer; no independent clinical review"
+    }
+  },
+  "in-depth-2026-12-22": {
+    "file": "audio/in-depth-2026-12-22-f7ad870e1af789ab.mp3",
+    "date": "2026-12-22",
+    "type": "In-Depth",
+    "title": "When a negative MRSA nasal PCR can shorten pneumonia treatment",
+    "source_sha256": "c87331d55f5c7ffad9f457c28160c3e8bf243b25cd901449400d7922b263ff47",
+    "audio_sha256": "f7ad870e1af789aba82e2dbcb886ada7b6fc90234d1a671652647482850dadf6",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-22",
+      "reviewer": "AI source reviewer; no independent clinical review"
+    }
+  },
+  "in-depth-2026-12-21": {
+    "file": "audio/in-depth-2026-12-21-900fc6b49196ec39.mp3",
+    "date": "2026-12-21",
+    "type": "In-Depth",
+    "title": "Evolocumab before PCI after a heart attack: better LDL control, but what about clinical outcomes?",
+    "source_sha256": "e23c23cf2a1825511c57bf76f9f8eae1cd4a949fcaa3840227fa70f4424a8748",
+    "audio_sha256": "900fc6b49196ec3978bc270c0595d506132b1056e23366a18c786d696fae0ee1",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-21",
+      "reviewer": "AI source reviewer; no independent clinical review"
+    }
+  },
   "in-depth-2026-12-24": {
     "file": "audio/in-depth-2026-12-24-63d461349d68f989.mp3",
     "date": "2026-12-24",
