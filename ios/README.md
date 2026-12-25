@@ -14,6 +14,19 @@ open AllMedicine.xcodeproj
 
 Select an iPhone simulator and run the AllMedicine scheme. For a physical iPhone, select your development team in Signing & Capabilities and use a bundle identifier available to that team.
 
+## Develop in VS Code
+
+Open the `ios` folder in VS Code and install the recommended Swift extension. With Xcode and XcodeGen installed on macOS, use **Tasks: Run Task** and select **iOS: Run in simulator**. It builds the app, reuses a booted iPhone simulator when available, and installs and launches the app. Open Simulator from Xcode’s Developer Tool menu to see the app window.
+
+The same commands work from the integrated terminal:
+
+```sh
+bash scripts/simulator.sh build
+bash scripts/simulator.sh launch
+```
+
+Set `IOS_SIMULATOR_UDID` when launching from a terminal to choose a specific iPhone simulator. On Windows or Linux, edit Swift in VS Code and use the pull request’s macOS workflow to run the iOS build.
+
 ## Verify on an iPhone
 
 1. Open Native Narration, choose a dated brief, close the sheet, and navigate to Read. Confirm narration continues.
