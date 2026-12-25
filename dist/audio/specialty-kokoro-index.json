@@ -38,5 +38,45 @@
       "review_date": "2026-12-24",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-25-vascular-surgery": {
+    "file": "audio/departmental-2026-12-25-vascular-surgery-kokoro-261d0305239589ad.mp3",
+    "date": "2026-12-25",
+    "type": "Departmental weekly",
+    "title": "Vascular Surgery • 2026-12-25",
+    "department": "Vascular Surgery",
+    "department_id": "surgery",
+    "source_sha256": "f1858b47379c4a4efff476e846611b78991a3b18bcf59d0dfe4100c5966de0d5",
+    "script_sha256": "ef678ec5fcceee6d422f73a8428e63c35feb8808dc2a972fac4bf169dcfb8d70",
+    "audio_sha256": "261d0305239589adeeebdb7c576206d47739770180f0488a4ac44b84940a7b4b",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 1034.41,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-25",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-25-general-trauma-surgery": {
+    "file": "audio/departmental-2026-12-25-general-trauma-surgery-kokoro-85b173e3c34ccd70.mp3",
+    "date": "2026-12-25",
+    "type": "Departmental weekly",
+    "title": "General Surgery, Trauma and Surgical Critical Care • 2026-12-25",
+    "department": "General Surgery, Trauma and Surgical Critical Care",
+    "department_id": "surgery",
+    "source_sha256": "09f3c79edbb18e4ff83ee8da90c55364a7837b4a86d9e930cd28b4890c56e7d8",
+    "script_sha256": "c72852cd5ddd64df7eaf30a29b47eccc262d4dc96f8eb024baf9240acae5ef94",
+    "audio_sha256": "85b173e3c34ccd70329a49540eb1cf26b5990ab2237b98543ec78c3847494be4",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 912.62,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-25",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
