@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "iOS: Build simulator app",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "scripts/simulator.sh",
+        "build"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "iOS: Run in simulator",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "scripts/simulator.sh",
+        "launch"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "dependsOn": "iOS: Build simulator app",
+      "problemMatcher": []
+    }
+  ]
+}
