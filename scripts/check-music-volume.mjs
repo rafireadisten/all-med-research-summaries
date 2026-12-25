@@ -16,8 +16,10 @@ function element() {
   };
 }
 
-for (const { nativeVolume, ios, background = false, screenOff = false, savedScreenOff = false, hostPage = false, nativeOnly = false } of [
+for (const { nativeVolume, ios, background = false, screenOff = false, savedScreenOff = false, hostPage = false, nativeOnly = false, savedLoop = null, legacyLoop = null } of [
   { nativeVolume: true, ios: false },
+  { nativeVolume: true, ios: false, legacyLoop: "false" },
+  { nativeVolume: true, ios: false, savedLoop: "false" },
   { nativeVolume: false, ios: false },
   { nativeVolume: true, ios: true },
   { nativeVolume: false, ios: true, background: true },
@@ -59,6 +61,8 @@ for (const { nativeVolume, ios, background = false, screenOff = false, savedScre
     set: value => { if (nativeVolume) mediaVolume = value; }
   });
   const storage = new Map([['allmed-radio-volume', '0.25'],['allmed-radio-position-v1',JSON.stringify({id:'AM-test',genre:'All',time:37})]]);
+  if(savedLoop!==null)storage.set('allmed-radio-loop-v2',savedLoop);
+  if(legacyLoop!==null)storage.set('allmed-radio-loop',legacyLoop);
   if(savedScreenOff)storage.set('allmed-radio-screen-off-v1','true');
   const handlers = new Map();
   const mediaSession = {setActionHandler: (key, fn) => handlers.set(key, fn)};
@@ -100,6 +104,14 @@ for (const { nativeVolume, ios, background = false, screenOff = false, savedScre
     parent: parentWindow,
     addEventListener(name,fn) {events.set(name,fn)}
   });
+  assert.equal(music.loop,savedLoop!=='false','Default to repeat one, honoring new saved choices');
+  assert.equal(storage.get('allmed-radio-loop-v2'),String(music.loop));
+  const originalLoop=music.loop;
+  elements.loop.onclick();
+  assert.equal(music.loop,!originalLoop);
+  assert.equal(storage.get('allmed-radio-loop-v2'),String(!originalLoop));
+  elements.loop.onclick();
+  assert.equal(music.loop,originalLoop);
   assert.equal(!!elements.details.hidden, !background);
   assert.equal(graph, undefined, 'The audio graph must wait for a playback gesture');
   assert.equal(elements['screen-off'].textContent,'Screen-Off Listening: '+(nativeMode?'On':'Off'));
