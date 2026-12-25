@@ -54,7 +54,54 @@ function boot(){
   try{const r=await fetch(new URL(path,root),{cache:"no-cache",signal:controller.signal});if(!r.ok)throw Error(r.status);return format==="json"?await r.json():new DOMParser().parseFromString(await r.text(),"text/html");}catch{notes.push(path);return null}finally{clearTimeout(timer)}
  }
  function readLinks(row,parent,includeAudio=true){
-  if(row.w)link(parent,"Read",row.w.file);
+  if(row.w){
+   const a=link(parent,"Read",row.w.file);
+   a.setAttribute("aria-expanded","false");
+   a.addEventListener("click",async event=>{
+    if(event.defaultPrevented||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||event.button!==0)return;
+    event.preventDefault();
+    const host=parent.closest(".recent-row")||parent.parentElement;
+    const existing=host.querySelector(".recent-inline-reader");
+    if(existing){existing.remove();a.setAttribute("aria-expanded","false");return}
+    const reader=add(host,"section",undefined,"recent-inline-reader");
+    reader.style.cssText="grid-column:1/-1;min-width:0;width:100%;margin-top:.5rem";
+    reader.setAttribute("aria-label",row.title);
+    const header=add(reader,"div");
+    header.style.cssText="display:flex;justify-content:space-between;align-items:center;gap:.5rem";
+    add(header,"strong",row.title);
+    const close=add(header,"button","Close");
+    close.type="button";
+    close.addEventListener("click",()=>{reader.remove();a.setAttribute("aria-expanded","false");a.focus({preventScroll:true})});
+    const status=add(reader,"p","Loading written review…","recent-meta");
+    status.setAttribute("role","status");
+    const frame=add(reader,"iframe");
+    frame.title="Written review: "+row.title;
+    frame.setAttribute("data-review-reader","");
+    frame.style.cssText="display:block;width:100%;height:clamp(20rem,65vh,48rem);border:0";
+    frame.hidden=true;
+    a.setAttribute("aria-expanded","true");
+    try{
+     const response=await fetch(a.href,{cache:"no-cache"});
+     if(!response.ok)throw Error("Review unavailable");
+     let text=await response.text();
+     if(/\.html(?:[?#]|$)/i.test(a.href)){
+      const doc=new DOMParser().parseFromString(text,"text/html");
+      const body=doc.querySelector("main article, main, article")||doc.body;
+      body.querySelectorAll("script,style,nav,header,footer,audio,video").forEach(n=>n.remove());
+      text=body.innerText||body.textContent||"";
+     }
+     if(!reader.isConnected)return;
+     const safe=text.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"})[c]);
+     frame.srcdoc='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>:root{color-scheme:dark;background:#101212;color:#f1f3ef;font:16px/1.65 Arial,Helvetica,sans-serif}*{box-sizing:border-box}body{margin:0;padding:clamp(.75rem,3vw,2rem)}pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;color:inherit}</style></head><body><pre>'+safe+'</pre></body></html>';
+     frame.hidden=false;status.hidden=true;
+    }catch{
+     if(!reader.isConnected)return;
+     frame.remove();
+     status.textContent="Unable to load the review inline. ";
+     link(status,"Open original text",row.w.file);
+    }
+   });
+  }
   if(row.chapter)link(parent,"Open chapter",row.chapter);
   if(includeAudio&&row.p)link(parent,"MP3",row.p.file);
   if(includeAudio&&row.b&&row.b.file!==row.p?.file)link(parent,"Backup",row.b.file);
