@@ -857,5 +857,32 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-24.txt",
   "audio": null
+},
+{
+  "id": "2026-12-25",
+  "date": "2026-12-25",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 25, 2026",
+  "summary": "Cardiovascular prevention at prostate cancer diagnosis, supported heart failure discharge, hereditary polyposis testing, ankle fracture rehabilitation and New York pharmacy MMR access.",
+  "topics": [
+    "Primary care",
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Vascular surgery",
+    "Pulmonary medicine",
+    "Stroke rehabilitation",
+    "Gastroenterology",
+    "Nephrology",
+    "Hematology",
+    "Orthopedics",
+    "Psychiatry",
+    "New York surveillance",
+    "Health policy"
+  ],
+  "file": "briefs/2026-12-25.txt",
+  "audio": null
 }
 ];

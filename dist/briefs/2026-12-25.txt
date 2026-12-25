@@ -1,0 +1,557 @@
+# All Medicine Daily Brief — Friday, December 25, 2026
+
+Eastern edition. Evidence window: August 27–December 25, 2026. The current structured editorial policy sets the Friday chapters.
+
+AI reviewed accessible source articles, indexed abstracts and official documents. All 86 indexed texts were read and screened with DOI, PMID, title, source URL and related-report searches. Holdings outside the index were unverified. General medicine includes one primary-care and one hospital medicine item, short of the 3:1 selection target. Crossref and OpenAlex citation counts were unavailable for consistent scoring on December 25. Clinical influence determines ordering. The narration is shorter than the planning target, at 2607 main words and 366 recap words.
+
+## 1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+### Primary care and general internal medicine
+
+### JAMA Internal Medicine | Cardiovascular referral at prostate cancer diagnosis or ADT initiation
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+
+General specialty: Cardiology | Subspecialty: Preventive cardiology and lipid disorders
+
+First publication or official announcement: 2026-08-30
+
+BLUF: Systematic cardiovascular referral improved risk-factor control, largely through greater statin use. A reduction in cardiovascular events was not demonstrated.
+
+PICO-T: Population: Patients with recent prostate cancer or near first androgen deprivation therapy (ADT), excluding those on a statin with SBP ≤130 mm Hg | Intervention: Routine cardiovascular specialist or internist referral and protocol-based prevention | Control: Usual care | Outcomes: Hierarchical cardiovascular events, cholesterol and blood pressure, with median follow-up 5.8 years | Trial type: Multicenter randomized trial
+
+Exact quantitative data (EQD): N=2,487 analyzed at 55 sites in 8 countries. Median follow-up 5.8 years (IQR 2.7–8.2). Hierarchy included CV death, MI, stroke, heart failure, total cholesterol >155 mg/dL and SBP >130 mm Hg. Win ratio 1.60 (95% CI 1.42–1.81). Total cholesterol was 12 mg/dL lower (95% CI 9–15). Close-out mean SBP 131.1 (SD 16.9) vs 132.9 (18.3) mm Hg. Clinical CV composite subdistribution HR 1.08 (95% CI 0.79–1.49). An event-prevention NNT is unsupported. Arm-level adverse-event counts were not verified in the sections checked.
+
+Approximate quantitative data (AQD): About 2,500 patients followed for nearly six years. Cholesterol was about 12 mg/dL lower, with no established clinical-event benefit.
+
+Quantitative clinical recall (QCR): In about 2,500 patients with prostate cancer, structured cardiovascular referral lowered cholesterol by about 12 mg/dL but did not establish fewer cardiovascular events.
+
+Practice implications and limitations: At diagnosis or ADT initiation, name who will review ASCVD risk, lipid therapy and BP and follow up. Reserve specialist referral for the clinical complexity and access needs of the patient. The ranked endpoint was driven mainly by cholesterol, and the trial did not show that universal referral prevents events.
+
+Clinical influence score: 8/10, randomized evidence changes how to design a prevention pathway.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Publisher article and dated media release plus PubMed abstract | References: https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2853474 | https://media.jamanetwork.com/media-releases/10.1001/jamainternmed.2026.4773 | https://pubmed.ncbi.nlm.nih.gov/42669035/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+### Hospital Medicine Update
+
+### JACC | Early discharge with subcutaneous furosemide in heart failure
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+
+General specialty: Hospital Medicine | Subspecialty: Transitions of care
+
+First publication or official announcement: 2026-10-13
+
+BLUF: A structured early-discharge program increased days alive and out of hospital. Heart failure readmissions were numerically more frequent, with substantial uncertainty.
+
+PICO-T: Population: UK inpatients with heart failure still needing parenteral diuretics | Intervention: Early discharge with wearable subcutaneous furosemide and review every 3 days during use | Control: Usual care | Outcomes: Days alive and out of hospital at 30 and 60 days, index stay, readmissions and safety | Trial type: Multicenter open-label randomized trial
+
+Exact quantitative data (EQD): 172 participants (92 vs 80). At 30 days, early discharge added a mean 4.0 days alive and out of hospital (95% CI 2.1–5.8), P<.001. Index stay shortened by 5.5 days (95% CI 3.6–7.4 days shorter), P<.001. The 60-day difference was +4.2 days (95% CI 0.9–7.6). HF readmissions 13 (14%) vs 5 (6%), OR 2.45 (95% CI 0.81–7.43). Serious adverse events 25% vs 23%. Device problems at 3% of placements, none serious. No reliable readmission NNH or binary NNT for the primary endpoint.
+
+Approximate quantitative data (AQD): About 170 adults and four additional days alive and at home or otherwise out of hospital in the first month.
+
+Quantitative clinical recall (QCR): A supported early-discharge pathway gained about four days alive and out of hospital in the first month, with an uncertain increase in HF readmissions.
+
+Practice implications and limitations: Consider this only for appropriately selected patients with access to a reliable ambulatory diuresis program. Arrange who measures response, reviews labs, and can get the patient assessed promptly. Open-label design and the small sample limit the safety inference. One hospital medicine item qualified.
+
+Clinical influence score: 8/10, randomized test of a concrete discharge decision with measurable time at home.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Publisher abstract and dated article metadata, plus PubMed record | References: https://www.jacc.org/doi/full/10.1016/j.jacc.2026.07.047 | https://pubmed.ncbi.nlm.nih.gov/42872757/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 2. Daily Emergency Medicine Case Review
+
+### Meningitis initially attributed to concussion in an Arizona emergency department
+
+INPATIENT | EDUCATIONAL CASE REPORT
+
+General specialty: Emergency Medicine | Subspecialty: Neurologic emergencies
+
+First publication or official announcement: 2026-09-26
+
+BLUF: Fever, meningismus and progressive neurologic findings redirected evaluation away from the original concussion attribution.
+
+PICO-T: Not applicable — case report
+
+Exact quantitative data (EQD): N=1, a 22-year-old man with headache, photophobia and fever after a head strike. Initial head CT was negative. By symptom day 5, he had vomiting, meningismus and temperature 38.8 °C. CSF showed lymphocytic pleocytosis and increased protein. He was admitted and received empiric ceftriaxone and vancomycin. After focal weakness, facial droop and reduced consciousness on hospital day 6, he was intubated and transferred to the ICU. Cervical meningeal enhancement, subsequent exposure history and serum Borrelia IgM supported the authors’ diagnosis. Repeat CSF PCR was negative after antecedent antibiotics. Following 14 days of IV ceftriaxone, mental status improved and focal deficits resolved. Final discharge destination was not specified in the case narrative. No comparative statistics or NNT.
+
+Approximate quantitative data (AQD): One adult in his early twenties. Fever and meningismus appeared in the first week and he needed intensive care after acute neurologic deterioration.
+
+Quantitative clinical recall (QCR): A single case shifted from presumed concussion to meningitis within five days of symptoms and required airway protection on hospital day six.
+
+Practice implications and limitations: Fever, meningismus or a new focal deficit after head trauma warrants urgent reassessment for infection and other dangerous neurologic causes. The public report describes one diagnostic inference and course, with negative repeat CSF PCR and no proof of where infection was acquired. Its management is educational.
+
+Clinical influence score: 6/10, a high-consequence diagnostic anchoring lesson from one case.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Full original case narrative in PubMed Central, journal PDF electronic date, PubMed abstract | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754497/ | https://escholarship.org/content/qt3mr0755p/qt3mr0755p.pdf#page=149 | https://pubmed.ncbi.nlm.nih.gov/43014386/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 3. Cardiology Research
+
+### JACC | Ten-year DECISION-CTO follow-up
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial follow-up
+
+General specialty: Cardiology | Subspecialty: Interventional cardiology
+
+First publication or official announcement: 2026-11-02
+
+BLUF: An initial chronic total occlusion PCI strategy did not significantly reduce death, MI, stroke or any revascularization at 10 years.
+
+PICO-T: Population: Patients with coronary chronic total occlusion at 19 Asian centers | Intervention: Initial CTO-PCI plus guideline-directed therapy | Control: Initial no CTO-PCI plus guideline-directed therapy | Outcomes: 10-year death, MI, stroke or revascularization and all-cause mortality | Trial type: Extended open-label randomized trial follow-up
+
+Exact quantitative data (EQD): 834 randomized, 804 in modified intention-to-treat (413 vs 391), with 688/804 (85.6%) complete 10-year follow-up. Composite events 134 vs 138, Kaplan–Meier risks 33.9% vs 37.4%, risk difference −3.5 percentage points (95% CI −10.4 to 3.3), P=.32. Restricted mean event-free survival 7.52 vs 7.53 years, difference −0.01 years (95% CI −0.54 to 0.52), P=.97. All-cause death 12.7% vs 16.5%, HR 0.76 (95% CI 0.52–1.12), P=.16. Procedural harms were not quantified in the visible abstract. No reliable NNT.
+
+Approximate quantitative data (AQD): About 830 randomized. Over a decade, about 34 vs 37 per 100 reached the composite, with uncertainty about benefit or harm.
+
+Quantitative clinical recall (QCR): In about 830 patients, initial CTO-PCI did not significantly improve the 10-year composite versus an initial strategy without CTO-PCI.
+
+Practice implications and limitations: When referring a person with CTO, distinguish their symptom goal from a prognosis claim. Both groups could receive PCI for obstructive non-CTO lesions. The open-label design, incomplete follow-up and wide intervals limit inference.
+
+Clinical influence score: 8/10, direct randomized evidence over a long horizon.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Original JACC abstract, online date, endpoint estimates and trial identifiers in PubMed | References: https://pubmed.ncbi.nlm.nih.gov/43037535/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 4. Intensive Care Research
+
+### Critical Care Update
+
+### Family participation in delirium prevention after major surgery
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+
+General specialty: Critical Care | Subspecialty: Delirium prevention
+
+First publication or official announcement: 2026-12-13
+
+BLUF: A nurse-led family participation program reduced recorded postoperative ICU delirium versus routine nursing in one center. The abstract does not quantify the absolute effect.
+
+PICO-T: Population: Postoperative patients transferred directly to ICU after major surgery | Intervention: Nurse-led family-participatory multisensory stimulation plus routine nursing | Control: Routine nursing | Outcomes: Delirium incidence, severity and duration through ICU discharge, ventilation, stay and adverse events | Trial type: Single-center randomized trial
+
+Exact quantitative data (EQD): 124 randomized, 62 per group. Delirium incidence and duration were lower with the intervention, both P<.05. At ICU discharge, differences in MDAS and CAM-S severity scores had z=6.859 and z=6.323, respectively, both P<.05. The adverse-event comparison was χ²=3.916, P<.05. The accessible abstract did not report arm-level incidences, duration, score differences, confidence intervals, specific adverse-event counts or a fixed follow-up duration. Absolute reduction and NNT cannot be calculated.
+
+Approximate quantitative data (AQD): About 120 postoperative ICU patients, roughly 60 per arm. The size of the delirium reduction is unavailable from the abstract.
+
+Quantitative clinical recall (QCR): In about 120 postoperative ICU patients, the family program reduced recorded delirium, with an unverified absolute benefit.
+
+Practice implications and limitations: A surgical ICU with an existing delirium bundle can consider a supervised pilot for willing families and measure its own delirium and safety outcomes. Limited results, one center and multiple outcomes constrain adoption.
+
+Clinical influence score: 7/10, direct randomized test of a feasible care component, with incomplete effect reporting.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Indexed original The American Surgeon abstract and first-online metadata | References: https://pubmed.ncbi.nlm.nih.gov/43182096/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 5. Diabetes Research
+
+### Adding teneligliptin to empagliflozin and metformin in type 2 diabetes
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Phase 3 randomized trial
+
+General specialty: Endocrinology | Subspecialty: Diabetes management
+
+First publication or official announcement: 2026-11-14
+
+BLUF: Where teneligliptin is licensed and available, the trial quantifies the additional glycemic benefit when metformin and empagliflozin are insufficient.
+
+PICO-T: Population: Korean adults with HbA1c 7.0–10.5% on empagliflozin 10 mg and metformin ≥1,000 mg/day | Intervention: Teneligliptin 20 mg daily | Control: Placebo | Outcomes: HbA1c change and target attainment at 24 weeks, and adverse events | Trial type: Double-blind phase 3 randomized trial
+
+Exact quantitative data (EQD): 235 randomized (116 vs 119). At week 24 the adjusted HbA1c difference was −0.69 percentage points (95% CI −0.83 to −0.54), P<.0001. HbA1c <7.0% was achieved by 59.5% vs 21.9%, P<.0001. Calculated absolute gain 37.6 points, NNT 3 for the biochemical threshold from rounded rates. Treatment-emergent adverse events did not significantly differ in the abstract, which did not give arm-level rates or verify uncommon safety effects.
+
+Approximate quantitative data (AQD): About 235 adults. HbA1c was about 0.7 points lower. About six in ten versus two in ten reached below 7%.
+
+Quantitative clinical recall (QCR): Adding teneligliptin increased 24-week attainment of HbA1c below 7% from about 22% to 60% in this population.
+
+Practice implications and limitations: In a jurisdiction where this agent is available, this is an estimate of glucose lowering when an oral add-on is appropriate. It does not establish benefits relative to another active agent or for cardiovascular or renal outcomes. For U.S. readers, use it as specific evidence about the studied agent and setting.
+
+Clinical influence score: 7/10, directly measures an additive effect, with limited geographic applicability and a surrogate endpoint.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Original Journal of Diabetes Investigation abstract and online metadata via PubMed | References: https://pubmed.ncbi.nlm.nih.gov/43032907/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 6. Vascular Surgery Research
+
+### JACC: Cardiovascular Interventions | Three-year SIRONA follow-up
+
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | Randomized trial follow-up
+
+General specialty: Vascular Surgery | Subspecialty: Peripheral artery disease
+
+First publication or official announcement: 2026-11-02
+
+BLUF: Sirolimus-coated balloons had fewer repeat target-lesion procedures in an exploratory analysis. Walking, quality of life and amputation-free survival showed no clear advantage.
+
+PICO-T: Population: Symptomatic femoropopliteal disease after successful predilation | Intervention: Sirolimus-coated balloon | Control: Paclitaxel-coated balloon | Outcomes: Walking, quality of life, revascularization and amputation-free survival through 3 years | Trial type: Multicenter randomized trial follow-up
+
+Exact quantitative data (EQD): 482 randomized (238 vs 244), 96.3% had claudication. Follow-up completed in 76.5% vs 79.6%. Freedom from target-lesion revascularization 88.2% (95% CI 83.1–91.9) vs 80.2% (74.1–85.0), HR 0.60 (95% CI 0.36–0.97), nominal P=.03. Calculated absolute difference 8.0 points. Post hoc treatment-by-period interaction P=.006. Target-vessel revascularization HR 0.78 (95% CI 0.50–1.21), nominal P=.27. Amputation-free survival HR 1.09 (95% CI 0.57–2.09), nominal P=.79. Safety event counts were not available in the abstract. NNT is not used for the exploratory contrast.
+
+Approximate quantitative data (AQD): About 480 participants. About 88 vs 80 per 100 remained free of repeat target-lesion treatment at three years.
+
+Quantitative clinical recall (QCR): SIRONA found about eight more per 100 free of target-lesion revascularization with sirolimus, with no clear walking or limb-survival benefit at three years.
+
+Practice implications and limitations: If angioplasty is already planned for claudication, discuss the device-specific repeat-procedure signal without promising better walking. Follow-up loss and unadjusted multiple comparisons make the result exploratory.
+
+Clinical influence score: 7/10, comparative randomized evidence with a potentially consequential but exploratory repeat-procedure outcome.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Original journal abstract and online metadata in PubMed | References: https://pubmed.ncbi.nlm.nih.gov/42975386/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 7. Pulmonary Research
+
+### Nebulized triple therapy versus a metered-dose triple inhaler in COPD
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized noninferiority trial
+
+General specialty: Pulmonary Medicine | Subspecialty: COPD
+
+First publication or official announcement: 2026-10-16
+
+BLUF: A studied nebulized triple formulation met the 12-week lung-function noninferiority margin. Exacerbation prevention and interchangeability with other nebulized regimens remain unestablished.
+
+PICO-T: Population: Adults with COPD enrolled in a multicenter study | Intervention: Nebulized glycopyrronium, formoterol and budesonide twice daily | Control: Metered-dose inhaler with the same three drug classes and molecules | Outcomes: Trough FEV1 at 12 weeks, symptoms, rescue use and safety | Trial type: Double-blind double-dummy randomized noninferiority trial
+
+Exact quantitative data (EQD): 314 randomized, 297 (94.6%) completed. Adjusted trough FEV1 difference (nebulizer minus inhaler) −0.00 L as reported (95% CI −0.04 to 0.04), P<.001 for noninferiority against −0.08 L margin. Two-hour FEV1 difference 0.04 L (95% CI −0.00 to 0.09, P=.070). mMRC difference −0.24 (95% CI −0.42 to −0.07, P=.007). Neither arm reported a serious adverse event or death. Arm-level adverse-event counts and FEV1 changes could not be verified in the accessible text. No event NNT applies.
+
+Approximate quantitative data (AQD): About 310 participants followed three months, with an estimated near-zero difference in trough lung function and a small dyspnea score difference.
+
+Quantitative clinical recall (QCR): In about 310 adults, the specific nebulized triple therapy met an 80-mL trough FEV1 noninferiority margin at 12 weeks.
+
+Practice implications and limitations: For someone with an existing triple-therapy indication who cannot use the handheld device, assess technique and discuss locally available delivery options with pulmonary or pharmacy. The trial supports this studied formulation and a short-term lung-function endpoint.
+
+Clinical influence score: 7/10, direct device comparison but short follow-up and a physiologic outcome.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Publisher abstract and methods/results excerpts plus PubMed online-date record | References: https://www.sciencedirect.com/science/article/pii/S0954611126005895 | https://pubmed.ncbi.nlm.nih.gov/42887614/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 8. Physical Medicine and Rehabilitation
+
+### Technology-assisted treadmill versus overground gait training after stroke
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+
+General specialty: Rehabilitation Medicine | Subspecialty: Stroke rehabilitation
+
+First publication or official announcement: 2026-12-08
+
+BLUF: The treadmill platform did not show superior comfortable walking speed after four weeks of equally scheduled training.
+
+PICO-T: Population: Inpatients within 12 months after stroke, Functional Ambulation Category 3–4 | Intervention: C-Mill multicomponent treadmill training | Control: Andago multicomponent overground training | Outcomes: Comfortable 10-meter walking speed, endurance, balance, mobility and independence at 4 weeks | Trial type: Assessor-blinded single-center randomized trial
+
+Exact quantitative data (EQD): 80 randomized, 70 in the primary analysis. Both arms were scheduled for twenty 30-minute sessions. Adjusted speed difference 3.5 cm/s (95% CI −4.2 to 11.2), P=.366. No secondary clinical comparison was significant after multiplicity correction. The nominal lower-extremity Fugl–Meyer difference was 1.4 points (95% CI 0.2–2.6), P=.020 before correction, smaller in sensitivity analyses. Arm-level speeds and adverse-event rates were not verified in the abstract. NNT does not apply.
+
+Approximate quantitative data (AQD): About 80 patients. The estimated difference was only a few centimeters per second, with uncertainty about direction.
+
+Quantitative clinical recall (QCR): After four weeks of matched session time in about 80 patients, neither gait platform showed a statistically significant comfortable walking-speed advantage.
+
+Practice implications and limitations: Choose a platform by the patient’s goals, tolerance and access when both are available. The trial evaluated two technology-assisted programs over a short interval and was not designed to establish equivalence.
+
+Clinical influence score: 7/10, direct comparison for equipment selection with short follow-up and limited precision.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Peer-reviewed abstract and first-online metadata | References: https://pubmed.ncbi.nlm.nih.gov/43168202/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 9. Gastroenterology Research
+
+### ACG | Genetic evaluation and surveillance for adenomatous colorectal polyposis
+
+OUTPATIENT | PRACTICE-CHANGING | Guideline
+
+General specialty: Gastroenterology | Subspecialty: Hereditary gastrointestinal cancer
+
+First publication or official announcement: 2026-09-01
+
+BLUF: ACG recommends multigene panel testing once a patient has at least 20 cumulative lifetime adenomatous colorectal polyps.
+
+PICO-T: Not applicable — evidence-graded clinical guideline
+
+Exact quantitative data (EQD): ≥20 cumulative lifetime adenomatous colorectal polyps is the threshold for the strong, low-certainty multigene panel recommendation. A person with ≥10 cumulative colorectal adenomas and negative panel testing meets criteria for colonic polyposis of unknown etiology (CPUE). For CPUE with ≥20 adenomas, colonoscopic surveillance is every 1–3 years, guided by number, size and histology. Upper endoscopy with duodenal papilla visualization in FAP, AFAP and MAP is conditional, low-certainty. The suggested starting ages are 20–25 for FAP/AFAP and 30–35 for MAP, or earlier based on family history. Trial N, arm rates, P values and NNT do not apply.
+
+Approximate quantitative data (AQD): Add counts across examinations. Twenty is a cumulative lifetime trigger, and the 1–3 year surveillance interval depends on the findings.
+
+Quantitative clinical recall (QCR): At twenty lifetime adenomatous colorectal polyps, arrange a multigene panel review under the new ACG guideline.
+
+Practice implications and limitations: Reconcile histology and lifetime counts, then route eligible patients to GI genetics. A negative test may still leave a surveillance indication. Guideline evidence is often low certainty and tailoring matters with strong family history or unusual phenotypes.
+
+Clinical influence score: 9/10, directly actionable testing threshold in an official guideline.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Original ACG guideline abstract and dated society-designated recommendation summary | References: https://pubmed.ncbi.nlm.nih.gov/42683623/ | https://www.guidelinecentral.com/guideline/5257284/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 10. Daily Nephrology Update
+
+### Dapagliflozin after kidney transplantation in post-transplant diabetes
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+
+General specialty: Nephrology | Subspecialty: Kidney transplant care
+
+First publication or official announcement: 2026-10-14
+
+BLUF: A small study found a favorable estimated GFR signal at 54 weeks, but additional adjustment left the effect uncertain.
+
+PICO-T: Population: Kidney transplant recipients with post-transplant diabetes | Intervention: Dapagliflozin 10 mg daily plus usual care | Control: Usual care | Outcomes: 54-week eGFR, glycemic outcomes, tacrolimus concentrations and safety | Trial type: Single-center open-label randomized trial
+
+Exact quantitative data (EQD): 68 randomized, 34 per arm, with 27 per arm contributing observed week-54 efficacy data. Baseline-adjusted eGFR difference +6.81 mL/min/1.73 m² (95% CI 1.68–11.94), P=.010. Multiple-imputation analysis +6.05 (95% CI 0.99–11.11), P=.020. With additional multivariable adjustment the interval included no difference. HbA1c and tacrolimus trough concentrations were similar in the abstract, and reported adverse-event frequencies were similar. Precise arm-level safety estimates were not verified in accessible text. No NNT applies.
+
+Approximate quantitative data (AQD): About 70 recipients and one year of follow-up. The initial modeling suggested a difference of about 6–7 mL/min/1.73 m², with weaker evidence after further adjustment.
+
+Quantitative clinical recall (QCR): In about 70 transplant recipients with diabetes, a one-year dapagliflozin eGFR signal was sensitive to the analysis.
+
+Practice implications and limitations: Discuss any SGLT2 inhibitor initiation with the transplant team and agree on monitoring and the reason for treatment. This trial does not establish allograft protection, especially with missing outcomes and limited power for uncommon harms.
+
+Clinical influence score: 7/10, direct transplant-specific randomized evidence with material uncertainty.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Publisher abstract and results excerpts, PubMed date and abstract | References: https://www.sciencedirect.com/science/article/pii/S0168822726005255 | https://pubmed.ncbi.nlm.nih.gov/42874781/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 11. Hematology Research
+
+### Nature Medicine | Final exa-cel results in severe sickle cell disease
+
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | Single-arm phase 3 trial and extension
+
+General specialty: Hematology | Subspecialty: Sickle cell disease
+
+First publication or official announcement: 2026-12-15
+
+BLUF: Longer follow-up supports sustained crisis reduction for most participants. Some crises returned after the qualifying crisis-free interval, and serious treatment burden remains central to counseling.
+
+PICO-T: Population: Participants treated for severe sickle cell disease in CLIMB SCD-121 | Intervention: Exagamglogene autotemcel | Control: none | Outcomes: At least 12 months free of severe vaso-occlusive crises and related admissions, subsequent events and adverse effects | Trial type: Single-arm phase 3 trial with extension
+
+Exact quantitative data (EQD): 46 treated, mean follow-up 4.6 years (range 2.9–7.0). All 46 achieved ≥12 months without severe VOCs and ≥12 months without hospitalization for severe VOCs (95% CI 92.1–100.0%). Mean VOC-free time 3.9 years (range 1.3–6.8). After achieving that endpoint, eight patients (18% as reported) had VOCs and four required hospitalization. All 46 had grade ≥3 adverse events, including febrile neutropenia 54.3%, stomatitis 54.3%, and platelet decrease 45.7%. No controlled effect estimate, comparative P value, or NNT applies.
+
+Approximate quantitative data (AQD): About 46 treated and observed for an average of nearly five years. Roughly one in six later had a crisis after the qualifying event-free period.
+
+Quantitative clinical recall (QCR): All 46 achieved at least a year without severe crises, but eight later had crises over a mean follow-up of about five years.
+
+Practice implications and limitations: When counseling a patient referred for cell therapy, discuss durability, the possibility of recurrent crises, and substantial toxicity around conditioning and transplantation. The single-arm design, small sample and selection for treatment limit comparisons with alternative care.
+
+Clinical influence score: 8/10, longer follow-up changes durability and toxicity counseling for an available specialist therapy.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Original journal abstract, first online date and outcome data in PubMed | References: https://pubmed.ncbi.nlm.nih.gov/43187779/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 12. Orthopedic Trauma Surgery Research
+
+### Earlier weight bearing after operative ankle fracture repair
+
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | Randomized noninferiority trial
+
+General specialty: Orthopedics | Subspecialty: Orthopedic trauma
+
+First publication or official announcement: 2026-10-14
+
+BLUF: For selected repaired ankle fractures, beginning weight bearing at two weeks met the reoperation noninferiority criterion. Earlier return to work was not established.
+
+PICO-T: Population: Adults with surgically fixed ankle fractures at 19 US trauma centers, excluding specified complex injuries | Intervention: Weight bearing at 2 weeks | Control: Weight bearing at 6 weeks | Outcomes: Reoperation for complications and return to work through 365 days | Trial type: Prospective randomized noninferiority and gated superiority trial
+
+Exact quantitative data (EQD): Modified intention-to-treat N=418 (214 early, 204 delayed). Reoperation 5/214 (2.3%, 95% CI 0.3–4.4) vs 7/204 (3.4%, 95% CI 0.9–5.9). Absolute difference in complication-free survival +1.5 points (90% CI −1.7 to 4.8), above prespecified −5.0-point margin. Median return-to-work 54 days (95% CI 42–77) vs 69 (47–89), HR 1.1 (95% CI 0.8–1.6), P=.475. Individual complication counts were not verified. A superiority NNT for reoperation is not justified.
+
+Approximate quantitative data (AQD): About 420 adults. Reoperation occurred in about two versus three per 100, and return-to-work differences were uncertain.
+
+Quantitative clinical recall (QCR): At two versus six weeks, early loading met the reoperation margin in about 420 selected patients, without a statistically significant return-to-work benefit.
+
+Practice implications and limitations: Ask the treating surgeon to specify when loading can start and what restrictions apply. Syndesmotic fixation, Gustilo–Anderson IIIB or IIIC fractures and specified vascular concerns were excluded.
+
+Clinical influence score: 8/10, direct multicenter randomized evidence for postoperative restrictions.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Original peer-reviewed abstract and online date in PubMed | References: https://pubmed.ncbi.nlm.nih.gov/42873990/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 13. General Psychiatry Research
+
+### Aerobic exercise added to cognitive training in recent-onset schizophrenia
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Secondary analysis of a randomized trial
+
+General specialty: Psychiatry | Subspecialty: Psychotic disorders
+
+First publication or official announcement: 2026-10-28
+
+BLUF: Adding structured exercise to cognitive training was associated with further improvement in negative symptoms after the first six months.
+
+PICO-T: Population: First-episode schizophrenia, mean age 22.5 years | Intervention: Cognitive training plus aerobic exercise | Control: Cognitive training alone | Outcomes: Negative symptoms measured every 2 weeks over 12 months | Trial type: Randomized trial secondary outcome analysis
+
+Exact quantitative data (EQD): 65 participants, 73% male. The trajectory differed over 12 months, with continued improvement in the combined group after month 6 on the SANS total score, P<.001. Arm-level scores, effect magnitudes, confidence intervals and adverse-event counts were not verified in the accessible abstract. No absolute response effect or NNT can be calculated.
+
+Approximate quantitative data (AQD): About 65 young adults followed for a year, with the trajectories separating after about six months.
+
+Quantitative clinical recall (QCR): In about 65 people with first-episode schizophrenia, negative-symptom scores continued to improve after six months with added aerobic exercise.
+
+Practice implications and limitations: Discuss access to structured exercise in an early psychosis program for patients already receiving cognitive training, with individualized supervision and medical fit. Negative symptoms were secondary and the small study does not establish the effect of exercise alone.
+
+Clinical influence score: 7/10, sustained signal in a difficult-to-treat outcome, tempered by secondary analysis.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Journal abstract and online date in PubMed | References: https://pubmed.ncbi.nlm.nih.gov/42950689/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 14. Public Health Surveillance — New York State Department of Health
+
+### NYSDOH | Statewide pharmacy standing order for MMR
+
+CROSS-SETTING | OFFICIAL PUBLIC HEALTH UPDATE | New York State
+
+General specialty: Public Health | Subspecialty: Immunization access
+
+First publication or official announcement: 2026-11-23 (order dated and effective 2026-11-20)
+
+BLUF: New York opened a statewide pharmacy route for MMR vaccination for eligible people aged 2 years or older without an individual prescription.
+
+PICO-T: Not applicable — official standing order and public health release
+
+Exact quantitative data (EQD): Statewide minimum age ≥2 years for the standing-order pharmacy pathway. The two products specified are M-M-R II and PRIORIX. The order is dated November 20, 2026. NYSDOH announced it November 23. No trial denominator, vaccine uptake outcome, comparative effect or NNT applies.
+
+Approximate quantitative data (AQD): Age 2 and older is the exact pharmacy threshold. No rounded effect is available.
+
+Quantitative clinical recall (QCR): Eligible New Yorkers aged 2 or older can seek MMR at a participating pharmacy without a separate prescription under the state order.
+
+Practice implications and limitations: For Hudson Valley practices and other New York communities, check participating pharmacies and eligibility before directing families there. For younger children, special circumstances or possible exposures, coordinate care with the clinician or local health department. Yesterday’s CDC strategy was national; this is the distinct previously unbriefed state access change. A newer official week-ending December 19 statewide respiratory table could not be verified for this run.
+
+Clinical influence score: 8/10, creates a concrete vaccination access option in New York.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Official release and operative NYSDOH standing-order document | References: https://press.health.ny.gov/node/89 | https://healthweb-back.health.ny.gov/prevention/immunization/providers/docs/so_mmr_2_years_and_older_26-27.pdf#page=1 | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## 15. Health Systems and Health Policy Research
+
+### JAMA Network Open | Work-reporting exposure among Medicaid patients at health centers
+
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | National cross-sectional survey analysis
+
+General specialty: Health Policy | Subspecialty: Medicaid access
+
+First publication or official announcement: 2026-12-14
+
+BLUF: Compared with working-age Medicaid enrollees nationally, community health center patients were less likely to report 80 paid work hours a month and more likely to have prior insurance gaps.
+
+PICO-T: Population: US working-age Medicaid beneficiaries, excluding dual Medicare enrollees | Intervention: FQHC patient status | Control: Working-age Medicaid enrollees in general population surveys | Outcomes: Labor force participation, clinical conditions, disability and insurance gaps in 2022 | Trial type: Weighted cross-sectional analysis of three national surveys
+
+Exact quantitative data (EQD): Unweighted N=1,718 (HCPS), 2,463 (NHIS), and 3,465 (SIPP), representing 8.3 million FQHC patients and 27.7 and 29.9 million general-population enrollees, respectively. Working ≥80 hours/month: 28.7% (SE 2.9%) vs 43.8% (SE 1.1%) in HCPS versus NHIS, P<.001. Calculated absolute difference −15.1 percentage points. Comparative actual disenrollment, follow-up, trial adverse events and NNT do not apply. The publisher's full-text version records December 14 online, while the PubMed issue record lists December 1.
+
+Approximate quantitative data (AQD): About three in ten health center patients versus four in ten in the national comparison met the paid-work-hours measure.
+
+Quantitative clinical recall (QCR): About 29% of Medicaid health center patients versus 44% of national comparison enrollees reported working at least 80 hours a month.
+
+Practice implications and limitations: FQHC teams can assign ownership for coverage navigation, check current state implementation and route potentially eligible patients for benefits or exemption assistance. Survey hours cannot establish eligibility or predict actual coverage loss for an individual.
+
+Clinical influence score: 8/10, nationally representative evidence for prioritizing clinic workflows.
+
+Cited by: Unavailable | Citation score: Unavailable | Overall rank score: Unavailable
+
+Verification: V1 | Source access: Full peer-reviewed article including table, online date and design, plus PubMed issue metadata | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13871139/ | https://pubmed.ncbi.nlm.nih.gov/43185233/ | Review date: 2026-12-25 (Eastern) | Reviewer type: AI source reviewer
+
+## Key Takeaways Review
+
+- Assign cardiovascular prevention ownership at prostate cancer diagnosis or ADT initiation. Referral improved cholesterol, but a clinical-event reduction remains unestablished.
+- For heart failure requiring ongoing parenteral diuresis, a supported early discharge pathway added about four days alive and out of hospital by 30 days. HF readmissions were numerically higher. The service needs monitoring and a clear route to reassessment.
+- Count lifetime adenomas from pathology reports. The new ACG testing threshold is at least 20 cumulative adenomatous colorectal polyps.
+- After selected ankle fracture repairs, two-week weight bearing met the reoperation noninferiority margin versus six weeks. Use the surgeon’s written restrictions for that fracture pattern.
+- New York's age-two pharmacy MMR pathway expands access. Confirm a participating site and coordinate known exposures with local public health.
+
+Closing action: At the next visit after a colonoscopy with multiple adenomas, document the cumulative lifetime count and arrange GI genetics review when it reaches 20.
+
+BEGIN AUDIO NARRATION
+
+Welcome to All Medicine for Friday, December twenty-fifth, twenty twenty-six. AI reviewed original articles, indexed abstracts and official documents where available. Some reports were accessible only in part. Today's review starts with primary care and hospital discharge, then moves through the scheduled clinical chapters and New York public health.
+
+In primary care, about twenty-five hundred patients with prostate cancer were followed for nearly six years. One group received routine cardiovascular referral and a structured prevention approach. The comparison group received usual care. The overall ranked outcome favored referral, driven mainly by a lower cholesterol level of about twelve milligrams per deciliter. A difference in cardiovascular death, heart attack, stroke or heart failure was not statistically significant. At cancer diagnosis or the start of androgen deprivation, assign someone to review blood pressure and lipid treatment and make sure follow-up occurs. The study does not establish that every patient needs a separate referral to prevent an event.
+
+The referral group had a better score on an outcome that counted both clinical events and risk factors. A better score can result from improving a blood test even if the number of heart attacks or strokes does not change detectably. If two teams share care, decide who will document the lipid indication, review blood pressure and check that the plan was carried out.
+
+In hospital medicine, about one hundred and seventy UK adults admitted for heart failure still needed diuretics by injection. An early-discharge program used a wearable pump and reviewed patients every three days while they received the treatment. Over the first month, patients assigned to that pathway gained about four days alive and out of hospital. The difference was statistically significant. Heart failure readmissions were more frequent numerically, but the difference was not statistically significant. Serious adverse events were reported by roughly a quarter of patients in both groups. The decision is whether the patient is a realistic candidate for a service that can deliver the treatment, monitor the response and provide quick reassessment.
+
+A day alive and out of hospital measures something the patient can feel. It also combines an earlier first discharge with time spent in a later admission. Those parts of the result differ here, which matters to the design of a home program. The wearable pump was part of a clinical service that included repeated staff review. Agree on a plan for worsening congestion, access to lab monitoring and who can arrange an earlier assessment.
+
+The emergency medicine case is a twenty-two-year-old man in Arizona with headache, fever and light sensitivity after a head strike. An initial CT did not show acute trauma, and the working diagnosis was concussion. Persistent fever, vomiting and neck stiffness led to a lumbar puncture and admission. He later developed facial and limb weakness and reduced consciousness, so he was intubated and transferred to intensive care. The authors considered the imaging, spinal fluid and exposure history together with a positive blood antibody result. A later spinal fluid PCR was negative after prior antibiotics. He improved after treatment and the focal deficits resolved. This is one patient. Persistent fever and meningismus deserve a fresh assessment even when an earlier visit identified a plausible injury.
+
+A diagnostic turning point was the persistence and progression of symptoms across visits. The temperature was thirty-eight point eight degrees Celsius at the later emergency assessment. At that point the combination of fever and painful neck stiffness deserved evaluation for infection. The initial trauma history still mattered, but it was no longer enough to explain the course. The report describes escalation to intensive care and resolution of the focal findings after therapy.
+
+In cardiology, about eight hundred and thirty people with a chronically occluded coronary artery were assigned to an initial strategy with or without an attempt to open it. Both groups received guideline-directed care. Over ten years, about thirty-four in a hundred versus thirty-seven in a hundred experienced death, heart attack, stroke or another revascularization. The difference was not statistically significant, and neither was the mortality difference. Some participants did not complete follow-up, and the estimates leave room for benefit or harm. When discussing a procedure, ask whether the goal is fewer symptoms or a better prognosis. This trial leaves the latter benefit unestablished.
+
+The study compared two initial strategies. Both allowed treatment of important coronary narrowing outside the chronic occlusion. That matters when explaining the comparison to a patient who already has multivessel disease or a prior procedure. A decade of follow-up is valuable, but follow-up was complete for about eighty-six percent of the analyzed patients. Discuss symptoms, anatomy and the specific question a proposed intervention would address.
+
+In intensive care, about one hundred and twenty patients transferred directly to intensive care after major surgery were randomized to routine nursing or a nurse-led program involving family participation and multisensory stimulation. Recorded delirium incidence, severity and duration were lower, and the authors reported statistically significant differences. The abstract did not give the number of delirium events in each arm or separate out safety events. It cannot tell us the absolute benefit. A unit considering a pilot can build the program into its existing delirium prevention work and track its own delirium and safety outcomes.
+
+Family participation takes time and coordination for patients, relatives and staff. Before a pilot, define which patients are appropriate and how the unit will invite families without making participation a condition of care. The published comparison was with routine nursing at one center, so the benefit may depend on what the existing delirium prevention program already provides.
+
+In diabetes, about two hundred and thirty-five Korean adults whose glucose was still above goal on empagliflozin and metformin were assigned teneligliptin or placebo for about six months. The add-on lowered A one C by about seven-tenths of a percentage point more than placebo, a statistically significant difference. About six in ten versus two in ten reached an A one C below seven percent. The abstract did not show a statistically significant difference in treatment-emergent adverse events. This informs a glucose-lowering discussion where this agent is available. The trial did not establish cardiovascular or kidney benefit or compare the drug with another active add-on.
+
+Reaching a laboratory target is most useful when the target makes sense for the individual. The trial reported the fraction under seven percent, which is not the right target for everyone. The study also did not test a choice between two available active drugs. Consider the patient's treatment priorities, and use the findings in the context of the evidence and approvals for the available drugs.
+
+The vascular surgery study followed about four hundred and eighty patients for three years after a procedure for symptomatic femoropopliteal disease. Most had intermittent claudication. About eighty-eight in a hundred patients treated with a sirolimus-coated balloon remained free of a repeat procedure at the same lesion, compared with eighty in a hundred after a paclitaxel-coated balloon. The difference was nominally statistically significant, in an exploratory analysis without adjustment for multiple comparisons. Walking and quality of life showed no clear advantage. If a procedure is otherwise indicated, the difference can inform a discussion about devices. It is not a reason to promise better walking.
+
+The groups had similar reported walking changes during follow-up. A patient whose main goal is more walking can reasonably ask whether changing devices has been shown to help with that goal. A device-specific signal about repeat procedures could still matter, but the exploratory analysis needs confirmation and the study does not compare the procedure with no procedure.
+
+In pulmonary research, about three hundred and ten adults with COPD received either a specific nebulized triple therapy or a metered-dose triple inhaler. At twelve weeks, the nebulized formulation met an eighty-milliliter noninferiority margin for trough forced expiratory volume in one second. There were no serious adverse events or deaths in this short trial. For someone who already needs triple therapy and cannot use a handheld device well, review technique and available delivery options. The trial does not establish effects on long-term exacerbations or support substituting untested formulations.
+
+The question is for patients who already have an indication for triple therapy. It does not tell you to add triple therapy for a first maintenance prescription. Yesterday's GOLD discussion covered that distinct decision. When inhaler delivery is the problem, look at technique and what the patient can manage before changing the regimen. The study endpoint was a measurement of lung function over a short period.
+
+For stroke rehabilitation, about eighty inpatients were assigned to treadmill-based or overground training. Both programs used technology and scheduled twenty half-hour sessions over four weeks. Comfortable walking speed did not differ significantly. The small advantage on one motor score did not survive adjustment for multiple comparisons. Choose the platform that best fits the patient’s mobility goals, tolerance and access. The four-week study leaves longer-term effects and equivalence uncertain.
+
+These patients were in inpatient rehabilitation and could already walk with a specified level of support. The trial does not tell us which approach to use for each degree of impairment or in community exercise after discharge. Ask which part of gait the team is training and whether its chosen measure captures a change the patient can use outside therapy.
+
+The gastroenterology guideline asks clinicians to count adenomas across the patient's lifetime. The American College of Gastroenterology recommends multigene testing at twenty or more cumulative adenomatous colorectal polyps. This is a strong recommendation based on low-certainty evidence. A negative panel can still leave an indication for surveillance. For people with polyposis of unknown etiology and at least twenty adenomas, surveillance is suggested every one to three years according to the findings. Reconcile the pathology reports and bring the lifetime count to a gastroenterology or genetics referral.
+
+A single colonoscopy report may not give the lifetime number. If a patient changed health systems, ask for older reports and check which lesions were actually adenomas. In a referral, include counts, ages and pertinent family history. This helps the specialist determine which testing and surveillance recommendations apply, even when the earlier records are incomplete.
+
+In nephrology, about seventy kidney transplant recipients with post-transplant diabetes were assigned to standard care with or without dapagliflozin. After about a year, the initial analysis showed a statistically significant difference in estimated filtration of about seven milliliters per minute per standard body surface area. Additional adjustment made the estimate smaller and the difference was no longer statistically significant. Some participants lacked a year-end measurement. If considering this drug for someone with a kidney transplant, agree with the transplant team on the indication and monitoring. Allograft protection remains unestablished.
+
+Patients with kidney transplants differ from the populations enrolled in many landmark chronic kidney disease trials. A small direct trial is welcome, but the estimate changed as the investigators accounted for more factors, and uncommon harms remain uncertain. Discuss why the drug is being considered, what the current graft function is and how adverse effects would be handled.
+
+In hematology, follow-up of about forty-six people with severe sickle cell disease helps with counseling before referral for cell therapy. Everyone reached at least a year without a severe pain crisis or a hospitalization for one. Average follow-up was nearly five years. After meeting that milestone, eight people had a crisis again, and four needed hospital care. Everyone experienced a severe adverse event during the main study. Fever with low white blood cells, painful mouth inflammation and low platelet counts were common. These are single-arm findings, so a statistically significant advantage over other care was not established by this follow-up. Discuss both durable relief and the intensive treatment burden with the specialty team.
+
+The year without severe crises is a milestone. It can coexist with later events. Make that distinction when patients ask what the therapy might change in their day-to-day lives and how much follow-up they will need. The absence of a comparator also means treatment centers should explain how the result applies to a patient whose clinical situation differs from those selected for the study.
+
+In orthopedic trauma, about four hundred and twenty adults were studied after ankle fracture repair. Weight bearing began at two weeks in one group and six weeks in the other. Reoperation for complications affected about two in a hundred versus three in a hundred. Early loading met the trial’s prespecified noninferiority margin of five percentage points for remaining free of reoperation. The return-to-work difference was not statistically significant. The trial excluded some severe open injuries and fractures needing syndesmotic fixation. Ask the surgeon to write a specific loading date for an eligible injury before rehabilitation starts.
+
+A rehabilitation order can say how soon loading is permitted, how to progress it and which concerns should prompt contact. Having a trial on the timing question makes that conversation more specific. Reoperation was the complication measure used to test noninferiority. The confidence around early return to work was weaker.
+
+In general psychiatry, a secondary analysis followed about sixty-five young adults with recent-onset schizophrenia. Everyone received cognitive training, and one group also received supervised aerobic exercise. Negative symptom scores improved at similar rates at first. After six months the group with exercise continued to improve, and the overall difference in trajectory over a year was statistically significant. This was a small secondary analysis. When negative symptoms persist, ask whether the early psychosis program can offer structured exercise alongside cognitive training.
+
+Negative symptoms can affect everyday function, and the program was studied early in the course of illness. The participants in both groups received cognitive training, so the comparison answers what happened when exercise was added. Ask how a patient might access that combined program and which individual outcome would be worth tracking.
+
+In New York public health, the state standing order allows participating pharmacies to offer measles, mumps and rubella vaccine to eligible New Yorkers aged two or older without an individual prescription. The order took effect in November. This is a specific access change following the national measles strategy discussed yesterday. Families can check participating pharmacies and current eligibility. For a younger child, a special clinical circumstance, or a possible measles exposure, contact the clinician or local public health team for advice. I could not verify a newer official statewide respiratory report for the week ending December nineteenth.
+
+For a New York practice, a pharmacy referral is useful only if the location participates and can assess eligibility. Check availability before sending a family there, and make sure the vaccination record reaches the care team. The statewide order creates an option for routine access while public health remains the point of contact for an exposure investigation.
+
+For health policy, a national survey comparison found that about three in ten working-age Medicaid patients at federally qualified health centers reported at least eighty paid work hours per month, compared with about four in ten in the national comparison. The difference was statistically significant. The surveys included about seventeen hundred health center respondents and about twenty-five hundred in the national comparison for work hours. Paid employment was only one way that eligibility rules might apply. The survey cannot establish any individual's eligibility or how many people will lose coverage. For health centers, the practical step is to have a named team member help patients navigate reporting and exemptions under the current state rules.
+
+The work-hour comparison is a way to see how the burden of documentation may fall differently across care settings. It does not identify who has an exemption or who can count qualifying activities. Outreach can focus on people with an upcoming renewal or a recent interruption in coverage. A clinic can help with navigation and direct the eligibility determination to the appropriate agency.
+
+Key Takeaways Review
+
+First, at prostate cancer diagnosis or the start of androgen deprivation, make the preventive plan explicit. In a trial of about twenty-five hundred people, referral and structured prevention improved the ranked outcome mainly by reducing cholesterol. The clinical cardiovascular events did not differ significantly. Decide who will review the indications for lipid treatment and blood pressure management, and who will check that the plan was implemented.
+
+Next, consider what a home diuresis service actually delivers. In about one hundred and seventy hospitalized adults, early supported discharge added about four days alive and out of hospital over the first month. The gain was statistically significant. There were more readmissions for heart failure in the early group, although the difference was not statistically significant. Before using this pathway, ask how symptoms and labs will be reviewed and how fast the person can be evaluated if they worsen. This matters more than the presence of a wearable pump alone.
+
+The gastroenterology guideline gives a clear referral threshold. Count adenomatous colorectal polyps across examinations. At twenty or more over a lifetime, the American College of Gastroenterology recommends multigene testing. Recommendation strength is high, and the certainty of supporting evidence is low. In a person with a negative panel, the remaining surveillance plan still depends on the phenotype, the burden and histology of the polyps and the family history.
+
+The fracture study makes a useful distinction between a complication outcome and a recovery milestone. About four hundred and twenty patients with selected repaired ankle fractures were assigned to begin loading at two or six weeks. Earlier loading met the trial's margin for remaining free of reoperation. It did not establish earlier return to work. Before advancing weight bearing, verify which fracture patterns were studied and which restrictions the surgeon wrote for that person.
+
+In New York, an eligible patient two years old or older can now use a participating pharmacy for measles, mumps and rubella vaccination under the state standing order. This can help families whose usual practice cannot vaccinate them promptly. Confirm that the pharmacy offers the service. If the issue is a possible exposure or a patient who needs a special schedule, coordinate with their clinician and public health.
+
+At the next visit after a colonoscopy with multiple adenomas, document the cumulative lifetime count and arrange gastroenterology genetics review when it reaches twenty.
+
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 16 | V2 0 | V3 0 | V4 0. Source limitations are in each footer. Citation data and holdings outside the catalogued archive were unverified. The current NY respiratory surveillance table for the week ending December 19 was not verified.
+
+Correction history: None.
+
+Publication approval: AUTO-APPROVED
