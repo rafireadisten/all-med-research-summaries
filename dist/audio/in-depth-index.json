@@ -1,0 +1,18 @@
+{
+  "in-depth-2026-12-25": {
+    "file": "audio/in-depth-2026-12-25-cc706d149ef9b91e.mp3",
+    "date": "2026-12-25",
+    "type": "In-Depth",
+    "title": "Can subcutaneous furosemide support earlier discharge after heart failure hospitalization?",
+    "source_sha256": "2a2620bedc7c352d28f5870666741f2b83240bf8af8b4e9d26bdfe6332a5e0ad",
+    "audio_sha256": "cc706d149ef9b91e65e86c4832ac99b8a1903ebe4c737c60953f5348d1f60030",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-25",
+      "reviewer": "See narration script"
+    }
+  }
+}
