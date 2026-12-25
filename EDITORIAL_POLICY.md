@@ -85,7 +85,7 @@ Issue every scheduled written specialty review irrespective of audio eligibility
 
 Attach the complete listener-friendly adaptation to the same archived written edition, before its final verification coverage, correction history and publication approval footer. Use exactly one standalone BEGIN AUDIO NARRATION line and one END AUDIO NARRATION line. Export the identical spoken block as a standalone TXT for machine narration. Begin with “Audio draft.” when applicable, then “Welcome to All Medicine Specialty Weekly, Department of [full department name].” State the edition date and actual review limitations. Close the spoken block with “This concludes the All Medicine Specialty Weekly Research Review from the Department of [full department name].” Retain sample sizes, comparators, time horizons, rounded clinical outcomes, effect direction, supported statistical significance and clinically consequential harms/thresholds. Keep raw statistical notation, citation scores and URLs in the written portion; append the shared reference announcement only once at synthesis. Validate spoken fidelity against the written evidence before approval.
 
-Do not overwrite historical recording-linked source files or relabel their verification. Preserve original hashes and publish corrections as versioned artifacts with explicit provenance. Text readiness is independent of audio approval. The controlling audio budget is two rotation-selected editions per Monday–Sunday week, starting December 28, 2026, with a 15-minute target using Kokoro CPU neural TTS only; no automatic retrospective audio or duplicate synthesis. The owner-approved December 24 pulmonary/sleep and interventional/thoracic editions are the sole pre-rotation exception. Do not dispatch the legacy six-edition pilot for the new rotation. Fail closed if the budget, eligibility or exact script/source hash cannot be confirmed. This section does not alter daily, monthly or In-Depth production.
+Do not overwrite historical recording-linked source files or relabel their verification. Preserve original hashes and publish corrections as versioned artifacts with explicit provenance. Text readiness is independent of audio approval. Kokoro CPU narration is authorized for every current-day scheduled approved specialty edition, with a 15-minute target, no weekly cap, no retrospective synthesis and no paid fallback. Preserve exact source hashes and deduplication. This section does not alter daily, monthly or In-Depth production.
 
 
 ## Editorial coverage calendar — effective December 23, 2026
@@ -363,24 +363,16 @@ The following machine-readable schedule is the canonical publication coverage ca
   },
   "audio": {
     "start": "2026-12-28",
-    "perWeek": 2,
+    "perWeek": null,
     "targetMinutes": 15,
-    "rotation": [
-      "nephrology",
-      "interventional-thoracic",
-      "pulmonary-sleep",
-      "cardiovascular",
-      "cerebrovascular",
-      "outpatient-neurology",
-      "hematology",
-      "oncology",
-      "general-trauma-surgery",
-      "vascular-surgery",
-      "gynecology",
-      "breast-medicine-surgery"
-    ],
-    "notes": "Two rotation-selected specialties per Monday–Sunday week; written reviews and narration-ready text for all due specialties. Kokoro CPU narration only, with no paid or GPT fallback; no automatic retrospective narration."
+    "rotation": [],
+    "notes": "All current-day scheduled approved specialty editions; Kokoro CPU only, no weekly cap, no retrospective synthesis or paid fallback.",
+    "provider": "Kokoro",
+    "mode": "all-current-day-approved"
   }
 }
 ```
 <!-- END EDITORIAL SCHEDULE -->
+
+## Controlling specialty audio update — December 25, 2026
+Kokoro CPU only: automatically narrate every current-day scheduled approved specialty when its matching validated text is available. No weekly cap or rotation-only extra editions. No retrospective synthesis, ElevenLabs or GPT fallback. Preserve existing audio, source matching and validation. This supersedes conflicting specialty audio instructions only.
