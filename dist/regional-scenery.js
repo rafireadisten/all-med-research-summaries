@@ -1283,5 +1283,101 @@ export const regionalScenery = [
       "href": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     "alt": "Moldova · Soroca Fortress, view from the city"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Laennec_-_Th%C3%A9obald_Chartran.jpg",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Laennec_-_Th%C3%A9obald_Chartran.jpg",
+    "title": "Laennec at the Necker Hospital",
+    "credit": "Théobald Chartran",
+    "source": "https://commons.wikimedia.org/wiki/File:Laennec_-_Th%C3%A9obald_Chartran.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Laennec at the Necker Hospital"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Jenner_vaccinating_a_boy._Oil_painting_by_E.-E._Hille_Wellcome_L0029094.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Jenner_vaccinating_a_boy._Oil_painting_by_E.-E._Hille_Wellcome_L0029094.jpg",
+    "title": "Edward Jenner Vaccinating a Boy",
+    "credit": "Eugène-Ernest Hillemacher, 1884 · Wellcome Collection",
+    "source": "https://commons.wikimedia.org/wiki/File:Edward_Jenner_vaccinating_a_boy._Oil_painting_by_E.-E._Hille_Wellcome_L0029094.jpg",
+    "license": {
+      "label": "CC BY 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "alt": "Edward Jenner Vaccinating a Boy"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/The_First_Operation_Under_Ether_-_Robert_Hinckley.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/The_First_Operation_Under_Ether_-_Robert_Hinckley.jpg",
+    "title": "The First Operation Under Ether",
+    "credit": "Robert C. Hinckley",
+    "source": "https://commons.wikimedia.org/wiki/File:The_First_Operation_Under_Ether_-_Robert_Hinckley.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "The First Operation Under Ether"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/A_woman_in_bed_in_a_sick-room%2C_attended_by_a_physician_Wellcome_V0017418.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/A_woman_in_bed_in_a_sick-room%2C_attended_by_a_physician_Wellcome_V0017418.jpg",
+    "title": "A Woman in a Sickroom",
+    "credit": "R. Pistoni, 1872 · Wellcome Collection",
+    "source": "https://commons.wikimedia.org/wiki/File:A_woman_in_bed_in_a_sick-room%2C_attended_by_a_physician_Wellcome_V0017418.jpg",
+    "license": {
+      "label": "CC BY 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "alt": "A Woman in a Sickroom"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/A_physician_taking_the_pulse_of_a_young_woman%2C_while_an_old_Wellcome_L0023438.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/A_physician_taking_the_pulse_of_a_young_woman%2C_while_an_old_Wellcome_L0023438.jpg",
+    "title": "A Physician Taking a Young Woman’s Pulse",
+    "credit": "Quirijn van Brekelenkam · Wellcome Collection",
+    "source": "https://commons.wikimedia.org/wiki/File:A_physician_taking_the_pulse_of_a_young_woman%2C_while_an_old_Wellcome_L0023438.jpg",
+    "license": {
+      "label": "CC BY 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "alt": "A Physician Taking a Young Woman’s Pulse"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The_physician's_verdict%22._Oil_painting_by_Emile_Carolus_Lec_Wellcome_M0008682.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The_physician's_verdict%22._Oil_painting_by_Emile_Carolus_Lec_Wellcome_M0008682.jpg",
+    "title": "The Physician’s Verdict",
+    "credit": "Émile-Carolus Leclercq, 1857 · Wellcome Collection",
+    "source": "https://commons.wikimedia.org/wiki/File:%22The_physician's_verdict%22._Oil_painting_by_Emile_Carolus_Lec_Wellcome_M0008682.jpg",
+    "license": {
+      "label": "CC BY 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "alt": "The Physician’s Verdict"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/A_physician_watching_over_a_sick_child._Photogravure_by_Goup_Wellcome_V0036150.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/A_physician_watching_over_a_sick_child._Photogravure_by_Goup_Wellcome_V0036150.jpg",
+    "title": "The Doctor — photogravure",
+    "credit": "Goupil, 1893, after Samuel Luke Fildes · Wellcome Collection",
+    "source": "https://commons.wikimedia.org/wiki/File:A_physician_watching_over_a_sick_child._Photogravure_by_Goup_Wellcome_V0036150.jpg",
+    "license": {
+      "label": "CC BY 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "alt": "The Doctor — photogravure"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Anxious_moments%22%3B_a_sick_child_and_grieving_parents_Wellcome_L0019864.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Anxious_moments%22%3B_a_sick_child_and_grieving_parents_Wellcome_L0019864.jpg",
+    "title": "Anxious Moments",
+    "credit": "Attributed to John Whitehead Walton, 1894 · Wellcome Collection",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Anxious_moments%22%3B_a_sick_child_and_grieving_parents_Wellcome_L0019864.jpg",
+    "license": {
+      "label": "CC BY 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "alt": "Anxious Moments"
   }
 ];
