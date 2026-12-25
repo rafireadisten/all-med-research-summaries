@@ -1151,5 +1151,137 @@ export const regionalScenery = [
       "href": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     "alt": "View of the Pont Neuf"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Bessarabia_1837.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Bessarabia_1837.jpg",
+    "title": "Moldova · Halt of a Moldavian Caravan",
+    "credit": "Auguste Raffet, 1837",
+    "source": "https://commons.wikimedia.org/wiki/File:Bessarabia_1837.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Moldova · Halt of a Moldavian Caravan"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Orheiul_Vechi_Moldova.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Orheiul_Vechi_Moldova.jpg",
+    "title": "Moldova · Old Orhei countryside",
+    "credit": "Anna Stavenskaya, 2015",
+    "source": "https://commons.wikimedia.org/wiki/File:Orheiul_Vechi_Moldova.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Moldova · Old Orhei countryside"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Orhei_Moldavia_Orheiul_Vechi.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Orhei_Moldavia_Orheiul_Vechi.jpg",
+    "title": "Moldova · Orheiul Vechi valley",
+    "credit": "Anna Stavenskaya, 2015",
+    "source": "https://commons.wikimedia.org/wiki/File:Orhei_Moldavia_Orheiul_Vechi.jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "alt": "Moldova · Orheiul Vechi valley"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Dniester_in_Moldova.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Dniester_in_Moldova.jpg",
+    "title": "Moldova · Dniester River at Țipova",
+    "credit": "Guttorm Flatabø, 2006",
+    "source": "https://commons.wikimedia.org/wiki/File:Dniester_in_Moldova.jpg",
+    "license": {
+      "label": "CC BY 2.0",
+      "href": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "alt": "Moldova · Dniester River at Țipova"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Orheiul_Vechi_hillside_view_(182410493).jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Orheiul_Vechi_hillside_view_(182410493).jpg",
+    "title": "Moldova · Old Orhei monastery hillside",
+    "credit": "Guttorm Flatabø, 2006",
+    "source": "https://commons.wikimedia.org/wiki/File:Orheiul_Vechi_hillside_view_(182410493).jpg",
+    "license": {
+      "label": "CC BY 2.0",
+      "href": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "alt": "Moldova · Old Orhei monastery hillside"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Chisinau%2C_Moldova_-_panoramio_(130).jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Chisinau%2C_Moldova_-_panoramio_(130).jpg",
+    "title": "Chișinău · City panorama",
+    "credit": "Alexander Murvanidze, 2013",
+    "source": "https://commons.wikimedia.org/wiki/File:Chisinau%2C_Moldova_-_panoramio_(130).jpg",
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "alt": "Chișinău · City panorama"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_people_sitting_on_the_grass_in_Dendrological_Park%2C_Chisinau.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_people_sitting_on_the_grass_in_Dendrological_Park%2C_Chisinau.jpg",
+    "title": "Chișinău · Spring in Dendrological Park",
+    "credit": "Iurie Nistor, 2023",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_people_sitting_on_the_grass_in_Dendrological_Park%2C_Chisinau.jpg",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Chișinău · Spring in Dendrological Park"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_the_winter_01.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_the_winter_01.jpg",
+    "title": "Chișinău · Winter at Râșcani Park",
+    "credit": "Iurie Nistor, 2023",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_in_the_winter_01.jpg",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Chișinău · Winter at Râșcani Park"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Birds_on_the_lake%2C_La_Izvor_Park%2C_Chisinau.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Birds_on_the_lake%2C_La_Izvor_Park%2C_Chisinau.jpg",
+    "title": "Chișinău · Birds on the lake, La Izvor Park",
+    "credit": "Iurie Nistor, 2023",
+    "source": "https://commons.wikimedia.org/wiki/File:Birds_on_the_lake%2C_La_Izvor_Park%2C_Chisinau.jpg",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Chișinău · Birds on the lake, La Izvor Park"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Chi%C8%99in%C4%83u_Botanical_Garden_12.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Chi%C8%99in%C4%83u_Botanical_Garden_12.jpg",
+    "title": "Chișinău · Botanical Garden",
+    "credit": "Iurie Nistor, 2023",
+    "source": "https://commons.wikimedia.org/wiki/File:Chi%C8%99in%C4%83u_Botanical_Garden_12.jpg",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Chișinău · Botanical Garden"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Soroca_Fortress%2C_view_from_the_city.jpg?width=1280",
+    "original": "https://commons.wikimedia.org/wiki/Special:FilePath/Soroca_Fortress%2C_view_from_the_city.jpg",
+    "title": "Moldova · Soroca Fortress, view from the city",
+    "credit": "Popușoi Radu Cornel, 2024",
+    "source": "https://commons.wikimedia.org/wiki/File:Soroca_Fortress%2C_view_from_the_city.jpg",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Moldova · Soroca Fortress, view from the city"
   }
 ];
