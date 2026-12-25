@@ -619,5 +619,93 @@ export const regionalScenery = [
       "href": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     "alt": "Venice Beach · Pacific sunset, alternative view"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Childe_Hassam%2C_'Boston_Common_at_Twilight'%2C_1885%E2%80%9386.jpg?width=1280",
+    "title": "Boston Common at Twilight",
+    "credit": "Childe Hassam, 1885–1886 · Museum of Fine Arts, Boston",
+    "source": "https://commons.wikimedia.org/wiki/File:Childe_Hassam%2C_'Boston_Common_at_Twilight'%2C_1885%E2%80%9386.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Boston Common at Twilight"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Rainy_Day%2C_Boston.JPG?width=1280",
+    "title": "Rainy Day, Boston (oil study)",
+    "credit": "Childe Hassam · Oil on panel",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainy_Day%2C_Boston.JPG",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Rainy Day, Boston (oil study)"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Childe_Hassam%2C_Rainy_Day%2C_Boston%2C_1886%2C_NGA_180939.jpg?width=1280",
+    "title": "Rainy Day, Boston (ink and gouache)",
+    "credit": "Childe Hassam, 1886 · National Gallery of Art",
+    "source": "https://commons.wikimedia.org/wiki/File:Childe_Hassam%2C_Rainy_Day%2C_Boston%2C_1886%2C_NGA_180939.jpg",
+    "license": {
+      "label": "CC0 1.0",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "alt": "Rainy Day, Boston (ink and gouache)"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Castle_Island%2C_Boston_Harbor_(1916)_by_Frederick_Childe_Hassam._Original_from_The_Los_Angeles_County_Museum_of_Art._Digitally_enhanced_by_rawpixel._(50904025581).jpg?width=1280",
+    "title": "Castle Island, Boston Harbor",
+    "credit": "Childe Hassam, 1916 · LACMA · Digital enhancement: Rawpixel Ltd",
+    "source": "https://commons.wikimedia.org/wiki/File:Castle_Island%2C_Boston_Harbor_(1916)_by_Frederick_Childe_Hassam._Original_from_The_Los_Angeles_County_Museum_of_Art._Digitally_enhanced_by_rawpixel._(50904025581).jpg",
+    "license": {
+      "label": "CC BY 2.0",
+      "href": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "alt": "Castle Island, Boston Harbor"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_and_Rainy_Night_(Firelight%2C_Boston)).jpg?width=1280",
+    "title": "Fire and Rainy Night (Firelight, Boston)",
+    "credit": "Childe Hassam, 1886",
+    "source": "https://commons.wikimedia.org/wiki/File:Fire_and_Rainy_Night_(Firelight%2C_Boston)).jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Fire and Rainy Night (Firelight, Boston)"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Fischer_-_Blick_auf_Santa_Monica_(watercolor_1899).png?width=1280",
+    "title": "A View of Santa Monica",
+    "credit": "Paul Fischer, 1899 · Watercolor",
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Fischer_-_Blick_auf_Santa_Monica_(watercolor_1899).png",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "A View of Santa Monica"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/WLA_lacma_California_Landscape_by_William_Wendt.jpg?width=1280",
+    "title": "California Landscape",
+    "credit": "William Wendt, 1920 · LACMA · Photograph: doncram / Wikipedia Loves Art",
+    "source": "https://commons.wikimedia.org/wiki/File:WLA_lacma_California_Landscape_by_William_Wendt.jpg",
+    "license": {
+      "label": "CC BY-SA 2.5",
+      "href": "https://creativecommons.org/licenses/by-sa/2.5/"
+    },
+    "alt": "California Landscape"
+  },
+  {
+    "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Guy_Rose_-_Carmel_Dunes.jpg?width=1280",
+    "title": "Carmel Dunes",
+    "credit": "Guy Rose, c. 1918–1920 · LACMA",
+    "source": "https://commons.wikimedia.org/wiki/File:Guy_Rose_-_Carmel_Dunes.jpg",
+    "license": {
+      "label": "Public domain",
+      "href": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "alt": "Carmel Dunes"
   }
 ];
