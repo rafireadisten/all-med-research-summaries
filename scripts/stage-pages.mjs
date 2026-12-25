@@ -38,7 +38,7 @@ const releaseAudio = Object.fromEntries(Object.entries(recorded).flatMap(([id, i
   if (chapterDate) {
     const scriptPath = path.join(releaseDir, "in-depth", chapterDate + "-narration.txt");
     const chapterPath = path.join(releaseDir, "in-depth", chapterDate + ".html");
-    if (item.date !== chapterDate || item.type !== "In-Depth" ||
+    if (item.date !== chapterDate || item.type !== "In-Depth" || item.provider !== "Kokoro" ||
         item.publication_status !== "approved" || !generatedPath.test(item.file) ||
         !item.file.startsWith("audio/" + id + "-") ||
         !existsSync(scriptPath) || !existsSync(chapterPath)) return [];

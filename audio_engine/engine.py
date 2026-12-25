@@ -81,6 +81,11 @@ def run(root=ROOT, synth=None):
         full_items.append((day, digest(blob), narration_for_day(day, blob.decode('utf-8'))))
     pending_items = []
     for item in queue:
+        # In-Depth scripts are reserved for the Kokoro runner, including inline queue entries.
+        if any(re.search(r"in[-_ ]?depth", str(item.get(key, "")), re.I)
+               for key in ("id", "type", "source", "narration_file")):
+            print("Skipped In-Depth entry: Kokoro only")
+            continue
         status = publication_status(item)
         if status is None or item.get('id') in dates:
             continue
