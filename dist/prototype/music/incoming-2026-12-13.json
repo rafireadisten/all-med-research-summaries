@@ -54,5 +54,19 @@
     "sha256": "28d461bc98af85e275b41192ac6e5daca636467fe9a031ee66ade2eca6c760a1",
     "gitBlobSha": "c575f0436c559c29a686aeb345c898d6e44428a8",
     "version": null
+  },
+  {
+    "id": "AM-026",
+    "title": "Elder Stones",
+    "originalTitle": "Echoes of Elder Stones",
+    "originalFilename": "echoes_of_elder_stones_2026-12-25T200521.mp3",
+    "group": "Classical",
+    "file": "./music/media/classical/am-026-elder-stones.mp3",
+    "duration": 180.035917,
+    "source": "Imported MP3",
+    "style": "User-supplied recording",
+    "sha256": "a15d2778928213990826feb7509c8951d02531266841847cef3dc7c17901df46",
+    "gitBlobSha": "828e8e0402847fd2c9920a58c6ea8e24e8149386",
+    "version": null
   }
 ]
