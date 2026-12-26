@@ -123,7 +123,9 @@
       if (next === global.wrapper) continue;
       if (!next.matches("p")) break;
       if (!next.textContent.trim() || next.matches("[role=status],[aria-live],.recent-meta,.card-meta,time") ||
-          next.querySelector("time,a,button,input,select")) break;
+          next.querySelector("time,button,input,select")) break;
+      // A paragraph containing only navigation links is not a description.
+      if (next.querySelector("a") && !Array.from(next.childNodes).some(node => node.nodeType === 3 && /[\p{L}\p{N}]{3}/u.test(node.textContent))) break;
       anchor = next;
     }
     return anchor;
