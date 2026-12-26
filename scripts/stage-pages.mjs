@@ -144,7 +144,17 @@ if (existsSync(incomingMusic)) {
   const ready = tracks.filter(t => {
     if (!/^\.\/music\/media\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\.mp3$/.test(t.file)) throw new Error("Invalid music media path");
     const asset = path.join(prototypeDir, t.file);
-    return existsSync(asset) && createHash("sha256").update(readFileSync(asset)).digest("hex") === t.sha256;
+    // Accept a batch upload of standardized filenames directly to music/media.
+    // Preserve canonical genre paths and never replace a conflicting canonical file.
+    const upload = path.join(prototypeDir, "music", "media", path.basename(asset));
+    const matches = file => existsSync(file) && createHash("sha256").update(readFileSync(file)).digest("hex") === t.sha256;
+    if (!existsSync(asset) && upload !== asset && matches(upload)) {
+      mkdirSync(path.dirname(asset), { recursive: true });
+      cpSync(upload, asset);
+    }
+    const valid = matches(asset);
+    if (!valid) console.warn("Music not activated: " + t.id + " — " + (existsSync(asset) || existsSync(upload) ? "checksum mismatch" : "MP3 missing") + " — upload " + path.basename(asset) + " to dist/prototype/music/media/");
+    return valid;
   });
   const manifest = path.join(prototypeDir, "music", "imported.js");
   const updated = readFileSync(manifest, "utf8") + "\nwindow.ALLMED_IMPORTED_TRACKS.push(..." + JSON.stringify(ready.map(({sha256,...t})=>t)) + ");\n";
