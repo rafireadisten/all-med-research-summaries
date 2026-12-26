@@ -52,16 +52,16 @@ const title = written.split(/\r?\n/, 1)[0];
 const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Verified December 2026 All Medicine Monthly Research Review covering December 1 through 17.">
-<title>${escape(title)} | All Medicine</title><link rel="stylesheet" href="../../styles.css?v=join-1">
-<style>.monthly-edition{max-width:58rem}.monthly-edition h2{margin-top:3rem}.monthly-edition h3{margin-top:2rem}.monthly-status{padding:1rem;border:1px solid currentColor;border-radius:.5rem}.monthly-status audio{display:block;width:100%;margin:.75rem 0}.transcript p{max-width:76ch}.card-meta{color:var(--muted,#58666b)}</style></head>
+<title>${escape(title)} | All Medicine</title><link rel="stylesheet" href="../../styles.css">
+<style>.monthly-edition{max-width:58rem}.monthly-edition h2{margin-top:3rem}.monthly-edition h3{margin-top:2rem}.monthly-status{padding:1rem 0;border:0;border-radius:0}.monthly-status audio{display:block;width:100%;margin:.75rem 0}.transcript p{max-width:76ch}.card-meta{color:var(--muted,#58666b)}</style></head>
 <body><a class="skip-link" href="#review">Skip to review</a><main class="page-width monthly-edition" id="review">
-<p><a href="../../monthly.html">Monthly editions</a> · <a href="../../texts.html">Texts</a> · <a href="../../archive.html">Archive</a></p>
+<h1>${escape(title)}</h1>\n<p><a href="../../monthly.html">Monthly editions</a> · <a href="../../texts.html">Texts</a> · <a href="../../archive.html">Archive</a></p>
 <section id="monthly-audio" class="monthly-status" aria-live="polite" aria-labelledby="monthly-audio-title">
 <h2 id="monthly-audio-title">Monthly narration</h2>
 <p id="monthly-audio-state">Narration is being generated and verified. It will appear here only after the final MP3 passes duration validation.</p>
 </section>
 <details><summary>Narration transcript</summary><div class="transcript">${transcript}</div></details>
-<article>${renderDocument(written)}</article>
+<article>${renderDocument(written).replace(/^<h1>[^\n]*<\/h1>\n?/, "")}</article>
 </main><script>
 (() => {
   const editionId = "monthly-${edition}";
