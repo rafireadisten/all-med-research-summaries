@@ -26,6 +26,7 @@
     ".am-a11y-toggle{font:inherit;font-size:.875rem;color:inherit;background:transparent;border:0;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;min-height:44px;padding:.25rem .4rem}",
     ".am-a11y-panel{padding:.75rem 0;border-block:1px solid var(--line,currentColor);margin:.25rem 0 .75rem;max-width:100%;overflow-wrap:anywhere}",
     ".am-a11y-panel[hidden]{display:none!important}",
+    ".am-a11y-save-close{display:block;min-height:44px;padding:.35rem 0;margin:.35rem 0 0 auto;font:inherit;font-size:.8125rem;background:transparent;border:0;color:var(--accent,currentColor);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;text-align:end}",
     ".am-a11y-row{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem .75rem;margin:.5rem 0}",
     ".am-a11y-row input[type=range]{width:min(100%,16rem);min-width:0}",
     ".am-a11y-row button{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;padding:.35rem .6rem;min-height:44px;cursor:pointer}",
@@ -90,7 +91,18 @@
     const body = make("div","",wrapper); body.className="am-a11y-panel"; body.hidden=true; body.id="am-a11y-panel-"+(++sequence);
     toggle.setAttribute("aria-controls",body.id); toggle.setAttribute("aria-expanded","false");
     toggle.addEventListener("click",()=>{body.hidden=!body.hidden;toggle.setAttribute("aria-expanded",String(!body.hidden));});
-    return {wrapper, body};
+    return {wrapper, body, toggle};
+  }
+  function addSaveClose(disclosure) {
+    const close = make("button", "Save and close window", disclosure.body);
+    close.type = "button";
+    close.className = "am-a11y-save-close";
+    close.addEventListener("click", () => {
+      update({});
+      disclosure.body.hidden = true;
+      disclosure.toggle.setAttribute("aria-expanded", "false");
+      disclosure.toggle.focus({preventScroll:true});
+    });
   }
   function rangeControl(parent, k, label, min, max, step, unit) {
     const row=make("div","",parent); row.className="am-a11y-row";
@@ -112,6 +124,7 @@
     input.addEventListener("change",()=>update({[k]:input.checked}));widgets.push({key:k,input});
   }
   const reset=make("button","Reset accessibility settings",global.body);reset.type="button";reset.className="am-a11y-toggle";reset.onclick=()=>update(defaults);
+  addSaveClose(global);
   // Keep the disclosure in the introduction, never in the navigation or banner.
   // Dynamic landing pages may replace their main content after an index loads.
   function introductionAnchor() {
@@ -162,6 +175,7 @@
     const local=panel(null,"Font adjustment","reader");
     rangeControl(local.body,"reader","Written review font size",12,32,1," px");
     const reset=make("button","Reset font size",local.body);reset.type="button";reset.className="am-a11y-toggle";reset.onclick=()=>update({reader:16});
+    addSaveClose(local);
     frame.before(local.wrapper);
     const load=()=>applyFrame(frame);
     frame.addEventListener("load",load);
