@@ -197,16 +197,42 @@ function installBackgroundPlayer(dir) {
 }
 installBackgroundPlayer(releaseDir);
 
+// Install the shared public shell on legacy pages before normalizing navigation.
+// Keep authentication and embedded radio surfaces isolated.
+const shellExclusions = new Set(["developer-access/index.html", "prototype/radio.html"]);
+const shellHome = readFileSync(path.join(releaseDir,"index.html"),"utf8");
+const shellHeader = shellHome.match(/<header class="site-header"[^>]*>[\s\S]*?<\/header>/i)?.[0];
+const shellDrawer = shellHome.match(/<dialog id="site-menu"[\s\S]*?<\/dialog>/i)?.[0];
+const shellFooter = shellHome.match(/<nav class="bottom-nav"[^>]*>[\s\S]*?<\/nav>/i)?.[0];
+if(!shellHeader||!shellDrawer||!shellFooter) throw Error("Missing homepage shell");
+for(const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true})){
+ if(!entry.isFile()||!entry.name.endsWith(".html"))continue;
+ const file=path.join(entry.parentPath??entry.path,entry.name);
+ const route=path.relative(releaseDir,file).split(path.sep).join("/");
+ if(shellExclusions.has(route))continue;
+ let html=readFileSync(file,"utf8");
+ const base=html.match(/<base\b[^>]*href=["']([^"']+)["']/i)?.[1]??".";
+ const prefix=path.relative(path.resolve(path.dirname(file),base),releaseDir).split(path.sep).join("/")||".";
+ const relative=markup=>markup.replace(/href="(?!https?:|#)([^"]+)"/g,(_,url)=>'href="'+prefix+'/'+url+'"').replace(/ aria-current="page"/g,"");
+ if(!html.includes('id="site-menu"')&&!html.includes('aria-label="All Medicine menu"')){
+  html=html.replace(/<body\b[^>]*>/i,m=>m+relative(shellHeader)+relative(shellDrawer));
+  html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="'+prefix+'/styles.css"><script defer src="'+prefix+'/site.js"></script><style>body{max-width:none!important;margin:0!important;padding:0!important}body>main,body>footer,body>header:not(.site-header){width:min(72rem,calc(100% - 2rem));margin-inline:auto}body>main{padding-bottom:8rem}body>header:not(.site-header){padding-block:1.5rem}body>header:not(.site-header)>nav{display:none}body>main article{max-width:52rem}body>footer{padding-bottom:8rem}</style></head>');
+ }
+ if(!html.includes('aria-label="Site navigation"'))html=html.replace(/<\/body>/i,relative(shellFooter)+"</body>");
+ writeFileSync(file,html);
+}
+
 // Shared navigation for standard legacy pages, leaving their content and player scripts intact.
 const amCategories = ["HOME","TODAY","RECENTLY","LISTEN","READ","ABOUT"];
 const amPaths = ["index.html","today.html","recently.html","listen.html","read.html","about.html"];
-const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["Weekly Playlist","weekly-playlist.html"],["Entire Playlist","playlists.html"],["Specialty Weekly","specialty-weekly.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Change Log","navigation-test/changelog.html"],["Join","join.html"]]};
+const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["In-Depth Playlist","in-depth/playlist.html"],["ALL Specialties Playlist","all-specialties-playlist.html"],["Weekly Playlist","weekly-playlist.html"],["Entire Playlist","playlists.html"],["Specialty Weekly","specialty-weekly.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["In-Depth Reviews","in-depth/index.html"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Change Log","navigation-test/changelog.html"],["Join","join.html"]]};
 function installNavigation(dir) {
  for (const entry of readdirSync(dir,{withFileTypes:true})) {
   const file=path.join(dir,entry.name);
-  if(entry.isDirectory()){if(entry.name!=="prototype")installNavigation(file);continue;}
+  if(entry.isDirectory()){installNavigation(file);continue;}
   if(!entry.name.endsWith(".html"))continue;
   let html=readFileSync(file,"utf8");
+  if(shellExclusions.has(path.relative(releaseDir,file).split(path.sep).join("/")))continue;
   if(!html.includes('aria-label="All Medicine menu"')&&!html.includes('aria-label="Site navigation"'))continue;
   const prefix=path.relative(path.dirname(file),releaseDir).split(path.sep).join("/")||".";
   const relative=path.relative(releaseDir,file).split(path.sep).join("/");
