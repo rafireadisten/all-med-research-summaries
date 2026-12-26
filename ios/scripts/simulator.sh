@@ -11,6 +11,7 @@ case "$action" in
       echo "Install XcodeGen with: brew install xcodegen" >&2
       exit 1
     fi
+    swift test --package-path AllMedicineKit
     xcodegen generate
     xcodebuild -project AllMedicine.xcodeproj -scheme AllMedicine \
       -destination 'generic/platform=iOS Simulator' \

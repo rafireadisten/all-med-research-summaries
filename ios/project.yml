@@ -2,10 +2,15 @@ name: AllMedicine
 options:
   deploymentTarget:
     iOS: "17.0"
+packages:
+  AllMedicineKit:
+    path: AllMedicineKit
 targets:
   AllMedicine:
     type: application
     platform: iOS
+    dependencies:
+      - package: AllMedicineKit
     sources:
       - path: AllMedicine
         excludes:
@@ -19,7 +24,7 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_FILE: AllMedicine/Info.plist
         CURRENT_PROJECT_VERSION: "1"
-        MARKETING_VERSION: "0.1.0"
+        MARKETING_VERSION: "0.2.0"
 schemes:
   AllMedicine:
     build:

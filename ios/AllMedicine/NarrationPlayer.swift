@@ -1,3 +1,4 @@
+import AllMedicineKit
 import AVFoundation
 import Combine
 import MediaPlayer
@@ -31,7 +32,20 @@ final class NarrationPlayer: ObservableObject {
             }
     }
 
-    func select(_ episode: NarrationEpisode) {
+    private var remaining: ArraySlice<NarrationEpisode> = []
+    var hasNext: Bool { !remaining.isEmpty }
+
+    func select(_ episode: NarrationEpisode, queue: [NarrationEpisode]) {
+        remaining = queue.drop(while: { $0.id != episode.id }).dropFirst()
+        start(episode)
+    }
+
+    func next() {
+        guard let episode = remaining.popFirst() else { return }
+        start(episode)
+    }
+
+    private func start(_ episode: NarrationEpisode) {
         self.episode = episode
         recordingIndex = 0
         wantsPlayback = false
@@ -55,6 +69,7 @@ final class NarrationPlayer: ObservableObject {
         endObserver = nil
         failureObserver = nil
         player.replaceCurrentItem(with: nil)
+        remaining = []
         episode = nil
         error = nil
         updateNowPlaying()
@@ -120,14 +135,15 @@ final class NarrationPlayer: ObservableObject {
         endObserver = NotificationCenter.default.publisher(for: AVPlayerItem.didPlayToEndTimeNotification, object: item)
             .sink { [weak self, weak item] _ in
                 Task { @MainActor in
-                    guard let self, self.player.currentItem === item else { return }
-                    self.pause()
+                    guard let self, let item, self.player.currentItem === item else { return }
+                    if self.hasNext && self.wantsPlayback { self.next() }
+                    else { self.pause() }
                 }
             }
         failureObserver = NotificationCenter.default.publisher(for: AVPlayerItem.failedToPlayToEndTimeNotification, object: item)
             .sink { [weak self, weak item] _ in
                 Task { @MainActor in
-                    guard let self, self.player.currentItem === item else { return }
+                    guard let self, let item, self.player.currentItem === item else { return }
                     self.recordingFailed()
                 }
             }
@@ -169,6 +185,10 @@ final class NarrationPlayer: ObservableObject {
     }
 
     private func configureRemoteControls() {
+        commandCenter.nextTrackCommand.addTarget { [weak self] _ in
+            Task { @MainActor in self?.next() }
+            return .success
+        }
         commandCenter.playCommand.addTarget { [weak self] _ in
             Task { @MainActor in self?.play() }
             return .success
@@ -206,6 +226,7 @@ final class NarrationPlayer: ObservableObject {
         let hasRecording = episode != nil && player.currentItem != nil
         let duration = player.currentItem?.duration.seconds ?? .nan
         let canSeek = hasRecording && duration.isFinite && duration > 0
+        commandCenter.nextTrackCommand.isEnabled = hasNext
         commandCenter.playCommand.isEnabled = hasRecording
         commandCenter.pauseCommand.isEnabled = hasRecording
         commandCenter.togglePlayPauseCommand.isEnabled = hasRecording

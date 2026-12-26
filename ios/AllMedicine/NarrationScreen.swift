@@ -1,9 +1,12 @@
+import AllMedicineKit
 import SwiftUI
 
 struct NarrationScreen: View {
     @Environment(\.dismiss) private var dismiss
     @ObservedObject var player: NarrationPlayer
-    let onSelect: (NarrationEpisode) -> Void
+    let onRead: (URL) -> Void
+    let onSelect: (NarrationEpisode, [NarrationEpisode]) -> Void
+    @State private var series: AllMedicineKit.Series = .daily
 
     @State private var episodes: [NarrationEpisode]?
     @State private var loadError: String?
@@ -15,6 +18,10 @@ struct NarrationScreen: View {
                 if let episode = player.episode {
                     Section("Now Playing") {
                         Text(episode.title)
+                        Button("Read along", systemImage: "book") {
+                            dismiss()
+                            onRead(episode.readingURL)
+                        }
                         if let error = player.error {
                             Text(error).foregroundStyle(.secondary)
                         }
@@ -25,6 +32,9 @@ struct NarrationScreen: View {
                                 player.togglePlayback()
                             }
                             Button("Forward 30 seconds", systemImage: "goforward.30") { player.skip(30) }
+                            if player.hasNext {
+                                Button("Next review", systemImage: "forward.end.fill") { player.next() }
+                            }
                             Spacer()
                             Button("Stop", systemImage: "stop.fill") { player.stop() }
                         }
@@ -33,20 +43,26 @@ struct NarrationScreen: View {
                     }
                 }
 
-                Section("Daily Evidence Briefs") {
+                Picker("Series", selection: $series) {
+                    ForEach(AllMedicineKit.Series.allCases, id: \.self) { option in
+                        Text(option.rawValue).tag(option)
+                    }
+                }
+                Section("Newest first · Plays continuously") {
                     if let loadError {
                         Text(loadError)
                         Button("Try Again") { loadAttempt += 1 }
                     } else if let episodes {
-                        if episodes.isEmpty { Text("No published recordings are available.") }
-                        ForEach(episodes) { episode in
+                        let queue = episodes.filter { $0.series == series }
+                        if queue.isEmpty { Text("No published recordings are available.") }
+                        ForEach(queue) { episode in
                             Button {
-                                onSelect(episode)
+                                onSelect(episode, queue)
                             } label: {
                                 VStack(alignment: .leading, spacing: 4) {
                                     Text(episode.title)
-                                    if let status = episode.publicationStatus {
-                                        Text(status.capitalized)
+                                    if !episode.title.contains(episode.date) {
+                                        Text(episode.date)
                                             .font(.caption)
                                             .foregroundStyle(.secondary)
                                     }
@@ -64,6 +80,7 @@ struct NarrationScreen: View {
                     Button("Done") { dismiss() }
                 }
             }
+            .onAppear { series = player.episode?.series ?? .daily }
             .task(id: loadAttempt) { await load() }
         }
     }

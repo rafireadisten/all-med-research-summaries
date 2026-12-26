@@ -1,3 +1,4 @@
+import AllMedicineKit
 import Combine
 import SwiftUI
 import UIKit
@@ -13,15 +14,26 @@ struct AllMedicineApp: App {
 }
 
 private enum PublicationPage: String, CaseIterable, Identifiable {
+    case home = "Home"
     case today = "Today"
     case recently = "Recently"
     case listen = "Listen"
     case read = "Read"
+    case depth = "In-Depth"
+    case specialties = "Specialties"
+    case monthly = "Monthly"
 
     var id: Self { self }
 
     var url: URL {
-        NarrationCatalog.site.appendingPathComponent(rawValue.lowercased() + ".html")
+        let path: String
+        switch self {
+        case .home: path = "index.html"
+        case .depth: path = "in-depth/"
+        case .specialties: path = "specialty-weekly.html"
+        default: path = rawValue.lowercased() + ".html"
+        }
+        return NarrationCatalog.site.appendingPathComponent(path)
     }
 }
 
@@ -94,9 +106,9 @@ private struct BrowserScreen: View {
                 }
             }
             .sheet(isPresented: $showsNarration) {
-                NarrationScreen(player: narration) { episode in
+                NarrationScreen(player: narration, onRead: browser.load) { episode, queue in
                     browser.webView.pauseAllMediaPlayback {
-                        Task { @MainActor in narration.select(episode) }
+                        Task { @MainActor in narration.select(episode, queue: queue) }
                     }
                 }
             }
@@ -128,6 +140,7 @@ private final class MedicineBrowser: NSObject, ObservableObject, WKNavigationDel
         webView = WKWebView(frame: .zero, configuration: configuration)
         super.init()
         webView.navigationDelegate = self
+        webView.allowsBackForwardNavigationGestures = true
     }
 
     func start() {
@@ -146,19 +159,6 @@ private final class MedicineBrowser: NSObject, ObservableObject, WKNavigationDel
         load(lastRequestedURL ?? PublicationPage.today.url)
     }
 
-    private func isPublicationURL(_ url: URL) -> Bool {
-        guard url.scheme == "https", url.port == nil || url.port == 443 else { return false }
-        switch url.host?.lowercased() {
-        case "allmedopenmed.io", "www.allmedopenmed.io":
-            return true
-        case "rafireadisten.github.io":
-            return url.path == "/all-med-research-summaries" ||
-                url.path.hasPrefix("/all-med-research-summaries/")
-        default:
-            return false
-        }
-    }
-
     func webView(
         _ webView: WKWebView,
         decidePolicyFor action: WKNavigationAction,
@@ -172,7 +172,7 @@ private final class MedicineBrowser: NSObject, ObservableObject, WKNavigationDel
             decisionHandler(["https", "about", "blob"].contains(url.scheme ?? "") ? .allow : .cancel)
             return
         }
-        if isPublicationURL(url) {
+        if NarrationCatalog.isPublicationURL(url) {
             if action.targetFrame == nil {
                 decisionHandler(.cancel)
                 load(url)
@@ -198,7 +198,7 @@ private final class MedicineBrowser: NSObject, ObservableObject, WKNavigationDel
             decisionHandler(.allow)
             return
         }
-        guard let url = response.response.url, isPublicationURL(url) else {
+        guard let url = response.response.url, NarrationCatalog.isPublicationURL(url) else {
             showFailure("This page redirected outside All Medicine.")
             decisionHandler(.cancel)
             return
