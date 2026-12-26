@@ -332,7 +332,10 @@ The following machine-readable schedule is the canonical publication coverage ca
         "label": "Podiatric Medicine and Surgery",
         "group": "podiatry",
         "day": 5,
-        "ordinals": [2, 4],
+        "ordinals": [
+          2,
+          4
+        ],
         "from": "2027-01-08"
       },
       {
@@ -346,9 +349,89 @@ The following machine-readable schedule is the canonical publication coverage ca
         "label": "Urology",
         "group": "renal",
         "day": 6
+      },
+      {
+        "id": "ent-general",
+        "label": "General Otolaryngology and Rhinology",
+        "group": "ent",
+        "day": 2,
+        "ordinals": [
+          1
+        ],
+        "from": "2027-01-05"
+      },
+      {
+        "id": "ent-otology",
+        "label": "Otology, Neurotology and Audiology",
+        "group": "ent",
+        "day": 2,
+        "ordinals": [
+          2
+        ],
+        "from": "2027-01-05"
+      },
+      {
+        "id": "ent-laryngology",
+        "label": "Laryngology, Airway and Sleep Surgery",
+        "group": "ent",
+        "day": 2,
+        "ordinals": [
+          3
+        ],
+        "from": "2027-01-05"
+      },
+      {
+        "id": "ent-head-neck",
+        "label": "Head and Neck Oncology and Reconstructive Surgery",
+        "group": "ent",
+        "day": 2,
+        "ordinals": [
+          4
+        ],
+        "from": "2027-01-05"
+      },
+      {
+        "id": "dentistry",
+        "label": "General Dentistry and Oral Medicine",
+        "group": "dental",
+        "day": 3,
+        "ordinals": [
+          1
+        ],
+        "from": "2027-01-06"
+      },
+      {
+        "id": "endodontics",
+        "label": "Endodontics",
+        "group": "dental",
+        "day": 3,
+        "ordinals": [
+          2
+        ],
+        "from": "2027-01-06"
+      },
+      {
+        "id": "periodontics",
+        "label": "Periodontics",
+        "group": "dental",
+        "day": 3,
+        "ordinals": [
+          3
+        ],
+        "from": "2027-01-06"
+      },
+      {
+        "id": "oral-maxillofacial-surgery",
+        "label": "Oral and Maxillofacial Surgery",
+        "group": "dental",
+        "day": 3,
+        "ordinals": [
+          4
+        ],
+        "from": "2027-01-06"
       }
     ],
-    "notes": "First/third Wednesday cerebrovascular; second/fourth Wednesday office neurology. GI rotation uses ordinal Wednesdays. Fifth Sunday and fifth Wednesday have no mandatory base specialty editions. Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics)."
+    "notes": "First/third Wednesday cerebrovascular; second/fourth Wednesday office neurology. GI rotation uses ordinal Wednesdays. Fifth Sunday and fifth Wednesday have no mandatory base specialty editions. Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics). Starting January 2027, ENT rotates on first through fourth Tuesdays and Dental Medicine on first through fourth Wednesdays; fifth occurrences have no mandatory ENT or dental edition."
   },
   "inDepth": {
     "time": "05:00",
@@ -388,3 +471,10 @@ Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Fri
 
 ## Controlling specialty audio update — December 25, 2026
 Kokoro CPU only: automatically narrate every current-day scheduled approved specialty when its matching validated text is available. No weekly cap or rotation-only extra editions. No retrospective synthesis, ElevenLabs or GPT fallback. Preserve existing audio, source matching and validation. This supersedes conflicting specialty audio instructions only.
+
+## ENT and Dental Medicine Departmentals — December 25, 2026
+Starting January 5 and 6, 2027 respectively, publish the four ENT and four dental tracks in the canonical ordinal rotation. Preserve all existing tracks. Coordinate adjacent head, neck and oral health topics and deduplicate against other editions. In months when the first Wednesday precedes the first Tuesday, the independent ordinal schedule may not align the two topics; do not shift or omit either edition without a future policy amendment.
+
+Search specialty and broader open medical, biomedical, clinical and translational journals: JAMA Otolaryngology–Head & Neck Surgery, Otolaryngology–Head and Neck Surgery, The Laryngoscope, International Forum of Allergy & Rhinology, Head & Neck, Laryngoscope Investigative Otolaryngology, Journal of Otolaryngology–Head & Neck Surgery, BMC Oral Health, BDJ Open, International Dental Journal, Clinical and Experimental Dental Research, Journal of Clinical and Experimental Dentistry, Journal of Oral Biology and Craniofacial Research, Journal of Periodontal & Implant Science, European Endodontic Journal, Restorative Dentistry & Endodontics, Maxillofacial Plastic and Reconstructive Surgery, Frontiers in Oral Health, Dentistry Journal, JADA, Journal of Dental Research, Journal of Dentistry, Clinical Oral Investigations, Oral Diseases, Journal of Endodontics, International Endodontic Journal, Journal of Periodontology, Journal of Clinical Periodontology, Periodontology 2000, Journal of Oral and Maxillofacial Surgery, International Journal of Oral and Maxillofacial Surgery, British Journal of Oral and Maxillofacial Surgery, Oral Surgery Oral Medicine Oral Pathology Oral Radiology, Clinical Oral Implants Research, Oral Oncology, Dental Materials, Biomaterials, PLOS ONE, PLOS Medicine, JAMA Network Open, BMJ Open, BMC Medicine, Scientific Reports, Nature Communications, Science Advances, eLife, iScience, Cell Reports Medicine, Communications Medicine, Antibiotics and BMC Public Health. Assess article-level access, study quality and license rather than assuming journal-wide availability. Select 3–5 qualifying studies in rolling 90 days by influence and applicability; report gaps without padding.
+
+Text first for every scheduled department: save full evidence review as dist/briefs/departmental-YYYY-MM-DD-TRACK.txt with PICOTT, EQD/AQD/QCR, limitations, harms, sources and actual verification status; include one BEGIN AUDIO NARRATION and END AUDIO NARRATION block. Save identical block contents to dist/briefs/departmental-YYYY-MM-DD-TRACK-narration.txt, plain spoken English with clinical numbers preserved, no raw URLs, markdown tables or statistical notation. Verify exact matching before synthesis. Use the existing Native Voice Engine Kokoro CPU backend only, target 15 minutes, preserve source/script/audio checksums and validate MP3 before indexing. No paid fallback or new retrospective synthesis. Publish eligible written files independently of audio; audio failure must not prevent written issuance. Use existing dist/briefs.js, dist/audio/index.json and shared specialty pages; do not create separate department storage.
