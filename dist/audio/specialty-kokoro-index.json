@@ -78,5 +78,25 @@
       "review_date": "2026-12-25",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-26-nephrology": {
+    "file": "audio/departmental-2026-12-26-nephrology-kokoro-29aaa35f58c51e47.mp3",
+    "date": "2026-12-26",
+    "type": "Departmental weekly",
+    "title": "Nephrology • 2026-12-26",
+    "department": "Nephrology",
+    "department_id": "renal",
+    "source_sha256": "af49dffccd3a4f83a59268c6a96b8d3f8ce9fa8d8056176768a9f8cd2e6c8624",
+    "script_sha256": "09bfd4bfabb20509287bdf79e15c956adddb45ef647f8128d266bc3e6e54ce87",
+    "audio_sha256": "29aaa35f58c51e47d939cecb7344478e90921967f1c7ee7146ea9ccd7b10ae7b",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 894.3,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-26",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
