@@ -594,9 +594,24 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
   text-decoration: underline;
   text-underline-offset: .24em;
 }
-@media (prefers-reduced-motion: no-preference) {
-  .site-menu[open] { animation: am-menu-slide-in 200ms ease-out; }
-  @keyframes am-menu-slide-in { from { transform: translateX(-100%); } }
+/* Immediate by default for touch devices and reduced-motion preferences.
+   Animate only desktop-class pointer/hover environments. */
+.site-menu[open], .site-menu[open]::backdrop { animation: none; }
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  html:not(.am-a11y-motion) .site-menu[open] {
+    animation: am-menu-slide-in 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  html:not(.am-a11y-motion) .site-menu[open]::backdrop {
+    animation: am-menu-backdrop-in 260ms ease-out both;
+  }
+}
+@keyframes am-menu-slide-in {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+@keyframes am-menu-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 #daily-audio { padding-inline: 0; padding-bottom: 0; border-inline: 0; background: transparent; }
