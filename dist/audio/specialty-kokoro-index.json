@@ -98,5 +98,25 @@
       "review_date": "2026-12-26",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-26-urology": {
+    "file": "audio/departmental-2026-12-26-urology-kokoro-99a984e7d67fb9bf.mp3",
+    "date": "2026-12-26",
+    "type": "Departmental weekly",
+    "title": "Urology • 2026-12-26",
+    "department": "Urology",
+    "department_id": "renal",
+    "source_sha256": "4c00a4ff905401502d4ab11c20efdb4a8ebe8be29c69e8cfef4f58a40a3d9a42",
+    "script_sha256": "7a5f72894cd3f7e6ccdbca232a1e46292592d871977ab803ed04b21ba6af9fc7",
+    "audio_sha256": "99a984e7d67fb9bff1fbbae944897ea15a533ddbf0b8cc92d474a35b577d41d5",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 902.71,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-26",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
