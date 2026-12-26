@@ -123,21 +123,11 @@ function inlineWrittenReader(parent,link,title){
  const reader=make("section","",parent);reader.hidden=true;
  reader.style.cssText="margin:1rem 0;min-width:0;max-width:100%";
  const bar=make("div","",reader);bar.style.cssText="display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:.5rem";
- const toggle=make("button","Font adjustment",bar);toggle.type="button";toggle.className="button button-secondary";toggle.setAttribute("aria-expanded","false");
  const close=make("button","Close text",bar);close.type="button";close.className="button button-secondary";
- const controls=make("div","",reader);controls.hidden=true;
- const label=make("label","Font size ",controls);
- const range=make("input","",label);range.type="range";range.min="12";range.max="30";range.step="1";
- const value=make("output","",label);
- const reset=make("button","Reset",controls);reset.type="button";
  const status=make("p","",reader);status.setAttribute("role","status");
  const frame=make("iframe","",reader);frame.title=title;frame.setAttribute("sandbox","allow-same-origin");frame.style.cssText="display:block;width:100%;max-width:100%;height:65vh;min-height:240px;border:1px solid currentColor";
- let size=16, generation=0;
- try{const saved=Number(localStorage.getItem("allmed-reader-font"));if(saved>=12&&saved<=30)size=saved}catch{}
- function apply(){range.value=String(size);value.textContent=" "+size+" px";try{if(frame.contentDocument?.documentElement)frame.contentDocument.documentElement.style.fontSize=size+"px"}catch{}}
- function change(n){size=n;apply();try{localStorage.setItem("allmed-reader-font",String(size))}catch{}}
- range.addEventListener("input",()=>change(Number(range.value)));reset.onclick=()=>change(16);frame.addEventListener("load",apply);apply();
- toggle.onclick=()=>{controls.hidden=!controls.hidden;toggle.setAttribute("aria-expanded",String(!controls.hidden))};
+ frame.dataset.reviewReader="true";
+ let generation=0;
  link.setAttribute("aria-expanded","false");
  function hide(){generation++;reader.hidden=true;link.setAttribute("aria-expanded","false");frame.removeAttribute("srcdoc")}
  close.onclick=()=>{hide();link.focus()};
@@ -150,7 +140,7 @@ function inlineWrittenReader(parent,link,title){
    const response=await fetch(link.href);if(!response.ok)throw Error("HTTP "+response.status);
    const source=await response.text();if(request!==generation)return;
    const safe=source.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-   frame.srcdoc='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>:root{color-scheme:dark;background:#101212;color:#f1f3ef;font:'+size+'px/1.65 Arial,Helvetica,sans-serif}*{box-sizing:border-box}body{margin:0;padding:clamp(1rem,3vw,2rem);max-width:76rem}pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;color:inherit}</style></head><body><pre>'+safe+'</pre></body></html>';
+   frame.srcdoc='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>:root{color-scheme:dark;background:#101212;color:#f1f3ef;font:16px/1.65 Arial,Helvetica,sans-serif}*{box-sizing:border-box}body{margin:0;padding:clamp(1rem,3vw,2rem);max-width:76rem}pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;color:inherit}</style></head><body><pre>'+safe+'</pre></body></html>';
    status.textContent="";
   }catch{if(request!==generation)return;status.textContent="Unable to load the review. ";anchor(status,"Open original TXT",link.href)}
  });
