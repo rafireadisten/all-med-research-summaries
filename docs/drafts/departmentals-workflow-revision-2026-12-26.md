@@ -1,57 +1,36 @@
-# All Medicine — Departmentals weekly workflow revision
-Revision date: 2026-12-26
-Status: DRAFT — editorial planning only; not an executable schedule.
-Timezone: America/New_York.
+# All Medicine — Departmentals production calendar, revision 2027-01-01
+Owner-directed effective date: 2027-01-01, America/New_York. Early launch exception: December 27–30, 2026, pediatrics and dentistry/OMFS only, as below. This file supersedes the earlier incomplete draft, but is not itself the live registry. Existing unrelated daily, monthly and In-Depth programs stay unchanged. Do not backdate the revision or alter old archive records.
 
-## Scope and safeguards
-This records the adult specialty expansion discussed on December 26. It is a delta against the existing Departmentals schedule, not a replacement registry. Preserve existing reviews except where explicitly revised; reconcile the current production registry before implementation. No live workflow, publication, narration, budget, or website changes are authorized by this draft. Proposed anchors and weekday selections are marked below.
+## Weekly core (all occurrences, including fifth weekdays)
+- Monday: adult Hospital Medicine (inpatient recap), Emergency Medicine, Critical Care, General Surgery (including benign GI/foregut, small bowel, appendiceal, hernia/abdominal wall, bariatric/metabolic surgery), Trauma Surgery, Surgical Critical Care, Surgical Oncology.
+- Tuesday: Cardiovascular Medicine, Cardiovascular Surgery (cardiovascular component of Cardiovascular and Thoracic Surgery), Interventional Cardiology, Vascular Surgery, Endocrinology and Metabolism.
+- Wednesday: Pulmonary Medicine, Thoracic Surgery, Interventional Pulmonology.
+- Thursday: Primary Care recap, Outpatient Neurology, Neurovascular Medicine, Cerebrovascular Surgery, Cranial Neuroendovascular Surgery, Spinal Neurosurgery and Orthopedic Spine Surgery (combined; spinal endovascular within spine).
+- Friday: Hospital Medicine recovery/transitional recap, PM&R/Rehabilitation/Physical and Occupational Therapy, Orthopedic Trauma, Podiatric Medicine and Surgery.
+- Saturday: Hematology and Complex VTE; Nephrology except fourth Saturday (first, second, third and fifth).
+- Sunday: Primary Care recap, General Outpatient Pediatrics, Medical Oncology, Surgical Oncology, Breast Oncology and Gynecologic Oncology.
 
-## Proposed weekly backbone to reconcile
-The discussion used Monday inpatient medicine, emergency medicine, critical care, general surgery, trauma surgery and surgical oncology; Tuesday cardiovascular medicine, vascular surgery and endocrinology; Wednesday pulmonary/thoracic and digestive reviews; Thursday outpatient neurology, stroke/cerebrovascular/neuroendovascular, spine and primary care recap; Friday orthopedic trauma, podiatry, rehabilitation; Sunday oncology and primary care coverage. These descriptions may differ from the existing registry; do not silently move established departments.
+## Rotating coverage
+Day is ordinal within calendar month unless explicitly a fixed interval. Entries are additional to weekly coverage. These include working-calendar placements and interval anchors selected during planning; the owner set the revised calendar's launch date, not every individual proposed weekday separately.
+- Monday 1st/3rd: Infectious Disease; 1st Anesthesiology (regional, airway, monitoring, pharmacology); 3rd Perioperative Medicine (risk, postoperative care, ERAS). 2nd/4th: Transplant Surgery and Interventional Radiology (2nd vascular/acute, 4th oncology/HPB/transplant). Diagnostic Radiology and Nuclear Medicine every 8 weeks from 2027-01-04. Acute Pediatrics: three independent reviews, Pediatric Hospital Medicine, Pediatric Emergency Medicine and Pediatric Intensive Care, every 14 days from 2027-01-04.
+- Tuesday 1st/2nd/3rd: Clinical Cardiac Electrophysiology (AF/flutter and anticoagulation; ablation; devices/ventricular arrhythmia respectively; AF eligible in all). 2nd: Optometry, Ophthalmology and Ophthalmic Surgery (combined with distinct sections).
+- Wednesday 1st/3rd: Hepatobiliary and Pancreatic Surgery, Colorectal Surgery, ENT/Head and Neck Surgery (1st general ENT, 3rd head/neck oncology/reconstruction), Sleep Medicine, General and Restorative Dentistry, Endodontics, Periodontics (three independent dental reviews). 2nd/4th: Gastroenterology and HPB Medicine. 2nd: Allergy Medicine. 3rd: Oral and Maxillofacial Surgery (independent).
+- Thursday 1st/2nd/3rd: General Cranial Neurosurgery (neurotrauma/emergency; tumors/skull base/pituitary; functional/hydrocephalus respectively). 2nd: Dermatology including distinct Dermatologic Surgery/Mohs section in same review. Psychiatry ordinal rotation: 1st Addiction Psychiatry and Addiction Medicine; 2nd General Psychiatry; 3rd Neuropsychiatry, Psychotherapy, Psychodynamic Therapy, Mental Health Counseling; 4th Interventional Psychiatry, Addiction Medicine/Psychiatry, Psychological Medicine and Psychotherapy.
+- Friday 1st/2nd/3rd: General Orthopedic Surgery and Sports Medicine (combined coverage; hip/knee/arthroplasty, sports and nonoperative care, shoulder/elbow respectively; sports medicine retains medical affiliation). 1st/3rd: Pain Medicine (independent; interventional then chronic/neuropathic). 2nd/4th: Rheumatology; 2nd Osteopathic Medicine/OMT, 4th Integrative Medicine. Plastic and Reconstructive Surgery every 4 weeks from 2027-01-01; Hand Surgery every 4 weeks from 2027-01-15; Occupational and Environmental Medicine every 8 weeks from 2027-01-08.
+- Saturday 2nd: Clinical Immunology (dedicated distinct from allergy/rheumatology); 4th Medical Genetics and Genomics in lieu of Nephrology.
+- Sunday 1st/3rd: Urology and Urologic Surgery; Radiation Oncology embedded in oncology. 2nd/4th: Women's Health and Gynecological Medicine including non-oncologic Gynecological Surgery (4th surgical focus); Hospice and Palliative Medicine embedded in oncology including nonmalignant disease. 2nd: Non-oncologic Breast Medicine and Surgery (dedicated). 1st: Preventive Medicine embedded in primary care; 3rd: Geriatric Medicine dedicated. Fifth Sundays retain weekly core; additional pivotal reviews optional, not scheduled obligations.
 
-## Recurring revisions
-| Day / recurrence | Specialty | Editorial treatment |
-|---|---|---|
-| Monday, first | Anesthesiology | Dedicated; regional anesthesia, airway, monitoring, pharmacology |
-| Monday, second | Transplant Surgery | Dedicated; proposed placement, twice monthly |
-| Monday, third | Perioperative Medicine | Dedicated within anesthesiology/perioperative track; preoperative risk, postoperative care, ERAS |
-| Monday, fourth | Transplant Surgery | Dedicated; renal, hepatic, cardiac, pulmonary transplantation and outcomes |
-| Monday, second and fourth | Interventional Radiology | Dedicated adjacent to general surgery; second vascular/acute interventions, fourth oncology/hepatobiliary/transplant interventions |
-| Monday, every 8 weeks | Diagnostic Radiology and Nuclear Medicine | Dedicated; proposed anchor 2027-01-04; specialty-specific imaging remains embedded elsewhere |
-| Tuesday, second | Optometry, Ophthalmology and Ophthalmic Surgery | One combined monthly review with distinct disciplines; primary eye care, ocular disease, surgery |
-| Wednesday, first | General Otolaryngology | Rhinology, otology, laryngology, sleep-related disorders |
-| Wednesday, third | Head and Neck Surgery | Oncology, reconstruction, advanced surgical techniques |
-| Wednesday, third | Oral and Maxillofacial Surgery | Proposed monthly placement alongside head and neck surgery; trauma, reconstruction, dentoalveolar and craniofacial surgery |
-| Thursday, weekly | Spinal Neurosurgery and Orthopedic Spine Surgery | Combined dedicated review; degenerative disease, deformity, instrumentation, minimally invasive techniques, complications and outcomes |
-| Friday, every 4 weeks | Plastic and Reconstructive Surgery | Dedicated; proposed anchor 2027-01-01; microsurgery, breast/soft-tissue reconstruction, wounds, peripheral nerve |
-| Friday, every 4 weeks | Hand Surgery | Dedicated; proposed anchor 2027-01-15, offset two weeks from plastics; hand/wrist trauma, tendons, nerves, reconstruction, recovery |
-| Friday, first and third | Pain Medicine | **Independent specialty**, adjacent to PM&R, not embedded; first interventional/procedural/neuromodulation, third chronic pain/pharmacotherapy/neuropathic pain/multidisciplinary treatment |
-| Friday, second | Osteopathic Medicine | OMT, musculoskeletal and manual medicine |
-| Friday, fourth | Integrative Medicine | Lifestyle, mind-body and evidence-based complementary care |
-| Friday, every 8 weeks | Occupational and Environmental Medicine | Adjacent to PM&R; proposed anchor 2027-01-08; exposures, toxicology, ergonomics, disability and return to work |
-| Friday, weekly | Podiatry | Retain existing coverage |
-| Sunday, first | Preventive Medicine | Embedded in primary care; screening, immunization, prevention and population health |
-| Sunday, first and third | Radiation Oncology | Embedded in Sunday oncology; techniques, indications, outcomes and emerging technologies |
-| Sunday, second and fourth | Hospice and Palliative Medicine | Embedded in Sunday oncology; symptoms, goals of care, prognosis, end-of-life care; include nonmalignant disease |
-| Sunday, weekly | Medical Oncology | Retain weekly coverage as discussed; reconcile against existing registry; fifth Sundays flexible for influential research |
+## Early launch exception
+2026-12-27: General Outpatient Pediatrics.
+2026-12-28: Pediatric Hospital Medicine, Pediatric Emergency Medicine, Pediatric Intensive Care.
+2026-12-30: General and Restorative Dentistry, Endodontics, Periodontics, Oral and Maxillofacial Surgery.
+These eight independent initial written reviews are assigned to separate early-launch task 6b2fe4dac7f48191917bec5a861dad4f. Starting Jan 1, the master task assumes all tracks, with the acute pediatric Jan 4 anchor intentionally one week after the inaugural exception. Dental first/third Wednesdays are twice monthly, not strict biweekly. Do not duplicate prior editions.
 
-Gynecology and Women's Health retain twice-monthly coverage. The existing digestive, pulmonary, and other established reviews remain unchanged by this delta.
+## Deferred
+All other pediatric medical/surgical subspecialties; obstetrics/MFM; standalone pathology/lab medicine; prosthodontics, orthodontics/dentofacial orthopedics, pediatric dentistry, oral/maxillofacial pathology/radiology, orofacial pain/TMJ, oral preventive health/medicine. Relevant research can be embedded without new scheduled reviews.
 
-## Draft date anchors (2027)
-Four-week and eight-week rotations use exact intervals, not ordinal weeks of the month. Calendar dates below are proposed, not deployment authorization.
-- Plastic and Reconstructive Surgery: Jan 1, Jan 29, Feb 26.
-- Hand Surgery: Jan 15, Feb 12, Mar 12.
-- Diagnostic Radiology and Nuclear Medicine: Jan 4, Mar 1, Apr 26, Jun 21.
-- Occupational and Environmental Medicine: Jan 8, Mar 5, Apr 30.
+## Departmental output and resources
+Use current full editorial standard: rolling 90-day verified evidence, ranked influence, PICOTT, EQD/AQD/QCR, safety, limitations, guideline context, foundational basic science, source access and actual V0–V4 verification, approval gate and exact archived text/narration matching. Independently scheduled specialties get their own archive/track; explicitly embedded coverage remains within parent publication. Preserve taxonomy and existing IDs where scope matches; cross-link rather than duplicate shared studies. PACRD is independent shared resource directory, not a clinical review slot; integrate case management, financial assistance and community resources as clinically relevant. No patient data. Written production independent of audio. Existing Kokoro CPU only for current-day approved eligible editions; no paid fallback, no retrospective synthesis, no new expenditures or provider changes.
 
-## Explicit deferrals and remaining refinements
-- Defer standalone Obstetrics/Maternal-Fetal Medicine and Pathology/Laboratory Medicine. Clinically important diagnostic/laboratory/histopathology advances may remain within relevant reviews.
-- Strengthen general orthopedic surgery, general cranial neurosurgery and non-oncologic gynecologic surgery; confirm explicit general GI surgery coverage in the digestive rotation.
-- Comprehensive pediatrics, pediatric surgery and general dentistry are future expansion scope.
-- The working discussion characterized the adult backbone as 36 medical/surgical departments before additional integrated tracks; this is not an independently audited count or exhaustive board-specialty mapping.
-
-## Production and implementation gates
-- Maintain the rolling 90-day research window and prioritize influential, practice-changing evidence. Preserve existing evidence verification, PICOT, references, text archives and narration-friendly editorial conventions.
-- Pain Medicine has its own review, specialty archive and narration eligibility under existing resource controls. Embedded sections do not create separate recordings by default.
-- Do not infer audio production authorization or alter the current narration engine, budget, schedules, or caps from this planning document.
-- Before activation: reconcile against current registry and prior approvals; render January–February 2027 calendar; count separate written reviews and eligible recordings by week; identify collisions, duplication and fifth-week behavior; confirm proposed anchors and placements; review costs and obtain approval for executable workflow changes.
+## Activation safeguards
+Owner authorized the revised issuance schedule from 2027-01-01. Master production task must reconcile current main EDITORIAL_POLICY.md, actual registry/track IDs, calendar rendering and index validators before applying prospective calendar changes. Inspect whether day/ordinals/from schema supports exact intervals, exclusions and dated exceptions; add only compatible tested changes; never approximate fixed intervals as ordinal rules or use incorrect dates. Preserve prior policy history, unrelated programs and existing recordings. Validate Jan/Feb due dates against the explicit calendar, fifth weekdays, archive routing, deduplication and public rendering. Do not merge unrelated feature branches. If migration is blocked, preserve completed eligible written texts and standalone scripts, report precise blocker, and do not represent unverified deployment as successful. Do not let infrastructure failure abandon research. No other schedule changes before January 1.
