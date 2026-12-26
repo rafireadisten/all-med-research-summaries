@@ -42,6 +42,8 @@ function writtenSpecialtyGroups(entries,resolveWritten){
   if(!groups.has(key))groups.set(key,{key,label:TRACKS[exact]||DEPTS[entry.dept]?.[1]||"Other specialty reviews",reviews:[]});
   groups.get(key).reviews.push({...entry,url});
  }
+ // Keep every scheduled department discoverable, even before its first release.
+ for(const key of Object.keys(TRACKS))if(!groups.has(key))groups.set(key,{key,label:TRACKS[key],reviews:[]});
  const order=[...Object.keys(TRACKS),...Object.keys(DEPTS).map(k=>"group-"+k),"other"];
  return order.filter(k=>groups.has(k)).map(k=>{
   const group=groups.get(k);
@@ -163,10 +165,11 @@ function showWrittenDirectory(){
  }
  const groups=writtenSpecialtyGroups(indexedRows(window.BRIEFS,{},{}),safePath);
  const count=groups.reduce((n,g)=>n+g.reviews.length,0);
- $("ser-directory-summary").textContent=count?count+" written reviews across "+groups.length+" specialty sections. Newest first within each section.":"No published written specialty reviews are indexed yet.";
+ $("ser-directory-summary").textContent=count?count+" written reviews across "+groups.filter(g=>g.reviews.length).length+" active specialty sections. Scheduled departments without releases remain visible.":"No published written specialty reviews are indexed yet.";
  for(const group of groups){
   const box=make("details","",sections);box.id="specialty-section-"+group.key;
   make("summary",group.label+" ("+group.reviews.length+")",box);
+  if(!group.reviews.length){make("p","No published review yet. "+(group.key==="podiatry"?"Scheduled second and fourth Fridays, starting January 8, 2027.":"Scheduled editions will appear here when released."),box);continue;}
   const list=make("ul","",box);
   for(const review of group.reviews){
    const date=fmt(review.date,{month:"long",day:"numeric",year:"numeric"});
