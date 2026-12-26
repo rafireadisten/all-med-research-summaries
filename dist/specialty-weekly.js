@@ -1,4 +1,5 @@
 const DEPTS = {
+ ent:["ENT","Otolaryngology and Head and Neck Surgery"], dental:["Dental Medicine","Dental Medicine and Oral Health Sciences"],
  podiatry:["Podiatry","Podiatric Medicine and Surgery"],
  gynecology:["Gynecology","Gynecology"], breast:["Breast Medicine / Surgery","Breast Medicine and Surgery"],
  general:["General Medicine","General medicine"], hospital:["Hospital / Acute Care","Hospital Medicine, Critical Care & Emergency Medicine"],
@@ -11,6 +12,8 @@ const DEPTS = {
 };
 // The calendar groups scheduling slots; the archive lists the actual disciplines.
 const TRACKS = {
+ "ent-general":"General Otolaryngology and Rhinology", "ent-otology":"Otology, Neurotology and Audiology", "ent-laryngology":"Laryngology, Airway and Sleep Surgery", "ent-head-neck":"Head and Neck Oncology and Reconstructive Surgery",
+ dentistry:"General Dentistry and Oral Medicine", endodontics:"Endodontics", periodontics:"Periodontics", "oral-maxillofacial-surgery":"Oral and Maxillofacial Surgery",
  podiatry:"Podiatric Medicine and Surgery",
  gynecology:"Gynecology", "breast-medicine-surgery":"Breast Medicine and Surgery",
  "general-medicine":"General Medicine",
@@ -65,8 +68,8 @@ function schedule(date){
  const d=dateOf(date),w=Math.ceil(d.getUTCDate()/7);
  switch(d.getUTCDay()){
  case 0:return w===5?[]:[w%2?"general":"oncology"];
- case 1:return ["hospital"];case 2:return ["cardiac"];
- case 3:return w===5?[]:[w%2?"neurovascular":"office-neurology",["gi","hpb","hpb","colorectal"][w-1]];
+ case 1:return ["hospital"];case 2:return date>="2027-01-05"&&w<5?["cardiac","ent"]:["cardiac"];
+ case 3:return w===5?[]:[w%2?"neurovascular":"office-neurology",["gi","hpb","hpb","colorectal"][w-1],...(date>="2027-01-06"?["dental"]:[])];
  case 4:return ["pulmonary"];case 5:return date>="2027-01-08" && [2,4].includes(w)?["surgery","podiatry"]:["surgery"];case 6:return ["renal"];
  default:return [];
  }
@@ -75,6 +78,8 @@ function datesFor(end){return Array.from({length:14},(_,i)=>shift(end,i-13))}
 function classify(id, meta){
  const explicit=meta.map(x=>x.department_id).find(k=>Object.hasOwn(DEPTS,k));if(explicit)return explicit;
  const s=[id,...meta.flatMap(x=>[x.department_id,x.department,x.specialty,x.title])].filter(Boolean).join(" ").toLowerCase();
+ if(/dentistry|dental|endodont|periodont|maxillofacial|oral medicine|oral health/.test(s))return "dental";
+ if(/otolaryng|neurotolog|\botology\b|laryngology|rhinology|audiology|ent[- ](?:general|otology|laryngology|head-neck)|head and neck/.test(s))return "ent";
  if(/podiatr/.test(s))return "podiatry";
  if(/breast[- ]medicine|breast[- ]surgery/.test(s))return "breast";
  if(/gynecology|gynaecology/.test(s))return "gynecology";
