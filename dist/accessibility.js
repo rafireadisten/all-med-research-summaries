@@ -3,11 +3,11 @@
   if (window.__amAccessibilityMounted) return;
   window.__amAccessibilityMounted = true;
   const key = "am-accessibility-v1";
-  const defaults = { page: 100, reader: 16, spacing: false, underline: false, motion: false, contrast: false };
+  const defaults = { page: 100, reader: 16, spacing: false, underline: false, motion: false, contrast: false, pointillism: true };
   const clamp = (n, min, max, fallback) => Number.isFinite(Number(n)) && n !== null && n !== "" ? Math.max(min, Math.min(max, Math.round(Number(n)))) : fallback;
   function normalize(p = {}) {
     return { page: clamp(p.page, 100, 200, 100), reader: clamp(p.reader, 12, 32, 16),
-      spacing: p.spacing === true, underline: p.underline === true, motion: p.motion === true, contrast: p.contrast === true };
+      spacing: p.spacing === true, underline: p.underline === true, motion: p.motion === true, contrast: p.contrast === true, pointillism: p.pointillism !== false };
   }
   let prefs = {...defaults};
   try {
@@ -43,6 +43,12 @@
     "html.am-a11y-contrast{--text:#fff;--muted:#eee;--accent:#bfffe8;--line:#aaa;color:#fff}",
     "html.am-a11y-contrast :is(main,article) a{color:#bfffe8}",
     "html.am-a11y-contrast :is(main,article) :is(time,small,figcaption,.card-meta){color:#eee}",
+    "html.am-a11y-pointillism .artwork-banner > img{filter:blur(.5px) saturate(1.08) contrast(.97) brightness(1.02)}",
+    "html.am-a11y-pointillism .artwork-banner{position:relative}",
+    "html.am-a11y-pointillism .artwork-banner:has(> img:not([hidden]))::after{content:'';position:absolute;inset:0 0 auto;height:clamp(13rem,30vw,29rem);pointer-events:none;background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.8) .45px,transparent .9px),radial-gradient(circle at 2px 2px,rgba(0,0,0,.6) .45px,transparent .9px);background-size:3px 3px,4px 4px;opacity:.08;mix-blend-mode:soft-light;mask-image:linear-gradient(to right,transparent 0,#000 clamp(.75rem,2.5vw,1.75rem))}",
+    ".am-a11y-art-effect-note{display:none}",
+    "html.am-a11y-pointillism .artwork-banner:has(> img:not([hidden])) .am-a11y-art-effect-note{display:inline}",
+    "@media print{html.am-a11y-pointillism .artwork-banner::after{display:none}}",
     ".am-a11y-global.am-a11y-fallback{width:min(72rem,calc(100% - 2rem));margin-inline:auto}"
   ].join("\n");
   function applyFrame(frame) {
@@ -66,7 +72,7 @@
   function render() {
     root.style.setProperty("font-size", originalRootSize * prefs.page / 100 + "px", "important");
     root.classList.toggle("am-a11y-enlarged", prefs.page > 100);
-    for (const k of ["spacing","underline","motion","contrast"]) root.classList.toggle("am-a11y-"+k,prefs[k]);
+    for (const k of ["spacing","underline","motion","contrast","pointillism"]) root.classList.toggle("am-a11y-"+k,prefs[k]);
     for (const w of widgets) {
       if (w.range) { w.range.value = String(prefs[w.key]); w.output.textContent = prefs[w.key] + w.unit; }
       else w.input.checked = prefs[w.key];
@@ -100,7 +106,7 @@
   const global=panel(null,"Accessibility","global");
   rangeControl(global.body,"page","Page text size",100,200,10,"%");
   rangeControl(global.body,"reader","Written review font size",12,32,1," px");
-  for (const [k,label] of [["spacing","Increased reading spacing"],["underline","Underline links"],["motion","Reduce interface motion"],["contrast","Enhanced text contrast"]]) {
+  for (const [k,label] of [["spacing","Increased reading spacing"],["underline","Underline links"],["motion","Reduce interface motion"],["contrast","Enhanced text contrast"],["pointillism","Art Pointillism (soft-focus banner effect)"]]) {
     const row=make("div","",global.body);row.className="am-a11y-row";const l=make("label","",row);
     const input=make("input","",l);input.type="checkbox";l.append(" "+label);
     input.addEventListener("change",()=>update({[k]:input.checked}));widgets.push({key:k,input});
@@ -146,6 +152,8 @@
       else if(document.body.firstElementChild!==global.wrapper)document.body.prepend(global.wrapper);
     }
   }
+  const artCaption = document.querySelector(".artwork-banner figcaption");
+  if (artCaption) make("span", "Display effect: subtle soft focus and stipple (turn off in Accessibility).", artCaption).className = "am-a11y-art-effect-note";
   placeGlobal();
   function mount(frame) {
     if(frames.has(frame))return;
