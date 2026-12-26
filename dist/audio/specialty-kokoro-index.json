@@ -118,5 +118,85 @@
       "review_date": "2026-12-26",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-14-hospital-medicine": {
+    "file": "audio/departmental-2026-12-14-hospital-medicine-kokoro-142db6d574245ff0.mp3",
+    "date": "2026-12-14",
+    "type": "Departmental weekly",
+    "title": "Hospital and Acute Care • 2026-12-14",
+    "department": "Hospital and Acute Care",
+    "department_id": "hospital",
+    "source_sha256": "389f7105977b94465e77015451b88b749e629a12c3a3390158121b857d7539ca",
+    "script_sha256": "7b760898273d8bc676b915af795f85146f76240e1a45776bb84232b63da341b1",
+    "audio_sha256": "142db6d574245ff06345ac6e937512ca27d29efdd36101cdcc844140d745f2df",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 925.96,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-15-cardiovascular": {
+    "file": "audio/departmental-2026-12-15-cardiovascular-kokoro-979b63159623d29f.mp3",
+    "date": "2026-12-15",
+    "type": "Departmental weekly",
+    "title": "Cardiovascular Medicine and Surgery • 2026-12-15",
+    "department": "Cardiovascular Medicine and Surgery",
+    "department_id": "cardiac",
+    "source_sha256": "a9f5365cf72f260e10c25408a316aadf3cfdac373d18577d134472251272937c",
+    "script_sha256": "defcccd691c439f1b1ef0d1169d7314b8ab13aecad7397da3e8c77231e19bb4f",
+    "audio_sha256": "979b63159623d29f2f745f5b5176931a92c830f91c30ea304bac2990ff3c7807",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 971.5,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-16-cerebrovascular": {
+    "file": "audio/departmental-2026-12-16-cerebrovascular-kokoro-6d92b52ab4380c5f.mp3",
+    "date": "2026-12-16",
+    "type": "Departmental weekly",
+    "title": "Neurovascular Medicine and Cerebrovascular Surgery • 2026-12-16",
+    "department": "Neurovascular Medicine and Cerebrovascular Surgery",
+    "department_id": "neurovascular",
+    "source_sha256": "44b50dd848cbb294e2c3d0adf9518522417a5bda3e83c7279a0d5a52ddfe35d0",
+    "script_sha256": "167e1e09eb1d5b6708c5209f67af31fafa16fb2ed68ccd83b47db6f1d56ebd36",
+    "audio_sha256": "6d92b52ab4380c5fac53da84686a82d7d955901d8ef63addcf3a3fbdf19ba265",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 870.96,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-16-hepatopancreatobiliary": {
+    "file": "audio/departmental-2026-12-16-hepatopancreatobiliary-kokoro-54733dc0f2f57c9b.mp3",
+    "date": "2026-12-16",
+    "type": "Departmental weekly",
+    "title": "Hepatopancreatobiliary Medicine and Surgery • 2026-12-16",
+    "department": "Hepatopancreatobiliary Medicine and Surgery",
+    "department_id": "hpb",
+    "source_sha256": "691f1e374e667baa9d5c580c72fc71fab742a8a4d4a4aaad5e54714dae28f5c4",
+    "script_sha256": "fca9fe6b128fe80bddfe9a4a4190d0af0f0d46ef21665d79442b3d9bc86b5528",
+    "audio_sha256": "54733dc0f2f57c9b7537c198bfbee8c8dd7540ef2ecb889bac078a6007ddb75e",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 890.62,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
