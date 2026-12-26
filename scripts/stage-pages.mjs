@@ -292,10 +292,12 @@ installEditorialSchedule(releaseDir);
 installArtworkBanners(releaseDir);
 // Invalidate stale copies of the former independent reader-font controller.
 const sharedSiteVersion = createHash("sha256").update(readFileSync(path.join(releaseDir,"site.js"))).digest("hex").slice(0,12);
+const sharedStyleVersion = createHash("sha256").update(readFileSync(path.join(releaseDir,"styles.css"))).digest("hex").slice(0,12);
 for (const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true})) {
  if (!entry.isFile() || !entry.name.endsWith(".html")) continue;
  const file=path.join(entry.parentPath ?? entry.path,entry.name);
  const html=readFileSync(file,"utf8");
- const staged=html.replace(/(src=["'][^"']*\bsite\.js)(?:\?[^"']*)?(["'])/gi,(_,src,quote)=>src+"?v="+sharedSiteVersion+quote);
+ const staged=html.replace(/(src=["'][^"']*\bsite\.js)(?:\?[^"']*)?(["'])/gi,(_,src,quote)=>src+"?v="+sharedSiteVersion+quote)
+   .replace(/(href=["'][^"']*\bstyles\.css)(?:\?[^"']*)?(["'])/gi,(_,href,quote)=>href+"?v="+sharedStyleVersion+quote);
  if(staged!==html)writeFileSync(file,staged);
 }
