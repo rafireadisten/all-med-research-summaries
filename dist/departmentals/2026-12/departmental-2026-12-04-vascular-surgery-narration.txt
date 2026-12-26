@@ -1,0 +1,31 @@
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of Vascular Surgery.
+
+December 4, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+Carotid intervention when heart failure limits the margin for benefit.
+
+Early mortality dominates the route comparison in symptomatic heart failure. For asymptomatic carotid disease, the remaining question is whether an intervention has enough time to help.
+
+Among about fifty-two hundred procedures in people with advanced heart failure symptoms, roughly eight in a hundred had a stroke or died within a month after transfemoral stenting. That compares with around four in a hundred after either open or transcarotid surgery. The association persisted after adjustment for the transfemoral comparison. Stroke-free survival at two years showed no clear separation between open and transcarotid treatment.
+
+What accounts for the composite? Death alone was more frequent than stroke in each group. Counting only neurological events misses much of the immediate hazard. People routed to a transfemoral approach might have anatomy, frailty or operative constraints that also influence survival. Weighting can address recorded differences only. Patients with mild heart failure were excluded. The study offers little basis for interpolating a risk estimate for them.
+
+In nearly nine hundred procedures for asymptomatic disease, the transcarotid group had no reported same-side stroke, transient ischemic attack, heart attack or death in the first month. The longer term mortality signal in the larger analysis became uncertain in the hundred and thirty-six matched pairs. Each matched group had one repeat intervention.
+
+Matching discards most of the open procedures. The resulting comparison speaks to patients for whom both procedures looked plausible on measured characteristics. Less precision and better balance can both contribute to a change in significance. The interval for recurrent stenosis accommodates substantial differences in either direction. Death also removes the opportunity to observe later restenosis.
+
+The crude gap in stroke or death between transfemoral treatment and endarterectomy is 3.8 percentage points, calculated from the reported rates. The mortality gap alone is 3.5 points. Why can we not subtract the second from the first to recover the difference in strokes? A patient can have a stroke and die within the same month. The composite counts that patient once. Each component analysis may count that patient separately. The separately reported stroke rates give a difference of 0.7 points. This distinction matters when a patient says that a disabling stroke is their particular concern. The abstract does not separate disabling from nondisabling events.
+
+Suppose a colleague cites the absence of early events in the transcarotid series to reassure someone with advanced heart failure. Ask where those two populations overlap. One was assembled around the absence of neurological symptoms, the other around the severity of cardiac symptoms. A person may satisfy both definitions, but neither abstract supplies the event rate at their intersection. That missing estimate should remain visible in the consultation.
+
+A patient with severe exertional limitation and incidentally discovered unilateral stenosis asks whether a stent would be easier on the heart. Ask first what neurological symptoms prompted imaging and what the team expects to prevent over the patient's likely time horizon. Neither series enrolled a parallel group managed with medical therapy alone. Even perfect agreement on the safest route would leave the value of intervening unresolved.
+
+At conference, put three columns on the screen for the three routes. Record the proposed reason for choosing each, the reasons it might be technically unavailable and the patient's priorities around stroke, early death and recovery. If arch anatomy excludes one route, the three-way average no longer describes the actual choice. If a patient prioritizes time at home, discuss the absence of a measured home-time outcome.
+
+For local review, stratify by symptoms and cardiac functional status before looking at operator results. Count all deaths through day thirty, including those after discharge. For delayed events, show the number still under surveillance and how deaths were handled. A program can appear to have excellent durability simply because the sickest patients disappear from vascular follow-up.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Vascular Surgery.

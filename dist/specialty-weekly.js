@@ -175,6 +175,13 @@ function showWrittenDirectory(){
    const date=fmt(review.date,{month:"long",day:"numeric",year:"numeric"});
    const li=make("li","",list);
    const l=anchor(li,date,review.url);
+   if(review.w.narration_text){
+    const scriptUrl=safePath({file:review.w.narration_text});
+    if(scriptUrl){
+     li.append(" · ");
+     anchor(li,"Narration text",scriptUrl).setAttribute("aria-label","Narration text for "+group.label+" on "+date);
+    }
+   }
    l.setAttribute("aria-label","Read "+group.label+" review for "+date);
    const transcript=safePath({file:review.w.narration_file,publication_status:review.w.publication_status});
    if(transcript){li.append(" · ");anchor(li,"Narration TXT",transcript).download="";}

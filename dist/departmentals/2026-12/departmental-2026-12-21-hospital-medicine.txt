@@ -1,0 +1,115 @@
+# All Medicine Specialty Weekly — Department of Hospital and Acute Care
+
+Edition 2026-12-21 • Evidence window 2026-09-23 through 2026-12-21 • Retrospective review 2026-12-24 (Eastern)
+
+## The symptom clock and bedside risk in community-acquired pneumonia
+
+### Bottom line up front
+
+A longer symptom history tracked with intensive care use. A small exploratory biomarker study offered little evidence of added prognostic discrimination.
+
+Targeted PubMed review of November 2026 records within the edition window. All Med Influence Scores are editorial judgments out of ten weighing study design, decision relevance, applicability and precision. Citation metrics were unavailable. Figures in EQD are reported. Worked examples and case discussions are editorial interpretation.
+
+## 1. Delayed hospital admission and severe outcomes in community-acquired pneumonia: a cohort study
+
+All Med Influence Score 7.6/10 • November 2026 • PMID 43045478
+
+### PICOTT
+
+Observational cohort across 16 Spanish hospitals, ages 15–64. Admission ≥7 days after symptoms versus earlier admission. ICU use, length of stay and readmission or death within 30 days after discharge.
+
+### Exact quantitative data (EQD)
+
+809 admissions, 294 delayed (36.3%). Adjusted ICU OR 1.77 (95% CI 1.02–3.08), stay mean ratio 1.09 (0.92–1.29), readmission/death HR 0.87 (0.47–1.61).
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+Among about eight hundred patients younger than sixty-five, more than a third arrived a week or more after symptoms began. Their adjusted odds of intensive care were about three quarters higher. Hospital stay and the combined outcome after discharge remained uncertain.
+
+### Interpretation, safety and limitations
+
+Onset depends on recall and how an initial respiratory illness is defined. Access barriers, evolution of severity and previous treatment could affect both timing and ICU need. Restricting the analysis to admitted patients excludes people who recovered in the community. Day seven provides no validated admission threshold.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43045478/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## 2. Neurophysin I in Community-Acquired Pneumonia: Prognostic Value and Association With Renal Function
+
+All Med Influence Score 6.3/10 • November 2026 • PMID 43042185
+
+### PICOTT
+
+Exploratory secondary STEP analysis in hospitalized adults with normal sodium and stored samples, selected across Pneumonia Severity Index strata. Admission neurophysin I added to PSI for in-hospital mortality and assessed against complications.
+
+### Exact quantitative data (EQD)
+
+65 patients, median age 79. Biomarker comparison by severity P=.441, complications P=.326, survival P=.259. PSI mortality OR 1.027 (95% CI 1.008–1.049), P=.006. Incremental discrimination DeLong P=.509.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+In sixty-five selected patients with a median age near eighty, adding neurophysin to the severity score produced no clear improvement in distinguishing survivors from people who died. Levels were higher with impaired kidney function.
+
+### Interpretation, safety and limitations
+
+Balancing severity strata deliberately changes case mix. That design can explore a signal while providing limited information on routine predictive values. A small sample cannot exclude incremental utility in a different population. An assay that changes with kidney function needs evaluation across renal strata before use in triage.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43042185/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## Quantitative interpretation
+
+To understand the magnitude of the ICU association, consider two hypothetical starting risks. With ten admissions to intensive care per hundred early presenters, multiplying the odds by 1.77 would translate to about sixteen per hundred. With thirty per hundred initially, the same odds ratio gives about forty-three per hundred. These are illustrative conversions at fixed covariates. Neither is an observed event rate. A local baseline, a compatible model and information on case mix would be necessary for an actual forecast.
+
+The biomarker study asks a different statistical question. If one patient who died and one who survived were drawn from the sample, would adding the assay help rank the higher-risk patient correctly? Discrimination addresses that ordering. Calibration asks whether predicted probabilities agree with observed outcomes. A hospital choosing an escalation threshold would also need to know how often the assay moves someone across that threshold in the right direction. The reported comparison leaves those operational questions open.
+
+## Case conference • illustrative scenario
+
+A patient reports a week of cough but only hours of worsening breathlessness. The emergency note dates the illness from the cough and the admitting note from the new limitation. Preserve both dates and ask when ordinary activities changed. The onset variable may change category with a single clarification, while the immediate clinical picture stays the same.
+
+At handoff, describe the current support requirement and its trajectory, what was tried before admission and what change would prompt reassessment. The Spanish cohort gives context to the history. It cannot determine the appropriate location of care for an individual patient. The much older biomarker sample cannot supply the missing decision rule.
+
+A hospital evaluating a new prognostic test should specify which decisions would change and what a false alarm costs. Review escalation, delayed recognition and unnecessary transfers together. A higher association with mortality alone would leave those questions unanswered. Neither report tests whether acting on the predictor improves survival.
+
+## Department of Hospital and Acute Care — synthesis
+
+A longer symptom history tracked with intensive care use. A small exploratory biomarker study offered little evidence of added prognostic discrimination.
+
+Foundational reading • https://en.wikipedia.org/wiki/Alveolus
+
+BEGIN AUDIO NARRATION
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of Hospital and Acute Care.
+
+December 21, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+The symptom clock and bedside risk in community-acquired pneumonia.
+
+A longer symptom history tracked with intensive care use. A small exploratory biomarker study offered little evidence of added prognostic discrimination.
+
+Among about eight hundred patients younger than sixty-five, more than a third arrived a week or more after symptoms began. Their adjusted odds of intensive care were about three quarters higher. Hospital stay and the combined outcome after discharge remained uncertain.
+
+Onset depends on recall and how an initial respiratory illness is defined. Access barriers, evolution of severity and previous treatment could affect both timing and ICU need. Restricting the analysis to admitted patients excludes people who recovered in the community. Day seven provides no validated admission threshold.
+
+In sixty-five selected patients with a median age near eighty, adding neurophysin to the severity score produced no clear improvement in distinguishing survivors from people who died. Levels were higher with impaired kidney function.
+
+Balancing severity strata deliberately changes case mix. That design can explore a signal while providing limited information on routine predictive values. A small sample cannot exclude incremental utility in a different population. An assay that changes with kidney function needs evaluation across renal strata before use in triage.
+
+To understand the magnitude of the ICU association, consider two hypothetical starting risks. With ten admissions to intensive care per hundred early presenters, multiplying the odds by 1.77 would translate to about sixteen per hundred. With thirty per hundred initially, the same odds ratio gives about forty-three per hundred. These are illustrative conversions at fixed covariates. Neither is an observed event rate. A local baseline, a compatible model and information on case mix would be necessary for an actual forecast.
+
+The biomarker study asks a different statistical question. If one patient who died and one who survived were drawn from the sample, would adding the assay help rank the higher-risk patient correctly? Discrimination addresses that ordering. Calibration asks whether predicted probabilities agree with observed outcomes. A hospital choosing an escalation threshold would also need to know how often the assay moves someone across that threshold in the right direction. The reported comparison leaves those operational questions open.
+
+A patient reports a week of cough but only hours of worsening breathlessness. The emergency note dates the illness from the cough and the admitting note from the new limitation. Preserve both dates and ask when ordinary activities changed. The onset variable may change category with a single clarification, while the immediate clinical picture stays the same.
+
+At handoff, describe the current support requirement and its trajectory, what was tried before admission and what change would prompt reassessment. The Spanish cohort gives context to the history. It cannot determine the appropriate location of care for an individual patient. The much older biomarker sample cannot supply the missing decision rule.
+
+A hospital evaluating a new prognostic test should specify which decisions would change and what a false alarm costs. Review escalation, delayed recognition and unnecessary transfers together. A higher association with mortality alone would leave those questions unanswered. Neither report tests whether acting on the predictor improves survival.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Hospital and Acute Care.
+END AUDIO NARRATION
+
+**Verification coverage:** 2 V1. Abstract access only. No independent clinical review.
+
+Correction history — First retrospective release 2026-12-24. Text only.
+
+Publication approval: AUTO-APPROVED

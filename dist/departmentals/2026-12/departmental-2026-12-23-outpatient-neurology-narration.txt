@@ -1,0 +1,31 @@
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of Office Neurology.
+
+December 23, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+Migraine prevention when the patient has already tried several therapies.
+
+Treatment persistence fell on later courses of targeted migraine prevention. A separate clinic series illustrates the uncertainty of estimating benefit from changes seen after prescribing.
+
+About two hundred and fifty people contributed over three hundred treatment courses. Four in five first courses continued at a year compared with fewer than half of later courses. At six months around six in ten versus three in ten evaluable courses cut migraine days by half. Side effects led to stopping about one in eight courses.
+
+The first course here means the first within this drug family. A later course requires a reason to change, which selects for difficult disease, poor tolerability or access problems. Some individuals contributed repeatedly. The comparison cannot establish that changing drugs causes poorer outcomes. Two severe or higher grade events were reported.
+
+In a clinic series of a hundred and twenty-eight adults, the median change was about six headache days per month. About a third reported side effects, commonly swelling, and roughly one in nine stopped for that reason. The series lacked a control group.
+
+Initiation during a particularly bad month can make spontaneous improvement look like treatment response. The response percentages should not be multiplied by the entire starting cohort without confirming the analysis denominator. The follow-up interval differs from the fixed six-month comparison in the other report.
+
+The six-month analysis included thirty-four later episodes out of fifty-eight recorded, compared with two hundred and twenty out of two hundred and fifty-four first episodes. Calculated coverage was therefore about fifty-nine percent versus eighty-seven percent. Some patients may simply have had insufficient observation time. Others may have stopped early. The reason matters because people leaving after inadequate benefit could be systematically missing from the response analysis. Ask to see results by duration of opportunity for follow-up and by reason for discontinuation.
+
+In the second series, imagine a patient starting with twenty headache days who improves by six. That is a thirty percent change. A patient starting with twelve days who improves by the same six reaches a fifty percent reduction. Both have gained six days. A responder threshold highlights one and misses the other. This example uses hypothetical patients and illustrates why frequency, disability and treatment burden deserve separate discussion.
+
+A patient describes three prior preventive failures. One medicine worked until coverage changed, another caused unacceptable symptoms and the third had no discernible effect. Counting three identical failures discards information likely to affect the next discussion. Document the reason for stopping and the observation period for each.
+
+Reconstruct a baseline month with headache days, migraine days, severe days and days of lost activity in separate fields. A patient who can now work through a headache may report unchanged frequency and major functional benefit. A diary filled only on bad days can give an inflated impression of average burden.
+
+For a clinic audit, link each treatment episode to a patient, include reasons for missing follow-up and identify who was still taking treatment when response was measured. Never rank these therapies by placing the two reported response percentages side by side. Prior exposure, outcome definition and the timing of observation all differ.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Office Neurology.
