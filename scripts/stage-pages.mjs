@@ -263,3 +263,23 @@ for (const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true}))
  const staged=html.replace(/(src=["'][^"']*\bsite\.js)(?:\?[^"']*)?(["'])/gi,(_,src,quote)=>src+"?v="+sharedSiteVersion+quote);
  if(staged!==html)writeFileSync(file,staged);
 }
+
+// Version both the shared music embed and the embedded radio document together.
+const musicPlayerVersion = createHash("sha256")
+  .update(readFileSync(path.join(releaseDir,"background-player.js")))
+  .update(readFileSync(path.join(releaseDir,"prototype/radio.html")))
+  .digest("hex").slice(0,12);
+for (const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true})) {
+ if (!entry.isFile() || !entry.name.endsWith(".html")) continue;
+ const file=path.join(entry.parentPath ?? entry.path,entry.name);
+ const html=readFileSync(file,"utf8");
+ const staged=html.replace(/(src=["'][^"']*\bbackground-player\.js)(?:\?[^"']*)?(["'])/gi,
+   (_,src,quote)=>src+"?v="+musicPlayerVersion+quote)
+   .replace(/((?:src|href)=["'][^"']*\bradio\.html)(\?[^"']*)?(["'])/gi,
+   (_,src,query,quote)=>{
+     const params=new URLSearchParams((query||"").replace(/&amp;/g,"&").slice(1));
+     params.set("v",musicPlayerVersion);
+     return src+"?"+params.toString().replace(/&/g,"&amp;")+quote;
+   });
+ if(staged!==html)writeFileSync(file,staged);
+}
