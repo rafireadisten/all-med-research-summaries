@@ -43,9 +43,9 @@
     "html.am-a11y-contrast{--text:#fff;--muted:#eee;--accent:#bfffe8;--line:#aaa;color:#fff}",
     "html.am-a11y-contrast :is(main,article) a{color:#bfffe8}",
     "html.am-a11y-contrast :is(main,article) :is(time,small,figcaption,.card-meta){color:#eee}",
-    "html.am-a11y-pointillism .artwork-banner > img{filter:blur(.5px) saturate(1.08) contrast(.97) brightness(1.02)}",
+    "html.am-a11y-pointillism .artwork-banner > img{filter:blur(1.5px) saturate(1.13) contrast(.94) brightness(1.03)}",
     "html.am-a11y-pointillism .artwork-banner{position:relative}",
-    "html.am-a11y-pointillism .artwork-banner:has(> img:not([hidden]))::after{content:'';position:absolute;inset:0 0 auto;height:clamp(13rem,30vw,29rem);pointer-events:none;background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.8) .45px,transparent .9px),radial-gradient(circle at 2px 2px,rgba(0,0,0,.6) .45px,transparent .9px);background-size:3px 3px,4px 4px;opacity:.08;mix-blend-mode:soft-light;mask-image:linear-gradient(to right,transparent 0,#000 clamp(.75rem,2.5vw,1.75rem))}",
+    "html.am-a11y-pointillism .artwork-banner:has(> img:not([hidden]))::after{content:'';position:absolute;inset:0 0 auto;height:clamp(13rem,30vw,29rem);pointer-events:none;background-image:radial-gradient(circle at 2px 2px,rgba(255,255,255,.85) 1.1px,transparent 2px),radial-gradient(circle at 3px 3px,rgba(0,0,0,.65) 1px,transparent 1.9px);background-size:5px 5px,7px 7px;opacity:.24;mix-blend-mode:soft-light;mask-image:linear-gradient(to right,transparent 0,#000 clamp(.75rem,2.5vw,1.75rem))}",
     ".am-a11y-art-effect-note{display:none}",
     "html.am-a11y-pointillism .artwork-banner:has(> img:not([hidden])) .am-a11y-art-effect-note{display:inline}",
     "@media print{html.am-a11y-pointillism .artwork-banner::after{display:none}}",
@@ -153,7 +153,7 @@
     }
   }
   const artCaption = document.querySelector(".artwork-banner figcaption");
-  if (artCaption) make("span", "Display effect: subtle soft focus and stipple (turn off in Accessibility).", artCaption).className = "am-a11y-art-effect-note";
+  if (artCaption) make("span", "Display effect: impressionist soft focus and stipple (turn off in Accessibility).", artCaption).className = "am-a11y-art-effect-note";
   placeGlobal();
   function mount(frame) {
     if(frames.has(frame))return;
