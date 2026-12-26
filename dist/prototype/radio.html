@@ -35,7 +35,25 @@ a:hover{text-decoration:underline}
 [hidden]{display:none!important}
 @media(max-width:270px){.selectors{grid-template-columns:1fr}.panel{padding:7px}.row{gap:4px}.music-volume-label{font-size:10px}}
 @media(pointer:coarse){button,select,input[type="range"]{min-height:44px}button{min-width:44px}a{min-height:44px}}
-</style></head><body><section class="panel" id="music-panel"><div class="row head"><div class="identity"><span class="player-title">Background Music Player</span><span id="status" role="status">Ready</span></div><button id="play" aria-label="Play">▶</button><button id="pause" aria-label="Pause">Ⅱ</button><button id="toggle" aria-expanded="true" aria-controls="details" aria-label="Minimize">−</button></div><div class="row volume-row"><label class="music-volume-label" for="volume">Music volume</label><button id="down" aria-label="Music volume down">−</button><input id="volume" type="range" min="0" max="1" step=".01" value=".25" aria-label="Music volume only" aria-describedby="volume-note"><button id="up" aria-label="Music volume up">+</button><output id="music-volume-level" for="volume">25%</output></div><p id="volume-note" role="status" hidden></p><div id="details"><div class="selectors"><select id="genre" aria-label="Select genre playlist"></select><select id="track" aria-label="Select track"></select></div><div class="row transport"><button id="stop" aria-label="Stop music">■</button><button id="next" aria-label="Next track">⏭</button><button id="loop" type="button" aria-pressed="true" aria-label="Loop current track" title="Repeat current track">↻ On</button></div><button id="screen-off" type="button" aria-pressed="false">Screen-Off Listening: Off</button><p id="screen-off-note">Screen-Off mode requests background playback while retaining independent music volume. On iPhone, the independent gain may be suspended during screen lock. For native audio without independent volume, use the separate Native background link.</p><div class="row footer-row"><a id="background-link" href="radio.html?background=1&amp;devicevolume=1" target="_blank" rel="noopener">Native background (device volume)</a><a href="music.html" target="_parent">Playlist</a><a href="music-about.html" target="_parent">Credits</a></div></div><p id="background-help" hidden>Keep this tab open while browsing or locking the screen. Press Play to start or resume. Closing the tab stops playback. Independent volume on iOS may be interrupted by screen lock. Native device-volume mode is available separately.</p><audio id="radio" preload="none"></audio></section><script>
+
+/* Independent music-player typography; no changes to the media element. */
+body{font-size:calc(13px * var(--music-font-scale,1))}
+.player-title{font-size:1em}
+#status,#volume-note,.music-volume-label,#music-volume-level,#background-help,#screen-off-note,a{font-size:.84615385em}
+#play,#pause,#stop,#next,#toggle{font-size:1.230769em}
+.music-font-link{background:transparent;color:var(--accent);border:0;text-decoration:underline;min-height:36px;padding:2px 0;font:inherit;font-size:.84615385em;text-align:left;max-width:100%;white-space:normal}
+.music-font-panel{border-top:1px solid var(--line);margin:4px 0;padding:6px 0;overflow-wrap:anywhere}
+.music-font-panel .row{flex-wrap:wrap}
+.music-font-panel label{display:block;margin:4px 0}
+.music-font-panel input[type=range]{width:100%;min-width:0}
+.music-font-panel button{white-space:normal}
+html.music-font-large .head,html.music-font-large .volume-row,html.music-font-large .transport{flex-wrap:wrap}
+html.music-font-large .identity{flex-basis:100%}
+html.music-font-large .selectors{grid-template-columns:1fr}
+html.music-font-large .music-volume-label{flex-basis:100%;font-size:.84615385em}
+html.music-font-large .panel{overflow-wrap:anywhere}
+@media(pointer:coarse){.music-font-link{min-height:44px}}
+</style></head><body><section class="panel" id="music-panel"><div class="row head"><div class="identity"><span class="player-title">Background Music Player</span><span id="status" role="status">Ready</span></div><button id="play" aria-label="Play">▶</button><button id="pause" aria-label="Pause">Ⅱ</button><button id="toggle" aria-expanded="true" aria-controls="details" aria-label="Minimize">−</button></div><div class="row volume-row"><label class="music-volume-label" for="volume">Music volume</label><button id="down" aria-label="Music volume down">−</button><input id="volume" type="range" min="0" max="1" step=".01" value=".25" aria-label="Music volume only" aria-describedby="volume-note"><button id="up" aria-label="Music volume up">+</button><output id="music-volume-level" for="volume">25%</output></div><p id="volume-note" role="status" hidden></p><button type="button" class="music-font-link" id="music-font-toggle" aria-expanded="false" aria-controls="music-font-panel">Font adjustment</button><div id="music-font-panel" class="music-font-panel" hidden><label for="music-font-range">Music player text size: <output id="music-font-value" for="music-font-range" aria-live="polite">100%</output></label><div class="row"><button type="button" id="music-font-down" aria-label="Decrease music player font size">A−</button><input id="music-font-range" type="range" min="100" max="200" step="10" value="100" aria-label="Music player font size"><button type="button" id="music-font-up" aria-label="Increase music player font size">A+</button></div><div class="row"><button type="button" id="music-font-follow">Use page font size</button><button type="button" id="music-font-reset">Reset to 100%</button></div></div><div id="details"><div class="selectors"><select id="genre" aria-label="Select genre playlist"></select><select id="track" aria-label="Select track"></select></div><div class="row transport"><button id="stop" aria-label="Stop music">■</button><button id="next" aria-label="Next track">⏭</button><button id="loop" type="button" aria-pressed="true" aria-label="Loop current track" title="Repeat current track">↻ On</button></div><button id="screen-off" type="button" aria-pressed="false">Screen-Off Listening: Off</button><p id="screen-off-note">Screen-Off mode requests background playback while retaining independent music volume. On iPhone, the independent gain may be suspended during screen lock. For native audio without independent volume, use the separate Native background link.</p><div class="row footer-row"><a id="background-link" href="radio.html?background=1&amp;devicevolume=1" target="_blank" rel="noopener">Native background (device volume)</a><a href="music.html" target="_parent">Playlist</a><a href="music-about.html" target="_parent">Credits</a></div></div><p id="background-help" hidden>Keep this tab open while browsing or locking the screen. Press Play to start or resume. Closing the tab stops playback. Independent volume on iOS may be interrupted by screen lock. Native device-volume mode is available separately.</p><audio id="radio" preload="none"></audio></section><script>
 const by=id=>document.getElementById(id),select=by('track'),status=by('status'),v=by('volume'),tracks=window.ALLMED_CATALOG.slice();
 let a=by('radio'),mediaOwner=navigator,hostAudio=false;
 let index=0,url='',token=0,genre='All';
@@ -215,4 +233,32 @@ if (!standaloneMode && params.get('mini') === '1') {
 }
 reportSize();
 addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==parent)return;if(e.data?.type==='allmed-radio-request-size'){reportSize()}else if(e.data?.type==='allmed-music-genre'){chooseGenre(e.data.genre)}else if(e.data?.type==='allmed-music-select'&&Number.isInteger(e.data.index)&&e.data.index>=0&&e.data.index<tracks.length){pause();if(genre!=='All'&&tracks[e.data.index].group!==genre)chooseGenre(tracks[e.data.index].group);load(e.data.index);status.textContent='Press play'}else if(e.data?.type==='allmed-music-uploaded-add'&&e.data.track?.file){tracks.push(e.data.track);refreshGenres();refreshTracks()}else if(e.data?.type==='allmed-music-uploaded-select'&&e.data.track?.file){let found=tracks.findIndex(t=>t.file===e.data.track.file);if(found<0){tracks.push(e.data.track);refreshTracks();found=tracks.length-1}chooseGenre(e.data.track.group);load(found);status.textContent='Ready';play()}});
+</script><script>
+(() => {
+ const get=id=>document.getElementById(id);
+ const key="am-music-font-percent-v1", pageKey="am-accessibility-v1";
+ const clamp=n=>Number.isFinite(Number(n))&&n!==null&&n!==""?Math.max(100,Math.min(200,Math.round(Number(n)/10)*10)):100;
+ const read=k=>{try{return localStorage.getItem(k)}catch{return null}};
+ let override=read(key);
+ function pageScale(){try{return clamp(JSON.parse(read(pageKey)||"{}").page)}catch{return 100}}
+ function current(){return override===null?pageScale():clamp(override)}
+ function apply(){
+   const n=current();
+   document.documentElement.style.setProperty("--music-font-scale",String(n/100));
+   document.documentElement.classList.toggle("music-font-large",n>120);
+   get("music-font-range").value=String(n);get("music-font-value").textContent=n+"%";
+   get("music-font-follow").setAttribute("aria-pressed",String(override===null));
+   reportSize();
+ }
+ function set(n){override=String(clamp(n));try{localStorage.setItem(key,override)}catch{}apply()}
+ const toggle=get("music-font-toggle"),panel=get("music-font-panel");
+ toggle.onclick=()=>{panel.hidden=!panel.hidden;toggle.setAttribute("aria-expanded",String(!panel.hidden));reportSize()};
+ get("music-font-range").oninput=e=>set(e.target.value);
+ get("music-font-down").onclick=()=>set(current()-10);
+ get("music-font-up").onclick=()=>set(current()+10);
+ get("music-font-reset").onclick=()=>set(100);
+ get("music-font-follow").onclick=()=>{override=null;try{localStorage.removeItem(key)}catch{}apply()};
+ addEventListener("storage",e=>{if(e.key===key||e.key===null){override=read(key);apply()}else if(e.key===pageKey&&override===null)apply()});
+ apply();
+})();
 </script></body></html>
