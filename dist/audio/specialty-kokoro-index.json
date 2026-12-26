@@ -198,5 +198,45 @@
       "review_date": "2026-12-20",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-13-hematology": {
+    "file": "audio/departmental-2026-12-13-hematology-kokoro-492b9ae0a25099c0.mp3",
+    "date": "2026-12-13",
+    "type": "Departmental weekly",
+    "title": "Hematology • 2026-12-13",
+    "department": "Hematology",
+    "department_id": "oncology",
+    "source_sha256": "75bb881851909773e0809c13aaa6e714d2d13ec1b055ebb0b433911af11651e0",
+    "script_sha256": "930259db0542cb198a817a410ac9172173817434dcc045058630801d15b2296e",
+    "audio_sha256": "492b9ae0a25099c05cc83c655033b813b601e2dcee9b1ceb454ea4664a57bfeb",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 857.41,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-13-oncology": {
+    "file": "audio/departmental-2026-12-13-oncology-kokoro-2ed7c2be1a144f04.mp3",
+    "date": "2026-12-13",
+    "type": "Departmental weekly",
+    "title": "Oncology • 2026-12-13",
+    "department": "Oncology",
+    "department_id": "oncology",
+    "source_sha256": "9879ff0d079005451d7cd77cd1b79d9a540d3e8171b54c3cb452e96bc2ee5aef",
+    "script_sha256": "b6dab3b0e9f977015bb89fb6faa003615cbb6d2fdcaf478fcfef1ef000ccd5da",
+    "audio_sha256": "2ed7c2be1a144f046f7855dbd9e846ff894f9fde4b8813fc140e7c9a4ae28af9",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 896.43,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-20",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
