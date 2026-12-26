@@ -886,5 +886,32 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-25.txt",
   "audio": null
+},
+{
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "type": "Daily brief",
+  "title": "Family Medicine Evidence Brief — December 26, 2026",
+  "summary": "Recurrent UTI prevention, inpatient glucose monitoring, pulmonary embolism thrombolysis, liver fibrosis screening in diabetes and Saturday’s surgical and behavioral research.",
+  "topics": [
+    "Primary care",
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Pulmonary medicine",
+    "Stroke",
+    "General surgery",
+    "Urology",
+    "Endocrinology",
+    "Oncology",
+    "Orthopedic trauma",
+    "Psychology",
+    "Public health",
+    "Medical humanities"
+  ],
+  "file": "briefs/2026-12-26.txt",
+  "audio": null
 }
 ];

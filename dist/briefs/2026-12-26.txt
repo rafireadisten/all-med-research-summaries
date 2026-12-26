@@ -1,0 +1,456 @@
+# All Medicine Daily Brief — Saturday, December 26, 2026
+
+Eastern edition. Evidence window: August 28–December 26, 2026. Chapter order follows the current structured editorial calendar.
+
+AI reviewed original accessible material, including abstracts, article and guideline excerpts, full text where available, the emergency case report and official surveillance pages. Deduplication searched 91 indexed texts and 40 additional repository edition files for DOI, PMID, normalized title, URL, trial name and overlapping findings. Holdings outside that coverage could not be verified. The general medicine ratio is 1 outpatient to 1 inpatient, short of the 3:1 target. Consistent Crossref/OpenAlex counts and age-matched baselines were unavailable. Observed source metrics are shown where available. Clinical influence controls ordering. The narration has 1633 main words and 283 recap words, shorter than the planning target.
+
+## 1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+### Primary care
+
+### American Journal of Obstetrics and Gynecology | Prevention choices for recurrent UTI in women
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Weighted retrospective cohort
+General specialty: Family Medicine | Subspecialty: Recurrent urinary tract infection
+First online publication: 2026-12-11
+
+BLUF: Vaginal estrogen was associated with fewer recurrent UTI diagnoses than methenamine. The comparison is observational and supports counseling about options, with baseline indication and antibiotic trade-offs in view.
+
+PICO-T: Population: Women with ≥2 UTI diagnoses in 6 months or ≥3 in 12 months, excluding specified complicated presentations | Intervention: Prescription of vaginal estrogen or methenamine hippurate | Control: Long-term antibiotic prophylaxis, with a direct analysis of estrogen versus methenamine | Outcomes: UTI diagnosis and antibiotic-treated UTI rates, hospitalization, sepsis and adverse events through 1 year | Trial type: Propensity-weighted retrospective cohort
+
+Exact quantitative data (EQD): 41,087 women. Antibiotics 29,767 (72.4%), vaginal estrogen 9,602 (23.4%), methenamine 1,718 (4.2%). UTI diagnosis rate versus antibiotics: methenamine IRR 2.14 (95% CI 1.87–2.44), estrogen 1.16 (1.06–1.26). Estrogen versus methenamine IRR 0.54 (0.47–0.63). For antibiotic-treated UTI, estrogen versus antibiotics IRR 1.11 (1.01–1.23), attenuated to 1.07 (0.95–1.21) in those with prescriptions for ≥90 days. No significant differences in UTI admission, sepsis or C. difficile were reported. Anaphylaxis was too rare to analyze. Absolute rates and precise P values were not verified. Observational relative comparisons do not support a causal NNT.
+
+Approximate quantitative data (AQD): About 41,000 women. The recorded UTI rate with estrogen was about half the rate with methenamine after weighting.
+
+Quantitative clinical recall (QCR): In about 41,000 women, vaginal estrogen was associated with roughly half the UTI diagnosis rate of methenamine over a year.
+
+Practice implications and limitations: For peri- or postmenopausal patients with recurrent uncomplicated UTI, discuss vaginal estrogen when appropriate and review whether a nonantibiotic option fits. AUA guidance supports vaginal estrogen in this population when there is no contraindication, a moderate recommendation with grade B evidence. Age, comorbidity and indication may differ by treatment group despite weighting. The study does not justify replacing methenamine or antibiotics for every patient.
+
+Clinical influence score: 8/10, large relevant cohort with differences that inform a prescribing conversation.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Original AJOG abstract and online date, with AUA guideline recommendation and algorithm checked for context | References: https://pubmed.ncbi.nlm.nih.gov/43172496/ | https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/rUTI%20Update/rUTI%202025%20Unabridged%20Final.pdf#page=37 | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+### Hospital Medicine Update
+
+### Journal of Hospital Medicine | Hybrid glucose monitoring on general wards
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Prospective protocol evaluation
+General specialty: Hospital Medicine | Subspecialty: Inpatient glucose monitoring
+First online publication: 2026-09-08
+
+BLUF: A hybrid CGM protocol reduced fingersticks in a monitored ward cohort. Safety and glycemic benefit relative to usual care remain unestablished.
+
+PICO-T: Population: Noncritically ill general medicine and renal patients using inpatient insulin | Intervention: Dexcom G6 plus validation and retained point-of-care checks | Control: Paired point-of-care comparator, no separate control cohort | Outcomes: Paired accuracy, hypoglycemia and tests avoided during admission | Trial type: Prospective single-center protocol evaluation
+
+Exact quantitative data (EQD): 54 patients, 62 visits, 732 paired readings. Mean absolute relative difference 11.9% (SD 10.8), or 10.0% (SD 8.1) after 258 paired values were removed under protocol rules. CGM replaced 53% of point-of-care tests. Investigators identified 24 hypoglycemic events (<70 mg/dL). Protocol permitted substitution only for CGM readings 100–300 mg/dL after a 6-hour run-in and a paired difference <20%, with morning confirmation retained. Comparative adverse-event effect, P value and NNT do not apply.
+
+Approximate quantitative data (AQD): About 50 patients and over 700 pairs. The protocol replaced about half of scheduled point-of-care tests.
+
+Quantitative clinical recall (QCR): In 62 ward visits a validated hybrid protocol replaced roughly half of fingersticks while retaining confirmation and exception rules.
+
+Practice implications and limitations: Hospitalists considering a hybrid service can estimate workflow needs and preserve point-of-care checks. This was a small single-center evaluation with pharmacy support and no parallel control. Device support was industry funded. Only one hospital medicine item qualified.
+
+Clinical influence score: 7/10, direct workflow feasibility with a small uncontrolled sample.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Publisher full article and protocol appendix | References: https://shmpublications.onlinelibrary.wiley.com/doi/10.1002/jhm.70463 | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 2. Daily Emergency Medicine Case Review
+
+### Clinical Practice and Cases in Emergency Medicine | Airway dislodgment during infant resuscitation
+
+INPATIENT | EDUCATIONAL CASE REPORT
+General specialty: Emergency Medicine | Subspecialty: Pediatric airway emergencies
+First online publication: 2026-09-20
+
+BLUF: After capnography was lost during tube securement, bedside ultrasound helped flag failed ventilation and prompted direct reassessment. The infant could be reintubated, but did not regain spontaneous circulation.
+
+PICO-T: Not applicable — case report
+
+Exact quantitative data (EQD): N=1, a 1-month-old infant in out-of-hospital cardiac arrest. Continuous waveform CO₂ initially confirmed ventilation, but secretions intermittently obstructed sampling. After tube securement and manipulation the waveform disappeared and breath sounds were diminished. Absent bilateral lung sliding at the next rhythm check raised concern for loss of ventilation. Direct visualization showed the tube was kinked and above the cords. A rescue supraglottic airway provided inconsistent ventilation. Reintubation restored the waveform. After 40 minutes of on-scene advanced resuscitation without return of spontaneous circulation, the infant was transported to the ED, where resuscitation was terminated. No comparison, effect estimate or NNT applies.
+
+Approximate quantitative data (AQD): One infant, about one month old, with about 40 minutes of on-scene resuscitation before transport.
+
+Quantitative clinical recall (QCR): In one infant arrest, loss of the waveform during tube securement led to ultrasound-assisted reassessment, and reintubation restored the waveform.
+
+Practice implications and limitations: A lost waveform after tube movement warrants immediate reassessment of airway position, obstruction and equipment, with concurrent attention to perfusion and resuscitation quality. Ultrasound was an adjunct in this case. The report cannot establish ultrasound accuracy, airway protocol superiority or a survival effect.
+
+Clinical influence score: 6/10, high-consequence airway diagnostic decision.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Original case full-text PDF, first-online publication date and indexed journal record | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754516/pdf/ | https://pubmed.ncbi.nlm.nih.gov/43014402/ | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 3. Cardiology Research
+
+### JAMA | PIFPAF-PFA posterior wall isolation for persistent AF
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized superiority trial
+General specialty: Cardiology | Subspecialty: Electrophysiology
+First online publication: 2026-08-29
+
+BLUF: Adding posterior wall isolation to pulsed-field pulmonary vein isolation did not significantly reduce the prespecified recurrence endpoint.
+
+PICO-T: Population: Adults with symptomatic persistent AF at 6 Swiss centers | Intervention: Pulsed-field pulmonary vein plus posterior wall isolation | Control: Pulsed-field pulmonary vein isolation alone | Outcomes: First monitored atrial tachyarrhythmia ≥30 seconds on days 91–365, arrhythmia burden and safety | Trial type: Randomized superiority trial with blinded adjudication
+
+Exact quantitative data (EQD): 206 randomized (102 vs 104). Recurrence counts 51/102 vs 63/104, reported estimates 50.6% vs 60.6%, rate ratio 0.75 (95% CI 0.51–1.09), P=.13. Mean arrhythmia burden 6.9% vs 11.0%, difference −4.1 points (95% CI −8.0 to −0.2), P=.04, one of 29 secondary endpoints. Composite safety events occurred in 2 receiving posterior wall isolation. No reliable NNT for the primary endpoint.
+
+Approximate quantitative data (AQD): About 200 patients. About five in ten versus six in ten had a recurrence by one year.
+
+Quantitative clinical recall (QCR): In about 200 patients, adding posterior wall isolation did not significantly reduce monitored recurrence through one year.
+
+Practice implications and limitations: Discuss what the added lesion set is intended to accomplish. The secondary burden signal is exploratory. The December 15 IDEAL-AF review covered a different strategy, voltage-guided lesion placement, in a selected population.
+
+Clinical influence score: 8/10, direct randomized comparison of ablation lesion sets.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: JAMA article abstract and first-online metadata, PubMed record | References: https://jamanetwork.com/journals/jama/fullarticle/2853390 | https://pubmed.ncbi.nlm.nih.gov/42667231/ | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 4. Intensive Care Research
+
+### Critical Care Update
+
+### Critical Care | TRICYCLE early multimodal vasopressors in septic shock
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Phase 2 randomized trial
+General specialty: Critical Care | Subspecialty: Sepsis and shock
+First online publication: 2026-09-07
+
+BLUF: An early three-pressor strategy improved a physiologic endpoint. The trial was too small to establish a survival benefit and does not support adopting routine early triple therapy.
+
+PICO-T: Population: Adults with septic shock receiving norepinephrine base ≥0.15 µg/kg/min | Intervention: Earlier angiotensin II and vasopressin plus norepinephrine | Control: Conventional stepwise titration | Outcomes: Renin trajectory through 72 hours, lactate, tachyarrhythmias and 28-day mortality | Trial type: Phase 2 randomized trial
+
+Exact quantitative data (EQD): 79 analyzed (38 vs 41). Renin decline 2.61% vs 1.67% per hour over 72 hours, P=.015. Lactate decline 1.53% vs 1.01% per hour, P=.006. SOFA fell 3 vs 0 points by 72 hours, P=.018. Tachyarrhythmias 15.6% vs 68.6%, P<.01. Day-28 mortality 36.8% vs 46.3%, RR 0.795 (95% CI 0.47–1.35), P=.494. Mortality difference −9.5 points from rounded rates, with no reliable mortality NNT. Uncommon adverse events remain imprecisely estimated.
+
+Approximate quantitative data (AQD): About 80 patients. Renin fell faster over three days. Day-28 mortality was about 37% vs 46%, with substantial uncertainty.
+
+Quantitative clinical recall (QCR): In about 80 septic-shock patients, earlier use of three pressors accelerated renin decline without establishing a survival benefit.
+
+Practice implications and limitations: Use this to distinguish a research protocol from a routine escalation decision. The renin endpoint is a surrogate and survival estimates are imprecise. A published commentary also notes that actual initiation occurred at higher pressor exposure than the enrollment threshold.
+
+Clinical influence score: 7/10, randomized evidence for a biologic effect with uncertain clinical benefit.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Original publisher and PubMed abstracts and indexed methods excerpts, plus published commentary | References: https://pubmed.ncbi.nlm.nih.gov/42827265/ | https://link.springer.com/article/10.1186/s13054-026-06323-z | https://link.springer.com/article/10.1186/s13054-026-06378-y | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 5. Diabetes Research
+
+### ADA Standards of Care | Lower threshold for secondary liver fibrosis testing in type 2 diabetes with obesity
+
+OUTPATIENT | PRACTICE-CHANGING | Guideline chapter
+General specialty: Endocrinology | Subspecialty: Diabetes management
+First online publication: 2026-12-14
+
+BLUF: The 2027 ADA chapter on comorbidities asks clinicians to consider secondary fibrosis testing starting at FIB-4 ≥1.0 in adults who have both type 2 diabetes and obesity.
+
+PICO-T: Not applicable — evidence-graded guideline chapter
+
+Exact quantitative data (EQD): Recommendation 4.23, grade B: for adults with type 2 diabetes or prediabetes and FIB-4 ≥1.3, obtain liver stiffness measurement by transient elastography, or ELF when unavailable. For adults with type 2 diabetes and obesity, consider secondary testing from FIB-4 ≥1.0, grade B. These are triage thresholds. Trial N, follow-up, adverse-event comparisons and NNT do not apply.
+
+Approximate quantitative data (AQD): The exact threshold for considering additional testing in the obesity subgroup is 1.0. The broader diabetes/prediabetes recommendation uses 1.3.
+
+Quantitative clinical recall (QCR): In adults with type 2 diabetes and obesity, consider secondary fibrosis testing at a FIB-4 of 1.0 or higher.
+
+Practice implications and limitations: Identify patients with both conditions whose FIB-4 is 1.0–1.29 and decide whether to arrange elastography or ELF. FIB-4 guides risk stratification and is insufficient to diagnose or stage fibrosis on its own. This separately published chapter addresses liver risk. The December 17 review of the standards addressed severe hypoglycemia rescue and insulin delivery.
+
+Clinical influence score: 9/10, evidence-graded threshold directly changes testing eligibility.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Official Diabetes Care guideline chapter, recommendation 4.23 and dated summary of revisions | References: https://doi.org/10.2337/dc27-S004 | https://doi.org/10.2337/dc27-SREV | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 6. Pulmonary Research
+
+### The Lancet | PEITHO-3 reduced-dose systemic alteplase in intermediate-risk PE
+
+INPATIENT | PRACTICE-CHANGING | Double-blind randomized superiority trial
+General specialty: Pulmonary Medicine | Subspecialty: Pulmonary vascular disease
+First online publication: 2026-12-14
+
+BLUF: Adding reduced-dose IV alteplase to anticoagulation did not significantly improve the 30-day composite. Severe bleeding occurred in six alteplase recipients and no placebo recipients.
+
+PICO-T: Population: Adults with intermediate-risk PE, RV:LV >1.0, elevated troponin and ≥1 clinical severity criterion | Intervention: Alteplase 0.6 mg/kg IV, maximum 50 mg, plus anticoagulation | Control: Placebo plus anticoagulation | Outcomes: 30-day death, hemodynamic decompensation or recurrent symptomatic PE, and severe bleeding | Trial type: Multicenter double-blind adaptive randomized trial
+
+Exact quantitative data (EQD): 800 randomized, 798 analyzed (399 per arm) at 58 hospitals in 10 countries. Clinical severity criteria included SBP <110 mm Hg, respiratory rate >20/min or hypoxemia, or chronic heart failure. Composite 14/399 (4% reported) vs 20/399 (5%), adjusted risk difference −1.5 points (95.1% CI −4.3 to 1.3), OR 0.69 (95.1% CI 0.34–1.38), P=.29. Fatal or GUSTO severe/life-threatening bleeding 6/395 vs 0/400, OR 13.39 (95% CI 0.82–217.59). Events included 2 intracranial hemorrhages and 4 bleeds causing hemodynamic compromise, with no fatal bleeds. No reliable efficacy NNT or bleeding NNH.
+
+Approximate quantitative data (AQD): About 800 adults. The clinical composite occurred in about four versus five per 100 by one month. Severe bleeding occurred in six versus zero.
+
+Quantitative clinical recall (QCR): In PEITHO-3, systemic reduced-dose alteplase did not significantly improve the 30-day clinical composite, and six patients had severe bleeding.
+
+Practice implications and limitations: For patients who match this intermediate-risk population, the data support anticoagulation and close observation with rescue reperfusion when indicated. Event rates were lower than expected. This analysis does not address high-risk PE or catheter-directed treatment, covered separately in the November 27 brief.
+
+Clinical influence score: 9/10, large blinded trial with a direct treatment decision and safety signal.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Original indexed Lancet abstract, trial eligibility, safety outcomes and dated publication metadata | References: https://pubmed.ncbi.nlm.nih.gov/43186684/ | https://doi.org/10.1016/S0140-6736(26)02412-8 | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 7. Stroke, Cerebrovascular and Neurovascular Research
+
+### Nature Communications | BRETIS-TNK2 tenecteplase during thrombectomy
+
+INPATIENT | POTENTIALLY PRACTICE-CHANGING | Phase 3 randomized trial
+General specialty: Neurology | Subspecialty: Stroke and cerebrovascular disease
+First online publication: 2026-11-06
+
+BLUF: Adding intra-arterial tenecteplase during thrombectomy did not improve 90-day functional independence. In-hospital death was higher in a secondary safety analysis.
+
+PICO-T: Population: Adults with large-vessel occlusion stroke eligible for thrombectomy within 24 hours | Intervention: Intra-arterial tenecteplase during thrombectomy | Control: Thrombectomy alone | Outcomes: 90-day mRS 0–2, intracranial bleeding and death | Trial type: Multicenter phase 3 open-label randomized trial with blinded outcomes
+
+Exact quantitative data (EQD): 380 randomized (192 vs 188). At 90 days, mRS 0–2 in 76/190 (40.0%) vs 87/186 (46.8%), reported unadjusted OR 0.759 (95% CI 0.504–1.142), P=.185. Calculated absolute difference −6.8 percentage points. In-hospital death 22/192 (11.5%) vs 10/188 (5.3%), unadjusted OR 2.304 (95% CI 1.059–5.007), P=.035, adjusted OR 2.620 (95% CI 1.182–5.809), P=.018. Day-90 death 35/190 (18.4%) vs 27/186 (14.5%), unadjusted estimate 1.305 (95% CI 0.780–2.182), P=.310, labeled HR in the table and OR in the results prose. Symptomatic intracranial hemorrhage within 24 hours, defined as an increase of ≥4 NIHSS points attributable to bleeding, occurred in 11/192 (5.7%) vs 5/188 (2.7%), unadjusted OR 2.224 (95% CI 0.758–6.530), P=.146. No reliable NNT or NNH for routine application.
+
+Approximate quantitative data (AQD): About 380 patients. At three months, four in ten versus almost five in ten were functionally independent. Early death was about 12 versus 5 per 100.
+
+Quantitative clinical recall (QCR): In about 380 patients, intra-arterial tenecteplase during thrombectomy did not significantly improve 90-day independence and raised a secondary early mortality signal.
+
+Practice implications and limitations: The results argue against routine addition of the tested intra-arterial regimen during thrombectomy. The largest inference is specific to this timing, route and selected population. Keep it distinct from standard IV thrombolysis and from trials that give a drug only after successful reperfusion.
+
+Clinical influence score: 8/10, phase 3 evidence with a consequential early safety signal.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Original full publisher PDF, methods, date and outcomes tables | References: https://www.nature.com/articles/s41467-026-79178-1.pdf | https://pubmed.ncbi.nlm.nih.gov/42995186/ | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 8. General Surgery Update
+
+### Hernia | Extraperitoneal versus intraperitoneal incisional hernia repair
+
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+General specialty: General Surgery | Subspecialty: Abdominal wall hernia
+First online publication: 2026-09-04
+
+BLUF: Extraperitoneal Rives–Stoppa repair reduced early pain and reported persistent pain through short follow-up in a single-center comparison.
+
+PICO-T: Population: Adults with midline incisional ventral hernias | Intervention: Laparoscopic eTEP Rives–Stoppa repair | Control: Laparoscopic IPOM plus repair | Outcomes: Pain on postoperative day 1, recovery, complications and pain through about day 100 | Trial type: Single-center single-blind randomized trial
+
+Exact quantitative data (EQD): 72 randomized (36 per arm). Day-1 pain favored eTEP, P<.001. Comparisons at 6 hours and 7 days both P<.001 and at 30 days P=.005. Reported persistent pain 2/36 (5.6%) vs 14/36 (38.9%), P<.001, calculated absolute difference −33.3 points. Early complications P=.260 and stay P=.421. Arm-level day-1 scores and complication counts were not verified in the publisher preview. No definitive NNT applies to the secondary pain result.
+
+Approximate quantitative data (AQD): About 70 patients. About six per 100 versus nearly forty per 100 reported persistent pain during short follow-up.
+
+Quantitative clinical recall (QCR): In 72 repairs, eTEP reduced early pain and showed a large secondary persistent-pain difference needing confirmation.
+
+Practice implications and limitations: For a patient deciding between techniques, discuss recovery and postoperative pain with a hernia surgeon who can assess anatomy and experience. This small trial did not settle long-term recurrence or durability.
+
+Clinical influence score: 7/10, direct randomized technique comparison with limited follow-up.
+Cited by: 1 (Springer Nature article metric, accessed 2026-12-26) | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Publisher's dated article abstract and public citation metric | References: https://link.springer.com/article/10.1007/s10029-026-03846-w | https://pubmed.ncbi.nlm.nih.gov/42696155/ | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 9. Urology Research
+
+### World Journal of Urology | Tolterodine added to tamsulosin for distal ureteral stones
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+General specialty: Urology | Subspecialty: Urolithiasis
+First online publication: 2026-08-29
+
+BLUF: Adding tolterodine increased passage of distal ureteral stones in one small trial. The result can inform specialist discussion about expulsion therapy in selected patients.
+
+PICO-T: Population: Adults with 4–10 mm distal ureteral stones at one center | Intervention: Tamsulosin 0.4 mg daily plus tolterodine 2 mg twice daily | Control: Tamsulosin 0.4 mg daily | Outcomes: Stone passage and time to passage, pain, rescue analgesia and adverse effects through 4 weeks | Trial type: Prospective randomized trial
+
+Exact quantitative data (EQD): 120 randomized (60 per arm). Passage 50/60 (83.3%) vs 40/60 (66.7%), reported P=.03. Calculated absolute gain 16.7 points and NNT 6 for passage, using the observed counts. Mean passage time 10.5 (SD 3.2) vs 14.8 (SD 4.1) days, P<.001, calculated difference −4.3 days. Dry mouth was more frequent qualitatively, with no verified arm-level counts or CIs in the abstract.
+
+Approximate quantitative data (AQD): About 120 patients. About eight in ten versus seven in ten passed a stone, and mean passage was about four days sooner.
+
+Quantitative clinical recall (QCR): In one 120-patient study, adding tolterodine yielded about 17 more passages per 100 over up to four weeks.
+
+Practice implications and limitations: For stable patients already suitable for observation, discuss the finding with urology if passage is delayed or medication choices are being reviewed. Antimuscarinic treatment adds potential urinary retention and anticholinergic burden. The 2026 EAU guideline supports alpha blockers in eligible patients with distal stones >5 mm. The added tolterodine result comes from one center and is insufficient for routine adoption.
+
+Clinical influence score: 7/10, direct randomized estimate, with single-center limitations.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Original publisher online date, abstract and dosing, plus EAU guidance for context | References: https://link.springer.com/article/10.1007/s00345-026-06657-x | https://pubmed.ncbi.nlm.nih.gov/42667316/ | https://uroweb.org/guidelines/urolithiasis/chapter/guidelines | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 10. Endocrinology Research
+
+### Endocrine Practice | Zoledronic acid before parathyroidectomy to prevent hungry bone syndrome
+
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | Randomized placebo-controlled trial
+General specialty: Endocrinology | Subspecialty: Bone and mineral metabolism
+First online publication: 2026-09-30
+
+BLUF: This small randomized trial found no evidence that a preoperative zoledronic acid infusion prevents hungry bone syndrome.
+
+PICO-T: Population: Adults with primary hyperparathyroidism and corrected serum calcium ≥11 mg/dL undergoing parathyroidectomy | Intervention: Zoledronic acid 5 mg IV within 2 weeks before surgery | Control: Placebo | Outcomes: Hungry bone syndrome, bone density and biochemistry, with inpatient monitoring and outpatient assessment over 12 months | Trial type: Single-blind randomized placebo-controlled trial
+
+Exact quantitative data (EQD): 45 participants in reported denominators, 22 vs 23. Hungry bone syndrome 6/22 (27.3% calculated) vs 6/23 (26.1% calculated), OR 1.06 (95% CI 0.28–3.98), P=.928. Absolute risk difference +1.2 points calculated. Bone density improved in both groups, with no statistically significant additional lumbar-spine or femoral-neck benefit from zoledronic acid. Other adverse-event counts were not available in the checked abstract. No reliable NNT or NNH.
+
+Approximate quantitative data (AQD): About 45 adults, with roughly one in four developing hungry bone syndrome in either group.
+
+Quantitative clinical recall (QCR): A preoperative infusion did not significantly reduce hungry bone syndrome in about 45 patients with primary hyperparathyroidism.
+
+Practice implications and limitations: Maintain a postoperative calcium monitoring and treatment plan. Discuss any preoperative infusion with endocrinology for a separate indication such as hypercalcemia control. This small study leaves clinically important benefit and harm uncertain.
+
+Clinical influence score: 7/10, randomized preventive intervention with an imprecise result.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Publisher-indexed online date and original abstract, PubMed original report | References: https://www.sciencedirect.com/science/article/pii/S1530891X26011584 | https://pubmed.ncbi.nlm.nih.gov/42815726/ | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 11. Oncology Research
+
+### The Lancet Oncology | CheckMate 901 nivolumab plus ipilimumab without chemotherapy
+
+OUTPATIENT | PRACTICE-CHANGING | Phase 3 randomized trial analysis
+General specialty: Oncology | Subspecialty: Genitourinary oncology
+First online publication: 2026-12-09
+
+BLUF: The chemotherapy-free combination missed both prespecified survival boundaries and produced more serious treatment-related events than the platinum comparator.
+
+PICO-T: Population: Adults with previously untreated unresectable or metastatic urothelial carcinoma and ECOG 0–1 | Intervention: Nivolumab plus ipilimumab followed by nivolumab | Control: Gemcitabine plus cisplatin or carboplatin | Outcomes: Overall survival in cisplatin-ineligible and PD-L1 ≥1% populations, and safety | Trial type: Multinational open-label phase 3 randomized trial
+
+Exact quantitative data (EQD): 706 randomized (349 vs 357). Cisplatin-ineligible analysis median follow-up 69.2 months. Median OS 19.1 vs 13.2 months, HR 0.79 (98.27% CI 0.61–1.01), P=.025 against prespecified significance boundary .017. PD-L1 ≥1% analysis at median follow-up 38.6 vs 38.7 months: median OS 17.2 vs 15.2 months, HR 0.87 (97.48% CI 0.61–1.23), P=.36 against .025 boundary. Grade 3–4 treatment-related events 167/345 (48%) vs 226/325 (70%). Serious treatment-related events 133 (39%) vs 68 (21%). Attributed deaths 12 vs 2. No reliable survival NNT or harm NNH from this analysis.
+
+Approximate quantitative data (AQD): About 700 patients overall. Serious treatment-related events affected roughly four in ten versus two in ten, despite fewer grade 3–4 events with the immunotherapy combination.
+
+Quantitative clinical recall (QCR): The chemotherapy-free arm of CheckMate 901 did not meet either survival boundary and had 12 versus 2 attributed treatment deaths.
+
+Practice implications and limitations: Review first-line regimens with oncology and identify the exact combination being discussed. Other CheckMate 901 comparisons involved different regimens. This comparison used platinum chemotherapy and does not establish comparative performance against newer options.
+
+Clinical influence score: 9/10, large randomized survival comparison with prespecified decision boundaries.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Original indexed journal abstract, date, analysis plan and safety findings | References: https://pubmed.ncbi.nlm.nih.gov/43160232/ | https://doi.org/10.1016/S1470-2045(26)00516-4 | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 12. Orthopedic Trauma Surgery Research
+
+### Journal of Orthopaedic Trauma | Earlier loading after flexible syndesmotic fixation
+
+CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+General specialty: Orthopedics | Subspecialty: Orthopedic trauma
+First online publication: 2026-10-05
+
+BLUF: In selected repaired ankle fractures with single suture-button fixation, the authors reported noninferiority for maintaining reduction with two-week weight bearing. Early pain was higher.
+
+PICO-T: Population: Adults with rotational ankle fractures and surgically stabilized syndesmotic injury | Intervention: Loading at 2 weeks after single suture-button fixation | Control: Loading at 6 weeks | Outcomes: CT maintenance of reduction at 1 year, pain, dorsiflexion and complications | Trial type: Single-center randomized trial
+
+Exact quantitative data (EQD): 106 enrolled, 40 randomized following syndesmotic fixation, 39 completed (16 vs 23). One-year malreduction P>.99 and loss of reduction P>.89. At 2 weeks, pain 4.6 (SD 2.8) vs 2.8 (SD 2.3), P=.039. At 1 year, dorsiflexion 14.2° (SD 3.9) vs 7.7° (SD 4.4), P=.017. Complication comparisons P>.37 as reported. The noninferiority margin, arm-level reduction failures and CIs could not be verified in the accessible abstract. No valid NNT or NNH.
+
+Approximate quantitative data (AQD): About 40 patients. Earlier loading was associated with more early pain and about six to seven degrees more dorsiflexion at a year.
+
+Quantitative clinical recall (QCR): In about 40 selected repairs with a flexible syndesmotic implant, loading at two weeks did not yield a detected loss-of-reduction difference and was associated with more early pain.
+
+Practice implications and limitations: Ask the operating surgeon to document fixation type and loading plan. The December 25 ankle-fracture trial excluded syndesmotic fixation. This small independent trial examined that subgroup with a specific implant and excluded neuropathic diabetes, end-stage renal disease and other higher-risk presentations.
+
+Clinical influence score: 7/10, direct comparison in the subgroup excluded from Friday’s review.
+Cited by: 1 (OpenAlex display, accessed 2026-12-26) | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Original indexed journal abstract and first-online date, plus OpenAlex citation count | References: https://pubmed.ncbi.nlm.nih.gov/42831579/ | https://openalex.org/works/W4405822490 | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 13. Psychology, Counseling, Psychoanalysis and Neuropsychology
+
+### Psychiatry and Clinical Neurosciences Reports | Group CBT for outpatient depression
+
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING | Randomized trial
+General specialty: Psychiatry | Subspecialty: Mood disorders
+First online publication: 2026-12-07
+
+BLUF: Group CBT added to usual care increased the chance of a five-point PHQ-9 reduction at 12 weeks in a small trial. Mean symptom scores did not differ significantly.
+
+PICO-T: Population: Japanese outpatients aged 18–70 with major depressive disorder and CGI-Severity 3–5 | Intervention: Twelve weekly 2-hour group CBT sessions plus usual care | Control: Usual care alone | Outcomes: ≥5-point PHQ-9 reduction at 12 weeks, function, recovery measures and safety | Trial type: Single-center open-label randomized trial
+
+Exact quantitative data (EQD): 34 randomized, 33 analyzed (17 vs 16). ≥5-point reduction in 11/17 (64.7%) vs 5/16 (31.3%), adjusted risk difference 36.2 points (95% CI 5.2–67.2), P=.044. Calculated crude difference 33.5 points using the counts. Continuous PHQ-9 and treatment response comparisons were nonsignificant. No serious adverse events identified in either group. Precision and lack of blinding limit a stable NNT estimate.
+
+Approximate quantitative data (AQD): About 34 patients. About two-thirds versus one-third met the five-point improvement threshold.
+
+Quantitative clinical recall (QCR): Around twice as many patients crossed the five-point PHQ-9 improvement threshold with group CBT, with wide uncertainty in a 34-person trial.
+
+Practice implications and limitations: Offer group CBT when it fits the patient’s preferences, access and clinical needs, and monitor their individual response. Secondary and continuous outcomes provide less support. The trial did not compare group CBT directly with individual CBT.
+
+Clinical influence score: 7/10, randomized comparison of an accessible therapy format in a small sample.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Original indexed abstract, publisher-format article excerpt and first-online date | References: https://pubmed.ncbi.nlm.nih.gov/43156896/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC13845277/ | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## 14. Public Health Surveillance — CDC and national
+
+Evidence gap: No new material national bulletin was verified for this edition. CDC’s respiratory dashboard says the December 25 holiday update was skipped and updates will resume December 29. The measles page updated December 22 still cites the same December 17 case cutoff previously covered December 21. The December 21 national elimination plan was reviewed December 24. CDC’s December 17 MMWR was the latest issue listed on the verified index. Official sources checked: https://www.cdc.gov/respiratory-viruses/data/activity-levels.html | https://www.cdc.gov/measles/data-research/ | https://www.cdc.gov/mmwr/index2026.html
+
+## 15. Medical Humanities
+
+### JAMA A Piece of My Mind | Shame on Us
+
+OUTPATIENT | EDUCATIONAL | Narrative essay
+General specialty: Medical Humanities | Subspecialty: Communication and treatment costs
+First online publication: 2026-12-16
+
+BLUF: A patient asked about chemotherapy costs after receiving a large surgical bill. Make affordability and logistics a routine part of presenting a treatment plan.
+
+PICO-T: Not applicable — narrative essay
+
+Exact quantitative data (EQD): One patient described in the accessible opening, in her early 40s. The author reports a $60,000 bill after emergency surgery, based on the patient’s account. The billed amount is not a verified out-of-pocket obligation. There is no comparative or inferential analysis.
+
+Approximate quantitative data (AQD): One patient, with a reported bill of about $60,000.
+
+Quantitative clinical recall (QCR): One patient’s reported $60,000 surgery bill prompted a question about the cost and timing of chemotherapy payments.
+
+Practice implications and limitations: Before agreeing on a plan, invite questions on costs, travel and time away from work. Assign someone to help with a patient-specific estimate or navigation. The publisher excerpt established the opening scenario. Later parts of the essay were outside the source access scope.
+
+Clinical influence score: 6/10, concrete communication decision from one reported experience.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable
+
+Verification: V1 | Source access: Original publisher's dated essay excerpt | References: https://jamanetwork.com/journals/jama/article-abstract/2858183 | Review date: 2026-12-26 (Eastern) | Reviewer type: AI source reviewer
+
+## Key Takeaways Review
+
+- Recurrent UTI: discuss vaginal estrogen in eligible peri- and postmenopausal patients. The large cohort supports the discussion but cannot establish comparative causal benefit.
+- Intermediate-risk PE: PEITHO-3 did not show a significant benefit from adding reduced-dose systemic alteplase, and six recipients experienced severe bleeding. Specify the monitoring and rescue plan.
+- Diabetes and obesity: consider liver stiffness measurement or ELF at FIB-4 ≥1.0 under the new ADA chapter. Keep the ≥1.3 threshold for the broader diabetes/prediabetes recommendation distinct.
+- Stroke: during thrombectomy, adjunct intra-arterial tenecteplase did not improve 90-day independence significantly and had a secondary early mortality signal.
+- Ankle fixation: the flexible syndesmotic repair study extends the question posed in Friday’s brief to a specific repair, with more early pain and limited precision. Verify the implant and loading instructions.
+
+Closing action: At the next diabetes visit for an adult with obesity and a FIB-4 of 1.0 or higher, consider transient elastography, or ELF if elastography is unavailable.
+
+BEGIN AUDIO NARRATION
+
+Welcome to All Medicine for Saturday, December twenty-sixth, twenty twenty-six. AI reviewed accessible original articles, selected abstracts, a case report and official guidance. The extent of source access varied by item.
+
+In primary care, a records study followed about forty-one thousand women for a year after they started antibiotics, vaginal estrogen or methenamine for recurrent urinary tract infection. After adjustment, women using vaginal estrogen had about half the rate of recorded infections as those using methenamine. That association was statistically significant. The difference between estrogen and antibiotics for antibiotic-treated infection was no longer statistically significant in the analysis restricted to longer prescriptions. Admissions, sepsis and C difficile did not differ significantly. Treatment choice may reflect factors the electronic records did not capture. In a peri- or postmenopausal patient, discuss vaginal estrogen when appropriate and weigh the benefits and trade-offs of each option for that individual.
+
+In hospital medicine, a pharmacy-supported ward study used a hybrid glucose-monitoring protocol in about fifty patients over sixty-two visits. About half of the scheduled fingersticks were replaced. The team retained a morning fingerstick and allowed replacement only after sensor validation and for readings between one hundred and three hundred milligrams per deciliter. Twenty-four low glucose events below seventy were identified. There was no separate usual-care group, so a reduction in hypoglycemia was not established. For a hospital piloting this approach, decide who validates the sensor, checks exceptions and responds to alarms before the first patient is enrolled.
+
+The emergency case concerns one infant, about a month old, in cardiac arrest outside hospital. The carbon dioxide waveform worked after intubation, then disappeared during tube securement. A sampling line had been obstructed by secretions earlier, so equipment failure was plausible. The team used ultrasound during a rhythm check and saw no lung sliding on either side. Direct inspection showed a kinked tube above the vocal cords. Reintubation restored the waveform. Spontaneous circulation did not return, and resuscitation was ultimately stopped at the receiving emergency department. The lesson is to reassess both the airway and the equipment promptly when evidence of ventilation changes after tube movement. The case does not establish a new airway confirmation standard.
+
+The cardiology trial involved about two hundred patients with symptomatic persistent atrial fibrillation. Everyone received pulsed-field pulmonary vein isolation. Half also received posterior wall isolation. From about three months to one year, recurrent atrial arrhythmia was recorded in about five in ten with the added procedure and six in ten with pulmonary vein isolation alone. That difference was not statistically significant. The fraction of time spent in arrhythmia was lower in a secondary analysis, and two patients receiving the added procedure had a composite safety event. If you're discussing an ablation plan, ask what benefit the additional lesion set is intended to provide. This study tested a different approach from voltage-guided ablation discussed previously.
+
+In intensive care, about eighty patients with septic shock took part in a trial of an earlier three-pressor strategy versus conventional stepwise escalation. Renin fell faster over the first three days, and the difference was statistically significant. Tachyarrhythmias were reported less often in the early group, a statistically significant secondary result in a small trial. At twenty-eight days, mortality was about thirty-seven percent versus forty-six percent. That survival difference was not statistically significant. The primary endpoint was a physiologic measurement, and the exact timing of actual treatment matters. On rounds, discuss what the strategy is meant to improve and whether the study measured that outcome directly.
+
+In diabetes care, the new American Diabetes Association chapter on comorbidities addresses liver fibrosis. For adults with type two diabetes and obesity, consider a second test when the fibrosis four score is one point zero or greater. The broader recommendation for type two diabetes or prediabetes uses one point three. The follow-up test is transient elastography, or the enhanced liver fibrosis blood test when elastography is unavailable. These are evidence-graded recommendations, so there is no single trial significance result. The immediate decision is whether a patient with a score between one point zero and one point three needs additional risk assessment. The score alone cannot stage fibrosis. The earlier December brief covered a different chapter of the standards, on hypoglycemia rescue and insulin delivery.
+
+The pulmonary embolism trial enrolled about eight hundred patients with right ventricular strain, elevated troponin and another severity feature. Everyone received therapeutic anticoagulation, and the trial allowed rescue reperfusion if circulation deteriorated. Adding reduced-dose intravenous alteplase gave about four primary events per hundred patients by thirty days versus five per hundred with placebo. The difference was not statistically significant. Six patients on alteplase had severe bleeding and none on placebo did. Two were intracranial hemorrhages. Discuss the surveillance and rescue plan with the treating team for patients who fit this population. The comparison concerns systemic alteplase in intermediate-risk disease. An earlier brief covered catheter-directed treatment in a separate trial.
+
+The stroke trial randomized about three hundred and eighty patients with large vessel blockage to thrombectomy with or without intra-arterial tenecteplase during the procedure. At three months, about four in ten versus nearly five in ten achieved functional independence. The difference was not statistically significant. Early deaths were about twelve versus five per hundred, a statistically significant secondary safety signal. Death by three months did not differ significantly. Symptomatic brain bleeding was about six versus three per hundred, a difference that was not statistically significant. The timing and route of the tested drug matter. This is evidence about adding it during thrombectomy in a defined setting. It does not answer the separate question of standard intravenous thrombolysis.
+
+In general surgery, about seventy patients having repair of a midline incisional hernia were randomized to an extraperitoneal technique or an intraperitoneal mesh repair. First-day pain was significantly lower with the extraperitoneal repair. Persistent pain during short follow-up was reported by about six in a hundred versus nearly forty in a hundred. That secondary difference was statistically significant, but it came from a small single-center trial. Early complications and length of stay did not differ significantly. The finding gives patients and surgeons a specific recovery question to discuss. Longer-term recurrence and durability remain uncertain.
+
+In urology, about one hundred and twenty people with distal ureteral stones between four and ten millimeters received tamsulosin with or without tolterodine. During up to four weeks, about eight in ten on both drugs passed the stone, compared with about seven in ten on tamsulosin alone. The difference was statistically significant. Mean passage was about four days earlier. Dry mouth was reported more often with tolterodine. This small single-center finding may inform a urology discussion for selected people who are suitable for observation. An added antimuscarinic means more potential adverse effects, including retention.
+
+In endocrinology, about forty-five adults with primary hyperparathyroidism and corrected calcium of eleven milligrams per deciliter or more received zoledronic acid or placebo shortly before surgery. About one in four developed hungry bone syndrome in either group. The difference was not statistically significant. This small study leaves room for benefit or harm, and the patients still required planned biochemical follow-up. For someone coming to parathyroid surgery, confirm who will follow calcium after the procedure. A separate reason for giving the drug should be evaluated on its own merits.
+
+In oncology, about seven hundred people were randomized in a comparison of nivolumab plus ipilimumab without chemotherapy and platinum chemotherapy. Survival was numerically longer in the combination group among patients not eligible for cisplatin, but the result did not meet the trial’s prespecified significance boundary. The analysis in people with at least one percent tumor expression of the tested marker also did not show a statistically significant survival advantage. Serious treatment-related events affected about four in ten versus two in ten, and there were twelve versus two deaths attributed to treatment. When speaking with oncology or a patient, name the precise regimen. Other comparisons from this trial program tested different combinations.
+
+Yesterday’s ankle fracture study left open the question of syndesmotic fixation. In a separate trial of about forty adults with a single flexible suture-button repair, earlier loading began at two weeks instead of six. The authors reported that earlier loading met their noninferiority criterion for maintained reduction. The accessible abstract did not give the margin or the numbers who lost reduction. Early pain was significantly higher, and dorsiflexion was significantly greater at one year. For the patient in front of you, check the implant, the fracture and the surgeon’s instructions before advancing weight bearing.
+
+For outpatient depression, a small Japanese trial randomized about thirty-four patients to usual care with or without twelve weeks of group cognitive behavioral therapy. About two-thirds with the group sessions and one-third with usual care alone improved by at least five points on the depression questionnaire. That threshold result was statistically significant. Mean scores did not differ significantly, and no serious adverse events were identified. For a patient considering psychotherapy, group care can be an option when it fits their preferences and availability. The study was too small to give a precise estimate and did not compare group and individual therapy.
+
+In national surveillance, the CDC holiday schedule skipped the December twenty-fifth respiratory dashboard refresh. The next update is due December twenty-ninth. The measles page still uses the case cutoff already covered in the brief, and the national elimination plan was also covered previously.
+
+A JAMA essay opens with one patient asking how she would pay for chemotherapy after receiving a surgical bill of about sixty thousand dollars. That is the reported bill, and her eventual out-of-pocket cost was not established in the available excerpt. The clinical decision is how to present a treatment plan. Invite questions about cost and logistics while there is still time to act, and identify the person who will help the patient get an estimate or reach financial navigation.
+
+Key Takeaways Review
+
+The recurrent urinary tract infection study is most useful when discussing the options with a peri- or postmenopausal patient. About forty-one thousand women contributed records. Vaginal estrogen was associated with fewer recorded infections than methenamine, but the comparison was observational. Ask about the pattern of recurrences, discuss vaginal estrogen when appropriate, and agree on how you will follow symptoms.
+
+For pulmonary embolism, recall the trial population and the point at which the decision is made. About eight hundred patients had evidence of right heart strain, elevated troponin and another severity feature. The addition of reduced-dose systemic alteplase did not significantly improve the thirty-day composite. Six recipients had severe bleeding, including two with intracranial hemorrhage. For an appropriate patient, make the monitoring and rescue plan explicit.
+
+In the stroke study, about three hundred and eighty people were randomized. Adding tenecteplase into the artery during thrombectomy did not significantly improve independence at three months. The early mortality difference was a secondary safety signal. Keep the route, timing and procedure in mind when reading the result.
+
+For ankle fracture rehabilitation, Friday's larger trial excluded syndesmotic fixation. Today’s separate study followed about forty patients with a specific flexible implant. It reported that earlier loading met its noninferiority criterion for maintained reduction, with more pain early on. Ask for the precise implant and loading instructions so the rehabilitation plan fits the fracture.
+
+The diabetes guideline gives a practical threshold for looking beyond the fibrosis score. In adults with type two diabetes and obesity, consider a second test when the fibrosis four score reaches one point zero. The broader recommendation for diabetes or prediabetes uses one point three. Record the indication, and use the second test to guide follow-up.
+
+At the next diabetes visit for an adult with obesity and a fibrosis four score of one point zero or higher, consider transient elastography, or the enhanced liver fibrosis blood test if elastography is unavailable.
+
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 15 | V2 0 | V3 0 | V4 0. Abstract-only, partial-access and commentary scopes are identified by item. Citation counts were available for two items through different providers and could not be normalized. National respiratory surveillance was on its stated holiday schedule. Archive checks verified 131 texts at the prepublication main revision, with unindexed or external holdings outside the searched set unverified.
+
+Correction history: None.
+
+Publication approval: AUTO-APPROVED
