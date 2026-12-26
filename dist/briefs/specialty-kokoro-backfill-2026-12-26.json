@@ -1,5 +1,5 @@
 {
-  "authorization": "Owner request 2026-12-26: one-time Kokoro-only audio backfill for the four December 14–16 existing written editions; no new research or other retrospective audio.",
+  "authorization": "Owner requests December 26, 2026: one-time Kokoro-only audio backfill for the six December 13–16 existing written editions; no new research or other retrospective audio.",
   "authorized_on": "2026-12-26",
   "entries": {
     "departmental-2026-12-14-hospital-medicine": {
@@ -33,6 +33,22 @@
       "source_sha256": "691f1e374e667baa9d5c580c72fc71fab742a8a4d4a4aaad5e54714dae28f5c4",
       "script_file": "briefs/departmental-2026-12-16-hepatopancreatobiliary-narration.txt",
       "script_sha256": "fca9fe6b128fe80bddfe9a4a4190d0af0f0d46ef21665d79442b3d9bc86b5528"
+    },
+    "departmental-2026-12-13-hematology": {
+      "original_file": "briefs/departmental-2026-12-13-hematology.md",
+      "original_sha256": "d2efac299f6d0c3962939ecd92632708e70d0cdd17b4052dd7c65cacba301e2a",
+      "source_file": "briefs/departmental-2026-12-13-hematology.txt",
+      "source_sha256": "75bb881851909773e0809c13aaa6e714d2d13ec1b055ebb0b433911af11651e0",
+      "script_file": "briefs/departmental-2026-12-13-hematology-narration.txt",
+      "script_sha256": "930259db0542cb198a817a410ac9172173817434dcc045058630801d15b2296e"
+    },
+    "departmental-2026-12-13-oncology": {
+      "original_file": "briefs/departmental-2026-12-13-oncology.md",
+      "original_sha256": "e0f7e9de03df4213ae5ed59746053a15303385a791a71315409c43e7bc923e13",
+      "source_file": "briefs/departmental-2026-12-13-oncology.txt",
+      "source_sha256": "9879ff0d079005451d7cd77cd1b79d9a540d3e8171b54c3cb452e96bc2ee5aef",
+      "script_file": "briefs/departmental-2026-12-13-oncology-narration.txt",
+      "script_sha256": "b6dab3b0e9f977015bb89fb6faa003615cbb6d2fdcaf478fcfef1ef000ccd5da"
     }
   }
 }

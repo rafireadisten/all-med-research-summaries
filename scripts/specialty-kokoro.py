@@ -46,9 +46,11 @@ def input_data(root,row):
     if NOTICE in body or re.search(r"https?://|All Med Influence Score|p\s*[=<]\s*\d",body,re.I): raise ValueError("Narration contains written-only details")
     if not 1500<=len(body.split())<=3000: raise ValueError("Outside 15-minute narration target envelope")
     return digest(source),digest(spoken_bytes),body
-# Explicit, one-time owner-authorized December 14–16 audio-only backfill.
+# Explicit, one-time owner-authorized December 13–16 audio-only backfill.
 # All other retrospective editions remain excluded.
 BACKFILL_IDS = {
+    "departmental-2026-12-13-oncology",
+    "departmental-2026-12-13-hematology",
     "departmental-2026-12-14-hospital-medicine",
     "departmental-2026-12-15-cardiovascular",
     "departmental-2026-12-16-cerebrovascular",
