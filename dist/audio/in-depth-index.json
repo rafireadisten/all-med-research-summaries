@@ -14,5 +14,21 @@
       "review_date": "2026-12-25",
       "reviewer": "See narration script"
     }
+  },
+  "in-depth-2026-12-26": {
+    "file": "audio/in-depth-2026-12-26-e5444760793ef05d.mp3",
+    "date": "2026-12-26",
+    "type": "In-Depth",
+    "title": "Reduced-dose thrombolysis in intermediate-risk pulmonary embolism: why less drug is not necessarily better care",
+    "source_sha256": "fcf9968a13a2a0c27927571210ef55527d5bef640a567d41f1d4e5a136f68fde",
+    "audio_sha256": "e5444760793ef05d846f7a4a8c30431763af0f11ffed454fc881411d473bda76",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-26",
+      "reviewer": "See narration script"
+    }
   }
 }
