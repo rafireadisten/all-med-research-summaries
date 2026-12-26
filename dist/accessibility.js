@@ -30,7 +30,12 @@
     ".am-a11y-row input[type=range]{width:min(100%,16rem);min-width:0}",
     ".am-a11y-row button{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;padding:.35rem .6rem;min-height:44px;cursor:pointer}",
     ".am-a11y :focus-visible{outline:2px solid currentColor;outline-offset:3px}",
-    ".am-a11y-global{width:min(72rem,calc(100% - 2rem));margin-inline:auto}",
+    ".am-a11y-global{display:block;width:100%;max-width:100%;margin:.35rem 0 .75rem;text-align:start}",
+    ".am-a11y-global>.am-a11y-toggle{color:var(--accent,currentColor);padding-inline:0}",
+    "html.am-a11y-enlarged{--page-gutter:clamp(.75rem,4vw,2rem)}",
+    "html.am-a11y-enlarged :is(h1,h2,h3,p,li,a,button){overflow-wrap:anywhere}",
+    "html.am-a11y-enlarged .header-inner{flex-wrap:wrap}",
+    "html.am-a11y-enlarged .am-a11y-row label{max-width:100%}",
     ".am-a11y-reader{margin:.4rem 0}",
     "html.am-a11y-spacing :is(main,article,.brief-dialog-body) :is(p,li,pre,td){line-height:1.85!important;letter-spacing:.035em;word-spacing:.08em}",
     "html.am-a11y-underline a{text-decoration:underline!important;text-underline-offset:.2em}",
@@ -38,7 +43,7 @@
     "html.am-a11y-contrast{--text:#fff;--muted:#eee;--accent:#bfffe8;--line:#aaa;color:#fff}",
     "html.am-a11y-contrast :is(main,article) a{color:#bfffe8}",
     "html.am-a11y-contrast :is(main,article) :is(time,small,figcaption,.card-meta){color:#eee}",
-    "@media(max-width:640px){.am-a11y-global{width:calc(100% - 2rem)}}"
+    ".am-a11y-global.am-a11y-fallback{width:min(72rem,calc(100% - 2rem));margin-inline:auto}"
   ].join("\n");
   function applyFrame(frame) {
     try {
@@ -60,6 +65,7 @@
   }
   function render() {
     root.style.setProperty("font-size", originalRootSize * prefs.page / 100 + "px", "important");
+    root.classList.toggle("am-a11y-enlarged", prefs.page > 100);
     for (const k of ["spacing","underline","motion","contrast"]) root.classList.toggle("am-a11y-"+k,prefs[k]);
     for (const w of widgets) {
       if (w.range) { w.range.value = String(prefs[w.key]); w.output.textContent = prefs[w.key] + w.unit; }
@@ -91,7 +97,7 @@
     }
     widgets.push({key:k,range,output,unit});
   }
-  const global=panel(null,"Accessibility / Font adjustment","global");
+  const global=panel(null,"Accessibility","global");
   rangeControl(global.body,"page","Page text size",100,200,10,"%");
   rangeControl(global.body,"reader","Written review font size",12,32,1," px");
   for (const [k,label] of [["spacing","Increased reading spacing"],["underline","Underline links"],["motion","Reduce interface motion"],["contrast","Enhanced text contrast"]]) {
@@ -100,11 +106,45 @@
     input.addEventListener("change",()=>update({[k]:input.checked}));widgets.push({key:k,input});
   }
   const reset=make("button","Reset accessibility settings",global.body);reset.type="button";reset.className="am-a11y-toggle";reset.onclick=()=>update(defaults);
-  const header=document.querySelector(".site-header") || document.querySelector("body > header");
-  const artwork=document.querySelector("body > .artwork-banner");
-  if (artwork) artwork.after(global.wrapper);
-  else if (header) header.after(global.wrapper);
-  else document.body.prepend(global.wrapper);
+  // Keep the disclosure in the introduction, never in the navigation or banner.
+  // Dynamic landing pages may replace their main content after an index loads.
+  function introductionAnchor() {
+    const main = document.querySelector("main");
+    const explicit = document.querySelector("[data-page-description]") ||
+      main?.querySelector(".hero-description,.ser-intro");
+    if (explicit) return explicit;
+    const editorialHeader = document.querySelector("body > header:not(.site-header)");
+    const title = main?.querySelector(":scope > h1,:scope > header h1,:scope > section.hero h1")
+      || editorialHeader?.querySelector("h1")
+      || main?.querySelector(":scope > h2");
+    if (!title) return null;
+    let anchor = title;
+    for (let next = title.nextElementSibling; next; next = next.nextElementSibling) {
+      if (next === global.wrapper) continue;
+      if (!next.matches("p")) break;
+      if (!next.textContent.trim() || next.matches("[role=status],[aria-live],.recent-meta,.card-meta,time") ||
+          next.querySelector("time,a,button,input,select")) break;
+      anchor = next;
+    }
+    return anchor;
+  }
+  function placeGlobal() {
+    const anchor = introductionAnchor();
+    const main = document.querySelector("main");
+    global.wrapper.classList.toggle("am-a11y-fallback", !anchor && !main);
+    if (anchor) {
+      if (anchor.nextElementSibling !== global.wrapper) anchor.after(global.wrapper);
+    } else if (main) {
+      if (main.firstElementChild !== global.wrapper) main.prepend(global.wrapper);
+    } else {
+      const artwork=document.querySelector("body > .artwork-banner");
+      const header=document.querySelector(".site-header") || document.querySelector("body > header");
+      const fallback=artwork||header;
+      if (fallback) { if(fallback.nextElementSibling!==global.wrapper)fallback.after(global.wrapper); }
+      else if(document.body.firstElementChild!==global.wrapper)document.body.prepend(global.wrapper);
+    }
+  }
+  placeGlobal();
   function mount(frame) {
     if(frames.has(frame))return;
     const title=frame.title||"",src=frame.getAttribute("src")||"";
@@ -119,6 +159,7 @@
     render();
   }
   function scan() {
+    placeGlobal();
     for(const [frame,w] of frames) if(!frame.isConnected){frame.removeEventListener("load",w.load);w.wrapper.remove();frames.delete(frame);}
     for(let i=widgets.length-1;i>=0;i--)if(!(widgets[i].range||widgets[i].input).isConnected)widgets.splice(i,1);
     document.querySelectorAll("iframe").forEach(mount);
