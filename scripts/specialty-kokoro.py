@@ -46,15 +46,48 @@ def input_data(root,row):
     if NOTICE in body or re.search(r"https?://|All Med Influence Score|p\s*[=<]\s*\d",body,re.I): raise ValueError("Narration contains written-only details")
     if not 1500<=len(body.split())<=3000: raise ValueError("Outside 15-minute narration target envelope")
     return digest(source),digest(spoken_bytes),body
+# Explicit, one-time owner-authorized December 14–16 audio-only backfill.
+# All other retrospective editions remain excluded.
+BACKFILL_IDS = {
+    "departmental-2026-12-14-hospital-medicine",
+    "departmental-2026-12-15-cardiovascular",
+    "departmental-2026-12-16-cerebrovascular",
+    "departmental-2026-12-16-hepatopancreatobiliary",
+}
+def authorized_backfill(root, today):
+    if today < date(2026, 12, 26):
+        return {}
+    manifest = read_json(root/"dist/briefs/specialty-kokoro-backfill-2026-12-26.json")
+    if manifest.get("authorized_on") != "2026-12-26":
+        return {}
+    return {ident: record for ident, record in manifest.get("entries", {}).items()
+            if ident in BACKFILL_IDS}
+def validate_backfill(root, row, record, source_hash, script_hash):
+    ident = row["id"]
+    original = f"briefs/{ident}.md"
+    if (row.get("retrospective") is not True
+            or row.get("original_file") != original
+            or record.get("original_file") != original
+            or row.get("file") != record.get("source_file")
+            or row.get("narration_file") != record.get("script_file")
+            or source_hash != record.get("source_sha256")
+            or script_hash != record.get("script_sha256")
+            or digest((root/"dist"/original).read_bytes()) != record.get("original_sha256")):
+        raise ValueError("One-time backfill source or script authorization mismatch")
+
 def plan(root,today):
     config=policy(root); allowed=planned_ids(config,today)
+    backfill=authorized_backfill(root,today)
     audio=root/"dist/audio"
     current=read_json(audio/"index.json")|read_json(audio/"backup-index.json")|read_json(audio/"specialty-kokoro-index.json")
     jobs=[]
     for row in get_rows(root):
         ident=row.get("id")
-        if ident not in allowed or ident in current or ident in {j[0]["id"] for j in jobs}: continue
-        try: data=input_data(root,row)
+        if (ident not in allowed and ident not in backfill) or ident in current or ident in {j[0]["id"] for j in jobs}: continue
+        try:
+            data=input_data(root,row)
+            if ident in backfill:
+                validate_backfill(root,row,backfill[ident],data[0],data[1])
         except (ValueError,OSError) as exc:
             print(f"Held {ident}: {exc}"); continue
         jobs.append((row,*data))

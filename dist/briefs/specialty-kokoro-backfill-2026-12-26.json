@@ -1,0 +1,38 @@
+{
+  "authorization": "Owner request 2026-12-26: one-time Kokoro-only audio backfill for the four December 14–16 existing written editions; no new research or other retrospective audio.",
+  "authorized_on": "2026-12-26",
+  "entries": {
+    "departmental-2026-12-14-hospital-medicine": {
+      "original_file": "briefs/departmental-2026-12-14-hospital-medicine.md",
+      "original_sha256": "b19baa2f1eee3be2c5195a5180b005f5a088816027aa8553688f05ead846f1e2",
+      "source_file": "briefs/departmental-2026-12-14-hospital-medicine.txt",
+      "source_sha256": "389f7105977b94465e77015451b88b749e629a12c3a3390158121b857d7539ca",
+      "script_file": "briefs/departmental-2026-12-14-hospital-medicine-narration.txt",
+      "script_sha256": "7b760898273d8bc676b915af795f85146f76240e1a45776bb84232b63da341b1"
+    },
+    "departmental-2026-12-15-cardiovascular": {
+      "original_file": "briefs/departmental-2026-12-15-cardiovascular.md",
+      "original_sha256": "c3ca2d09a27183a100be93398772313f85c7c9e455919bf81094a3a31ac2df5e",
+      "source_file": "briefs/departmental-2026-12-15-cardiovascular.txt",
+      "source_sha256": "a9f5365cf72f260e10c25408a316aadf3cfdac373d18577d134472251272937c",
+      "script_file": "briefs/departmental-2026-12-15-cardiovascular-narration.txt",
+      "script_sha256": "defcccd691c439f1b1ef0d1169d7314b8ab13aecad7397da3e8c77231e19bb4f"
+    },
+    "departmental-2026-12-16-cerebrovascular": {
+      "original_file": "briefs/departmental-2026-12-16-cerebrovascular.md",
+      "original_sha256": "19d1ab583d2633d47a33175a91ec9acb2ffc3c84c5ae91157877fc096752b539",
+      "source_file": "briefs/departmental-2026-12-16-cerebrovascular.txt",
+      "source_sha256": "44b50dd848cbb294e2c3d0adf9518522417a5bda3e83c7279a0d5a52ddfe35d0",
+      "script_file": "briefs/departmental-2026-12-16-cerebrovascular-narration.txt",
+      "script_sha256": "167e1e09eb1d5b6708c5209f67af31fafa16fb2ed68ccd83b47db6f1d56ebd36"
+    },
+    "departmental-2026-12-16-hepatopancreatobiliary": {
+      "original_file": "briefs/departmental-2026-12-16-hepatopancreatobiliary.md",
+      "original_sha256": "5d723c8dcaca6b7066539c7dc7ecf036940540f6549648b53aa6313685b06a7c",
+      "source_file": "briefs/departmental-2026-12-16-hepatopancreatobiliary.txt",
+      "source_sha256": "691f1e374e667baa9d5c580c72fc71fab742a8a4d4a4aaad5e54714dae28f5c4",
+      "script_file": "briefs/departmental-2026-12-16-hepatopancreatobiliary-narration.txt",
+      "script_sha256": "fca9fe6b128fe80bddfe9a4a4190d0af0f0d46ef21665d79442b3d9bc86b5528"
+    }
+  }
+}
