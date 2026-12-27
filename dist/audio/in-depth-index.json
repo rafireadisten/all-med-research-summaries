@@ -30,5 +30,21 @@
       "review_date": "2026-12-26",
       "reviewer": "See narration script"
     }
+  },
+  "in-depth-2026-12-27": {
+    "file": "audio/in-depth-2026-12-27-36677748233400a5.mp3",
+    "date": "2026-12-27",
+    "type": "In-Depth",
+    "title": "Whole-grain structure and type 2 diabetes: does milling matter for glycemic control?",
+    "source_sha256": "6097b8e393af948deed8eb09172376daf3e4c4a3e8ff69baadb85a60c975d182",
+    "audio_sha256": "36677748233400a53142d29d1bd384380a37e75dbd1d409efc4a691f929a7649",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-27",
+      "reviewer": "See narration script"
+    }
   }
 }
