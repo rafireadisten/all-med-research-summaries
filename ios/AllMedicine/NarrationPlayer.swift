@@ -8,6 +8,12 @@ final class NarrationPlayer: ObservableObject {
     @Published private(set) var episode: NarrationEpisode?
     @Published private(set) var wantsPlayback = false
     @Published private(set) var error: String?
+    @Published var lockScreenSkipsReviews = UserDefaults.standard.bool(forKey: "lockScreenSkipsReviews") {
+        didSet {
+            UserDefaults.standard.set(lockScreenSkipsReviews, forKey: "lockScreenSkipsReviews")
+            updateNowPlaying()
+        }
+    }
 
     private let player = AVPlayer()
     private let commandCenter = MPRemoteCommandCenter.shared()
@@ -250,15 +256,15 @@ final class NarrationPlayer: ObservableObject {
         let hasRecording = episode != nil && player.currentItem != nil
         let duration = player.currentItem?.duration.seconds ?? .nan
         let canSeek = hasRecording && duration.isFinite && duration > 0
-        commandCenter.nextTrackCommand.isEnabled = hasRecording && hasNext
-        commandCenter.previousTrackCommand.isEnabled = hasRecording && hasPrevious
+        let usesTrackCommands = lockScreenSkipsReviews && queue.count > 1
+        commandCenter.nextTrackCommand.isEnabled = hasRecording && usesTrackCommands && hasNext
+        commandCenter.previousTrackCommand.isEnabled = hasRecording && usesTrackCommands && hasPrevious
         commandCenter.playCommand.isEnabled = hasRecording
         commandCenter.pauseCommand.isEnabled = hasRecording
         commandCenter.togglePlayPauseCommand.isEnabled = hasRecording
         commandCenter.changePlaybackPositionCommand.isEnabled = canSeek
-        // Prefer track navigation in the system's Now Playing controls for multi-track queues.
-        commandCenter.skipForwardCommand.isEnabled = canSeek && queue.count == 1
-        commandCenter.skipBackwardCommand.isEnabled = canSeek && queue.count == 1
+        commandCenter.skipForwardCommand.isEnabled = canSeek && !usesTrackCommands
+        commandCenter.skipBackwardCommand.isEnabled = canSeek && !usesTrackCommands
 
         let center = MPNowPlayingInfoCenter.default()
         guard let episode, hasRecording else {
