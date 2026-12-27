@@ -278,5 +278,25 @@
       "review_date": "2026-12-27",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-27-outpatient-pediatrics": {
+    "file": "audio/departmental-2026-12-27-outpatient-pediatrics-kokoro-7f66097db028a25b.mp3",
+    "date": "2026-12-27",
+    "type": "Departmental weekly",
+    "title": "General Outpatient Pediatrics • 2026-12-27",
+    "department": "General Outpatient Pediatrics",
+    "department_id": "pediatrics",
+    "source_sha256": "68da2e68a2115ebe5e637fcb4b1cf2757aa2a084aab7d3df7580274c417fcff8",
+    "script_sha256": "6fa0964ac9b83c6c5685f5bfd128c7a5a6f103ef8b4697df1e5e8f08d67e1fe2",
+    "audio_sha256": "7f66097db028a25b34b2b3175af12391b18789a6b91532deb0d5bf4f4008c0ef",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 743.54,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-27",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
