@@ -1,0 +1,53 @@
+{
+  "edition": "departmental-2026-12-27-oncology",
+  "checked_at_eastern": "2026-12-27T12:44:49.995663-05:00",
+  "archive_head": "74815cca11c3066f4ba9eb1781983a2adbae7fe9",
+  "scope": [
+    "dist/briefs",
+    "dist/in-depth",
+    "dist/monthly",
+    "dist/nejm-retrospective",
+    "account-research",
+    "audio_engine/recovered_sources",
+    "departmentals"
+  ],
+  "text_paths": 426,
+  "method": "Case-insensitive DOI, PMID, registry and normalized title/trial alias search at article checkpoint and whole-draft checkpoint after fresh main read. In-Depth HTML included; current hematology edition checked. No exact matches. Prior master sandbox draft bytes not available; morning report selections reconstructed directly from primary publications. Unindexed private drafts are not claimed exhaustive.",
+  "study_dispositions": [
+    {
+      "title": "Lurbinectedin Alone or Combined with Irinotecan Versus Investigator Choice in Relapsed SCLC: LAGOON",
+      "author_year": "Besse 2026",
+      "doi": "10.1016/j.jtho.2026.106248",
+      "pmid": "43143305",
+      "registry": "NCT05153239",
+      "decision": "unique; retained from original morning selection",
+      "access": "original indexed abstract, original trial registry; ASCO/FDA contextual evidence"
+    },
+    {
+      "title": "Erlotinib plus ramucirumab versus osimertinib in untreated EGFR L858R-mutated advanced NSCLC (REVOL858R)",
+      "author_year": "Hayashi 2026",
+      "doi": "10.1016/S2213-2600(26)00321-8",
+      "pmid": "43126165",
+      "registry": "jRCTs051200142",
+      "decision": "unique; retained from original morning selection",
+      "access": "original indexed abstract; ASCO guideline Table A1"
+    },
+    {
+      "title": "Patritumab deruxtecan versus platinum-based chemotherapy in EGFR-mutated NSCLC previously treated with EGFR TKI (HERTHENA-Lung02)",
+      "author_year": "Passaro 2026",
+      "doi": "10.1016/j.annonc.2026.12.005",
+      "pmid": "43211985",
+      "registry": "NCT05338970",
+      "decision": "unique; retained from original morning selection; prior protocol and HERTHENA-Lung01 not counted as new study",
+      "access": "original indexed abstract and registry/protocol; ASCO guideline Table A1"
+    }
+  ],
+  "verification": "V1",
+  "reviewer": "AI source reviewer",
+  "gate": "PASS",
+  "narration_words": 2221,
+  "written_sha256": "5beebc5afee608d11478116ac78711a3bd905efd9c63ea08a42119ba89be16d5",
+  "script_sha256": "0f432b241df2e822f6218f994da91cb548ec5eacc90b869a969d12b92e90ab0b",
+  "publication_approval": "AUTO-APPROVED",
+  "limitations": "Original abstract data and guideline/registry evidence only, no full trial results tables, no independent clinical review. Clinical fidelity retains endpoints and differences, no unsupported claim of equivalence or overall survival."
+}

@@ -1,3 +1,7 @@
+## 2026-12-27 — Oncology Specialty Weekly
+
+Published three V1 source-checked lung oncology trials and exact matching narration TXT; archive-level identity checks and clinical fidelity recorded in the editorial audit.
+
 ## 2026-12-27 — Hematology Specialty Weekly
 
 Published three V1 AI-source-checked studies and exact matching narration TXT; replaced duplicate VERIFY and TrUST-HHT coverage and recorded the study-level editorial audit. No independent clinician review.
