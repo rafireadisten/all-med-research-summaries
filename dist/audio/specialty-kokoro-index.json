@@ -258,5 +258,25 @@
       "review_date": "2026-12-27",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-27-oncology": {
+    "file": "audio/departmental-2026-12-27-oncology-kokoro-360d8f8b99dee255.mp3",
+    "date": "2026-12-27",
+    "type": "Departmental weekly",
+    "title": "Oncology • 2026-12-27",
+    "department": "Oncology",
+    "department_id": "oncology",
+    "source_sha256": "5beebc5afee608d11478116ac78711a3bd905efd9c63ea08a42119ba89be16d5",
+    "script_sha256": "0f432b241df2e822f6218f994da91cb548ec5eacc90b869a969d12b92e90ab0b",
+    "audio_sha256": "360d8f8b99dee255deac6cac5d48d3e0ed5ff6246d535073ff3e7fc358e2c846",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 965.59,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-27",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
