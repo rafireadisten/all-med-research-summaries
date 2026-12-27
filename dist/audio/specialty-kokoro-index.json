@@ -238,5 +238,25 @@
       "review_date": "2026-12-20",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-27-hematology": {
+    "file": "audio/departmental-2026-12-27-hematology-kokoro-87ecdcc7cbefb1ae.mp3",
+    "date": "2026-12-27",
+    "type": "Departmental weekly",
+    "title": "Hematology • 2026-12-27",
+    "department": "Hematology",
+    "department_id": "oncology",
+    "source_sha256": "7b7749773abe968fef3c634571c564853f271f03f71ca39077a2e926222575ee",
+    "script_sha256": "26005a2b36ae24b4a1e1b0d4db49bb04a4bb62654ed5ebd6a8e8dcaa4095fbb5",
+    "audio_sha256": "87ecdcc7cbefb1ae3524277fc8e6c704472dbc882728cf904957f21637f4f4be",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 1016.99,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-27",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
