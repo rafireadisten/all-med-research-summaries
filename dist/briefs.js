@@ -917,6 +917,7 @@ window.BRIEFS = [
   "audio": null
 },
 {
+  "id": "2026-12-27",
   "date": "2026-12-27",
   "type": "Daily brief",
   "title": "All Medicine Daily Brief — December 27, 2026",
