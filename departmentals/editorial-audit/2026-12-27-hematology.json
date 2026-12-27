@@ -1,0 +1,74 @@
+{
+  "edition": "departmental-2026-12-27-hematology",
+  "checked_at_eastern": "2026-12-27T12:40:43.990746-05:00",
+  "archive_head": "365a4bd89fcf6b2102a79576f30c70c7c82c8515",
+  "scope": [
+    "dist/briefs",
+    "dist/in-depth",
+    "dist/monthly",
+    "dist/nejm-retrospective",
+    "account-research",
+    "audio_engine/recovered_sources",
+    "departmentals"
+  ],
+  "text_paths": 423,
+  "method": "Case-insensitive Git grep DOI, PMID, trial registration, title, author and mechanism aliases; current main refreshed, same head. No ability to recover prior sandbox drafts themselves; used morning report candidate selection and primary sources. Prior and current drafts checked where available.",
+  "study_dispositions": [
+    {
+      "title": "Rafutrombopag for chemotherapy-induced thrombocytopenia in patients with solid tumours",
+      "author_year": "Qin 2026",
+      "doi": "10.1016/S1470-2045(26)00456-0",
+      "pmid": "43098165",
+      "registry": "NCT05864014",
+      "decision": "unique; replacement",
+      "access": "original indexed abstract"
+    },
+    {
+      "title": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of CLIMB THAL-111",
+      "author_year": "Locatelli 2026",
+      "doi": "10.1038/s41591-026-04801-z",
+      "pmid": "43187780",
+      "registry": [
+        "NCT03655678",
+        "NCT04208529"
+      ],
+      "decision": "distinct disease cohort and parent trial; explicitly related extension to SCD report in Daily 2026-12-25 and earlier TDT interim reports; not counted as independent TDT cohort",
+      "access": "original indexed abstract and primary publisher PDF sections"
+    },
+    {
+      "title": "Amrecibart and cenvacibart for prevention of catheter-related thrombosis (ROXI-CATH)",
+      "author_year": "Zwicker 2026",
+      "doi": "10.1016/S2352-3026(26)00249-8",
+      "pmid": "42998669",
+      "registry": "NCT06299111",
+      "decision": "unique; retained from original morning selection",
+      "access": "original indexed abstract"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "VERIFY/rusfertide",
+      "reason": "same in dist/briefs/2026-12-18.txt"
+    },
+    {
+      "name": "TrUST-HHT/Al-Samkari",
+      "reason": "same in dist/briefs/2026-12-27.txt; PMID 43186680"
+    },
+    {
+      "name": "Li 2026 decitabine plus dexamethasone",
+      "reason": "same in dist/briefs/2026-12-23.txt"
+    },
+    {
+      "name": "Frangoul 2026 CLIMB SCD-121 final",
+      "reason": "same in dist/briefs/2026-12-25.txt; PMID 43187779"
+    }
+  ],
+  "verification": "V1",
+  "reviewer": "AI source reviewer",
+  "gate": "PASS",
+  "narration_words": 2332,
+  "written_sha256": "7b7749773abe968fef3c634571c564853f271f03f71ca39077a2e926222575ee",
+  "script_sha256": "26005a2b36ae24b4a1e1b0d4db49bb04a4bb62654ed5ebd6a8e8dcaa4095fbb5",
+  "publication_approval": "AUTO-APPROVED",
+  "limitations": "Source-access scope disclosed; no independent clinical review. No unindexed private draft search asserted. Distinct cohorts sharing extension explicitly described. Audio readiness separate."
+}

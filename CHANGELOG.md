@@ -1,3 +1,7 @@
+## 2026-12-27 — Hematology Specialty Weekly
+
+Published three V1 AI-source-checked studies and exact matching narration TXT; replaced duplicate VERIFY and TrUST-HHT coverage and recorded the study-level editorial audit. No independent clinician review.
+
 ## 2026-12-25 — Podiatry schedule
 
 Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics). Use track_id and department_id podiatry, ID departmental-YYYY-MM-DD-podiatry. Select 3–5 qualifying studies from 90 days using the All Med Influence Score. Cross-check Friday vascular and surgical reviews for overlap. Report evidence gaps without padding. Target 15 minutes of Kokoro narration per approved edition.
