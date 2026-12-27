@@ -26,6 +26,9 @@ struct NarrationScreen: View {
                             Text(error).foregroundStyle(.secondary)
                         }
                         HStack {
+                            if player.hasPrevious {
+                                Button("Previous review", systemImage: "backward.end.fill") { player.previous() }
+                            }
                             Button("Back 15 seconds", systemImage: "gobackward.15") { player.skip(-15) }
                             Button(player.wantsPlayback ? "Pause" : "Play",
                                    systemImage: player.wantsPlayback ? "pause.fill" : "play.fill") {
