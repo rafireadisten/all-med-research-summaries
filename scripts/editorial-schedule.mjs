@@ -9,11 +9,13 @@ export function installEditorialSchedule(releaseDir){
  const match=policy.match(/<!-- BEGIN EDITORIAL SCHEDULE -->\s*```json\s*([\s\S]*?)\s*```\s*<!-- END EDITORIAL SCHEDULE -->/);
  if(!match)throw Error("Missing editorial schedule policy block");
  const c=JSON.parse(match[1]), m=globalThis.ALLMED_SCHEDULE_MODEL;
+ const validDate=s=>typeof s==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s+"T12:00:00Z"))&&new Date(s+"T12:00:00Z").toISOString().slice(0,10)===s;
+ const validOnlyDates=t=>t.onlyDates===undefined||(Array.isArray(t.onlyDates)&&t.onlyDates.length>0&&new Set(t.onlyDates).size===t.onlyDates.length&&t.onlyDates.every(s=>validDate(s)&&m.day(s)===t.day&&(!t.from||s>=t.from)&&(!t.ordinals||t.ordinals.includes(m.ordinal(s)))));
  const ids=new Set(c.departmentals.tracks.map(t=>t.id));
- if(c.daily.rotation.length!==7||ids.size!==c.departmentals.tracks.length||c.audio.mode!=="all-current-day-approved"||c.audio.provider!=="Kokoro"||c.audio.perWeek!==null||c.audio.rotation.length!==0||c.departmentals.tracks.some(t=>!Number.isInteger(t.day)||t.day<0||t.day>6||t.ordinals?.some(o=>o<1||o>5)))throw Error("Invalid editorial schedule");
+ if(c.daily.rotation.length!==7||ids.size!==c.departmentals.tracks.length||c.audio.mode!=="all-current-day-approved"||c.audio.provider!=="Kokoro"||c.audio.perWeek!==null||c.audio.rotation.length!==0||c.departmentals.tracks.some(t=>!Number.isInteger(t.day)||t.day<0||t.day>6||t.ordinals?.some(o=>o<1||o>5)||!validOnlyDates(t)))throw Error("Invalid editorial schedule");
  if(m.day("2026-12-23")!==3||m.ordinal("2026-12-23")!==4)throw Error("Editorial calendar calculation regression");
  const list=items=>items.map(esc).join(" · ");
- const when=t=>t.ordinals?" ("+t.ordinals.map(n=>["","first","second","third","fourth","fifth"][n]).join(" / ")+")":"";
+ const when=t=>t.onlyDates?" (inaugural edition"+(t.onlyDates.length>1?"s":"")+" · only "+t.onlyDates.join(", ")+")":t.ordinals?" ("+t.ordinals.map(n=>["","first","second","third","fourth","fifth"][n]).join(" / ")+")":"";
  const table=(headers,rows)=>'<div class="schedule-scroll"><table class="editorial-calendar"><thead><tr>'+headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join("")+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((v,i)=>i===0?'<th scope="row">'+esc(v)+'</th>':'<td>'+v+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
  const daily=table(["Calendar day","Rotating coverage"],[1,2,3,4,5,6,0].map(d=>[days[d],list(c.daily.rotation[d])]));
  const dept=table(["Calendar day","Departmental editions"],[1,2,3,4,5,6,0].map(d=>[days[d],c.departmentals.tracks.filter(t=>t.day===d).map(t=>esc(t.label+when(t)+(t.from?" · from "+t.from:""))).join("<br>")||"No mandatory edition"]));

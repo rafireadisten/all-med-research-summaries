@@ -346,9 +346,81 @@ The following machine-readable schedule is the canonical publication coverage ca
         "label": "Urology",
         "group": "renal",
         "day": 6
+      },
+      {
+        "id": "outpatient-pediatrics",
+        "label": "General Outpatient Pediatrics",
+        "group": "pediatrics",
+        "day": 0,
+        "onlyDates": [
+          "2026-12-27"
+        ]
+      },
+      {
+        "id": "pediatric-hospital-medicine",
+        "label": "Pediatric Hospital Medicine",
+        "group": "pediatrics",
+        "day": 1,
+        "onlyDates": [
+          "2026-12-28"
+        ]
+      },
+      {
+        "id": "pediatric-emergency-medicine",
+        "label": "Pediatric Emergency Medicine",
+        "group": "pediatrics",
+        "day": 1,
+        "onlyDates": [
+          "2026-12-28"
+        ]
+      },
+      {
+        "id": "pediatric-intensive-care",
+        "label": "Pediatric Intensive Care",
+        "group": "pediatrics",
+        "day": 1,
+        "onlyDates": [
+          "2026-12-28"
+        ]
+      },
+      {
+        "id": "general-restorative-dentistry",
+        "label": "General and Restorative Dentistry",
+        "group": "dentistry",
+        "day": 3,
+        "onlyDates": [
+          "2026-12-30"
+        ]
+      },
+      {
+        "id": "endodontics",
+        "label": "Endodontics",
+        "group": "dentistry",
+        "day": 3,
+        "onlyDates": [
+          "2026-12-30"
+        ]
+      },
+      {
+        "id": "periodontics",
+        "label": "Periodontics",
+        "group": "dentistry",
+        "day": 3,
+        "onlyDates": [
+          "2026-12-30"
+        ]
+      },
+      {
+        "id": "oral-maxillofacial-surgery",
+        "label": "Oral and Maxillofacial Surgery",
+        "group": "oral-maxillofacial",
+        "day": 3,
+        "onlyDates": [
+          "2026-12-30"
+        ]
       }
     ],
-    "notes": "First/third Wednesday cerebrovascular; second/fourth Wednesday office neurology. GI rotation uses ordinal Wednesdays. Fifth Sunday and fifth Wednesday have no mandatory base specialty editions. Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics)."
+    "notes": "First/third Wednesday cerebrovascular; second/fourth Wednesday office neurology. GI rotation uses ordinal Wednesdays. Fifth Sunday and fifth Wednesday have no mandatory base specialty editions. Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics). Separate inaugural pediatric and dental/OMFS editions are authorized only on the exact dates shown (December 27, 28 and 30, 2026). They do not activate the January 1 revised calendar early."
   },
   "inDepth": {
     "time": "05:00",

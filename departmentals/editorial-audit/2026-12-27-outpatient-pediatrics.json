@@ -1,0 +1,71 @@
+{
+  "edition": "departmental-2026-12-27-outpatient-pediatrics",
+  "date_eastern": "2026-12-27",
+  "reviewer": "AI source reviewer",
+  "head_checked_initial_and_final": "fd3aa212b1749f1e869ed81e1d8d5deb03e3ef07",
+  "scope": "Recovery Git grep of accessible primary archive, Daily / Specialty / Monthly / In-Depth HTML / NEJM retrospective / recovered sources / account-research / editorial audits, DOI/PMID/registry/title, prior scoped Library retrieval and original preserved draft; prior nonmatching results did not reliably exclude exact DOI duplicate. No exhaustive unindexed private draft claim.",
+  "retained": [
+    {
+      "identity": "Chrisman 2026 MSTEP pediatric concussion",
+      "doi": "10.1001/jamapediatrics.2026.4927",
+      "pmid": "42895728",
+      "registry": "NCT04688255",
+      "verification": "V1",
+      "decision": "unique in checked main scope, replacement for duplicate Brady",
+      "matches": []
+    },
+    {
+      "identity": "Schlechter 2026 ADHD stimulation",
+      "doi": "10.1001/jamanetworkopen.2026.46972",
+      "pmid": "43131047",
+      "registry": "DRKS00021659",
+      "verification": "V1",
+      "decision": "unique in retrieved scope",
+      "matches": []
+    },
+    {
+      "identity": "Bakhsh 2026 eating window",
+      "doi": "10.1001/jamanetworkopen.2026.46827",
+      "pmid": "43131048",
+      "registry": "NCT05740254",
+      "verification": "V1",
+      "decision": "unique in retrieved scope",
+      "matches": []
+    }
+  ],
+  "excluded": [
+    {
+      "doi": "10.1056/NEJMoa2604058",
+      "match": "audio_engine/recovered_sources/2026-11-18.txt",
+      "decision": "excluded previously covered source"
+    },
+    {
+      "doi": "10.1001/jamapediatrics.2026.5152",
+      "match": "audio_engine/recovered_sources/2026-11-17.txt",
+      "decision": "replaced with ADHD trial"
+    },
+    {
+      "doi": "10.1001/jamanetworkopen.2026.49784",
+      "pmid": "43210545",
+      "match": "dist/briefs/2026-12-19.txt",
+      "decision": "replaced exact duplicate with MSTEP"
+    }
+  ],
+  "whole_draft_check": "Three distinct studies, V1, no within-draft or final scanned archive identity overlap. 1655 spoken words, exact embedded match; preserved original HOLD draft and audit. Registry exact date and validation tests passed before commit.",
+  "gate": "AUTO-APPROVED",
+  "blockers": [],
+  "files": {
+    "departmental-2026-12-27-outpatient-pediatrics-R1.txt": "6b9231e1646b2968a48dcbcf74896e7af6eba8798f8885da4fb600ba33542691",
+    "departmental-2026-12-27-outpatient-pediatrics-R1-narration.txt": "6fa0964ac9b83c6c5685f5bfd128c7a5a6f103ef8b4697df1e5e8f08d67e1fe2"
+  },
+  "narration_words": 1655,
+  "head_checked_final": "17e4badc3660782a5a590d5c06ceb98758f1b098",
+  "final_archive_textual_paths": 429,
+  "final_identity_matches": [],
+  "owner_approval": "2026-12-27 exact-date registry patch and validated written publication approved",
+  "approved_files": {
+    "dist/briefs/departmental-2026-12-27-outpatient-pediatrics.txt": "68da2e68a2115ebe5e637fcb4b1cf2757aa2a084aab7d3df7580274c417fcff8",
+    "dist/briefs/departmental-2026-12-27-outpatient-pediatrics-narration.txt": "6fa0964ac9b83c6c5685f5bfd128c7a5a6f103ef8b4697df1e5e8f08d67e1fe2"
+  },
+  "audio": "Not synthesized at editorial approval; eligible current-day Kokoro validation only."
+}

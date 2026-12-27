@@ -1,3 +1,7 @@
+## 2026-12-27 — Inaugural pediatric and dental registry
+
+Owner-approved exact-date exceptions register one outpatient pediatrics edition on Dec 27, three independent acute pediatric editions on Dec 28, and four distinct dentistry/OMFS editions on Dec 30. Existing recurring calendar and January 1 transition remain unchanged. Published General Outpatient Pediatrics after study-level duplicate checks, V1 AI source verification, and matching narration TXT; no independent clinician review.
+
 ## 2026-12-27 — Oncology Specialty Weekly
 
 Published three V1 source-checked lung oncology trials and exact matching narration TXT; archive-level identity checks and clinical fidelity recorded in the editorial audit.

@@ -1,4 +1,7 @@
 const DEPTS = {
+ pediatrics:["Pediatrics","Pediatric Medicine"],
+ dentistry:["Dentistry","Dentistry"],
+ "oral-maxillofacial":["Oral / Maxillofacial Surgery","Oral and Maxillofacial Surgery"],
  podiatry:["Podiatry","Podiatric Medicine and Surgery"],
  gynecology:["Gynecology","Gynecology"], breast:["Breast Medicine / Surgery","Breast Medicine and Surgery"],
  general:["General Medicine","General medicine"], hospital:["Hospital / Acute Care","Hospital Medicine, Critical Care & Emergency Medicine"],
@@ -11,6 +14,15 @@ const DEPTS = {
 };
 // The calendar groups scheduling slots; the archive lists the actual disciplines.
 const TRACKS = {
+ "outpatient-pediatrics":"General Outpatient Pediatrics",
+ "pediatric-hospital-medicine":"Pediatric Hospital Medicine",
+ "pediatric-emergency-medicine":"Pediatric Emergency Medicine",
+ "pediatric-intensive-care":"Pediatric Intensive Care",
+ "general-restorative-dentistry":"General and Restorative Dentistry",
+ "endodontics":"Endodontics",
+ "periodontics":"Periodontics",
+ "oral-maxillofacial-surgery":"Oral and Maxillofacial Surgery",
+
  podiatry:"Podiatric Medicine and Surgery",
  gynecology:"Gynecology", "breast-medicine-surgery":"Breast Medicine and Surgery",
  "general-medicine":"General Medicine",
@@ -75,6 +87,9 @@ function datesFor(end){return Array.from({length:14},(_,i)=>shift(end,i-13))}
 function classify(id, meta){
  const explicit=meta.map(x=>x.department_id).find(k=>Object.hasOwn(DEPTS,k));if(explicit)return explicit;
  const s=[id,...meta.flatMap(x=>[x.department_id,x.department,x.specialty,x.title])].filter(Boolean).join(" ").toLowerCase();
+ if(/oral[- ](?:and[- ])?maxillofacial/.test(s))return "oral-maxillofacial";
+ if(/dentistry|endodont|periodont/.test(s))return "dentistry";
+ if(/outpatient[- ]pediatrics|pediatric[- ](?:hospital[- ]medicine|emergency[- ]medicine|intensive[- ]care)/.test(s))return "pediatrics";
  if(/podiatr/.test(s))return "podiatry";
  if(/breast[- ]medicine|breast[- ]surgery/.test(s))return "breast";
  if(/gynecology|gynaecology/.test(s))return "gynecology";

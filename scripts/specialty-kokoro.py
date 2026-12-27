@@ -22,6 +22,7 @@ def planned_ids(config, today):
     return {f"departmental-{today.isoformat()}-{t['id']}" for t in config["departmentals"]["tracks"]
             if t["day"] == (today.weekday()+1)%7
             and today.isoformat() >= t.get("from", "0001-01-01")
+            and ("onlyDates" not in t or today.isoformat() in t["onlyDates"])
             and (not t.get("ordinals") or (today.day+6)//7 in t["ordinals"])}
 def get_rows(root):
     js="const fs=require('fs'),vm=require('vm');const c={window:{}};vm.runInNewContext(fs.readFileSync('dist/briefs.js','utf8'),c,{timeout:1000});console.log(JSON.stringify(c.window.BRIEFS));"
