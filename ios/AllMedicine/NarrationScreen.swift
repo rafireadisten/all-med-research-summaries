@@ -46,6 +46,14 @@ struct NarrationScreen: View {
                     }
                 }
 
+                Section {
+                    Toggle("Skip between reviews", isOn: $player.lockScreenSkipsReviews)
+                } header: {
+                    Text("Lock Screen Controls")
+                } footer: {
+                    Text("Turn this off to rewind 15 seconds or go forward 30 seconds.")
+                }
+
                 Picker("Series", selection: $series) {
                     ForEach(AllMedicineKit.Series.allCases, id: \.self) { option in
                         Text(option.rawValue).tag(option)
