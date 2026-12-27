@@ -915,5 +915,28 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-26.txt",
   "audio": null
+},
+{
+  "date": "2026-12-27",
+  "type": "Daily brief",
+  "title": "All Medicine Daily Brief — December 27, 2026",
+  "summary": "Early rhythm review after PFO closure, an emergency Guillain–Barré case, pancreatic fistula prevention, diabetes nutrition, and WHO MERS surveillance.",
+  "topics": [
+    "Family medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Vascular surgery",
+    "Neurotrauma",
+    "Pancreatic surgery",
+    "Urologic oncology",
+    "Hematology",
+    "Rehabilitation",
+    "Psychology",
+    "Public health"
+  ],
+  "file": "briefs/2026-12-27.txt",
+  "audio": null
 }
 ];

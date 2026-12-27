@@ -1,0 +1,320 @@
+# All Medicine Daily Brief — Sunday, December 27, 2026
+
+America/New_York edition | Clinical first-publication window: August 29–December 27, 2026 | Sunday WHO surveillance reviewed over the preceding 14 days
+
+AI reviewed original indexed abstracts, accessible full reports, and official WHO material at the scope stated per item. Clinical influence was rated on strength, size and applicability. Citation counts could not be verified consistently through Crossref or OpenAlex, so citation and weighted overall scores are unavailable.
+
+## 1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+### Primary care
+
+### A structured lifestyle program in rural primary care
+Randomized trial | OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+Prats-Arimon et al. | American Journal of Preventive Medicine | First published 2026-11-21
+General specialty: Preventive Medicine | Subspecialty: Lifestyle and cardiometabolic prevention
+BLUF: A nine-month primary care program improved reported physical activity and Mediterranean diet adherence in rural adults at elevated cardiometabolic risk.
+PICO-T: Population: 436 adults aged 18–80 with moderate or high cardiovascular risk in rural Catalonia | Intervention: Exercise prescription, Mediterranean diet coaching, well-being support and an app | Control: Usual care | Outcomes: Physical activity, dietary adherence, sedentary time, weight and mental well-being at 9 months | Trial type: Randomized trial
+EQD: 218 per arm. Intervention-minus-control differences were +986.63 MET-min/week (95% CI 559.75–1413.52, P<.001), +1.00 PREDIMED points (0.62–1.38, P<.001), −0.76 sedentary hours/day (−1.26 to −0.26, P=.003) and −1.07 kg (−2.05 to −0.09, P=.032). Mental well-being did not improve significantly. Arm-level means and adverse-event counts were unavailable in the source checked. NNT is inapplicable to these continuous outcomes.
+AQD: About 1,000 more MET-minutes of activity weekly, about 45 fewer sedentary minutes daily and roughly 1 kg lower weight.
+QCR: In about 440 adults, nine months of structured coaching improved reported activity by about 1,000 MET-minutes per week compared with usual care.
+Practice implications and limitations: For patients who want more support with lifestyle change, offer a written activity plan, dietary coaching and a follow-up contact. Account for device and internet access. The trial studied the package in one rural setting, used questionnaire measures and did not establish effects on cardiovascular events.
+Clinical influence score: 7/10. A practical primary-care trial with favorable intermediate outcomes.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43067396/
+Verification: V1 | Source access: Original indexed abstract and online publication record | References: https://pubmed.ncbi.nlm.nih.gov/43067396/ | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+### Hospital Medicine Update
+Evidence gap: No additional ward-based study cleared the practice and deduplication thresholds in the sources checked. The INTOMOB mobility study was already in the All Medicine study registry, and the pediatric respiratory pathways trial was covered on December 18. The general medicine tally is one outpatient item and zero inpatient items.
+
+## 2. Emergency Medicine — Daily Emergency Medicine Case Review
+
+### Progressive weakness with preserved reflexes on the first visit
+Published case report | CROSS-SETTING | EDUCATIONAL
+Kabir et al. | Clinical Practice and Cases in Emergency Medicine | First published 2026-10-13
+General specialty: Emergency Medicine | Subspecialty: Neurologic emergencies
+BLUF: Progressive symmetric weakness warranted urgent reassessment despite initially preserved reflexes and later unrevealing early cerebrospinal fluid findings.
+PICO-T: Not applicable — case report
+EQD: One 29-year-old presented with bilateral hand and foot paresthesias after respiratory illness. Finger abduction and adduction were 4/5, reflexes 2+ and negative inspiratory force (NIF) −40 cm H₂O. After initial discharge with precautions, he returned 48 hours later with ascending symptoms and 3/5 hand strength. Early CSF and imaging were unrevealing. Serial NIF was −40 to −52 cm H₂O, and areflexia evolved. Electromyography on hospital day 3 established severe axonal sensorimotor polyneuropathy consistent with the AMSAN form of Guillain–Barré syndrome. Steroids started for possible myelopathy were stopped and IV immunoglobulin was given. He did not require ventilation and was discharged after 5 inpatient days with residual but improved weakness and neuromuscular and rehabilitation follow-up.
+AQD: Hand strength worsened by one examination grade over about two days. The report describes one patient and supports no comparative effect estimate.
+QCR: In one patient, hand strength dropped from 4/5 to 3/5 over two days before electrophysiology identified an axonal Guillain–Barré variant.
+Practice implications and limitations: Consider myelopathy and acute neuromuscular weakness when symptoms are rapidly progressive. Use repeat examinations and respiratory assessment to guide urgent escalation. The reported NIF readings describe this patient and are not universal action thresholds. One case cannot establish a disposition or treatment standard.
+Clinical influence score: 7/10. The presentation illustrates a consequential diagnostic pitfall.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754480/pdf/ | https://pubmed.ncbi.nlm.nih.gov/43014380/
+Verification: V1 | Source access: Original full case PDF and indexed publication metadata | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754480/pdf/ | https://pubmed.ncbi.nlm.nih.gov/43014380/ | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## 3. Cardiology Research
+
+### Most atrial fibrillation after PFO closure was detected early
+Prospective cohort | CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+Badoz et al. | JAMA Network • JAMA Cardiology | First published 2026-12-23
+General specialty: Cardiology | Subspecialty: Electrophysiology
+BLUF: After PFO closure for selected ischemic stroke, most first episodes of continuously detected atrial fibrillation occurred in two months. Late recurrence occurred in a small subgroup.
+PICO-T: Population: Adults selected for PFO closure after MRI-confirmed ischemic stroke at five French hospitals | Intervention: Percutaneous closure with continuous loop recording from 2 months before to 24 months after | Control: None | Outcomes: Incidence, timing and recurrence of atrial fibrillation | Trial type: Prospective multicenter cohort
+EQD: 250 enrolled, 241 eligible and 3 had closure canceled after preprocedure AF detection. Of 238 with closure, 66 (27.7%, 95% CI 22.1%–33.9%) had first AF within 2 months and 81 (34.0%, 28.0%–40.4%) developed AF of ≥30 seconds by 24 months. Of first episodes, 81.5% occurred within 2 months. Four (1.7%, 0.5%–4.2%) were first detected beyond 12 months and none beyond 18 months. Six of 77 (7.8%, 2.9%–16.2%) with AF in year 1 recurred after 12 months. In threshold sensitivity analyses, incidence was 19.7% (14.9%–25.4%) at ≥1 hour and 5.0% (2.6%–8.6%) at ≥24 hours. No comparative risk reduction or NNT applies.
+AQD: About one in three had an episode lasting at least 30 seconds, about one in twenty had an episode lasting at least a day, and about four in five first episodes appeared within two months.
+QCR: In about 240 monitored patients, one in three had brief-or-longer AF after closure, while about two in 100 had a first episode after one year.
+Practice implications and limitations: Agree on a post-closure rhythm review plan and document timing, duration and recurrence before referral or anticoagulation decisions. Continuous monitoring detects short episodes missed by intermittent checks. The cohort provides no validated threshold for starting or stopping anticoagulation, and late recurrence estimates are imprecise.
+Clinical influence score: 8/10. Continuous follow-up answers a practical monitoring question in a high-risk population.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://jamanetwork.com/journals/jamacardiology/fullarticle/2858302
+Verification: V1 | Source access: Publisher article methods and results, including registration and sensitivity analysis | References: https://jamanetwork.com/journals/jamacardiology/fullarticle/2858302 | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## 4. Intensive Care Research
+
+### Carbon dioxide targets during lung-protective ventilation
+Target trial emulation | INPATIENT | POTENTIALLY PRACTICE-CHANGING
+Siempos et al. | Critical Care Medicine | First published 2026-11-11
+General specialty: Critical Care | Subspecialty: Mechanical ventilation
+BLUF: An emulation found no statistically significant survival difference between normal and mildly elevated arterial CO₂ during early lung-protective ventilation for ARDS.
+PICO-T: Population: Ventilated adults with ARDS from seven ARDS Network and PETAL trials | Intervention: Normal PaCO₂ 35–45 mm Hg for the first 4 days | Control: Mild hypercapnia 50–55 mm Hg | Outcomes: In-hospital death by day 90, respiratory rate and pH | Trial type: Observational target trial emulation
+EQD: 5,367 screened. The analysis modeled 292 per strategy. In-hospital death by 90 days was 84/292 (28.8%) in each group, log-rank P=.842, for a calculated crude difference of 0.0 percentage points. Respiratory rates were 33 vs 28 breaths/min (P<.001). Median arterial pH was ≥7.33 in both. Comparative CIs and specific harm counts were unavailable in the source checked. No valid NNT.
+AQD: About 29 in 100 died under either strategy. The normal CO₂ group had about five more breaths per minute.
+QCR: In 584 modeled patients, 90-day in-hospital deaths were 84 under each CO₂ strategy despite a higher respiratory rate with normocapnia.
+Practice implications and limitations: Review lung protection, pH and individual contraindications before raising respiratory rate solely to normalize CO₂. The analysis did not randomize the CO₂ target. Equal observed mortality does not establish equivalence, especially in severe acidemia or raised intracranial pressure.
+Clinical influence score: 8/10. Addresses a frequent ventilator decision with a mortality endpoint, although causal certainty is limited.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43012617/
+Verification: V1 | Source access: Original indexed abstract and online publication record | References: https://pubmed.ncbi.nlm.nih.gov/43012617/ | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## 5. Diabetes Research
+
+### Whole-grain structure and HbA1c in type 2 diabetes
+Randomized dietary trial | OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+Reynolds et al. | American Journal of Clinical Nutrition | First published 2026-10-26
+General specialty: Endocrinology | Subspecialty: Diabetes management
+BLUF: Swapping milled whole grains for less-processed forms modestly improved HbA1c over 12 weeks in adults with type 2 diabetes.
+PICO-T: Population: 160 adults with type 2 diabetes | Intervention: Minimally processed whole wheat, oats and rice substituted for habitual grain foods | Control: Milled whole-grain products | Outcomes: HbA1c and weight at 12 weeks | Trial type: Randomized dietary trial
+EQD: 143/160 (89%) had an end-of-trial blood sample. Baseline HbA1c was 56.4±14.3 mmol/mol. The between-group HbA1c effect was −2.2 mmol/mol (95% CI −4.2 to −0.1). Trial foods provided approximately 20% of energy intake. Weight did not differ. Arm-level HbA1c, exact P and adverse-event counts were unavailable in the source checked. NNT is inapplicable.
+AQD: The HbA1c effect converts to about −0.20 percentage points, calculated by dividing the mmol/mol difference by 10.93.
+QCR: In about 160 adults with type 2 diabetes, less-processed whole grains lowered HbA1c by about one-fifth of a percentage point over 12 weeks compared with milled whole grains.
+Practice implications and limitations: For patients who eat grain staples, discuss replacing a portion of milled products with intact or less-processed grains that fit their budget and preferences. The trial involved a substantial food substitution, missing follow-up samples and a short surrogate endpoint.
+Clinical influence score: 7/10. A feasible counseling decision supported by a modest randomized HbA1c effect.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42933538/
+Verification: V1 | Source access: Original indexed abstract, registry ID and online publication record | References: https://pubmed.ncbi.nlm.nih.gov/42933538/ | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## 6. Vascular Surgery Research
+
+### Iliac stents versus open bypass for aortoiliac disease
+Retrospective multicenter cohort | CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+Elmetwally et al. | Annals of Vascular Surgery | First published 2026-10-14
+General specialty: Vascular Medicine | Subspecialty: Peripheral artery disease
+BLUF: Open bypass had higher two-year patency and more wound infections. The magnitude of any causal difference is uncertain because the treatment groups differed.
+PICO-T: Population: 171 patients with Rutherford 3–6 aortoiliac disease at three centers | Intervention: Iliac stenting | Control: Open aortobifemoral bypass | Outcomes: Patency, reintervention, limb outcomes, survival and wound infection through 24 months | Trial type: Retrospective cohort with inverse-probability weighting
+EQD: 125 stent and 46 bypass patients. At 24 months, primary patency was 62.7% vs 91.8% (P<.001, calculated difference −29.1 percentage points for stenting). Adjusted HR for patency loss with stenting was 5.67 (95% CI 1.75–18.37). Freedom from reintervention was 63.1% vs 93.3% (P<.001). Amputation-free survival was 85.0% vs 87.4% (P=.992), overall survival 93.3% vs 90.0% (P=.335), and wound infection 0.8% vs 10.9% (P=.006, calculated difference −10.1 points). Stented patients were older (66.8 vs 60.8 years) and had fewer TASC C/D lesions (53.6% vs 93.5%). No causal NNT or NNH was calculated.
+AQD: Two-year patency was about six in ten after stenting and nine in ten after bypass. Wound infection was about one in 100 and one in ten, respectively.
+QCR: In 171 patients, a roughly 29-point patency advantage with bypass came alongside a roughly 10-point higher wound-infection rate, with treatment selection limiting causal interpretation.
+Practice implications and limitations: For complex aortoiliac disease, refer for assessment of both endovascular and open options. Discuss anatomy, perioperative risk, durability and likelihood of reintervention. The observational results do not establish a uniform first choice.
+Clinical influence score: 7/10. Large observed differences inform counseling when both procedures are plausible.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42874862/
+Verification: V1 | Source access: Original indexed abstract and online publication record | References: https://pubmed.ncbi.nlm.nih.gov/42874862/ | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## 7. Neurotrauma Research
+
+### Early oxygen strategy and one-year recovery after TBI
+Prespecified randomized-trial follow-up | INPATIENT | POTENTIALLY PRACTICE-CHANGING
+Baekgaard et al. | Journal of Neurotrauma | First published 2026-12-16
+General specialty: Emergency Medicine | Subspecialty: Neurotrauma
+BLUF: The prespecified TBI follow-up did not establish a one-year functional advantage from the liberal early oxygen strategy.
+PICO-T: Population: Trauma patients with head Abbreviated Injury Scale ≥2 or AIS-defined concussion | Intervention: Oxygen titrated to SpO₂ 94% for 8 hours | Control: Liberal oxygen using 12–15 L/min or FiO₂ 0.60–1.00 for 8 hours | Outcomes: Favorable extended Glasgow Outcome Scale score at 12 months | Trial type: Prespecified follow-up of the TRAUMOX2 randomized trial
+EQD: 674 eligible, 106 excluded during follow-up and 568 analyzed. At 12 months, GOSE 5–8 occurred in 65% restrictive vs 70% liberal. Reported risk difference for liberal minus restrictive +4.6 percentage points (95% CI −2.6 to +11.7, P=.21), adjusted +4.3 points (−2.1 to +10.7, P=.18). Arm-level denominators and detailed mortality and adverse events were unavailable in the abstract checked. No valid NNT given interval crossing zero.
+AQD: About two-thirds had a favorable outcome in each arm. The point estimate favored liberal oxygen by around five points, with uncertainty spanning no difference.
+QCR: In about 570 patients, favorable one-year function was about 65% with restrictive and 70% with liberal oxygen, a difference with substantial uncertainty.
+Practice implications and limitations: Preserve prompt treatment of hypoxemia and individual targets. The new finding is long-term function in the TBI subgroup of the parent trial. Incomplete follow-up and inclusion of concussion limit applying the results to severe isolated TBI.
+Clinical influence score: 7/10. Randomized exposure with a patient-important outcome, limited by subset precision and attrition.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43200554/ | https://www.traumox2.org/study-information/
+Verification: V1 | Source access: Original indexed follow-up abstract and parent trial study information | References: https://pubmed.ncbi.nlm.nih.gov/43200554/ | https://www.traumox2.org/study-information/ | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## 8. Hepatopancreatobiliary Surgery Research — Pancreas
+
+### Prophylactic pancreatic duct stenting before left pancreatectomy
+Randomized clinical trial | INPATIENT | POTENTIALLY PRACTICE-CHANGING
+Lee et al. | BJS Open | First published 2026-11-03
+General specialty: Surgery | Subspecialty: Hepatopancreatobiliary surgery
+BLUF: Preoperative ERCP-guided pancreatic duct stenting did not significantly reduce postoperative fistula in a small trial of left pancreatectomy.
+PICO-T: Population: Adults scheduled for elective left pancreatectomy at two hospitals | Intervention: Preoperative ERCP and pancreatic duct stent | Control: No stent | Outcomes: Any postoperative pancreatic fistula, grade B/C fistula and postoperative morbidity through 90 days | Trial type: Randomized trial
+EQD: 56 randomized, 4 excluded from reported trial analysis, 26 per group analyzed. Any fistula 17/26 (65%) with assignment to stenting vs 16/26 (62%), P=.773. Grade B was 10/26 (39%) vs 7/26 (27%), P=.375. No grade C. ISGPS biochemical criterion was drain amylase >3 times the institutional serum upper normal limit on or after postoperative day 3. Clinical relevance requires grade B or C. Three stent placements failed and one patient developed mild post-ERCP pancreatitis. Grade III–V complications were 10/26 vs 4/26, P=.061, and 10/23 vs 4/26 in the per-protocol analysis, P=.030. At 90 days, one stent-arm patient died from abdominal bleeding vs none in control. Neither arm had a 30-day death. No stable NNH from this small trial.
+AQD: About two-thirds developed a fistula in each group. Clinically relevant fistula occurred in about four in ten with stent assignment and three in ten controls.
+QCR: In 52 analyzed patients, prophylactic stent assignment yielded 17 versus 16 fistulas and one post-ERCP pancreatitis.
+Practice implications and limitations: Pancreatic surgery teams should question routine preoperative ERCP solely for fistula prevention. Failure to place three stents and differences between as-assigned and per-protocol populations complicate harm estimates. The small trial cannot exclude a clinically relevant effect.
+Clinical influence score: 8/10. Directly tests an invasive prophylactic procedure with no demonstrated benefit.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pmc.ncbi.nlm.nih.gov/articles/PMC13838013/ | https://pubmed.ncbi.nlm.nih.gov/43138506/
+Verification: V1 | Source access: Original full article, outcome tables and indexed publication record | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13838013/ | https://pubmed.ncbi.nlm.nih.gov/43138506/ | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## 9. Urologic Oncology
+
+### Nonsurgical mitomycin for recurrent low-grade bladder cancer
+Exploratory pooled trial analysis | OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+Prasad et al. | Urologic Oncology | First published 2026-11-16
+General specialty: Urology | Subspecialty: Urologic oncology
+BLUF: An exploratory pooled analysis describes responses to a nonsurgical mitomycin option in recurrent low-grade, intermediate-risk non-muscle-invasive bladder cancer.
+PICO-T: Population: Patients with recurrent low-grade intermediate-risk NMIBC in OPTIMA II, ATLAS, Home Instillation and ENVISION | Intervention: UGN-102 intravesical mitomycin | Control: None in pooled estimate, TURBT in recurrent ATLAS subgroup | Outcomes: 3-month complete response, later events among responders and adverse events | Trial type: Exploratory pooled phase 2/3 analysis
+EQD: Imputed 3-month complete response was 271/346 (78.3%) and 229/289 (79.2%) in the ATLAS/ENVISION subset. In the subset with longer follow-up, the 12-month post-response event-free estimate was 79.7%. Recurrent ATLAS subgroup 3-month complete response was 42/57 (73.7%) with UGN-102 vs 34/66 (51.5%) with transurethral resection, a calculated difference of 22.2 points. Among 3-month responders the estimated 12-month event-free rates were 68.8% vs 44.2%. Median follow-up was 12 months in each subgroup. Adverse events occurred in 234/346 (67.6%). The checked abstract did not provide CIs, P values or an event-type breakdown. No superiority NNT was calculated.
+AQD: About four in five had a complete response at three months, and roughly two-thirds reported an adverse event in the pooled analysis.
+QCR: In about 350 pooled patients, roughly four in five had a three-month complete response, with comparative durability still uncertain.
+Practice implications and limitations: Consider discussing this option with urologic oncology when a patient with appropriately confirmed recurrent low-grade disease wants to weigh an alternative to repeat resection. Agree on endoscopic response assessment and what will trigger further treatment. Pooled results and a small exploratory subgroup cannot establish superiority.
+Clinical influence score: 7/10. Useful for a specific shared decision, with exploratory comparative evidence.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43039768/
+Verification: V1 | Source access: Original indexed abstract with four parent trials and online publication record | References: https://pubmed.ncbi.nlm.nih.gov/43039768/ | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## 10. Hematology
+
+### Severe chronic bleeding in hereditary hemorrhagic telangiectasia
+Open-label phase 2 trial | OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+Al-Samkari | The Lancet Haematology | First published 2026-12-14
+General specialty: Hematology | Subspecialty: Bleeding disorders
+BLUF: IV bevacizumab was associated with lower blood and iron support requirements in adults with severe chronic HHT bleeding. The trial was single arm.
+PICO-T: Population: Adults with definite or suspected HHT and hematologic support score ≥3 over 3 months | Intervention: IV bevacizumab, 12-week induction and 12-week maintenance | Control: None, 12-week pretreatment period used as within-patient baseline | Outcomes: Hematologic support, hemoglobin, IV iron and harms | Trial type: Single-center open-label phase 2 trial
+EQD: 33 received drug and 31 were evaluable for the primary efficacy analysis. Median support fell from 8.2 to 2.0 red-cell-unit equivalents from pretreatment to maintenance (IQR 6.1–11.2 vs 0.0–3.6). Mean change −6.3 equivalents (95% CI −7.6 to −5.1, P<.0001). Mean hemoglobin increased 3.1 g/dL (2.4–3.8, P<.0001). Median IV iron fell from 1,620 to 510 mg (IQR 1,530–2,300 vs 0–910, P<.0001). Serious adverse events in 4/33 (12%), grade 3 hypertension in 3/33 (9%), and grade 3 community-acquired pneumonia in 2/33 (6%). Grade 3 epistaxis, cellulitis and vasovagal syncope occurred in 1/33 (3%) each. No grade 4 events or deaths were reported. No comparative NNT/NNH.
+AQD: Median support fell by about six red-cell-unit equivalents, hemoglobin rose about 3 g/dL, and about one in ten had grade 3 hypertension.
+QCR: Among about 30 evaluable adults with severe HHT bleeding, hemoglobin rose about 3 g/dL and median hematologic support fell from about eight to two red-cell-unit equivalents.
+Practice implications and limitations: For patients with HHT whose recurrent bleeding requires IV iron or transfusion, discuss referral to an HHT or hematology center. Track baseline support requirements and blood pressure. Single-center pre/post design does not establish comparative benefit, long-term safety or a general prescribing standard.
+Clinical influence score: 8/10. Substantial shifts in support burden and actionable specialty referral with a meaningful safety signal.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43186680/
+Verification: V1 | Source access: Original indexed abstract, registry ID and online publication record | References: https://pubmed.ncbi.nlm.nih.gov/43186680/ | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## 11. Orthopedic Rehabilitation, PM&R and Physical Therapy
+
+### Adding a knee brace to exercise for mild-to-moderate knee OA
+Randomized clinical trial | OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+Kivistö et al. | Annals of Physical and Rehabilitation Medicine | First published 2026-09-18
+General specialty: Rehabilitation Medicine | Subspecialty: Musculoskeletal rehabilitation
+BLUF: Adding a brace produced more short-term pain improvement than the other approaches studied. The authors judged the difference clinically small, and the primary pain advantage was not statistically significant at one year.
+PICO-T: Population: 136 participants with mild-to-moderate knee OA | Intervention: Knee brace plus exercise or biomechanical footwear | Control: Exercise alone | Outcomes: Knee pain on a 0–100 mm scale, WOMAC and SF-36, intervention 4 months with 12-month follow-up | Trial type: Three-arm randomized trial
+EQD: Mean pain changes at 4 and 12 months were −48/−38 mm with brace plus exercise, −32/−28 with footwear and −35/−26 with exercise alone. Between-group P=.009 at 4 months and P=.067 at 12 months. WOMAC pain differed at 4 months (P=.042). SF-36 physical component differed at 12 months (P=.003). Arm Ns, contrast CIs and adverse events were unavailable in the source checked. No NNT for the continuous primary outcome.
+AQD: At four months, brace plus exercise reduced pain by about 50 points on a 100-point scale versus about 35 points with exercise alone. Calculated unadjusted contrast in change was 13 points.
+QCR: In about 140 people, a brace added roughly 13 points of pain improvement at four months compared with exercise alone, with no statistically significant overall pain difference at 12 months.
+Practice implications and limitations: Keep exercise central. Consider a time-limited brace trial for a patient who wants help with short-term activity, and reassess fit and function. The abstract does not establish sustained superiority or identify who benefits most.
+Clinical influence score: 6/10. Clarifies a common rehabilitation decision with modest incremental benefit.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42759360/
+Verification: V1 | Source access: Original indexed abstract, registry ID and online publication record | References: https://pubmed.ncbi.nlm.nih.gov/42759360/ | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## 12. Psychology, Counseling, Psychoanalysis or Neuropsychology
+
+### Peer-supported CBT after low-risk chest pain
+Randomized clinical trial | CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+Musey et al. | JAMA Network • JAMA Internal Medicine | First published 2026-09-28
+General specialty: Psychology | Subspecialty: Cognitive behavioral therapy for anxiety
+BLUF: After low-risk chest pain evaluation, peer-supported internet CBT modestly improved anxiety more than psychoeducation and a recommendation for primary-care follow-up alone.
+PICO-T: Population: 375 adults from six academic EDs discharged with low-risk chest pain and GAD-7 ≥8 or PHQ panic screener ≥2 | Intervention: Peer-supported internet CBT or therapist-delivered video CBT, with psychoeducation | Control: Psychoeducation and recommended primary-care follow-up | Outcomes: GAD-7 over 12 months, depression, somatization and disability | Trial type: Three-arm randomized clinical trial
+EQD: Adjusted 12-month GAD-7 improvements were 4.32 points for primary-care referral, 5.54 for peer-supported CBT and 5.13 for therapist CBT. Peer-supported CBT exceeded referral by 1.22 points (95% CI 0.01–2.43, standardized effect 0.25). The severe-anxiety subgroup difference was 2.8 points (exploratory). Depression, somatization and disability showed no significant between-group differences. Arm-level adverse-event counts and exact P values were unavailable in the sources checked. NNT is inapplicable for this continuous outcome.
+AQD: About one extra GAD-7 point of improvement with peer support over the year, with a larger exploratory point estimate in severe anxiety.
+QCR: Among about 375 adults, peer-supported internet CBT added about one point of GAD-7 improvement over primary-care referral at 12 months.
+Practice implications and limitations: After appropriate evaluation of chest pain and discharge safety, consider an active CBT referral for adults with elevated anxiety, especially when access is limited. Preserve guidance for new or changing symptoms. Improvement was small on average, and the severe-anxiety subgroup finding is exploratory.
+Clinical influence score: 7/10. Targets a common unmet need after ED assessment with a modest randomized benefit.
+Cited by: Unverified as of 2026-12-27 (Crossref/OpenAlex access).
+Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42804196/ | https://doi.org/10.1001/jamainternmed.2026.4225
+Verification: V1 | Source access: Original indexed abstract and publisher online-first record | References: https://pubmed.ncbi.nlm.nih.gov/42804196/ | https://doi.org/10.1001/jamainternmed.2026.4225 | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## 13. Public Health Surveillance — WHO
+
+### WHO follow-up on three MERS cases in Urumqi, China
+Official outbreak surveillance | CROSS-SETTING | PUBLIC HEALTH UPDATE
+World Health Organization | Disease Outbreak News and technical advisory statement | Published 2026-12-20, updated surveillance context 2026-12-24
+General specialty: Public Health | Subspecialty: Respiratory disease surveillance
+BLUF: WHO supported follow-up investigations and strengthened surveillance on December 24. The initial report documented three confirmed cases and one death in Urumqi. Sources and links between cases remained unresolved.
+PICO-T: Not applicable — official outbreak surveillance
+EQD: China notified WHO on December 18 of 3 laboratory-confirmed cases including 1 death. All 3 were aged >50 years and had underlying conditions. Of 367 contacts identified, 281 had completed 14-day observation by December 16. The December 20 bulletin reported no secondary cases identified among contacts who completed follow-up. The December 24 statement supported investigation and preparedness without adding a case count.
+AQD: Three confirmed cases and roughly 370 contacts, with around 280 completing two weeks of observation by the reporting cutoff.
+QCR: WHO reported three Urumqi cases, one death, and no secondary cases detected among contacts with completed follow-up at the time of the initial bulletin.
+Practice implications and limitations: Clinicians evaluating severe compatible respiratory illness with a relevant travel or exposure history should contact infection prevention and local public health for testing and precautions. Communities can follow local health department updates. Contact follow-up and exposure investigations were ongoing.
+Direct references: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638 | https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus
+Verification: V1 | Source access: Official outbreak bulletin and December 24 WHO statement, surveillance portions | References: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638 | https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus | Review date: 2026-12-27 (Eastern) | Reviewer type: AI source reviewer
+
+## Key Takeaways Review
+
+1. **Arrange early rhythm review after PFO closure.** With continuous monitoring, about 28% had a first brief or longer episode of AF within two months, compared with about 34% over two years. Agree who reviews episode duration and recurrence, and involve the treating team before altering antithrombotic therapy.
+2. **Reassess progressive symmetric weakness urgently.** In the emergency case, preserved reflexes and nondiagnostic early CSF preceded objective decline and an electrophysiologic diagnosis. Document strength and respiratory trajectory at reassessment.
+3. **Review invasive prophylaxis before left pancreatectomy.** Fistulas occurred in 17 versus 16 analyzed patients after assignment to stenting or control. One patient developed post-ERCP pancreatitis. Discuss the individual indication before scheduling ERCP solely for prevention.
+4. **Document iron and transfusion burden in severe HHT.** The phase 2 signal was substantial, and grade 3 hypertension occurred in 3 of 33 treated patients. Document baseline need and discuss specialist referral.
+
+**Closing action**
+At the next post-PFO closure visit, confirm who reviews the rhythm monitor, document episode duration and recurrence, and coordinate anticoagulation decisions with the treating team.
+
+## Evidence identity and release audit
+Scope: 202 readable GitHub records at the pinned main revision, including the Daily index and 108 indexed brief texts, the standing study registry, Departmentals, In-Depth editions and available audits. Five accessible saved December 26 draft texts were also screened. Indexed daily archive dates extend from September 1 through December 26. Unindexed, off-repository or concurrent drafts outside the accessible set could not be verified.
+Prats-Arimon et al. (2026-11-21) | 10.1016/j.amepre.2026.108651, 43067396, NCT07172490 | V1 | 3:41:09 AM Eastern | PASS — no duplicate in compared archive and draft set
+Kabir et al. (2026-10-13) | 10.5811/cpcem.65644, 43014380, PMC13754480 | V1 | 3:41:09 AM Eastern | PASS — no duplicate in compared archive and draft set
+Badoz et al. (2026-12-23) | 10.1001/jamacardio.2026.5817, NCT04926142 | V1 | 3:46:47 AM Eastern | PASS — no duplicate in compared archive and draft set
+Siempos et al. (2026-11-11) | 10.1097/CCM.0000000000007434, 43012617 | V1 | 3:46:48 AM Eastern | PASS — no duplicate in compared archive and draft set
+Reynolds et al. (2026-10-26) | 10.1016/j.ajcnut.2026.101601, 42933538, ACTRN12622000060741 | V1 | 3:41:09 AM Eastern | PASS — no duplicate in compared archive and draft set
+Elmetwally et al. (2026-10-14) | 10.1016/j.avsg.2026.09.061, 42874862 | V1 | 3:46:48 AM Eastern | AAVCAT and SIRONA, Dec 25, cover distinct interventions and cohorts. PASS — no duplicate in compared archive and draft set
+Baekgaard et al. (2026-12-16) | 10.1177/08977151261512713, 43200554, NCT05146700 | V1 | 3:46:48 AM Eastern | Distinct 12-month TBI analysis from the TRAUMOX2 parent cohort. PASS — no duplicate in compared archive and draft set
+Lee et al. (2026-11-03) | 10.1093/bjsopen/zrag162, 43138506, PMC13838013, NCT05297136 | V1 | 3:42:22 AM Eastern | PASS — no duplicate in compared archive and draft set
+Prasad et al. (2026-11-16) | 10.1016/j.urolonc.2026.10.004, 43039768, NCT03558503, NCT04688931, NCT05136898, NCT05243550 | V1 | 3:42:22 AM Eastern | Exploratory pooled report of four parent trials, counted once. PASS — no duplicate in compared archive and draft set
+Al-Samkari (2026-12-14) | 10.1016/S2352-3026(26)00279-6, 43186680, NCT04404881 | V1 | 3:44:55 AM Eastern | PASS — no duplicate in compared archive and draft set
+Kivistö et al. (2026-09-18) | 10.1016/j.rehab.2026.102170, 42759360, NCT03684850 | V1 | 3:43:47 AM Eastern | PASS — no duplicate in compared archive and draft set
+Musey et al. (2026-09-28) | 10.1001/jamainternmed.2026.4225, 42804196, NCT04811521 | V1 | 3:43:47 AM Eastern | PASS — no duplicate in compared archive and draft set
+World Health Organization (2026-12-24) | 2026-DON638 | V1 | 3:43:47 AM Eastern | December 20 outbreak bulletin and December 24 statement are one event. PASS — no duplicate in compared archive and draft set
+Excluded as already covered: preventive cirrhosis guidance (PMID 42831646, title match December 21), INTOMOB (NCT05639231, registry name and topic), pediatric respiratory care pathways (PMID 42815921, December 18), Greenline H-T (NCT03764709, name match December 24), isCGM for gestational diabetes (DOI 10.1001/jamanetworkopen.2026.48022, December 11 Daily and In-Depth), CELESTIMO (December 22), AAVCAT (December 25 Departmental), SIRONA (December 25 Daily), the retrocaval ureter case (December 14), and the WHO DRC Ebola item (December 20).
+Whole written text and narration checks at 3:46:48 AM Eastern: PASS. Compared DOI, PMID, register ID, normalized title, author/year, URL, cohort, report version and substantial text overlap across available sources. The clinical recap intentionally restates findings already counted in this edition.
+Current main readback: eb42fb331762d1acb41c4ab3d01d8dfd6cc194fa, 3:45:08 AM Eastern. Current editorial policy, index and evidence registry were unchanged and neither a TXT nor MD edition for the date existed. Final reviewed text includes the exact narration below.
+
+BEGIN AUDIO NARRATION
+All Medicine Daily Brief for Sunday, December twenty-seventh.
+
+Artificial intelligence reviewed the original study abstracts, accessible full reports and official public-health material for this edition.
+
+In primary care, researchers in rural Catalonia enrolled about four hundred and forty adults at moderate or high cardiovascular risk. The program combined an exercise prescription, Mediterranean diet coaching, well-being support and an app. After nine months, compared with usual care, participants reported about a thousand more activity units known as MET minutes each week and about forty-five fewer sedentary minutes per day. They also had about one kilogram lower weight. The activity, diet, sedentary time and weight differences were statistically significant. Mental well-being did not improve significantly. If a patient wants more support, offer an activity prescription and make a follow-up plan. Check whether the patient can use the program’s digital component. The trial measured behavior and weight and did not establish fewer cardiovascular events.
+
+In hospital medicine, recently considered ward studies had already appeared in the project’s archive, and no further report crossed today’s inclusion threshold.
+
+The emergency case concerns a twenty-nine-year-old who developed numbness in both hands and feet after a respiratory illness. He already had mild weakness in the hand muscles, but his reflexes were preserved. He returned two days after discharge with ascending symptoms and weaker hands. Early spinal fluid and imaging did not explain the decline. In the hospital, the team followed his respiratory muscle strength and found that his reflexes disappeared. Nerve testing on hospital day three established an axonal form of Guillain-Barré syndrome. After treatment with intravenous immunoglobulin he did not need ventilation. He left the hospital after five days with improving weakness and follow-up. For urgent care and emergency teams, worsening objective weakness warrants prompt reassessment even when reflexes are still present. This single case is educational and gives no comparative treatment result.
+
+For cardiology, about two hundred and forty adults were monitored before and after patent foramen ovale closure following selected ischemic strokes. Within two months, more than one in four had a first episode of atrial fibrillation lasting at least thirty seconds. Over two years, about one in three had an episode of that duration. When the definition required an episode lasting at least a day, incidence was about one in twenty. Only about two in a hundred first developed atrial fibrillation after the first year. Among people with atrial fibrillation in the first year, about eight in a hundred had recurrence later. These are cohort estimates, and benefit from any particular monitoring or anticoagulation strategy was not established. When arranging follow-up, agree on who will review the rhythm data and record how long each episode lasted.
+
+In intensive care, investigators modeled two carbon dioxide strategies during four days of lung-protective ventilation for acute respiratory distress syndrome. They analyzed about five hundred and eighty patients. One strategy targeted a normal arterial carbon dioxide level, thirty-five to forty-five millimeters of mercury. The other accepted mild elevation, fifty to fifty-five. About twenty-nine in a hundred died in the hospital by ninety days under either strategy. That result was not statistically significant. The normal carbon dioxide group had about five more breaths per minute, a statistically significant difference. The groups had similar reported median pH levels. Before raising respiratory rate purely to normalize carbon dioxide, review lung protection and the patient’s reason for needing a particular target. The analysis used existing trial data and did not randomize these targets. Equivalence remains unproven, and patients with severe acidemia or raised intracranial pressure require individual decisions.
+
+For diabetes, about one hundred and sixty adults with type two diabetes were assigned to meals using either less-processed whole grains or milled whole-grain foods. The grains included wheat, rice and oats. Over twelve weeks, HbA1c was about one-fifth of a percentage point lower with less-processed grains. The difference was statistically significant and modest. Weight did not differ significantly. Study grains made up about a fifth of energy intake, so the result reflects a sustained swap. If a patient relies on grain staples, ask what they already buy and suggest one affordable intact-grain alternative. The trial followed a laboratory outcome for three months and does not establish long-term complications or support changing medication on its own.
+
+In vascular surgery, three centers compared about one hundred and seventy aortoiliac patients treated with iliac stents or open bypass. At two years, about six in ten stent procedures and nine in ten bypasses had maintained primary patency, a statistically significant difference. Freedom from repeat intervention also favored bypass. Wound infections occurred in about one in a hundred stent patients and about one in ten bypass patients, a statistically significant difference. Overall and amputation-free survival differences were not statistically significant. The teams selected different procedures for patients with different anatomy and risk. When both options are plausible, discuss the chance of a repeat procedure alongside operative and wound risk.
+
+In neurotrauma, a planned follow-up of an existing randomized trauma trial studied about five hundred and seventy patients with brain injury or concussion. For the first eight hours, one group received oxygen targeting a saturation of ninety-four percent. The liberal group received higher-concentration oxygen. Favorable function at one year was seen in about sixty-five in a hundred with the restrictive strategy and seventy in a hundred with the liberal strategy. That difference was not statistically significant. The trial does not establish that the strategies are equivalent, and the findings have limited precision for severe isolated brain injury. Treat hypoxemia promptly and individualize oxygen in trauma care. This report adds one-year functional data from the same trial cohort.
+
+In pancreatic surgery, just over fifty patients were analyzed in a trial of pancreatic duct stenting before elective left pancreatectomy. About two-thirds in each group had a postoperative fistula. The difference was not statistically significant. Clinically relevant fistulas also did not significantly decrease. Three stents could not be placed, and one person developed mild pancreatitis after the endoscopic procedure. One patient assigned to stenting died from postoperative bleeding, versus none in the control group. Severe complications were numerically more common after assignment to stenting. That difference was not statistically significant in the analysis by assigned group, although it was significant in a secondary analysis limited by successful treatment. The trial is small. If a pathway calls for preoperative ERCP solely to prevent a fistula, review that indication with the pancreatic surgery team.
+
+In urologic oncology, about three hundred and fifty patients with recurrent low-grade, intermediate-risk non-muscle-invasive bladder cancer contributed to a pooled analysis of intravesical mitomycin. At three months, about four in five had a complete response. Among responders in the longer-followed group, about four in five remained event-free a year after their response assessment. About two-thirds reported an adverse event. In a small exploratory subgroup, initial complete response was more common with this mitomycin preparation than with transurethral resection. Statistical superiority for that subgroup was not established in the report reviewed. If a patient is weighing an alternative to repeat resection, discuss whether their tumor fits this population and how the team will verify response and manage persistent disease.
+
+In hematology, about thirty patients with hereditary hemorrhagic telangiectasia and severe chronic bleeding were evaluable in an early-phase study of intravenous bevacizumab. During maintenance, after a twelve-week induction period, median blood and iron support fell from about eight to about two red-cell-unit equivalents compared with the twelve weeks before treatment. Hemoglobin rose by about three grams per deciliter. These within-patient changes were statistically significant. About one in ten treated patients had severe hypertension. Two had grade three community-acquired pneumonia, and four experienced serious adverse events. There was no randomized comparison. For patients with repeated transfusions or intravenous iron despite usual care, record their support burden and arrange timely input from a center experienced in hereditary hemorrhagic telangiectasia.
+
+In orthopedic rehabilitation, about one hundred and forty people with mild-to-moderate knee osteoarthritis tried a brace with exercise, biomechanical footwear, or exercise alone. At four months, pain improved about forty-eight points on a one-hundred-point scale with the brace and exercise, compared with thirty-five points for exercise alone and thirty-two for footwear. The overall difference was statistically significant, and the authors judged the incremental benefit clinically small. At one year the overall pain difference was not statistically significant. Exercise remains central. If a patient wants to try a brace to support a particular activity, agree on that activity and reassess whether the brace is helping.
+
+In psychology, about three hundred and seventy-five adults had elevated anxiety after an emergency assessment found their chest pain to be low risk. All groups received education. Researchers compared usual primary care referral with peer-supported internet cognitive behavioral therapy and therapist-led video therapy. Over a year all groups improved. The peer program provided about one extra point of improvement on the anxiety scale compared with primary care referral, a statistically significant but small difference. Depression, physical symptom burden and disability did not differ significantly between groups. The larger apparent benefit in people with severe anxiety was exploratory. Consider an active referral after a suitable chest-pain assessment, and give clear return instructions for symptoms that change.
+
+The World Health Organization reported three confirmed cases of Middle East respiratory syndrome in Urumqi, in China’s Xinjiang region. One person died. About three hundred and seventy contacts had been identified, and about two hundred and eighty had completed fourteen days of observation by the reported cutoff. No secondary cases had been detected among those with completed follow-up. In its later statement, the World Health Organization supported additional investigation and preparedness. The sources of infection and links between cases remained unresolved. Sufficient follow-up was not available for a statistical conclusion about transmission. For severe compatible illness with a relevant exposure or travel history, consult infection prevention and local public health.
+
+Key Takeaways Review
+
+First, plan early rhythm review after closure of a patent foramen ovale. In the cohort, most first episodes of atrial fibrillation appeared within two months. A thirty-second episode and a full day of atrial fibrillation are different measurements. Record duration and recurrence and make clear who reviews the data. The study did not test a treatment strategy.
+
+Second, worsening symmetric weakness deserves urgent reassessment. The emergency case illustrates how reflexes and early spinal fluid findings can be reassuring while objective strength worsens. Document what changed and review respiratory status. Escalate when the clinical trajectory warrants it.
+
+Third, review any plan for a preventive pancreatic duct stent before left pancreatectomy. The small trial recorded seventeen fistulas with stent assignment and sixteen without. That difference was not statistically significant. One person developed post-procedure pancreatitis, and one person in the stent group died from postoperative bleeding. Discuss the specific reason for endoscopy with the surgical team.
+
+Finally, ask patients with severe hereditary hemorrhagic telangiectasia how often they need intravenous iron or blood. In the phase two study, the median support requirement fell substantially, and about one in ten treated patients had severe hypertension. When considering referral, bring the treatment and blood pressure history so the specialist can weigh these issues.
+
+At the next post-PFO closure visit, confirm who reviews the rhythm monitor, document episode duration and recurrence, and coordinate anticoagulation decisions with the treating team.
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 13 (11 research reports, 1 educational case and 1 WHO item) | V2 0 | V3 0 | V4 0. Several reports were screened from the original indexed abstract only. Missing arm-level and safety details were disclosed where applicable. Comparable citation counts were unavailable. The archive check was limited to the named accessible materials.
+Correction history: Initial edition.
+Publication approval: AUTO-APPROVED
