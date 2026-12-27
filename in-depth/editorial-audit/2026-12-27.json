@@ -1,0 +1,80 @@
+{
+  "edition": "in-depth-2026-12-27",
+  "checked_at_eastern": "2026-12-27T05:42:09.981014-05:00",
+  "archive_head": "d0aa66692224a1b927abd075961961ba04cd6507",
+  "archive_scope": [
+    "dist/briefs",
+    "dist/in-depth",
+    "dist/monthly",
+    "dist/nejm-retrospective",
+    "account-research",
+    "audio_engine/recovered_sources",
+    "departmentals"
+  ],
+  "textual_paths_count": 421,
+  "method": "Git grep case-insensitive DOI, PMID, trial IDs, normalized title variants and grain-processing/structure phrases at article and whole-draft checkpoint; compared listed In-Depth chapter titles and parent Daily source; latest main fetched again with same head. No matches except originating Daily. No separate unpublished concurrent draft access outside these paths; patient-level overlap cannot be established.",
+  "study_dispositions": [
+    {
+      "first_author": "Reynolds",
+      "year": 2026,
+      "title": "Impact of minimally processed compared with milled whole grains on glycemic control in type 2 diabetes: A 12-week randomized trial",
+      "doi": "10.1016/j.ajcnut.2026.101601",
+      "pmid": "42933538",
+      "trial": "ACTRN12622000060741",
+      "disposition": "intended cross-program synthesis",
+      "matched": [
+        "dist/briefs/2026-12-27.txt"
+      ],
+      "source_scope": "original indexed abstract and prospective registry; no full outcome tables",
+      "decision": "Anchor from same-day approved Daily Brief, explicitly attributed; new synthesis includes design/power and comparative study analyses. Not counted as new independent evidence."
+    },
+    {
+      "first_author": "Åberg",
+      "year": 2020,
+      "title": "Whole-Grain Processing and Glycemic Control in Type 2 Diabetes: A Randomized Crossover Trial",
+      "doi": "10.2337/dc20-0263",
+      "pmid": "32424022",
+      "trial": "ACTRN12618001285246",
+      "disposition": "distinct historical comparator",
+      "matched": [],
+      "source_scope": "original indexed and publisher abstract",
+      "decision": "Distinct registry/design/endpoints, same research group; individual participant overlap not determined."
+    },
+    {
+      "first_author": "Reynolds",
+      "year": 2020,
+      "title": "Wholegrain Particle Size Influences Postprandial Glycemia in Type 2 Diabetes: A Randomized Crossover Study Comparing Four Wholegrain Breads",
+      "doi": "10.2337/dc19-1466",
+      "pmid": "31744812",
+      "trial": "ACTRN12617000328370",
+      "disposition": "distinct historical comparator",
+      "matched": [],
+      "source_scope": "original indexed abstract",
+      "decision": "Distinct registry/design/endpoints, same research group; individual participant overlap not determined."
+    }
+  ],
+  "guideline": {
+    "title": "ADA Standards of Care in Diabetes—2027 section 5",
+    "doi": "10.2337/dc27-S005",
+    "pmid": "43183009",
+    "source_scope": "issuing-body publisher indexed Table 5.1 and carbohydrate section",
+    "disposition": "guideline context; not a new primary study"
+  },
+  "text_checkpoint": {
+    "status": "PASS",
+    "same_day_source": "dist/briefs/2026-12-27.txt",
+    "within_chapter": "Three unique study IDs; no duplicated study counted; comparator endpoints and time horizons explicitly distinct.",
+    "narration": "Same study populations, directions, uncertainty, clinical caveats; no raw statistics or URLs in spoken section, one final reference notice; actual Kokoro parser and plan passed.",
+    "graphics": "Two original captioned SVG figures, one numerical confidence-interval plot, one conceptual diagram; one comparison table, valid internal anchors.",
+    "limitations": "V1 AI source reviewer; no independent clinician review or complete primary trial results tables; no safety equivalence, event benefit, or head-to-head comparison claimed."
+  },
+  "reviewer_type": "AI source reviewer",
+  "verification": "V1",
+  "publication_approval": "AUTO-APPROVED",
+  "gate": "PASS",
+  "sha256": {
+    "dist/in-depth/2026-12-27.html": "b94a4b362886946f26a3a8a454771c73b6a852f8146c0e5ddc848924f87659d1",
+    "dist/in-depth/2026-12-27-narration.txt": "6097b8e393af948deed8eb09172376daf3e4c4a3e8ff69baadb85a60c975d182",
+    "dist/in-depth/index.html": "692453f32f7ca080ece2380773216b9eebdd9a7a479c91443a34933c60567280"
+  }
+}
