@@ -15,7 +15,7 @@ export function installArtworkBanners(releaseDir) {
 
   // Version the dependencies too, since imported modules have separate cache entries.
   const hash = createHash("sha256");
-  for (const asset of ["artwork.js", "artwork.css", "regional-scenery.js", "accessibility.js"]) {
+  for (const asset of ["artwork.js", "artwork.css", "regional-scenery.js", "accessibility.js", "page-framework.js"]) {
     hash.update(readFileSync(path.join(releaseDir, asset)));
   }
   const version = hash.digest("hex").slice(0, 12);
@@ -50,9 +50,10 @@ export function installArtworkBanners(releaseDir) {
         .replace(/<\/head>/i, `${assets}\n</head>`);
     }
 
+    const framework = '<script defer data-am-framework="true" src="' + prefix + '/page-framework.js?v=' + version + '"></script>';
     const accessibility = '<script defer data-am-accessibility="true" src="' + prefix + '/accessibility.js?v=' + version + '"></script>';
-    staged = staged.replace(/<\/head>/i, accessibility + "\n</head>");
-    if (staged.split(accessibility).length !== 2) throw new Error("Accessibility module missing or duplicated on " + route);
+    staged = staged.replace(/<\/head>/i, framework + "\n" + accessibility + "\n</head>");
+    if (staged.split(framework).length !== 2 || staged.split(accessibility).length !== 2) throw new Error("Accessibility module missing or duplicated on " + route);
 
     if (staged.match(bannerMarkup)?.length !== 1 || !staged.includes(assets)) {
       throw new Error(`Expected one versioned artwork banner on ${route}`);
