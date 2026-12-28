@@ -1,0 +1,233 @@
+# All Medicine Daily Brief — Monday, December 28, 2026
+
+America/New_York edition. First-publication eligibility cutoff: August 30, 2026.
+
+AI reviewed accessible original articles, indexed abstracts and official guidance. Source scope is stated by item. Repeat matches were replaced where possible and gaps are labeled. This edition is shorter than the audio planning target.
+
+## 1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+### Primary care
+
+### Dietitian-guided low-FODMAP diet for overlapping dyspepsia and IBS
+Randomized clinical trial | OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+Khurana et al. | Alimentary Pharmacology & Therapeutics | First published 2026-11-18
+General specialty: Gastroenterology | Subspecialty: Disorders of gut-brain interaction
+BLUF: In adults meeting criteria for both functional dyspepsia and irritable bowel syndrome, a dietitian-guided low-FODMAP intervention improved both symptom measures more often than traditional dietary advice.
+PICO-T: Population: 112 adults meeting Rome IV criteria for both diagnoses | Intervention: Dietitian-guided low-FODMAP diet for 6 weeks with reintroduction in responders at weeks 7–12 | Control: Dietitian-guided traditional dietary advice | Outcomes: Combined dyspepsia and IBS response at 6 weeks, symptom and quality-of-life measures | Trial type: Multicenter randomized assessor-blinded trial
+EQD: 59 versus 53 randomized. Combined response required both ≥50-point IBS Symptom Severity Scale reduction and ≥30% reduction in Short-Form Nepean Dyspepsia Index symptom score. Response was 59.3% versus 32.1%, P=.005. Calculated absolute difference 27.2 points and descriptive NNT 4 for the six-week composite (rounded up from 3.68). After reintroduction, 32/35 responders had recurrence (91.4%). Arm-level harms and between-group CIs were unavailable in the indexed abstract.
+AQD: Roughly six in ten responded versus three in ten, or about one additional short-term composite response for every four patients assigned to the low-FODMAP plan.
+QCR: In 112 adults with the overlap, combined response at six weeks was about 59% versus 32% with standard advice.
+Practice implications and limitations: For patients who meet both diagnoses and want dietary therapy, consider a time-limited dietitian-guided trial with structured reintroduction. Check nutritional burden and affordability. The trial measured symptoms over six weeks and reintroduction occurred only in responders. It does not establish benefit of indefinite restriction.
+Clinical influence score: 8/10. Directly informs a practical outpatient dietary decision with an absolute symptom benefit.
+Cited by: Unverified in Crossref or OpenAlex as of 2026-12-28. Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43053466/
+Verification: V1 | Source access: Original indexed abstract, online-first date and registry ID | References: https://pubmed.ncbi.nlm.nih.gov/43053466/ | Review date: 2026-12-28 (Eastern) | Reviewer type: AI source reviewer
+
+### Hospital Medicine Update
+Evidence gap: No new ward study cleared the date and identity gates. The COVID-19 anticoagulation trial appeared December 17, and SAVE-O₂ AI was first published August 3, outside the window. General medicine tally: one outpatient item and zero inpatient items.
+
+## 2. Emergency Medicine case review
+
+### Delayed vertebral artery dissection following an assault
+Published case report | CROSS-SETTING | EDUCATIONAL
+Snippen and Huynh | Clinical Practice and Cases in Emergency Medicine | First published 2026-09-20
+General specialty: Emergency Medicine | Subspecialty: Neurovascular emergencies
+BLUF: Transient focal deficits plus persistent head or neck pain warranted urgent reassessment even with a normal initial examination and noncontrast head CT.
+PICO-T: Not applicable — case report
+EQD: A 24-year-old woman presented with headache, vomiting, transient left-sided weakness, slurred speech and visual symptoms. BP was 133/88 mm Hg. The initial neurologic examination and noncontrast head CT were unrevealing. New posturing, gaze deviation and loss of communication prompted stabilization and transfer. The receiving team considered seizure and meningoencephalitis and intubated her as her condition worsened. MRI and MRA about 9 hours after first EMS contact showed extensive pontine infarction and vertebrobasilar dissection with impaired flow. Collateral history disclosed a prior assault involving neck compression. She was discharged ventilator-dependent, quadriplegic and able to communicate with vertical eye movements and blinking. She later died after years of disability.
+AQD: One patient deteriorated over hours despite initially reassuring findings. No comparative estimate or NNT applies.
+QCR: In this single case, imaging about nine hours after EMS contact identified vertebrobasilar injury after transient deficits had progressed to severe neurologic impairment.
+Practice implications and limitations: For transient focal symptoms with headache or neck pain, ask privately about recent neck injury or assault and consider posterior-circulation ischemia. Obtain urgent stroke input when focal symptoms evolve. One case cannot establish a universal imaging or treatment rule.
+Clinical influence score: 7/10. Illustrates a high-consequence diagnostic pitfall.
+Cited by: Unverified in Crossref or OpenAlex as of 2026-12-28. Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754510/ | https://escholarship.org/uc/item/3tp9v6t4
+Verification: V1 | Source access: Original full case and publisher repository first-publication metadata | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754510/ | https://escholarship.org/uc/item/3tp9v6t4 | Review date: 2026-12-28 (Eastern) | Reviewer type: AI source reviewer
+
+## 3. Cardiology Research
+
+### Left atrial appendage closure versus oral anticoagulation
+Meta-analysis of randomized trials | CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+Otaal et al. | American Journal of Cardiology | First published 2026-10-07
+General specialty: Cardiology | Subspecialty: Electrophysiology
+BLUF: At three years, closure reduced nonprocedural bleeding in pooled randomized evidence. The primary efficacy and major-bleeding comparisons remained uncertain.
+PICO-T: Population: 7,004 patients with atrial fibrillation in six randomized trials | Intervention: Left atrial appendage closure | Control: Oral anticoagulation | Outcomes: Stroke/systemic embolism/death and major bleeding at 3 years | Trial type: Reconstructed participant-level and study-level meta-analysis
+EQD: N=3,681 closure and 3,323 anticoagulation. Three-year restricted mean event-free time differences (closure minus anticoagulation) were −0.006 years (95% CI −0.027 to 0.015, P=.56) for the primary efficacy composite and +0.004 years (95% CI −0.025 to 0.034, P=.77) for major bleeding. Nonprocedural bleeding-free time was +0.162 years (95% CI 0.104–0.220, P<.001). All-cause death-free time was +0.029 years (95% CI −0.031 to 0.089, P=.34). Ischemic stroke RR was 1.32 (95% CI 0.94–1.86, P=.09). No validated pooled arm-level risks or NNT were obtained from the checked abstract.
+AQD: Calculated: about 59 extra days free of nonprocedural bleeding over three years. This is an average time difference, not a 16% risk reduction.
+QCR: Across about 7,000 participants, closure gained about two months free of nonprocedural bleeding over three years without a statistically significant difference in the primary composite or major bleeding.
+Practice implications and limitations: For selected patients referred for a closure discussion, compare the upfront procedure and postprocedure antithrombotic requirements with their long-term bleeding and stroke risks. The pooled analysis combines trial populations and treatment protocols. The stroke estimate permits important harm and the primary results do not establish equivalence.
+Clinical influence score: 8/10. Large randomized evidence base for a consequential shared decision.
+Cited by: Unverified in Crossref or OpenAlex as of 2026-12-28. Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42843498/
+Verification: V1 | Source access: Original indexed abstract and online-first metadata | References: https://pubmed.ncbi.nlm.nih.gov/42843498/ | Review date: 2026-12-28 (Eastern) | Reviewer type: AI source reviewer
+
+## 4. Intensive Care Research
+
+Evidence gap: FISSH, SAVE-ICU, PET, EVER and the reduced-restraint trial were previously covered. The new steroid discontinuation synthesis comprised only seriously biased retrospective cohorts. No independent pivotal ICU study qualified in the sources checked.
+
+## 5. Diabetes Research
+
+### Oral safiglipron versus dapagliflozin after metformin
+Phase 3 randomized trial | OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+Guo et al. | Nature Medicine | First published 2026-10-05
+General specialty: Endocrinology | Subspecialty: Diabetes management
+BLUF: The phase 3 trial compared an oral GLP-1 agent with dapagliflozin for glucose lowering after metformin. Results inform discussion of oral alternatives, with no cardiovascular or kidney outcome comparison.
+PICO-T: Population: 810 adults in China with type 2 diabetes inadequately controlled on metformin | Intervention: Safiglipron 30, 60 or 90 mg | Control: Dapagliflozin 10 mg | Outcomes: HbA1c at week 32, weight and harms, followed by a 20-week extension | Trial type: Double-blind, double-dummy randomized phase 3 trial
+EQD: Arm Ns were 202, 203, 203 and 202. Baseline mean HbA1c was 8.60%. At 32 weeks, HbA1c differences versus dapagliflozin under the primary estimand were −0.30 points (95% CI −0.51 to −0.09), −0.22 (−0.44 to −0.01) and −0.40 (−0.62 to −0.19). All doses met the 0.4-point noninferiority margin (all P<.0001). Under the treatment-policy estimand, 90 mg met superiority (−0.25 points, 95% CI −0.45 to −0.05, one-sided P=.0067). The 60 mg dose did not (P=.0789) and superiority testing stopped. HbA1c <7.0% occurred in 54.9%–63.5% versus 36.5%. Mean weight changes were −2.35%, −3.55%, −4.17% and −3.60%. Adverse events caused discontinuation in 4.0%, 4.0%, 3.9% and 1.5% respectively. Gastrointestinal effects were more frequent with safiglipron. No valid clinical outcome NNT.
+AQD: The highest dose improved HbA1c by about a quarter point in the treatment-policy analysis. About four in 100 stopped it for an adverse event versus one to two in 100 with dapagliflozin.
+QCR: In roughly 810 adults, the highest safiglipron dose lowered HbA1c by about a quarter point more over 32 weeks than dapagliflozin, with more adverse-event discontinuations.
+Practice implications and limitations: When comparing oral agents, separate an HbA1c effect from established kidney or heart protection. This trial provides no basis to substitute safiglipron for a drug prescribed for cardiorenal protection. Applicability beyond the enrolled population, local availability and comparative clinical outcomes remain separate questions.
+Clinical influence score: 7/10. Direct active comparison for oral glucose lowering with limited clinical outcome evidence.
+Cited by: Unverified in Crossref or OpenAlex as of 2026-12-28. Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/42834229/
+Verification: V1 | Source access: Original indexed abstract, first-publication date and trial identifier | References: https://pubmed.ncbi.nlm.nih.gov/42834229/ | Review date: 2026-12-28 (Eastern) | Reviewer type: AI source reviewer
+
+## 6. Vascular Surgery
+
+Evidence gap: The recent aortoiliac durability comparisons addressed a decision already reviewed December 27. A carotid revascularization review had a null abstract interpretation and a significant mortality estimate in the body. The discrepancy precluded a practice recommendation from that review.
+
+## 7. Pulmonary
+
+### VA/DoD outpatient COPD exacerbation antibiotic guidance
+Official clinical practice guideline | OUTPATIENT | PRACTICE-CHANGING
+VA/DoD | Management of Chronic Obstructive Pulmonary Disease | Guideline dated September 2026 (official document month, exact first-posting day unverified)
+General specialty: Pulmonary Medicine | Subspecialty: Chronic obstructive pulmonary disease
+BLUF: The guideline now strongly recommends short-course antibiotics for selected outpatients with acute COPD exacerbations. Its outpatient algorithm identifies symptoms that warrant assessment for antibiotics.
+PICO-T: Not applicable — clinical practice guideline
+EQD: Recommendation 14 changed from neither for nor against in 2021 to strong for in 2026, depending on patient characteristics. For moderate exacerbations not requiring emergency referral, the guideline algorithm instructs clinicians to assess whether at least 2 of 3 features are present: increased dyspnea, increased sputum volume, sputum purulence. It calls for initiating antibiotics if 2 or 3 are present. The adjacent pathway lists a 5-day systemic corticosteroid course for moderate exacerbation. The guideline gives recommendation strength and criteria. There is no single trial denominator, pooled effect or NNT for this algorithm.
+AQD: At least two of three symptom changes trigger the antibiotic branch. The adjacent steroid course is five days.
+QCR: In the VA/DoD algorithm for moderate ambulatory COPD exacerbations, at least two of increased dyspnea, greater sputum volume and purulence support the antibiotic branch.
+Practice implications and limitations: At an ambulatory exacerbation visit document each symptom change, assess severity, and consider alternative causes such as pneumonia or heart failure. Check contraindications and follow local prescribing guidance. This update is from the VA/DoD panel, with its own scope and evidence framework.
+Clinical influence score: 8/10. A strengthened recommendation informs a frequent prescribing decision.
+Cited by: Unverified in Crossref or OpenAlex as of 2026-12-28. Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://www.healthquality.va.gov/guidelines/cd/copd/ | https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/COPD-CPG_2026-CPG_final_20261007.pdf
+Verification: V1 | Source access: Official guideline listing and document recommendations and algorithm | References: https://www.healthquality.va.gov/guidelines/cd/copd/ | https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/COPD-CPG_2026-CPG_final_20261007.pdf | Review date: 2026-12-28 (Eastern) | Reviewer type: AI source reviewer
+
+## 8. Neurology
+
+### Ten-year outcomes after earlier or delayed ocrelizumab
+Randomized trial extension | OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+Hauser et al. | JAMA Network • JAMA Neurology | First published 2026-10-05, supplement corrected 2026-12-14
+General specialty: Neurology | Subspecialty: Neuroimmunology
+BLUF: The ten-year OPERA extension associated earlier use of ocrelizumab with less confirmed disability progression than starting it after two years of interferon.
+PICO-T: Population: Adults aged 18–55 with relapsing MS, EDSS 0–5.5 and a relapse in the prior year | Intervention: Initial ocrelizumab 600 mg every 24 weeks, then continuation | Control: Initial interferon beta-1a 44 µg three times weekly for 2 years, then ocrelizumab | Outcomes: 48-week confirmed disability progression, disability milestones, relapse and safety through 10 years | Trial type: Two randomized trials followed by open-label extension
+EQD: 1,656 randomized, 1,651 treated (825/826), 1,325 (80.0%) entered the extension and 853 of those (64.4%) completed. Earlier versus delayed start yielded HR 0.76 for 48-week confirmed disability progression (95% CI 0.61–0.95, P=.02), HR 0.66 for EDSS 4.0 (95% CI 0.43–1.03, P=.06) and HR 0.57 for EDSS 6.0 (95% CI 0.40–0.82, P=.002). In the early-start arm, 680 (82.2%) had no 48-week confirmed progression. Annualized relapse rate in the early-start arm was 0.139 in year 1 and 0.016 in year 10. Serious adverse events and serious infection rates did not increase across extension years according to the report, which does not exclude rare harm. No reliable comparative NNT derived from this extension.
+AQD: About 1,660 randomized and 850 completed. Earlier initiation was associated with roughly one-quarter lower relative hazard of confirmed disability progression.
+QCR: In the roughly 1,660-person OPERA program, earlier ocrelizumab was associated with a 24% lower hazard of 48-week confirmed progression over ten years.
+Practice implications and limitations: Discuss timely specialty assessment and disease-modifying treatment for eligible adults with active relapsing MS. Discuss infection risk, vaccinations and monitoring with the treating specialist. Both arms received ocrelizumab during the open-label extension. Attrition and selection limit the causal strength of long-term comparisons. The December 1 All Medicine registry study addressed comparative infection risk in a different population.
+Clinical influence score: 8/10. Long-term patient-important follow-up supports a referral and treatment-timing discussion.
+Cited by: Unverified in Crossref or OpenAlex as of 2026-12-28. Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://jamanetwork.com/journals/jamaneurology/fullarticle/2854792 | https://rafireadisten.github.io/all-med-research-summaries/briefs/2026-12-01.txt
+Verification: V1 | Source access: Publisher full-text methods, abstract and correction notice, and prior edition for related safety context | References: https://jamanetwork.com/journals/jamaneurology/fullarticle/2854792 | https://rafireadisten.github.io/all-med-research-summaries/briefs/2026-12-01.txt | Review date: 2026-12-28 (Eastern) | Reviewer type: AI source reviewer
+
+## 9. Gastroenterology
+
+See the low-FODMAP trial in Primary care. Its data are counted once. VERDICT was previously covered December 14 and the icotrokinra trial is in the retrospective archive.
+
+## 10. Nephrology
+
+### Finerenone in proteinuric nondiabetic focal segmental glomerulosclerosis
+Prespecified randomized-trial subgroup analysis | OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+Heerspink et al. | Journal of the American Society of Nephrology | First published 2026-11-15
+General specialty: Nephrology | Subspecialty: Glomerular disease
+BLUF: In the focal segmental glomerulosclerosis subgroup of FIND-CKD, finerenone slowed loss of estimated filtration and lowered proteinuria. The clinical kidney-event estimate remained imprecise.
+PICO-T: Population: 215 adults with FSGS and albuminuric nondiabetic CKD on stable renin–angiotensin system inhibition | Intervention: Finerenone 10 or 20 mg | Control: Placebo | Outcomes: eGFR slope to 32 months, kidney failure or ≥57% sustained eGFR decline, 12-month proteinuria and harms | Trial type: Prespecified subgroup of a blinded randomized trial
+EQD: N=215, 108 primary and 107 secondary FSGS, 167 biopsy-proven. Mean baseline eGFR 45 (SD 17) mL/min/1.73 m², median UPCR 1,427 mg/g (quartiles 947–2,120). Between-group eGFR slope benefit was 1.3 mL/min/1.73 m²/year (95% CI 0.5–2.2, P=.002). Kidney composite HR 0.58 (95% CI 0.30–1.15). UPCR was 41% lower at month 12 (95% CI 26%–53%) and odds of UPCR <700 mg/g were 6.8 times higher (95% CI 3.0–17.2). Hyperkalemia-related adverse events occurred in 15 (15%) versus 23 (20%). No valid clinical-event NNT from the data checked.
+AQD: Filtration declined roughly one unit a year more slowly and proteinuria was about two-fifths lower. The clinical event interval included no difference.
+QCR: In about 215 patients with FSGS, finerenone preserved 1.3 filtration units per year relative to placebo over 32 months, with uncertain effects on the clinical kidney composite.
+Practice implications and limitations: For patients with persistently proteinuric FSGS, share updated eGFR, potassium and proteinuria with nephrology when reviewing treatment options. This subgroup does not establish a lower rate of kidney failure. The December 13 All Medicine edition covered the FIND-CKD parent trial. The subgroup effect and safety estimates are the new material here.
+Clinical influence score: 8/10. Prespecified disease-specific data for nephrology referral and shared treatment decisions.
+Cited by: Unverified in Crossref or OpenAlex as of 2026-12-28. Citation score: Unavailable. Overall rank score: Unavailable.
+Direct references: https://pubmed.ncbi.nlm.nih.gov/43034991/ | https://rafireadisten.github.io/all-med-research-summaries/briefs/2026-12-13.txt
+Verification: V1 | Source access: Original indexed subgroup abstract and parent trial coverage in prior edition | References: https://pubmed.ncbi.nlm.nih.gov/43034991/ | https://rafireadisten.github.io/all-med-research-summaries/briefs/2026-12-13.txt | Review date: 2026-12-28 (Eastern) | Reviewer type: AI source reviewer
+
+## 11. Endocrinology
+
+Evidence gap: The preoperative zoledronic acid trial was covered December 26. Other candidates included protocols and studies outside the first-publication window. No separate non-diabetes endocrinology study cleared the threshold.
+
+## 12. Hematology
+
+Evidence gap: The final severe sickle cell disease cohort was covered December 25 and ROXI-CATH was covered in the December 27 Hematology Departmental. The small alternate-day iron trial changed the formulation and co-intervention as well as the schedule. It did not establish a change in treatment.
+
+## 13. Orthopedic Trauma Surgery
+
+Evidence gap: Two ankle weight-bearing trials were covered December 25 and 26. The small hip-fracture shockwave adjunct trial was insufficient to change routine care.
+
+## 14. General Psychiatry
+
+Evidence gap: The small first-episode psychosis add-on memantine trial did not meet its primary endpoint. Its secondary findings were insufficient to change initial management. The serial ketamine trial was covered December 14.
+
+## 15. CDC / national surveillance
+
+Evidence gap: No material national surveillance update was verified. CDC's December 22 measles page retained the December 17 case cutoff covered on December 21. CDC lists December 29 for resumption of national reporting. The national elimination plan was covered December 24 and HAN 00535 was covered December 22.
+Official sources: https://www.cdc.gov/measles/data-research/ | https://www.cdc.gov/han/php/notices/han00535.html
+
+## Key Takeaways Review
+
+1. **Offer a time-limited dietary trial for overlapping disorders.** In 112 adults with both IBS and functional dyspepsia, the combined six-week response was 59.3% with low-FODMAP coaching versus 32.1% with traditional advice. Plan reintroduction with the dietitian.
+2. **Assess COPD symptoms before prescribing.** The VA/DoD pathway for a moderate ambulatory exacerbation asks about increased dyspnea, increased sputum volume and purulence. At least two lead to its antibiotic branch, after assessing severity and alternative diagnoses.
+3. **Separate glucose lowering from organ protection.** Safiglipron lowered HbA1c about a quarter point more than dapagliflozin at its highest tested dose in the treatment-policy analysis. This trial did not compare heart or kidney outcomes.
+4. **Describe the bleeding trade-off before appendage closure.** The reconstructed meta-analysis found about two additional months free of nonprocedural bleeding over three years, with uncertainty around ischemic stroke and no statistically significant difference in major bleeding.
+
+**Closing action**
+For the next patient with both functional dyspepsia and IBS who wants to try a low-FODMAP diet, set a six-week symptom review and agree on reintroduction at the first visit.
+
+## Evidence identity and release audit
+Scope: 234 readable GitHub records at 59afb7199ff27aacc4d516df9f47315249403279. Included the live Daily index, accessible Daily, Departmentals, In-Depth and Monthly texts, evidence registry and editorial audits. Two accessible December 27 Outpatient Pediatrics files were also screened, and a title search found no December 28 draft. The Library search was incomplete. Private or unindexed material beyond the accessible set, including unpublished retrospective packages, could not be verified.
+Khurana et al. | 10.1111/apt.71100, 43053466, CTRI/2025/04/084483 | V1 | Article: Dec 28, 2026, 3:36:12 AM Eastern | PASS: no match for this report after comparing accessible records.
+Snippen and Huynh | 10.5811/cpcem.63928, 43014360, PMC13754510 | V1 | Article: Dec 28, 2026, 3:35:02 AM Eastern | PASS: no match for this report after comparing accessible records.
+Otaal et al. | 10.1016/j.amjcard.2026.09.033, 42843498, S0002914926006041 | V1 | Article: Dec 28, 2026, 3:35:02 AM Eastern | PASS: no match for this report after comparing accessible records.
+Guo et al. | 10.1038/s41591-026-04713-y, 42834229, NCT06589765 | V1 | Article: Dec 28, 2026, 3:35:02 AM Eastern | PASS: no match for this report after comparing accessible records.
+VA/DoD | COPD-CPG_2026-CPG_final_20261007, Recommendation 14; Sidebar 7C | V1 | Article: Dec 28, 2026, 3:36:12 AM Eastern | PASS: no match for this report after comparing accessible records.
+Hauser et al. | 10.1001/jamaneurol.2026.3507, NCT01247324, NCT01412333, 2854792 | V1 | Article: Dec 28, 2026, 3:36:12 AM Eastern | Distinct extension, related comparative safety context December 1. PASS: no match for this report after comparing accessible records.
+Heerspink et al. | 10.1681/ASN.0000001333, 43034991, NCT05047263 | V1 | Article: Dec 28, 2026, 3:36:12 AM Eastern | Distinct subgroup, related FIND-CKD parent December 13. PASS: no match for this report after comparing accessible records.
+Replaced or excluded: ACC/AHA primary prevention (10.1161/CIR.0000000000001498, December 11), ACS prostate guideline (10.3322/caac.70112, December 22), team-based blood-pressure trial (10.1001/jama.2026.24169, November 9), COVID-19 anticoagulation (PMID 42776529, December 17), ASYM (PMID 43197424, December 22), PET (PMID 43167983, December 16), diabetes CGM (PMID 43112592, December 13 and other entries), ATS asthma (aamag577, December 16 and December 17 Departmental), VERDICT (PMID 43112882, December 14), ROXI-CATH (PMID 42998669, December 27 Departmental), and two ankle weight-bearing trials (PMIDs 42873990 and 42831579, December 25 and 26).
+Whole text: PASS, Dec 28, 2026, 3:37:53 AM Eastern. Narration: PASS, Dec 28, 2026, 3:37:53 AM Eastern. Compared DOI, PMID, title, author, URL, trial and cohort/version, and substantive text across the archive and within the draft. The repeated findings in the recap and related-evidence cross-references are intentional.
+Current main, policy, index, registry and absence of a TXT or MD version for the date verified 2026-12-28 08:36:46 UTC.
+
+BEGIN AUDIO NARRATION
+All Medicine Daily Brief for Monday, December twenty-eighth.
+
+Artificial intelligence reviewed original articles, available abstracts and official guidance. Today’s edition is shorter because several scheduled sections had no new evidence that cleared the publication threshold.
+
+In gastroenterology, about one hundred and ten adults with both functional dyspepsia and irritable bowel syndrome received six weeks of dietitian-guided advice. Around six in ten improved on both symptom scales with a low FODMAP diet, compared with about three in ten with traditional dietary advice. This difference was statistically significant. That works out to an extra short-term response for roughly every four patients assigned to the low FODMAP plan. Symptoms recurred in about nine in ten of the selected initial responders after reintroduction. That follow-up did not compare the two randomized groups. If you offer this approach, set a review at six weeks and arrange structured reintroduction with the dietitian.
+
+In hospital medicine no new ward study qualified. The recent COVID anticoagulation trial was already covered in a prior edition.
+
+The emergency case concerns a twenty-four-year-old woman with headache, vomiting and brief episodes of weakness and trouble speaking. When she arrived, the neurologic examination and initial head scan were reassuring. Within hours she became unable to communicate and developed abnormal movements. She was stabilized and transferred, and the receiving team intubated her as she deteriorated. Around nine hours after emergency services first saw her, magnetic resonance imaging showed an extensive brainstem stroke and an injured vertebrobasilar artery. Her family later disclosed a prior assault involving injury to the neck. She left the hospital dependent on a ventilator and able to communicate with eye movements. When transient neurologic symptoms come with new head or neck pain, ask privately about injury and consider a posterior-circulation cause. This is one case and cannot define an imaging rule.
+
+In cardiology, a pooled analysis of six randomized trials included about seven thousand people with atrial fibrillation. It compared closure of the left atrial appendage with oral anticoagulation. Over three years, closure gained about two months free from bleeding unrelated to the procedure, on average. That difference was statistically significant. The primary outcome combining stroke, systemic embolism and death, and the major bleeding outcome, did not differ significantly. Ischemic stroke was numerically more common with closure, but the difference was not statistically significant. This leaves clinically important uncertainty. When considering referral, discuss the procedure and any medicines needed afterward, as well as the bleeding and stroke risks of continuing anticoagulation.
+
+In intensive care the stronger ventilator and sepsis studies located in today’s search had already been reviewed. A new review of tapering steroids relied on retrospective studies judged to have serious bias.
+
+For diabetes, about eight hundred and ten adults in China whose blood sugar remained above target on metformin took either oral safiglipron or dapagliflozin. At thirty-two weeks all three tested doses met the trial’s criterion for noninferior glucose lowering. The highest dose lowered hemoglobin A one C by about a quarter of a percentage point more in the analysis that considered assigned treatment regardless of later changes. That difference met statistical significance. The middle dose did not, and formal superiority testing stopped. Around four in a hundred stopped safiglipron because of side effects, compared with about one or two in a hundred on dapagliflozin. Keep the reason for treatment in view. The trial measured glucose lowering and cannot establish equivalent protection for the heart or kidneys.
+
+In vascular surgery, recent studies either addressed the same aortoiliac decision covered in Sunday’s edition or left conflicting published interpretations.
+
+In pulmonary medicine, the Veterans Affairs and Defense Department guideline strengthened its recommendation for short-course antibiotics in selected outpatients with a COPD exacerbation. Its algorithm asks about three changes: worse shortness of breath, more sputum and new sputum purulence. Two or more in a moderate exacerbation lead to its antibiotic branch. The adjacent pathway uses five days of systemic steroids for a moderate exacerbation. This is a guideline recommendation, so it has no single study sample or statistical significance test. Document which symptoms changed, assess severity and review other causes before using the pathway.
+
+In neurology, about sixteen hundred and sixty adults with relapsing multiple sclerosis started ocrelizumab or interferon in two trials. At two years both groups could receive ocrelizumab. Through ten years, the group that started ocrelizumab earlier had about a quarter lower relative hazard of confirmed disability progression. That result was statistically significant. Earlier treatment was also associated with less progression to the more severe disability milestone, while the difference at the other reported disability threshold was not statistically significant. About half the randomized participants completed the full studies. The open-label extension did not show a rising rate of serious infections over time, but it cannot exclude rare harms. For an eligible patient with active relapsing disease, discuss early specialist treatment and how the treating team will monitor infection risk.
+
+The gastroenterology finding is the dietary trial reviewed earlier in this edition.
+
+In nephrology, about two hundred and fifteen adults with focal segmental glomerulosclerosis were included in a planned analysis of a larger kidney trial. Compared with placebo, finerenone preserved about one more unit of estimated filtration per year over nearly three years. This difference was statistically significant. Urine protein was about two-fifths lower after one year. The combined result for sustained loss of kidney function or kidney failure was not statistically significant. Around fifteen in a hundred on finerenone and twenty in a hundred on placebo experienced a potassium-related adverse event. This subgroup does not establish that finerenone lowers potassium risk. For people with persistent proteinuria, share their recent filtration, urine protein and potassium results with nephrology when discussing options.
+
+In endocrinology, hematology, orthopedic trauma and psychiatry the search found previously reviewed studies, protocols or results too uncertain to change practice.
+
+For national surveillance, the most recent confirmed measles figures were already covered. The national reporting page lists December twenty-ninth as the next update.
+
+Key Takeaways Review
+
+First, consider dietitian-guided low FODMAP treatment for the patient who meets criteria for both irritable bowel syndrome and functional dyspepsia. In the trial about six in ten improved on both scales with the intervention, compared with three in ten with traditional dietary advice. That difference was statistically significant at six weeks. Plan the reassessment and reintroduction up front.
+
+Second, document the three exacerbation symptoms in an outpatient with COPD. These are more shortness of breath, more sputum and new purulence. The VA and Defense Department pathway uses at least two to guide the antibiotic decision in a moderate exacerbation. Assess severity and alternative diagnoses first.
+
+Third, distinguish blood sugar from organ protection when comparing diabetes drugs. The oral safiglipron trial found a little more glucose lowering at its highest dose than with dapagliflozin. Differences in kidney failure or heart outcomes were not established.
+
+Finally, include procedure-related and later bleeding when discussing left atrial appendage closure. A pooled analysis found about two more months free of nonprocedural bleeding over three years. That difference was statistically significant. The estimates for overall major bleeding and ischemic stroke remain uncertain.
+
+For the next patient with both functional dyspepsia and IBS who wants to try a low-FODMAP diet, set a six-week symptom review and agree on reintroduction at the first visit.
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 7 | V2 0 | V3 0 | V4 0. Some studies were available only as indexed abstracts. Missing arm-level or safety details are labeled. No comparable citation counts were verified. The exact first posting day of the VA/DoD guideline was unavailable. Archive coverage is stated above.
+Correction history: Initial edition.
+Publication approval: AUTO-APPROVED

@@ -942,5 +942,24 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-27.txt",
   "audio": null
+},
+{
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "type": "Daily brief",
+  "title": "All Medicine Daily Brief — December 28, 2026",
+  "summary": "Dietary treatment for IBS–dyspepsia overlap, appendage closure trade-offs, COPD antibiotics, oral diabetes therapy and kidney disease.",
+  "topics": [
+    "Family medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Diabetes",
+    "Pulmonary",
+    "Neurology",
+    "Gastroenterology",
+    "Nephrology"
+  ],
+  "file": "briefs/2026-12-28.txt",
+  "audio": null
 }
 ];
