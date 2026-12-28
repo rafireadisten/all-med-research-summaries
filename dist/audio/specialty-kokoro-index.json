@@ -318,5 +318,45 @@
       "review_date": "2026-12-28",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-28-breast-medicine-surgery": {
+    "file": "audio/departmental-2026-12-28-breast-medicine-surgery-kokoro-2b63cc0d066060bf.mp3",
+    "date": "2026-12-28",
+    "type": "Departmental weekly",
+    "title": "Breast Medicine and Surgery • 2026-12-28",
+    "department": "Breast Medicine and Surgery",
+    "department_id": "breast",
+    "source_sha256": "131da412839889e9a9402c7f15ed111b4823abeb186ca41a9de5d660e0ad4d79",
+    "script_sha256": "2de1f353734a85bcb973e644bcdfef3509fec14a68c595ca3fac5256fd132f35",
+    "audio_sha256": "2b63cc0d066060bfe4c2a1c54823fa47273cbe11db20984296bf9aa15c63e045",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 766.83,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-28",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-28-gynecology": {
+    "file": "audio/departmental-2026-12-28-gynecology-kokoro-0f2437be35f5f753.mp3",
+    "date": "2026-12-28",
+    "type": "Departmental weekly",
+    "title": "Gynecology • 2026-12-28",
+    "department": "Gynecology",
+    "department_id": "gynecology",
+    "source_sha256": "1231eb16bddf3feabde353823415f4e778ca7850aaf5abfb53095e74bae59eb4",
+    "script_sha256": "c588f6719c05c308d492b704c38bef02608eb965d40dd95f5fa272e18f088551",
+    "audio_sha256": "0f2437be35f5f7533eb078d7428e0644f6d29f99e0e4f1fd3e62ee59fc8f2513",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 680.07,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-28",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
