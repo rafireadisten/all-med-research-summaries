@@ -235,7 +235,8 @@ function installNavigation(dir) {
   let html=readFileSync(file,"utf8");
   if(shellExclusions.has(path.relative(releaseDir,file).split(path.sep).join("/")))continue;
   if(!html.includes('aria-label="All Medicine menu"')&&!html.includes('aria-label="Site navigation"'))continue;
-  const prefix=path.relative(path.dirname(file),releaseDir).split(path.sep).join("/")||".";
+  const baseHref=html.match(/<base\b[^>]*href=["']([^"']+)["']/i)?.[1]??".";
+  const prefix=path.relative(path.resolve(path.dirname(file),baseHref),releaseDir).split(path.sep).join("/")||".";
   const relative=path.relative(releaseDir,file).split(path.sep).join("/");
   const active=relative==="specialty-weekly.html"?amCategories.indexOf("LISTEN"):amPaths.indexOf(relative);
   const link=(label,p,i)=>'<a href="'+prefix+'/'+p+'"'+(i===active&&i>=0?' aria-current="page"':'')+'>'+label+'</a>';
@@ -300,3 +301,40 @@ for (const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true}))
  const staged=html.replace(/(src=["'][^"']*\bsite\.js)(?:\?[^"']*)?(["'])/gi,(_,src,quote)=>src+"?v="+sharedSiteVersion+quote);
  if(staged!==html)writeFileSync(file,staged);
 }
+
+// Canonical public-shell contract: footer destinations are human-governed.
+// Changing the approved six entries requires an explicit editorial decision.
+const approvedFooter = [
+ ["HOME","index.html"],["TODAY","today.html"],["RECENTLY","recently.html"],
+ ["LISTEN","listen.html"],["READ","read.html"],["ABOUT","about.html"]
+];
+if(JSON.stringify(amCategories.map((label,i)=>[label,amPaths[i]]))!==JSON.stringify(approvedFooter))throw Error("Footer roster changed without a corresponding canonical contract update");
+let canonicalPages=0;
+for(const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true})){
+ if(!entry.isFile()||!entry.name.endsWith(".html"))continue;
+ const file=path.join(entry.parentPath??entry.path,entry.name);
+ const route=path.relative(releaseDir,file).split(path.sep).join("/");
+ if(shellExclusions.has(route))continue;
+ let html=readFileSync(file,"utf8");
+ // Existing iframe URLs must use the same version as newly created embeds.
+ html=html.replace(/((?:src|href)=["'][^"']*\bradio\.html)(\?[^"']*)?(["'])/gi,
+ (_,src,query,quote)=>{
+  const params=new URLSearchParams((query||"").replace(/&amp;/g,"&").slice(1));
+  params.set("v",backgroundVersion);
+  return src+"?"+params.toString().replace(/&/g,"&amp;")+quote;
+ });
+ const header=html.match(/<header\b[^>]*class=["'][^"']*\bsite-header\b[^"']*["'][^>]*>[\s\S]*?<\/header>/i);
+ const banner=html.match(/<figure class="artwork-banner">[\s\S]*?<\/figure>/i);
+ const footer=html.match(/<nav\b[^>]*aria-label="Site navigation"[^>]*>([\s\S]*?)<\/nav>/i);
+ if(!header||!banner||!footer||header.index>banner.index||
+    !/aria-controls="site-menu"/.test(header[0])||!/<figcaption\b/i.test(banner[0])||
+    !html.includes("data-am-framework")||!html.includes("data-am-accessibility")||
+    !html.includes("background-player.js"))throw Error("Canonical shell incomplete: "+route);
+ const links=[...footer[1].matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/gi)];
+ const baseHref=html.match(/<base\b[^>]*href=["']([^"']+)["']/i)?.[1]??".";
+ const baseDir=path.resolve(path.dirname(file),baseHref);
+ const roster=links.map(m=>[m[2].trim(),path.relative(releaseDir,path.resolve(baseDir,m[1])).split(path.sep).join("/")]);
+ if(JSON.stringify(roster)!==JSON.stringify(approvedFooter))throw Error("Unapproved footer destinations: "+route);
+ writeFileSync(file,html);canonicalPages++;
+}
+console.log("Canonical page shell and six approved footer destinations verified: "+canonicalPages+" public pages.");
