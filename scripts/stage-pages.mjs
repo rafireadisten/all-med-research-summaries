@@ -199,6 +199,7 @@ installBackgroundPlayer(releaseDir);
 
 // Install the shared public shell on legacy pages before normalizing navigation.
 // Keep authentication and embedded radio surfaces isolated.
+const themeVersion = createHash("sha256").update(readFileSync(path.join(releaseDir, "styles.css"))).digest("hex").slice(0, 12);
 const shellExclusions = new Set(["developer-access/index.html", "prototype/radio.html"]);
 const shellHome = readFileSync(path.join(releaseDir,"index.html"),"utf8");
 const shellHeader = shellHome.match(/<header class="site-header"[^>]*>[\s\S]*?<\/header>/i)?.[0];
@@ -210,13 +211,13 @@ for(const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true})){
  const file=path.join(entry.parentPath??entry.path,entry.name);
  const route=path.relative(releaseDir,file).split(path.sep).join("/");
  if(shellExclusions.has(route))continue;
- let html=readFileSync(file,"utf8");
+ let html=readFileSync(file,"utf8").replace(/<body\b/i, "<body data-am-page");
  const base=html.match(/<base\b[^>]*href=["']([^"']+)["']/i)?.[1]??".";
  const prefix=path.relative(path.resolve(path.dirname(file),base),releaseDir).split(path.sep).join("/")||".";
  const relative=markup=>markup.replace(/href="(?!https?:|#)([^"]+)"/g,(_,url)=>'href="'+prefix+'/'+url+'"').replace(/ aria-current="page"/g,"");
  if(!html.includes('id="site-menu"')&&!html.includes('aria-label="All Medicine menu"')){
-  html=html.replace(/<body\b[^>]*>/i,m=>m+relative(shellHeader)+relative(shellDrawer));
-  html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="'+prefix+'/styles.css"><script defer src="'+prefix+'/site.js"></script><style>body{max-width:none!important;margin:0!important;padding:0!important}body>main,body>footer,body>header:not(.site-header){width:min(72rem,calc(100% - 2rem));margin-inline:auto}body>main{padding-bottom:8rem}body>header:not(.site-header){padding-block:1.5rem}body>header:not(.site-header)>nav{display:none}body>main article{max-width:52rem}body>footer{padding-bottom:8rem}</style></head>');
+  html=html.replace(/<body\b[^>]*>/i,m=>m.replace(/<body\b/i,"<body data-am-legacy")+relative(shellHeader)+relative(shellDrawer));
+  html=html.replace(/<\/head>/i,'<link rel="stylesheet" href="'+prefix+'/styles.css"><script defer src="'+prefix+'/site.js"></script></head>');
  }
  if(!html.includes('aria-label="Site navigation"'))html=html.replace(/<\/body>/i,relative(shellFooter)+"</body>");
  writeFileSync(file,html);
@@ -240,7 +241,7 @@ function installNavigation(dir) {
   const link=(label,p,i)=>'<a href="'+prefix+'/'+p+'"'+(i===active&&i>=0?' aria-current="page"':'')+'>'+label+'</a>';
   const footer=amCategories.map((c,i)=>link(c,amPaths[i],i)).join("");
   const drawer=amCategories.map((c,i)=>amSubs[c]?'<details class="am-nav-group" name="am-drawer"><summary>'+c+'</summary><div class="am-nav-sub">'+link(c==="LISTEN"?"ALL Listen":c==="READ"?"ALL Readable":c==="ABOUT"?"Overview":"All "+c.toLowerCase(),amPaths[i],i)+amSubs[c].filter(([t,p])=>p!==amPaths[i]).map(([t,p])=>link(t,p,-1)).join("")+'</div></details>':'<div class="am-nav-group">'+link(c,amPaths[i],i)+'</div>').join("");
-  html=html.replace(/(<nav\b[^>]*aria-label="All Medicine menu"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+drawer+b).replace(/(<nav\b[^>]*aria-label="Site navigation"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+footer+b).replace(/site\.js(?:\?[^"']*)?/g,"site.js?v=nav08").replace(/styles\.css(?:\?[^"']*)?/g,"styles.css?v=drawer11");
+  html=html.replace(/(<nav\b[^>]*aria-label="All Medicine menu"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+drawer+b).replace(/(<nav\b[^>]*aria-label="Site navigation"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+footer+b).replace(/site\.js(?:\?[^"']*)?/g,"site.js?v=nav08").replace(/styles\.css(?:\?[^"']*)?/g,"styles.css?v="+themeVersion);
   writeFileSync(file,html);
  }
 }
