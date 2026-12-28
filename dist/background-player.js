@@ -18,7 +18,7 @@
   const style = document.createElement("style");
   style.textContent = `
     iframe.am-background-player {
-      position: fixed !important; right: max(12px, env(safe-area-inset-right)) !important;
+      position: fixed !important; left: max(12px, env(safe-area-inset-left)) !important; right: auto !important;
       bottom: calc(var(--am-music-footer, 0px) + max(10px, env(safe-area-inset-bottom))) !important;
       width: min(340px, calc(100vw - 24px)) !important; height: 68px;
       max-height: max(48px, calc(100dvh - var(--am-music-footer, 0px) - 24px)) !important;
