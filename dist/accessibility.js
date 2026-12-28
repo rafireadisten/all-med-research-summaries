@@ -3,11 +3,11 @@
   if (window.__amAccessibilityMounted) return;
   window.__amAccessibilityMounted = true;
   const key = "am-accessibility-v1";
-  const defaults = { page: 100, reader: 16, spacing: false, underline: false, motion: false, contrast: false, pointillism: true };
+  const defaults = { page: 100, reader: 16, spacing: false, underline: false, motion: false, contrast: false, pointillism: true, narrator: false };
   const clamp = (n, min, max, fallback) => Number.isFinite(Number(n)) && n !== null && n !== "" ? Math.max(min, Math.min(max, Math.round(Number(n)))) : fallback;
   function normalize(p = {}) {
     return { page: clamp(p.page, 100, 200, 100), reader: clamp(p.reader, 12, 32, 16),
-      spacing: p.spacing === true, underline: p.underline === true, motion: p.motion === true, contrast: p.contrast === true, pointillism: p.pointillism !== false };
+      spacing: p.spacing === true, underline: p.underline === true, motion: p.motion === true, contrast: p.contrast === true, pointillism: p.pointillism !== false, narrator: p.narrator === true };
   }
   let prefs = {...defaults};
   try {
@@ -26,6 +26,7 @@
     ".am-a11y-toggle{font:inherit;font-size:.875rem;color:inherit;background:transparent;border:0;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;min-height:44px;padding:.25rem .4rem}",
     ".am-a11y-panel{padding:.75rem 0;border-block:1px solid var(--line,currentColor);margin:.25rem 0 .75rem;max-width:100%;overflow-wrap:anywhere}",
     ".am-a11y-panel[hidden]{display:none!important}",
+    ".am-a11y-save-close{display:block;min-height:44px;padding:.35rem 0;margin:.35rem 0 0 auto;font:inherit;font-size:.8125rem;background:transparent;border:0;color:var(--accent,currentColor);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;text-align:end}",
     ".am-a11y-row{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem .75rem;margin:.5rem 0}",
     ".am-a11y-row input[type=range]{width:min(100%,16rem);min-width:0}",
     ".am-a11y-row button{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;padding:.35rem .6rem;min-height:44px;cursor:pointer}",
@@ -69,6 +70,7 @@
       }
     } catch {}
   }
+  let narratorSync=()=>{};
   function render() {
     root.style.setProperty("font-size", originalRootSize * prefs.page / 100 + "px", "important");
     root.classList.toggle("am-a11y-enlarged", prefs.page > 100);
@@ -78,6 +80,7 @@
       else w.input.checked = prefs[w.key];
     }
     for (const frame of frames.keys()) applyFrame(frame);
+    narratorSync();
   }
   function update(patch) {
     prefs = normalize({...prefs,...patch});
@@ -90,7 +93,12 @@
     const body = make("div","",wrapper); body.className="am-a11y-panel"; body.hidden=true; body.id="am-a11y-panel-"+(++sequence);
     toggle.setAttribute("aria-controls",body.id); toggle.setAttribute("aria-expanded","false");
     toggle.addEventListener("click",()=>{body.hidden=!body.hidden;toggle.setAttribute("aria-expanded",String(!body.hidden));});
-    return {wrapper, body};
+    return {wrapper, body, toggle};
+  }
+  function addSaveClose(disclosure) {
+    const close=make("button","Save and close window",disclosure.body);
+    close.type="button";close.className="am-a11y-save-close";
+    close.onclick=()=>{update({});disclosure.body.hidden=true;disclosure.toggle.setAttribute("aria-expanded","false");disclosure.toggle.focus({preventScroll:true});};
   }
   function rangeControl(parent, k, label, min, max, step, unit) {
     const row=make("div","",parent); row.className="am-a11y-row";
@@ -111,7 +119,42 @@
     const input=make("input","",l);input.type="checkbox";l.append(" "+label);
     input.addEventListener("change",()=>update({[k]:input.checked}));widgets.push({key:k,input});
   }
+  // Browser-native, user-initiated speech; never changes clinical or music audio.
+  const narratorRow=make("div","",global.body);narratorRow.className="am-a11y-row";
+  const narratorLabel=make("label","",narratorRow);
+  const narratorInput=make("input","",narratorLabel);narratorInput.type="checkbox";narratorLabel.append(" Page Narrator");
+  const narratorAvailable=typeof window.speechSynthesis!=="undefined"&&typeof window.SpeechSynthesisUtterance==="function";
+  narratorInput.disabled=!narratorAvailable;widgets.push({key:"narrator",input:narratorInput});
+  const narratorControls=make("div","",global.body);narratorControls.className="am-a11y-row";
+  const readIntro=make("button","Read page introduction",narratorControls);readIntro.type="button";
+  const stopIntro=make("button","Stop reading",narratorControls);stopIntro.type="button";
+  const narratorStatus=make("p","",global.body);narratorStatus.setAttribute("role","status");
+  let activeSpeech=null;
+  function stopNarrator(){
+    if(activeSpeech){activeSpeech=null;window.speechSynthesis.cancel();narratorStatus.textContent="Reading stopped.";}
+  }
+  function speakIntroduction(){
+    if(!prefs.narrator||!narratorAvailable)return;
+    const intro=document.querySelector(".am-page-intro");
+    const title=intro?.querySelector("h1")?.textContent?.trim()||document.querySelector("main h1")?.textContent?.trim()||document.title;
+    const description=document.querySelector("[data-page-description]")?.textContent?.trim()||"";
+    const supertitle=intro?.querySelector(".am-page-supertitle")?.textContent?.trim()||"";
+    const text=[supertitle,title,description].filter(Boolean).join(". ");
+    stopNarrator();
+    const utterance=new window.SpeechSynthesisUtterance(text);
+    activeSpeech=utterance;utterance.lang=document.documentElement.lang||"en-US";
+    utterance.onend=()=>{if(activeSpeech===utterance){activeSpeech=null;narratorStatus.textContent="Reading complete.";}};
+    utterance.onerror=()=>{if(activeSpeech===utterance){activeSpeech=null;narratorStatus.textContent="Read aloud unavailable. Try again or use your device’s screen reader.";}};
+    narratorStatus.textContent="Reading page introduction…";
+    try{window.speechSynthesis.speak(utterance);}catch{activeSpeech=null;narratorStatus.textContent="Read aloud unavailable.";}
+  }
+  narratorSync=()=>{narratorControls.hidden=!prefs.narrator||!narratorAvailable;if(!prefs.narrator)stopNarrator();};
+  narratorInput.onchange=()=>{update({narrator:narratorInput.checked});if(prefs.narrator)speakIntroduction();};
+  readIntro.onclick=speakIntroduction;stopIntro.onclick=stopNarrator;
+  if(!narratorAvailable)narratorStatus.textContent="Page Narrator is not supported by this browser.";
+  addEventListener("pagehide",stopNarrator);
   const reset=make("button","Reset accessibility settings",global.body);reset.type="button";reset.className="am-a11y-toggle";reset.onclick=()=>update(defaults);
+  addSaveClose(global);
   // Keep the disclosure in the introduction, never in the navigation or banner.
   // Dynamic landing pages may replace their main content after an index loads.
   function introductionAnchor() {
@@ -162,6 +205,7 @@
     const local=panel(null,"Font adjustment","reader");
     rangeControl(local.body,"reader","Written review font size",12,32,1," px");
     const reset=make("button","Reset font size",local.body);reset.type="button";reset.className="am-a11y-toggle";reset.onclick=()=>update({reader:16});
+    addSaveClose(local);
     frame.before(local.wrapper);
     const load=()=>applyFrame(frame);
     frame.addEventListener("load",load);
