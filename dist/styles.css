@@ -81,12 +81,6 @@ img { display: block; max-width: 100%; }
   font-weight: 700;
   color: var(--accent);
 }
-.hero h1 {
-  color: var(--text);
-  font-size: clamp(3rem, 5.35vw, 4.75rem);
-  letter-spacing: -0.062em;
-  line-height: 1.015;
-}
 .hero h1 span { display: block; }
 .hero-description {
   max-width: 43ch;
@@ -512,15 +506,13 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 }
 @media (max-width: 56rem) {
   :root { --page-gutter: 1.5rem; }
-  .hero h1 { font-size: clamp(2.5rem, 5.35vw, 3.5rem); }
-  .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 42rem) {
   :root { --page-gutter: 1rem; }
   .header-inner { min-height: 3.75rem; }
   .hero { padding-block: 1rem 1.5rem; }
-  .hero h1 { font-size: clamp(2.5rem, 10vw, 4rem); }
-  .hero-actions { margin-top: 1.25rem; }
+    .hero-actions { margin-top: 1.25rem; }
   .search-panel { padding: 0.875rem; }
   .search-control { gap: 0.5rem; padding-left: 0.6rem; }
   .search-submit { padding-inline: 0.6rem; }
@@ -538,7 +530,7 @@ dialog::backdrop { background: rgb(0 0 0 / 75%); }
 }
 
 .archive-intro { padding: clamp(2.25rem, 7vw, 5rem) 0 2rem; }
-.archive-intro h1 { font-size: clamp(2.7rem, 7vw, 4.8rem); line-height: 1; margin: .45rem 0 1rem; }
+.archive-intro h1 { margin: .45rem 0 1rem; }
 .archive-intro > p:last-child { max-width: 38rem; color: var(--muted); }
 .archive-entry { display: flex; justify-content: center; padding-bottom: 1.5rem; }
 .article-specialty { color: var(--muted); font-size: .82rem; }
@@ -757,3 +749,31 @@ audio[controls] {
 .site-menu nav a:hover, .site-menu nav summary:hover { color: var(--accent); text-decoration: none; }
 .site-menu :is(a,summary,button):focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
 @media (pointer: coarse) { .site-menu nav .am-nav-sub a { min-height: 44px; } }
+
+/* A common title scale for all publication pages, including long chapter titles. */
+:root { --page-title-size: clamp(2rem, 1.25rem + 3.5vw, 4rem); }
+html body[data-am-page] h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: var(--page-title-size);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -.045em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+/* Pages that receive their navigation during publication. */
+body[data-am-legacy] { max-width: none; margin: 0; padding: 0; }
+body[data-am-legacy] > :is(main, footer, header:not(.site-header)) {
+  width: min(var(--width), calc(100% - 2rem));
+  margin-inline: auto;
+}
+body[data-am-legacy] > :is(main, footer) { padding-bottom: 8rem; }
+body[data-am-legacy] > header:not(.site-header) { padding-block: 1.5rem; }
+body[data-am-legacy] > header:not(.site-header) > nav { display: none; }
+body[data-am-legacy] > main article { max-width: 52rem; }
+body.legacy-directory > main { max-width: 56.25rem; padding-top: 1.5rem; }
+.legacy-directory main h1 { margin-bottom: 1rem; }
+.legacy-directory main section { padding-block: 1.125rem; border-bottom: 1px solid var(--line); }
+.legacy-directory main audio { display: block; width: min(100%, 37.5rem); margin-block: .75rem; }
+.legacy-directory main li { margin-block: .75rem; }

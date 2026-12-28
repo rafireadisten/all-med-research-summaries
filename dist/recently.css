@@ -3,7 +3,7 @@
 .recent-main {padding-block:clamp(2rem,5vw,3.75rem) calc(10rem + env(safe-area-inset-bottom));}
 .recent-heading {max-width:48rem;margin-bottom:clamp(1.7rem,4vw,2.8rem);}
 .recent-eyebrow {font-size:.68rem;letter-spacing:.115em;font-weight:400;color:var(--muted);line-height:1.5;}
-.recent-heading h1 {font-size:clamp(2.55rem,6vw,4rem);font-weight:600;line-height:1.05;letter-spacing:-.055em;margin:.42rem 0 .65rem;}
+.recent-heading h1 { margin:.42rem 0 .65rem; }
 .recent-heading > p:not(.recent-eyebrow) {color:var(--muted);}
 .recent-meta {color:var(--muted);font-size:.76rem;line-height:1.5;overflow-wrap:anywhere;}
 .recent-heading .recent-meta {margin-top:.55rem;}
