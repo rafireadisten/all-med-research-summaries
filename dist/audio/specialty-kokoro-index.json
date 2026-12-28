@@ -358,5 +358,65 @@
       "review_date": "2026-12-28",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-28-pediatric-intensive-care": {
+    "file": "audio/departmental-2026-12-28-pediatric-intensive-care-kokoro-0dd12681ae70459f.mp3",
+    "date": "2026-12-28",
+    "type": "Departmental weekly",
+    "title": "Pediatric Intensive Care • 2026-12-28",
+    "department": "Pediatric Intensive Care",
+    "department_id": "pediatrics",
+    "source_sha256": "5bd0411f83b08239dc421e6730a804c13c1646f079c96c3cac144b7ba40f0b43",
+    "script_sha256": "3fda81544373ab88b625328ad55707fa2fbd56e510b2eca7e5337cf6dfd28274",
+    "audio_sha256": "0dd12681ae70459f86371001df2cb6e4dab39af846e2c256aa61cc8e7e35a2fe",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 940.13,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-28",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-28-pediatric-emergency-medicine": {
+    "file": "audio/departmental-2026-12-28-pediatric-emergency-medicine-kokoro-b989aa6d413d5c46.mp3",
+    "date": "2026-12-28",
+    "type": "Departmental weekly",
+    "title": "Pediatric Emergency Medicine • 2026-12-28",
+    "department": "Pediatric Emergency Medicine",
+    "department_id": "pediatrics",
+    "source_sha256": "2fe0d8d267b018a40ff42c9e6ae42323cb757e09cbf6256b5cac85ebf60ace2d",
+    "script_sha256": "6011262208187ca7e44df41cde2e9e0ae9d41fea2189421bbc715d783fc8f0da",
+    "audio_sha256": "b989aa6d413d5c46084a423653798fb8f7929d70af56828a8f8d50a0adeef1a1",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 908.69,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-28",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-28-pediatric-hospital-medicine": {
+    "file": "audio/departmental-2026-12-28-pediatric-hospital-medicine-kokoro-101ca6d6c2802ca4.mp3",
+    "date": "2026-12-28",
+    "type": "Departmental weekly",
+    "title": "Pediatric Hospital Medicine • 2026-12-28",
+    "department": "Pediatric Hospital Medicine",
+    "department_id": "pediatrics",
+    "source_sha256": "4b7d75b2339b2191ba9bd09b6e4c666aaea1b665ae34778b7cb1fd3d93c4774d",
+    "script_sha256": "d41c820648d38dabc1b3997d10da15bb4629fd9fb4eec86bb832d8dcb6bda8b6",
+    "audio_sha256": "101ca6d6c2802ca42a973e30fb3b1e7b3c7dea8649cbe404076d19a2c0b7896d",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 849.0,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-28",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
