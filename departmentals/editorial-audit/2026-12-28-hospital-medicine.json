@@ -1,0 +1,71 @@
+{
+  "id": "departmental-2026-12-28-hospital-medicine",
+  "chair": "CHAIR-hospital-medicine (bounded specialist and supervising CMO)",
+  "reviewer": "AI supervising agent acting in chair role",
+  "human_review": false,
+  "edition_date": "2026-12-28",
+  "verification_date": "2026-12-28",
+  "status": "approved",
+  "last_successful_stage": "draft and exact standalone narration saved and equality verified",
+  "studies": [
+    {
+      "doi": "10.1016/S0140-6736(26)02249-X",
+      "pmid": "43198583",
+      "registry": "NCT02735707",
+      "verification": "V1",
+      "decision": "unique as archive item; same June investigator report disclosed, not independent replication"
+    },
+    {
+      "doi": "10.1016/j.accpm.2026.102022",
+      "pmid": "43172439",
+      "registry": "ChiCTR2500102616",
+      "verification": "V1",
+      "decision": "unique; reported registry direct record and SAP unverified"
+    },
+    {
+      "doi": "10.1161/JAHA.126.051900",
+      "pmid": "42998307",
+      "registry": "DRKS00032959",
+      "verification": "V1",
+      "decision": "unique; substitute for Suo; original publisher and registry, first online Nov 7"
+    }
+  ],
+  "dedup": {
+    "scope": [
+      "dist/briefs",
+      "dist/in-depth",
+      "dist/monthly",
+      "dist/nejm-retrospective",
+      "account-research",
+      "audio_engine/recovered_sources",
+      "departmentals",
+      "retrospective-research"
+    ],
+    "method": "all 343 unique UTF-8 archive blobs read/identifier-indexed, case-insensitive Git grep DOI/PMID/registry and title aliases; checked other five actual same-day originals. Known June REMAP-CAP trial-team communication is same trial, not new cohort. Registry as reported for Wang.",
+    "result": "Suo duplicate PMID43182096 in Daily 2026-12-25 excluded and replaced; retained articles no exact identifier or title/alias hit."
+  },
+  "word_count": 1745,
+  "files": {
+    "departmental-2026-12-28-hospital-medicine.txt": "5873b7b028d99c3ae10f0975aa3e9134ad6f70f442b56a77a5ca469370508f56",
+    "departmental-2026-12-28-hospital-medicine-narration.txt": "f540ea5c22dd3645b4fd470d9444381f640d5323cc1dfb4b11439d342062ee20"
+  },
+  "script_exact_match": true,
+  "audio": "Kokoro eligible only after index/files validation",
+  "publication": "approved, pending actual commit/deploy",
+  "remaining": "No claims of full supplements, independent clinician review, or clinical protocol change; clinical study limitations retained.",
+  "archive_head": "034503faf98e8962d7db9a8fba8052375b0ef4d7",
+  "archive_paths": 435,
+  "unique_text_blobs": 343,
+  "unread_blobs": 0,
+  "original_file_hashes": {
+    "departmental-2026-12-28-hospital-medicine.txt": "dcc200f36decf4bac539dcd11434f8ae43b541d1805a60a24f618f3956ddc6eb",
+    "departmental-2026-12-28-hospital-medicine-narration.txt": "90e80a3a0c29e24a7e00a23eee7f2440dabfd474e5b2059ad1a00a0663265e83"
+  },
+  "excluded": [
+    {
+      "doi": "10.1177/00031348261507574",
+      "pmid": "43182096",
+      "reason": "already reviewed in Daily 2026-12-25"
+    }
+  ]
+}
