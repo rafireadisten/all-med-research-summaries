@@ -246,7 +246,7 @@ for(const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true})){
 // Shared navigation for standard legacy pages, leaving their content and player scripts intact.
 const amCategories = ["HOME","TODAY","RECENTLY","LISTEN","READ","ABOUT"];
 const amPaths = ["index.html","today.html","recently.html","listen.html","read.html","about.html"];
-const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["Narrator Playlists","narrator-playlists.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["In-Depth Reviews","in-depth/index.html"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Change Log","navigation-test/changelog.html"],["Join","join.html"]]};
+const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["Narrator Playlists","narrator-playlists.html"],["Specialty Calendar","specialty-weekly.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["In-Depth Reviews","in-depth/index.html"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Change Log","navigation-test/changelog.html"],["Join","join.html"]]};
 function installNavigation(dir) {
  for (const entry of readdirSync(dir,{withFileTypes:true})) {
   const file=path.join(dir,entry.name);
@@ -283,7 +283,7 @@ const specialtyVersion = createHash("sha256").update(readFileSync(path.join(rele
 writeFileSync(specialtyPage,readFileSync(specialtyPage,"utf8").replace(/(specialty-weekly\.(?:js|css))(?:\?[^"]*)?"/g, "$1?v="+specialtyVersion+'"'));
 for(const p of ["index.html","listen.html","read.html","recently.html","site-map.html","specialty-weekly.html"]) {
  const html=readFileSync(path.join(releaseDir,p),"utf8");
- for(const target of ["specialty-weekly.html","specialty-weekly.html?mode=read"]) if(!html.includes('href="./'+target+'"')) throw new Error("Missing shared specialty navigation on "+p+": "+target);
+ for(const target of ["specialty-weekly.html","specialty-weekly.html?mode=read","narrator-playlists.html","all-specialties-playlist.html"]) if(!html.includes('href="./'+target+'"')) throw new Error("Missing shared specialty navigation on "+p+": "+target);
 }
 
 
