@@ -1,0 +1,73 @@
+{
+  "edition": "departmental-2026-12-28-pediatric-emergency-medicine",
+  "date_eastern": "2026-12-28",
+  "chair": "CHAIR-pediatric-emergency-medicine (bounded specialty chair and supervising CMO)",
+  "gate": "PASS",
+  "scope": "Current main 6b31d1b0d0b9df2b5fd891d6aa3938ce2622c9e2: 444 text paths, 352 distinct readable blobs, zero unread; exact DOI, PMID, title and NCT04902391/NCT04292379/PMC12690423 aliases, same-day originals and adult/pediatric hospital draft, index and registry; no primary repeat.",
+  "retained": [
+    {
+      "doi": "10.1016/j.jaac.2026.11.015",
+      "pmid": "43148914",
+      "registry": "NCT04902391",
+      "verification": "V1",
+      "decision": "unique in audited current archive and same-day drafts; V1; cohort limitations disclosed"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.11.039",
+      "pmid": "43131736",
+      "registry": "PECARN Registry 2012\u20132021 (observational, no interventional registration)",
+      "verification": "V1",
+      "decision": "unique in audited current archive and same-day drafts; V1; cohort limitations disclosed"
+    },
+    {
+      "doi": "10.1542/hpeds.2026-009606",
+      "pmid": "not retrieved from exact DOI/title searches",
+      "registry": "not applicable observational",
+      "verification": "V1",
+      "decision": "unique in audited current archive and same-day drafts; V1; cohort limitations disclosed"
+    }
+  ],
+  "words": 2050,
+  "whole_text": "3 distinct research reports, exact narration block match; pending release validation",
+  "prior_final_check": {
+    "main_head_scanned": "3fd0f047f68289b068372666f76a1a098599ffc4",
+    "actual_source_paths_checked": [
+      "dist/briefs/2026-12-23.txt",
+      "dist/briefs/2026-12-24.txt",
+      "dist/briefs/2026-12-25.txt",
+      "dist/briefs/2026-12-26.txt",
+      "dist/briefs/2026-12-27.txt",
+      "dist/briefs/2026-12-28.txt",
+      "dist/briefs/departmental-2026-12-06-general-medicine.md",
+      "dist/briefs/departmental-2026-12-07-hospital-medicine.md",
+      "dist/briefs/departmental-2026-12-14-hospital-medicine.txt",
+      "dist/briefs/departmental-2026-12-27-outpatient-pediatrics.txt",
+      "dist/in-depth/2026-12-09.txt",
+      "dist/briefs/monthly-2026-12.txt"
+    ],
+    "exact_identifier_matches": [],
+    "title_check_scope": "six specialty/monthly/In-Depth paths plus prior per-study GitHub code search; latest six daily paths checked for DOI/PMID/registry only",
+    "final_main_policy_and_index_readback": "exact onlyDates registry present; no current-day entry or audio index for this track; Dec 27 outpatient already indexed; Dec 26 nephrology/urology already indexed with Kokoro files",
+    "whole_text": "embedded and standalone narration bytes match; one marker pair; recorded SHA-256 verified; three distinct retained DOI identities per draft",
+    "scope_gap": "local GitHub clone failed DNS; expanded connector scan exceeded per-call limit; bounded retry verified twelve selected primary files, not all underlying archive text and unindexed drafts",
+    "publication": "HOLD, Library saved; no GitHub release or synthesis",
+    "audio": "script word count below renderer target minimum 1500; written approval independent of audio"
+  },
+  "prior_files": {
+    "departmental-2026-12-28-pediatric-emergency-medicine.txt": "93636cf60150834da42c76909b122352db1bf0a3c53a9c4c1e02217607ec1b6a",
+    "departmental-2026-12-28-pediatric-emergency-medicine-narration.txt": "a03e282997f8dcd2c0ead806acfda7a85f22af0a4294a8c394b785a0b5d29adf"
+  },
+  "files": {
+    "departmental-2026-12-28-pediatric-emergency-medicine.txt": "2fe0d8d267b018a40ff42c9e6ae42323cb757e09cbf6256b5cac85ebf60ace2d",
+    "departmental-2026-12-28-pediatric-emergency-medicine-narration.txt": "6011262208187ca7e44df41cde2e9e0ae9d41fea2189421bbc715d783fc8f0da"
+  },
+  "final_check": {
+    "main_head_scanned": "6b31d1b0d0b9df2b5fd891d6aa3938ce2622c9e2",
+    "all_text_paths": 444,
+    "distinct_text_blobs": 352,
+    "unread": 0,
+    "primary_matches": [],
+    "final_gate": "approved V1; no human review",
+    "audio": "Kokoro eligible after exact validator"
+  }
+}

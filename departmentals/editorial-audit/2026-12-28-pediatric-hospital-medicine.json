@@ -1,0 +1,82 @@
+{
+  "edition": "departmental-2026-12-28-pediatric-hospital-medicine",
+  "date_eastern": "2026-12-28",
+  "chair": "CHAIR-pediatric-hospital-medicine (bounded specialty chair and supervising CMO)",
+  "gate": "PASS",
+  "scope": "Current main 542f02c759e9afb5ab8f35e7e2f4da978be501d3: 444 text paths, 352 distinct readable blobs, zero unread; exact DOI, PMID, title aliases, current same-day originals and adult releases, index and approved registry; no primary repeat. Original Harris excluded.",
+  "retained": [
+    {
+      "doi": "10.1542/peds.2026-075956",
+      "decision": "unique in audited current archive and same-day drafts; V1",
+      "verification": "V1",
+      "pmid": "42833656",
+      "registry": "not reported/not applicable observational study"
+    },
+    {
+      "doi": "10.1542/hpeds.2026-009881",
+      "decision": "unique in audited current archive and same-day drafts; V1",
+      "verification": "V1",
+      "pmid": "43181378",
+      "registry": "not reported/not applicable observational study"
+    },
+    {
+      "doi": "10.1542/hpeds.2025-009173",
+      "decision": "unique in audited current archive and same-day drafts; V1",
+      "verification": "V1",
+      "pmid": "43181381",
+      "registry": "not reported/not applicable observational study"
+    }
+  ],
+  "excluded": [
+    {
+      "doi": "10.1002/jhm.70551",
+      "pmid": "43122341",
+      "match": "audio_engine/approved.json; Library all-chapters.txt",
+      "decision": "excluded"
+    }
+  ],
+  "words": 1850,
+  "whole_text": "3 distinct observational cohorts; matching embedded speech and standalone script; final release pending CMO",
+  "prior_final_check": {
+    "main_head_scanned": "3fd0f047f68289b068372666f76a1a098599ffc4",
+    "actual_source_paths_checked": [
+      "dist/briefs/2026-12-23.txt",
+      "dist/briefs/2026-12-24.txt",
+      "dist/briefs/2026-12-25.txt",
+      "dist/briefs/2026-12-26.txt",
+      "dist/briefs/2026-12-27.txt",
+      "dist/briefs/2026-12-28.txt",
+      "dist/briefs/departmental-2026-12-06-general-medicine.md",
+      "dist/briefs/departmental-2026-12-07-hospital-medicine.md",
+      "dist/briefs/departmental-2026-12-14-hospital-medicine.txt",
+      "dist/briefs/departmental-2026-12-27-outpatient-pediatrics.txt",
+      "dist/in-depth/2026-12-09.txt",
+      "dist/briefs/monthly-2026-12.txt"
+    ],
+    "exact_identifier_matches": [],
+    "title_check_scope": "six specialty/monthly/In-Depth paths plus prior per-study GitHub code search; latest six daily paths checked for DOI/PMID/registry only",
+    "final_main_policy_and_index_readback": "exact onlyDates registry present; no current-day entry or audio index for this track; Dec 27 outpatient already indexed; Dec 26 nephrology/urology already indexed with Kokoro files",
+    "whole_text": "embedded and standalone narration bytes match; one marker pair; recorded SHA-256 verified; three distinct retained DOI identities per draft",
+    "scope_gap": "local GitHub clone failed DNS; expanded connector scan exceeded per-call limit; bounded retry verified twelve selected primary files, not all underlying archive text and unindexed drafts",
+    "publication": "HOLD, Library saved; no GitHub release or synthesis",
+    "audio": "script word count below renderer target minimum 1500; written approval independent of audio"
+  },
+  "prior_files": {
+    "departmental-2026-12-28-pediatric-hospital-medicine.txt": "04c6f5e911c659b2cf8a54163b1f57edd092e48213144b412d36ade1eeafe23f",
+    "departmental-2026-12-28-pediatric-hospital-medicine-narration.txt": "abb79b6a3995b8279e7eeb4e911980588e1a6255dc45c6a409cf909ded288347"
+  },
+  "files": {
+    "departmental-2026-12-28-pediatric-hospital-medicine.txt": "4b7d75b2339b2191ba9bd09b6e4c666aaea1b665ae34778b7cb1fd3d93c4774d",
+    "departmental-2026-12-28-pediatric-hospital-medicine-narration.txt": "d41c820648d38dabc1b3997d10da15bb4629fd9fb4eec86bb832d8dcb6bda8b6"
+  },
+  "final_pmid_check": "CMO reported new PMID identities clean; root must finalize release check and footer",
+  "final_check": {
+    "main_head_scanned": "542f02c759e9afb5ab8f35e7e2f4da978be501d3",
+    "all_text_paths": 444,
+    "distinct_text_blobs": 352,
+    "unread": 0,
+    "primary_matches": [],
+    "final_gate": "approved V1; no human review",
+    "audio": "Kokoro eligible after exact validator"
+  }
+}

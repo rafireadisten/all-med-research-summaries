@@ -1,3 +1,7 @@
+## 2026-12-28 — Pediatric Hospital Medicine, Pediatric Emergency Medicine, Pediatric Intensive Care Specialty Weeklies
+
+December 28 specialty written reviews and matching narration TXT passed article-level source and archive-identity checks. V1 AI source review, no independent clinician review. Kokoro eligibility validated; recordings tracked separately.
+
 ## 2026-12-28 — Hospital Medicine, Gynecology and Breast Medicine and Surgery Specialty Weeklies
 
 Three adult December 28 Departmentals released as V1 AI-source-checked written reviews and matching downloadable narration TXT. Removed the repeat nursing delirium study and withheld MIRA2 pending its publisher correction scope; substituted verified distinct research. Clinical limitations and no independent clinician review disclosed. Kokoro eligibility validated; recordings tracked separately.

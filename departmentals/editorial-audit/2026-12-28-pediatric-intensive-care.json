@@ -1,0 +1,76 @@
+{
+  "edition": "departmental-2026-12-28-pediatric-intensive-care",
+  "date_eastern": "2026-12-28",
+  "chair": "CHAIR-pediatric-intensive-care (bounded specialty chair and supervising CMO)",
+  "gate": "PASS",
+  "scope": "Current main 6b31d1b0d0b9df2b5fd891d6aa3938ce2622c9e2: 444 text paths, 352 distinct readable blobs, zero unread; exact DOI, PMID, title, NCT04961697, ACTRN12621000247875, primary/related PMC and SAP aliases; actual same-day originals and all five revised editions, index and approved registry; no primary repeat.",
+  "retained": [
+    {
+      "doi": "10.1001/jamapediatrics.2026.5724",
+      "pmid": "primary PMID not retrieved",
+      "registry": "ACTRN12621000247875",
+      "protocol": "PMC11878590",
+      "sap": "PMID42338631/PMC13284511",
+      "decision": "unique in audited current archive and same-day drafts; V1; cohort limitations disclosed",
+      "verification": "V1"
+    },
+    {
+      "doi": "10.1097/PCC.0000000000004059",
+      "pmid": "42831730",
+      "pmcid": "PMC13823180",
+      "registry": "NCT04961697",
+      "decision": "unique in audited current archive and same-day drafts; V1; cohort limitations disclosed",
+      "verification": "V1"
+    },
+    {
+      "doi": "10.1097/PCC.0000000000004056",
+      "pmid": "42975426",
+      "registry": "ANZPIC 2014\u20132021 observational extubation cohort",
+      "decision": "unique in audited current archive and same-day drafts; V1; cohort limitations disclosed",
+      "verification": "V1"
+    }
+  ],
+  "words": 2087,
+  "whole_text": "3 distinct study identities; speech block exactly matches standalone; HOLD awaiting CMO release",
+  "prior_final_check": {
+    "main_head_scanned": "3fd0f047f68289b068372666f76a1a098599ffc4",
+    "actual_source_paths_checked": [
+      "dist/briefs/2026-12-23.txt",
+      "dist/briefs/2026-12-24.txt",
+      "dist/briefs/2026-12-25.txt",
+      "dist/briefs/2026-12-26.txt",
+      "dist/briefs/2026-12-27.txt",
+      "dist/briefs/2026-12-28.txt",
+      "dist/briefs/departmental-2026-12-06-general-medicine.md",
+      "dist/briefs/departmental-2026-12-07-hospital-medicine.md",
+      "dist/briefs/departmental-2026-12-14-hospital-medicine.txt",
+      "dist/briefs/departmental-2026-12-27-outpatient-pediatrics.txt",
+      "dist/in-depth/2026-12-09.txt",
+      "dist/briefs/monthly-2026-12.txt"
+    ],
+    "exact_identifier_matches": [],
+    "title_check_scope": "six specialty/monthly/In-Depth paths plus prior per-study GitHub code search; latest six daily paths checked for DOI/PMID/registry only",
+    "final_main_policy_and_index_readback": "exact onlyDates registry present; no current-day entry or audio index for this track; Dec 27 outpatient already indexed; Dec 26 nephrology/urology already indexed with Kokoro files",
+    "whole_text": "embedded and standalone narration bytes match; one marker pair; recorded SHA-256 verified; three distinct retained DOI identities per draft",
+    "scope_gap": "local GitHub clone failed DNS; expanded connector scan exceeded per-call limit; bounded retry verified twelve selected primary files, not all underlying archive text and unindexed drafts",
+    "publication": "HOLD, Library saved; no GitHub release or synthesis",
+    "audio": "script word count below renderer target minimum 1500; written approval independent of audio"
+  },
+  "prior_files": {
+    "departmental-2026-12-28-pediatric-intensive-care.txt": "9167f751d82ea4ca87e855b783f14b2457c91223f5e55fa259c842312772c25b",
+    "departmental-2026-12-28-pediatric-intensive-care-narration.txt": "5f09b5aff54c7710a57e89569c4c796b2801080f877596038274c1898efce203"
+  },
+  "files": {
+    "departmental-2026-12-28-pediatric-intensive-care.txt": "5bd0411f83b08239dc421e6730a804c13c1646f079c96c3cac144b7ba40f0b43",
+    "departmental-2026-12-28-pediatric-intensive-care-narration.txt": "3fda81544373ab88b625328ad55707fa2fbd56e510b2eca7e5337cf6dfd28274"
+  },
+  "final_check": {
+    "main_head_scanned": "6b31d1b0d0b9df2b5fd891d6aa3938ce2622c9e2",
+    "all_text_paths": 444,
+    "distinct_text_blobs": 352,
+    "unread": 0,
+    "primary_matches": [],
+    "final_gate": "approved V1; no human review",
+    "audio": "Kokoro eligible after exact validator"
+  }
+}
