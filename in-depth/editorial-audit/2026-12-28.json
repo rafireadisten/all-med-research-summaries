@@ -1,0 +1,123 @@
+{
+  "edition": "in-depth-2026-12-28",
+  "checked_at_eastern": "2026-12-28T05:24:25.300298-05:00",
+  "archive_head": "47b451b3ce45fd38464de1123b8f829252fbe419",
+  "archive_scope": [
+    "dist/briefs",
+    "dist/in-depth",
+    "dist/monthly",
+    "dist/nejm-retrospective",
+    "account-research",
+    "audio_engine/recovered_sources",
+    "departmentals",
+    "retrospective-research"
+  ],
+  "textual_paths_count": 433,
+  "unique_text_blobs": 341,
+  "unread_blobs": [],
+  "method": "Sequential article-level direct git grep after writing each of four summaries; exact DOI, PMID, reported trial registry IDs and title/author phrases; full draft and immediate final current main rescan after narration. Cached identifier inventory scanned all 433 textual paths, 341 unique blobs; no unread; only match originating Daily Brief. Prior private or concurrent unindexed drafts not exhaustively accessible. Cohort relationships assessed from accessible publications/registrations; no patient-level overlap claim. The H1 private inventory is not a full archive and no matching reported draft identified in known queue.",
+  "study_dispositions": [
+    {
+      "first_author": "Khurana",
+      "year": 2026,
+      "title": "Efficacy and Predictors of Response to a Low-FODMAP Diet in Patients With Overlap of Functional Dyspepsia and Irritable Bowel Syndrome",
+      "doi": "10.1111/apt.71100",
+      "pmid": "43053466",
+      "trial": "CTRI/2025/04/084483",
+      "first_online": "2026-11-18",
+      "source_scope": "original indexed and Wiley abstract and publication metadata; registry ID reported by authors",
+      "disposition": "intentional same-day Daily Brief synthesis",
+      "matched": [
+        "dist/briefs/2026-12-28.txt"
+      ],
+      "decision": "Exactly one anchor, attributed to approved Daily; distinct analysis and comparison not credited as new primary study."
+    },
+    {
+      "first_author": "Shiha",
+      "year": 2026,
+      "title": "Low Fermentable Oligosaccharides, Disaccharides, Monosaccharides, and Polyols Diet vs Traditional Dietary Advice in Postprandial Functional Dyspepsia",
+      "doi": "10.1016/j.cgh.2026.06.006",
+      "pmid": "42297316",
+      "trial": "NCT05810168",
+      "first_online": "2026-06-16",
+      "source_scope": "original indexed abstract and publisher indexed citation; registry ID reported by authors",
+      "disposition": "distinct historical comparator",
+      "matched": [],
+      "decision": "Different registration and population; 63% had coexistent IBS; different outcome from anchor; no pooled comparison."
+    },
+    {
+      "first_author": "Goyal",
+      "year": 2022,
+      "title": "Low fermentable oligosaccharides, disaccharides, monosaccharides, and polyols diet versus traditional dietary advice for functional dyspepsia",
+      "doi": "10.1111/jgh.15694",
+      "pmid": "34555865",
+      "trial": "CTRI/2019/06/019852",
+      "first_online": "2021-10-05",
+      "source_scope": "original indexed abstract plus BSG 2022 trial interpretation",
+      "disposition": "distinct historical comparator",
+      "matched": [],
+      "decision": "Different registration and population; author overlap with Khurana; no patient-level overlap inferred and no pooling."
+    },
+    {
+      "first_author": "Rej",
+      "year": 2022,
+      "title": "Efficacy and Acceptability of Dietary Therapies in Non-Constipated Irritable Bowel Syndrome",
+      "doi": "10.1016/j.cgh.2022.02.045",
+      "pmid": "35240330",
+      "trial": "NCT04072991",
+      "first_online": "2022-02-28",
+      "source_scope": "original indexed abstract; registry ID reported by authors",
+      "disposition": "distinct historical comparator",
+      "matched": [],
+      "decision": "Distinct registry and IBS focus; some authors shared with Shiha, patient overlap not verified."
+    }
+  ],
+  "guideline_context": [
+    {
+      "issuer": "ACG",
+      "year": 2021,
+      "pmid": "33315591",
+      "scope": "IBS recommendation abstract"
+    },
+    {
+      "issuer": "AGA",
+      "year": 2022,
+      "pmid": "35337654",
+      "scope": "published expert best practice advice statements 1–3, 7"
+    },
+    {
+      "issuer": "BSG",
+      "year": 2022,
+      "doi": "10.1136/gutjnl-2022-327737",
+      "scope": "accessible issuing guideline diet and first-line treatment sections"
+    },
+    {
+      "issuer": "ACG/CAG",
+      "year": 2017,
+      "pmid": "28631728",
+      "scope": "published dyspepsia recommendation abstract"
+    }
+  ],
+  "text_checkpoint": {
+    "status": "PASS",
+    "whole_draft_match": [
+      "dist/briefs/2026-12-28.txt"
+    ],
+    "final_match": [
+      "dist/briefs/2026-12-28.txt"
+    ],
+    "within_chapter": "Four distinct study identities; cross-program anchor separately attributed. Repeated bibliographic references not new studies; no pooled effect across noncommensurable endpoints.",
+    "narration": "1634 spoken words; same sample sizes, comparisons, horizons, meaningful rounded outcomes, limitations, adverse-event uncertainty; single reference notice and approval after spoken markers. Actual approved Kokoro planner found single dated candidate in isolated stage.",
+    "graphics": "Two original accessible SVGs (chart: single commensurable trial; conceptual figure); comparison table with 4 studies, headings and captions; links and unique IDs checked.",
+    "limitations": "V1 AI source check; no independent clinician review, full trial protocols, supplementary harms, raw data or registry record access. No clinical guidance individualized, no equivalence, no indefinite restriction or safety guarantee."
+  },
+  "reviewer_type": "AI source reviewer",
+  "verification": "V1",
+  "publication_approval": "AUTO-APPROVED",
+  "gate": "PASS",
+  "sha256": {
+    "dist/in-depth/2026-12-28.html": "7fac98ba6d5ea76ef82c1215dc968b61a4bb2d7dea5c80b9700651a0734abcb8",
+    "dist/in-depth/2026-12-28-narration.txt": "85fdc038cfe782cf6d3f05bdfe96023755b4aef0b0d19aa4c2629afc36b579d0",
+    "dist/in-depth/index.html": "2406a20ca82a2412e20bb4542b4d337ec065b53b2d9a57b66575a3eecf844ddb"
+  }
+}
