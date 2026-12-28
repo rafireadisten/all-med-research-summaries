@@ -46,5 +46,21 @@
       "review_date": "2026-12-27",
       "reviewer": "See narration script"
     }
+  },
+  "in-depth-2026-12-28": {
+    "file": "audio/in-depth-2026-12-28-0b64b4d31dda8c90.mp3",
+    "date": "2026-12-28",
+    "type": "In-Depth",
+    "title": "Low-FODMAP diets for overlapping dyspepsia and IBS: selecting patients and avoiding indefinite restriction",
+    "source_sha256": "85fdc038cfe782cf6d3f05bdfe96023755b4aef0b0d19aa4c2629afc36b579d0",
+    "audio_sha256": "0b64b4d31dda8c90141b178a92ca90ddd2cbe2cd6e93287bfdbc5daf6ff14dce",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-28",
+      "reviewer": "See narration script"
+    }
   }
 }
