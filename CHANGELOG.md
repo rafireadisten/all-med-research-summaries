@@ -1,3 +1,7 @@
+## 2026-12-28 — Hospital Medicine, Gynecology and Breast Medicine and Surgery Specialty Weeklies
+
+Three adult December 28 Departmentals released as V1 AI-source-checked written reviews and matching downloadable narration TXT. Removed the repeat nursing delirium study and withheld MIRA2 pending its publisher correction scope; substituted verified distinct research. Clinical limitations and no independent clinician review disclosed. Kokoro eligibility validated; recordings tracked separately.
+
 ## 2026-12-27 — Inaugural pediatric and dental registry
 
 Owner-approved exact-date exceptions register one outpatient pediatrics edition on Dec 27, three independent acute pediatric editions on Dec 28, and four distinct dentistry/OMFS editions on Dec 30. Existing recurring calendar and January 1 transition remain unchanged. Published General Outpatient Pediatrics after study-level duplicate checks, V1 AI source verification, and matching narration TXT; no independent clinician review.

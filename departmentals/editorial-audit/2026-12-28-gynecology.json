@@ -1,0 +1,90 @@
+{
+  "id": "departmental-2026-12-28-gynecology",
+  "chair": "CHAIR-gynecology (bounded specialty chair and supervising CMO)",
+  "reviewer": "AI supervising agent acting in chair role",
+  "human_review": false,
+  "edition_date": "2026-12-28",
+  "verification_date": "2026-12-28",
+  "status": "approved",
+  "last_successful_stage": "source-checked substitution and identical narration sidecar",
+  "studies": [
+    {
+      "doi": "10.1111/1471-0528.70385",
+      "pmid": "43052059",
+      "registry": "NCT07319520",
+      "org_study_id": "DW4902-201",
+      "aliases": [
+        "DW4902",
+        "TU2670",
+        "merigolix"
+      ],
+      "verification": "V1",
+      "influence_score": 6.6,
+      "influence_components": [
+        7.1,
+        7.1,
+        5.7,
+        5.9
+      ],
+      "influence_mode": "clinical-only",
+      "decision": "new early-phase eligible study, author-name-only correction confirmed; not established clinical therapy. Registry first posted after completion, no other prospective registry verified."
+    },
+    {
+      "doi": "10.1016/j.ajog.2026.12.004",
+      "pmid": "43186786",
+      "registry": "NTR 6978 (parent)",
+      "related_parent": "37581670",
+      "verification": "V1",
+      "decision": "five-year SAM extension; no separate randomization; no matching parent or extension in checked archive",
+      "influence_score": 7.4,
+      "influence_components": [
+        6.9,
+        8.3,
+        7.1,
+        7.2
+      ],
+      "influence_mode": "clinical-only"
+    },
+    {
+      "doi": "10.1016/j.jogc.2026.103583",
+      "pmid": "43119246",
+      "registry": "NCT02965313",
+      "verification": "V1",
+      "decision": "early report; durability pending",
+      "influence_score": 5.4,
+      "influence_components": [
+        6.0,
+        6.3,
+        3.8,
+        4.4
+      ],
+      "influence_mode": "clinical-only"
+    }
+  ],
+  "dedup": {
+    "scope": "Root cross-checked 435 readable main text paths, 343 unique blobs, and same-day identities using submitted article DOI/PMID/registry/title and related SAM cohort",
+    "result": "Root confirmed zero candidate or parent matches including modern and legacy registry aliases across audited archive and distinct same-day drafts; original excluded MIRA2 is not counted."
+  },
+  "word_count": 1558,
+  "files": {
+    "departmental-2026-12-28-gynecology.txt": "1231eb16bddf3feabde353823415f4e778ca7850aaf5abfb53095e74bae59eb4",
+    "departmental-2026-12-28-gynecology-narration.txt": "c588f6719c05c308d492b704c38bef02608eb965d40dd95f5fa272e18f088551"
+  },
+  "script_exact_match": true,
+  "audio": "Kokoro eligible after exact validator",
+  "publication": "editorially approved; deploy checked separately",
+  "remaining": "No independent clinician review; source access and study limitations explicitly retained. MIRA2 held separately.",
+  "excluded_studies": [
+    {
+      "doi": "10.1016/S0140-6736(26)01536-9",
+      "pmid": "42906565",
+      "registry": "NL-OMON54839 (legacy NL7817)",
+      "decision": "Excluded; Lancet erratum PMID 43205410 / DOI 10.1016/S0140-6736(26)02588-2 scope not verified. Original private HOLD artifact retained."
+    }
+  ],
+  "archive_head": "50f82360e0b453bd4fe78e23f66de47853fb052b",
+  "original_file_hashes": {
+    "departmental-2026-12-28-gynecology.txt": "4b3d3df1a71651a7156b5b4cac1529d1f17aff4674ae9232008154192ed430ae",
+    "departmental-2026-12-28-gynecology-narration.txt": "10c9ff24472b6eb57d513c8eb1a384558e4c854f4b557e0d5d9d1fadfa77aae8"
+  }
+}

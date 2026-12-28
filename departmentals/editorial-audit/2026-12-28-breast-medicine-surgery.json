@@ -1,0 +1,95 @@
+{
+  "id": "departmental-2026-12-28-breast-medicine-surgery",
+  "chair": "CHAIR-breast-medicine-surgery (bounded specialty chair and supervising CMO)",
+  "reviewer": "AI supervising agent acting in chair role",
+  "human_review": false,
+  "edition_date": "2026-12-28",
+  "verification_date": "2026-12-28",
+  "status": "approved",
+  "last_successful_stage": "three source reviews reconciled; written and narration parity verified",
+  "studies": [
+    {
+      "doi": "10.1016/S0140-6736(26)02283-X",
+      "pmid": "43198585",
+      "registry": "NCT04731025",
+      "verification": "V1",
+      "decision": "retain; blinded randomized superiority, per-breast endpoint and adjusted analysis",
+      "source_access": "PubMed abstract, Lancet article sections, registry-hosted SAP",
+      "influence": 8.6,
+      "clinical_inputs": [
+        9,
+        9,
+        7.5,
+        8.5
+      ]
+    },
+    {
+      "doi": "10.1200/JCO-26-02543",
+      "pmid": "43164535",
+      "registry": "jRCTs031190129",
+      "verification": "V1",
+      "decision": "retain as experimental benchmark research, not comparable with or equivalent to surgery; initial systemic treatment death added",
+      "protocol": "JCOG1806",
+      "source_access": "publisher full text + Japanese registry + guideline",
+      "influence": 7.2,
+      "clinical_inputs": [
+        6.5,
+        9,
+        5.5,
+        7.5
+      ]
+    },
+    {
+      "doi": "10.3822/ijtmb.v19i4.1453",
+      "pmid": "43180698",
+      "registry": "NCT04233385",
+      "verification": "V1",
+      "decision": "retain; distinct 2018 21-participant pilot, 12-month SPADI uncertain; isolated secondary findings nominal",
+      "source_access": "PMC full text; direct registry challenge; identifier confirmed in publisher source",
+      "influence": 6.8,
+      "clinical_inputs": [
+        7,
+        7.5,
+        6.5,
+        5
+      ]
+    }
+  ],
+  "dedup": {
+    "scope": "438 current-main text paths, 346 readable distinct blobs, zero unread. Case-insensitive exact DOI/PMID/registry/title alias and same-day original cross-study checks, including final gynecology revision; prior Dolata pilot not counted.",
+    "queries": [
+      "43198585",
+      "10.1016/S0140-6736(26)02283-X",
+      "NCT04731025",
+      "BREAST-AB",
+      "Local antibiotic irrigation versus saline",
+      "43164535",
+      "10.1200/JCO-26-02543",
+      "JCOG1806",
+      "AMATERAS-BC",
+      "Omission of Surgery in Early Human Epidermal Growth Factor Receptor",
+      "43180698",
+      "10.3822/ijtmb.v19i4.1453",
+      "NCT04233385",
+      "Myofascial Massage and Light Touch",
+      "jRCTs031190129"
+    ],
+    "result": "No retained identity matches; jRCTs031190129 checked; all three distinct retained studies",
+    "within_draft": "different DOI and PMID; no repeat study; related prior versions disclosed when located"
+  },
+  "word_count": 1666,
+  "files": {
+    "departmental-2026-12-28-breast-medicine-surgery.txt": "131da412839889e9a9402c7f15ed111b4823abeb186ca41a9de5d660e0ad4d79",
+    "departmental-2026-12-28-breast-medicine-surgery-narration.txt": "2de1f353734a85bcb973e644bcdfef3509fec14a68c595ca3fac5256fd132f35"
+  },
+  "script_exact_match": true,
+  "audio": "Kokoro eligible after exact validator",
+  "publication": "editorially approved; deploy checked separately",
+  "remaining": "No independent clinician review; Hemmingsen and Dolata live registry pages unavailable, official SAP and primary article identifier checked. Limitations retained.",
+  "correction_notice_check": "No correction, retraction or expression of concern surfaced in targeted exact DOI/title searches and accessible records 2026-12-28",
+  "archive_head": "50f82360e0b453bd4fe78e23f66de47853fb052b",
+  "original_file_hashes": {
+    "departmental-2026-12-28-breast-medicine-surgery.txt": "be0b795c15250133fac8704bc4e4160a50c6c8dc10e167e240b09679c8be4661",
+    "departmental-2026-12-28-breast-medicine-surgery-narration.txt": "31f070c618345a04968b8bbe62fb9dc507fb0451fe1b85ce2e0f449cee8640bd"
+  }
+}
