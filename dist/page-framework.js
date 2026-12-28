@@ -33,10 +33,12 @@
     const title=(!currentTitle||dynamic)?candidates.find(h=>h.textContent.trim()&&!/^all medicine$/i.test(h.textContent.trim())&&!h.closest("dialog,[hidden]")):null;
     let description=(!currentDescription||dynamic)?content?.querySelector("[data-page-description],.ser-intro"):null;
     if(home&&!currentDescription)description=content?.querySelector(".hero-description")||description;
-    if(!description&&title){
+    const datedChapter=/\/in-depth\/\d{4}-\d{2}-\d{2}\.html$/.test(route);
+    if(datedChapter)description=null;
+    if(!description&&title&&!datedChapter){
       let n=title.nextElementSibling;
       while(n?.matches(".card-meta"))n=n.nextElementSibling;
-      if(plain(n))description=n;
+      if(plain(n)&&n.textContent.trim().length<=550)description=n;
     }
     if(title){
       const origin=title.parentElement;
