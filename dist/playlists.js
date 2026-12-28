@@ -3,6 +3,7 @@
 const narration = document.querySelector("#narration");
 const statusLine = document.querySelector("#current");
 const editions = document.querySelector("#editions");
+const loopPlaylist = document.querySelector("#playlist-loop");
 let queue = [];
 let current = -1;
 let usingBackup = false;
@@ -36,7 +37,10 @@ function loadRecording(play) {
   });
 }
 
-narration.addEventListener("ended", () => select(current + 1, true));
+narration.addEventListener("ended", () => {
+  if (current < 0 || !queue.length) return;
+  select(current + 1 === queue.length && loopPlaylist.checked ? 0 : current + 1, true);
+});
 narration.addEventListener("error", () => {
   const track = queue[current];
   if (!track) return;

@@ -134,9 +134,11 @@ for (const page of ["index.html", "archive.html", "texts.html", "prototype/index
   const htmlFile = path.join(releaseDir, page);
   writeFileSync(htmlFile, readFileSync(htmlFile, "utf8").replace(/src="briefs\.js(?:\?v=[\w-]+)?"/, `src="briefs.js?v=${fingerprint}"`));
 }
-const weeklyPlaylistVersion = createHash("sha256").update(readFileSync(path.join(releaseDir, "weekly-playlist.js"))).digest("hex").slice(0, 12);
-const weeklyPlaylistPage = path.join(releaseDir, "weekly-playlist.html");
-writeFileSync(weeklyPlaylistPage, readFileSync(weeklyPlaylistPage, "utf8").replace(/src="weekly-playlist\.js(?:\?v=[\w-]+)?"/, `src="weekly-playlist.js?v=${weeklyPlaylistVersion}"`));
+for (const name of ["weekly-playlist", "playlists"]) {
+  const version = createHash("sha256").update(readFileSync(path.join(releaseDir, name + ".js"))).digest("hex").slice(0, 12);
+  const page = path.join(releaseDir, name + ".html");
+  writeFileSync(page, readFileSync(page, "utf8").replace(new RegExp('src="' + name + '\\.js(?:\\?v=[\\w-]+)?"'), `src="${name}.js?v=${version}"`));
+}
 console.log(`Prepared ${published.length} public briefs and ${Object.keys(releaseAudio).length} matching generated recordings.`);
 
 // Activate registered music only when the exact supplied MP3 exists in the release.

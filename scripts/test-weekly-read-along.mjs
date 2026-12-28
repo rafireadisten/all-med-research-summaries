@@ -15,7 +15,7 @@ class Element {
   pause(){this.paused=true}
   play(){this.paused=false;return Promise.resolve()}
 }
-const ids=Object.fromEntries(['narration','current','editions','weekly-reader','weekly-reader-title','weekly-reader-original','weekly-reader-status','weekly-reader-body','weekly-reader-close','week-range','newer','older','backup-radio'].map(id=>[id,new Element()]));
+const ids=Object.fromEntries(['narration','current','editions','playlist-loop','weekly-reader','weekly-reader-title','weekly-reader-original','weekly-reader-status','weekly-reader-body','weekly-reader-close','week-range','newer','older','backup-radio'].map(id=>[id,new Element()]));
 const daily=(d,file='briefs/'+d+'.txt')=>({id:d,date:d,type:'Daily brief',file});
 const date='2026-12-28',earlier='2026-12-27',backup='2026-12-26',draft='2026-12-25',bad='2026-12-24',past='2026-12-20';
 const mp3=d=>({file:'audio/'+d+'.mp3',title:'Daily '+d});
@@ -53,6 +53,16 @@ assert.match(ids['weekly-reader-body'].firstChild.srcdoc,/backup contents/);
 ids['weekly-reader-close'].events.click();assert.equal(reader.hidden,true);assert.equal(player.paused,false);
 ids.older.onclick();assert.equal(ids.editions.children.length,1);
 assert.equal(ids.editions.children[0].children[1].href,'briefs/'+past+'.txt');
+// Loop ends at the selected week's first track, not the archive's first track.
+ids['playlist-loop'].checked=true;
+player.events.ended();assert.equal(player.src,primary[past].file);assert.equal(player.paused,false);
 ids.newer.onclick();assert.equal(ids.editions.children.length,5);
+ids.editions.children.at(-1).firstChild.events.click();player.events.ended();
+assert.equal(player.src,primary[date].file);
+ids['playlist-loop'].checked=false;
+ids.editions.children.at(-1).firstChild.events.click();player.events.ended();
+assert.equal(ids.current.textContent,'End of playlist.');
+ids['playlist-loop'].checked=true;
+player.events.error();assert.equal(ids.current.textContent,'End of playlist.');
 assert(!requested.includes('briefs/'+draft+'.txt'));
 console.log('Weekly read-along regression passed: primary/backup, exact dated matching, escaped contents, uninterrupted playback, auto-advance, withheld drafts, week navigation.');
