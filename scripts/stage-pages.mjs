@@ -197,6 +197,26 @@ function installBackgroundPlayer(dir) {
 }
 installBackgroundPlayer(releaseDir);
 
+// Build the playlist directory before applying the common page shell.
+const narratorLists = [
+  ["Weekly Playlist", "weekly-playlist.html", "Daily briefs for the week"],
+  ["Entire Playlist", "playlists.html", "All daily briefs, newest first"],
+  ["In-Depth Playlist", "in-depth/playlist.html", "Individual research reviews"],
+  ["ALL Specialties Playlist", "all-specialties-playlist.html", "Weekly departmental reviews"]
+];
+for (const [,route] of narratorLists) {
+  if (!existsSync(path.join(releaseDir,route))) throw Error("Missing playlist " + route);
+}
+writeFileSync(path.join(releaseDir,"narrator-playlists.html"), `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narrator Playlists | All Medicine</title></head>
+<body><main class="page-width"><header class="archive-intro">
+<h1>Narrator Playlists</h1><p>Choose a playlist to listen to consecutive All Medicine reviews.</p></header>
+<section class="content-section" aria-label="Narrator playlists">
+${narratorLists.map(([title,url,description]) => `<h2><a href="${url}">${title}</a></h2><p>${description}</p>`).join("\n")}
+<p><a href="specialty-weekly.html">Browse the Specialty Weekly calendar</a></p>
+</section></main><script src="background-player.js?v=2"></script></body></html>`);
+
 // Install the shared public shell on legacy pages before normalizing navigation.
 // Keep authentication and embedded radio surfaces isolated.
 const themeVersion = createHash("sha256").update(readFileSync(path.join(releaseDir, "styles.css"))).digest("hex").slice(0, 12);
@@ -226,7 +246,7 @@ for(const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true})){
 // Shared navigation for standard legacy pages, leaving their content and player scripts intact.
 const amCategories = ["HOME","TODAY","RECENTLY","LISTEN","READ","ABOUT"];
 const amPaths = ["index.html","today.html","recently.html","listen.html","read.html","about.html"];
-const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["In-Depth Playlist","in-depth/playlist.html"],["ALL Specialties Playlist","all-specialties-playlist.html"],["Weekly Playlist","weekly-playlist.html"],["Entire Playlist","playlists.html"],["Specialty Weekly","specialty-weekly.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["In-Depth Reviews","in-depth/index.html"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Change Log","navigation-test/changelog.html"],["Join","join.html"]]};
+const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["Narrator Playlists","narrator-playlists.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["In-Depth Reviews","in-depth/index.html"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Change Log","navigation-test/changelog.html"],["Join","join.html"]]};
 function installNavigation(dir) {
  for (const entry of readdirSync(dir,{withFileTypes:true})) {
   const file=path.join(dir,entry.name);
@@ -240,7 +260,11 @@ function installNavigation(dir) {
   const active=relative==="specialty-weekly.html"?amCategories.indexOf("LISTEN"):amPaths.indexOf(relative);
   const link=(label,p,i)=>'<a href="'+prefix+'/'+p+'"'+(i===active&&i>=0?' aria-current="page"':'')+'>'+label+'</a>';
   const footer=amCategories.map((c,i)=>link(c,amPaths[i],i)).join("");
-  const drawer=amCategories.map((c,i)=>amSubs[c]?'<details class="am-nav-group" name="am-drawer"><summary>'+c+'</summary><div class="am-nav-sub">'+link(c==="LISTEN"?"ALL Listen":c==="READ"?"ALL Readable":c==="ABOUT"?"Overview":"All "+c.toLowerCase(),amPaths[i],i)+amSubs[c].filter(([t,p])=>p!==amPaths[i]).map(([t,p])=>link(t,p,-1)).join("")+'</div></details>':'<div class="am-nav-group">'+link(c,amPaths[i],i)+'</div>').join("");
+  const submenuLink = ([title,url]) => url === "narrator-playlists.html"
+    ? '<details style="padding:0"><summary style="display:list-item;line-height:44px">' + title + '</summary><div class="am-nav-sub">' +
+      link("Specialty Weeklies","all-specialties-playlist.html",-1) + link("Other Playlists",url,-1) + '</div></details>'
+    : link(title,url,-1);
+  const drawer=amCategories.map((c,i)=>amSubs[c]?'<details class="am-nav-group" name="am-drawer"><summary>'+c+'</summary><div class="am-nav-sub">'+link(c==="LISTEN"?"ALL Listen":c==="READ"?"ALL Readable":c==="ABOUT"?"Overview":"All "+c.toLowerCase(),amPaths[i],i)+amSubs[c].filter(([t,p])=>p!==amPaths[i]).map(submenuLink).join("")+'</div></details>':'<div class="am-nav-group">'+link(c,amPaths[i],i)+'</div>').join("");
   html=html.replace(/(<nav\b[^>]*aria-label="All Medicine menu"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+drawer+b).replace(/(<nav\b[^>]*aria-label="Site navigation"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+footer+b).replace(/site\.js(?:\?[^"']*)?/g,"site.js?v=nav08").replace(/styles\.css(?:\?[^"']*)?/g,"styles.css?v="+themeVersion);
   writeFileSync(file,html);
  }
