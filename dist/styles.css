@@ -810,8 +810,8 @@ body[data-am-page] .am-page-intro > .am-page-supertitle {
   margin:0 0 .65rem; max-width:76ch;
 }
 body[data-am-page] .am-page-intro .am-a11y-global { margin:.25rem 0 0; }
-body[data-am-page] .hero:empty,body[data-am-page] .hero:has(>.hero-copy:empty) { display:none; }
-body[data-am-page] .am-intro-origin:empty { display:none; }
+body[data-am-page] .hero:empty,body[data-am-page].home-page .hero:has(>.hero-copy:not(:has(*))) { display:none; }
+body[data-am-page] .am-intro-origin:not(:has(*)) { display:none; }
 @media (min-width:1024px) {
   html body[data-am-page] .am-page-intro > h1 {font-size:4.375rem}
 }
