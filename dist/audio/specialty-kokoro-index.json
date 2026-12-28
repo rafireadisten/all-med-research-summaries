@@ -298,5 +298,25 @@
       "review_date": "2026-12-27",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-28-hospital-medicine": {
+    "file": "audio/departmental-2026-12-28-hospital-medicine-kokoro-3043d89640f59e16.mp3",
+    "date": "2026-12-28",
+    "type": "Departmental weekly",
+    "title": "Hospital Medicine, inpatient Internal Medicine, Critical Care and Emergency Medicine • 2026-12-28",
+    "department": "Hospital Medicine, inpatient Internal Medicine, Critical Care and Emergency Medicine",
+    "department_id": "hospital",
+    "source_sha256": "5873b7b028d99c3ae10f0975aa3e9134ad6f70f442b56a77a5ca469370508f56",
+    "script_sha256": "f540ea5c22dd3645b4fd470d9444381f640d5323cc1dfb4b11439d342062ee20",
+    "audio_sha256": "3043d89640f59e16f3cfd0e7b94bfb12cddf7800482520f918105268eef5478a",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 771.02,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-28",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
