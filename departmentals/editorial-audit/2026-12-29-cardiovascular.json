@@ -1,0 +1,128 @@
+{
+  "edition": "departmental-2026-12-29-cardiovascular",
+  "date": "2026-12-29",
+  "track": "cardiovascular",
+  "group": "cardiac",
+  "chair": "CHAIR-cardiovascular",
+  "checked_at_eastern": "2026-12-29T12:37:27.341027-05:00",
+  "archive_head": "67083ef384d80b62e0ffb6bd6750d42a4b65c548",
+  "archive_scope": [
+    "dist/briefs",
+    "dist/in-depth",
+    "dist/monthly",
+    "dist/nejm-retrospective",
+    "account-research",
+    "audio_engine",
+    "departmentals",
+    "retrospective-research"
+  ],
+  "textual_paths": 466,
+  "unique_text_blobs": 374,
+  "dedup_method": "Direct git grep for DOI, PMID, registration, normalized trial/title/author phrases and related protocol/article identifiers across current main. First draft scan found WHISH and ASYM primary overlaps; candidate scan additionally found EMPAVR. Scanned all three retained/replaced IDs and related identifiers after draft and script, with current main re-read immediately before release: no match. Git grep exit 1 denotes no matches; no unread errors reported. Unindexed private/concurrent drafts not exhaustively accessible. Current date sole track; matching draft and script checked. No claim of independent human review.",
+  "recovered_original_library_ids": [
+    "libfile_b51e6a3c6f248191a3a6fe69a614e734",
+    "libfile_6bc515d406c4819196f7ca17b267f950",
+    "libfile_a9a5c795278c8191b96206cfb73aed65"
+  ],
+  "original_sha256": {
+    "departmental-2026-12-29-cardiovascular.txt": "4af5625d995e96504310cfe6cc8324a2ee79f2c432749e098198d373c037f5a1",
+    "departmental-2026-12-29-cardiovascular-narration.txt": "78767cfa92d63be514c65dbd1574d9d872aec3aaf31546463568b05e5321a7e3"
+  },
+  "excluded": [
+    {
+      "pmid": "43197428",
+      "doi": "10.1001/jamacardio.2026.5721",
+      "trial": "NCT02425345",
+      "disposition": "excluded exact study repeat; Dec22 Daily primary review line 24; refer only to prior Daily"
+    },
+    {
+      "pmid": "43197424",
+      "doi": "10.1001/jamacardio.2026.5737",
+      "trial": "jRCTs052220038",
+      "disposition": "excluded exact repeat in Dec22 Daily; Dec28 exclusion log also references it"
+    },
+    {
+      "doi": "10.1001/jamacardio.2026.5399",
+      "pmid": "43123573",
+      "trial": "NCT06171802",
+      "disposition": "not selected, Dec3 Daily manuscript and audio approval index repeat"
+    }
+  ],
+  "studies": [
+    {
+      "title": "Angiography-Derived vs Wire-Based Fractional Flow Reserve to Guide Revascularization: The Randomized LIPSIA-STRATEGY Trial",
+      "author": "Majunke",
+      "year": 2026,
+      "doi": "10.1016/j.jacc.2026.10.064",
+      "pmid": "43033171",
+      "trial": "NCT03497637",
+      "related": [
+        "HRC045277",
+        "PMID41923139",
+        "10.1186/s13063-026-09652-0"
+      ],
+      "disposition": "replacement unique in scanned archive; protocol not separate; absolute vs relative NI qualified",
+      "verification": "V1",
+      "source_access": "original PubMed/publisher excerpts, protocol, current registry primary outcome checked; component harms/supplement not fully reviewed",
+      "score": {
+        "strength": 8,
+        "relevance": 9,
+        "applicability": 7,
+        "importance_precision": 7,
+        "clinical_only": 8.0
+      }
+    },
+    {
+      "title": "Biatrial Versus Left Atrial Maze Ablation During Cardiac Valve Surgery for Persistent Atrial Fibrillation: The ABLATION Trial",
+      "author": "Li",
+      "year": 2026,
+      "doi": "10.1161/CIRCULATIONAHA.126.083005",
+      "pmid": "43038430",
+      "trial": "NCT05021601",
+      "related": [
+        "PMID36446460",
+        "10.1136/bmjopen-2022-064861",
+        "prior AHA conference presentation same cohort"
+      ],
+      "disposition": "retained, no match in scoped archive; same cohort prior protocol and conference presentation, journal report distinct publication not a new cohort",
+      "verification": "V1",
+      "source_access": "original abstract, prepublished protocol, direct registry and guideline excerpt; full safety tables not extracted",
+      "score": {
+        "strength": 8,
+        "relevance": 8,
+        "applicability": 6,
+        "importance_precision": 7,
+        "clinical_only": 7.5
+      }
+    },
+    {
+      "title": "Modified posterior wall ablation in persistent atrial fibrillation: the BOX-AF randomized clinical trial",
+      "author": "Zhou",
+      "year": 2026,
+      "doi": "10.1093/europace/euag318",
+      "pmid": "43023359",
+      "trial": "ChiCTR1800015747",
+      "disposition": "replacement unique, distinct from surgical ABLATION; postrandomization association qualified",
+      "verification": "V1",
+      "source_access": "original indexed abstract, publisher methods/results and tables 2,3; ChiCTR reported not directly retrieved; supplementary data not fully reviewed",
+      "score": {
+        "strength": 7.5,
+        "relevance": 8,
+        "applicability": 7,
+        "importance_precision": 6.5,
+        "clinical_only": 7.4
+      }
+    }
+  ],
+  "clinical_fidelity": "Independent bounded AI chair plus CMO checked primary sources, registry/protocol context, reported endpoints, noninferiority criteria, uncertainty, adverse events, official AF and CCD guideline excerpts; no clinician review.",
+  "citation_metric": "unavailable; clinical-only 35/30/20/15",
+  "narration_words": 1950,
+  "narration_exact_match": true,
+  "kokoro_input_gate": "PASS; production renderer appends one reference notice; no manual synthesis",
+  "gate": "PASS",
+  "publication_approval": "AUTO-APPROVED",
+  "source_sha256": {
+    "departmental-2026-12-29-cardiovascular-narration.txt": "908889f7f2acd5c49d4249bccfa4aa2da15367852d3526880621f457457f2b26",
+    "departmental-2026-12-29-cardiovascular.txt": "38ec41ba6815450292ce07b66986cfff3859b06b9759036548a8222b5e68c4a8"
+  }
+}

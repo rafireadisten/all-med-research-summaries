@@ -1,3 +1,7 @@
+## 2026-12-29 — Cardiovascular Specialty Weekly
+
+Completed the combined Cardiology, Electrophysiology and Cardiovascular Surgery written review and matching narration TXT. After archive deduplication, WHISH and ASYM were excluded as Dec 22 repeats; LIPSIA-STRATEGY and BOX-AF substituted, ABLATION retained. Three V1 source-checked randomized studies; no independent clinician review. Kokoro eligibility validated; audio tracked separately.
+
 ## 2026-12-29 — Natural Medicine prototype
 
 Added Natural Medicine and its initial Food as Medicine and Hypertension bibliographic collection to Prototype / In Progress / Discover. Original publication and trial registry links are provided; unreleased clinical review text and audio remain outside the prototype. Existing primary navigation and publication workflows are unchanged.
