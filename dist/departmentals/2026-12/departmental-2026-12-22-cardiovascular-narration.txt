@@ -1,0 +1,31 @@
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of Cardiovascular Medicine and Surgery.
+
+December 22, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+Persistent atrial fibrillation and recurrence after the first ablation.
+
+Voltage-guided ablation reduced recurrence on average across trials. Observational data also link a longer interval after cardioversion with recurrence, leaving the optimal timing uncertain.
+
+Across eight trials involving nearly seventeen hundred people, recurrence was about a quarter less frequent in relative terms with voltage guidance. Repeat procedures were less common. The predicted range for a new study included no benefit. Major safety outcomes showed no clear difference.
+
+Removing the influential IDEAL-AF trial weakened the result. A voltage map depends on acquisition and threshold decisions. An effect averaged across protocols may travel poorly to a laboratory using a different definition. The review found no persuasive interaction by timing of mapping. Absolute benefit depends on the local recurrence rate.
+
+Among about twelve hundred patients, each step into a longer waiting group was associated with roughly a fifth higher hazard of recurrent persistent atrial fibrillation. Typical follow-up was about a year and a half.
+
+Tertiles divide this sample into thirds. They supply no reproducible effect per month. Delayed referral, repeated cardioversions, atrial remodeling and access to specialists may travel together. All participants eventually reached ablation. The comparison excludes those who never underwent it and supplies no randomized timing effect.
+
+A calculated example shows why the local baseline matters. If forty of a hundred patients would otherwise have a recurrence, a risk ratio of 0.77 suggests about thirty-one recurrences with voltage guidance, or nine fewer. At a baseline of twenty, the same relative effect gives roughly five fewer. Both calculations assume the pooled effect applies over a comparable observation period. Neither is an observed absolute benefit. Applying the upper prediction limit to the forty-percent scenario gives about forty-seven events, illustrating the uncertainty facing a new center.
+
+The timing study reports a hazard ratio for each step across thirds of the waiting time distribution. Even if that relationship is perfectly modeled, it describes the relative rate among patients still free of the endpoint at each time. The study cannot tell an individual that waiting another month raises their probability by twenty percentage points. The range of follow-up also means that patients contributed very different amounts of observation.
+
+A patient waiting for ablation reads that a delay could lower success and asks whether a more extensive procedure can compensate. These studies address different choices. Timing was observed in a referral system. Lesion strategy was randomized across several protocols. No comparison here tests whether an extra lesion set offsets a wait.
+
+Reconstruct when symptoms recurred, how recurrence was documented and what the patient hoped to regain after cardioversion. Distinguish any atrial arrhythmia from persistent recurrence. A monitor may detect short episodes in someone whose exercise capacity has markedly improved. Conversely, a patient can remain symptomatic between scheduled recordings.
+
+For an electrophysiology service, record time to referral separately from time between consultation and procedure. Review cancellations and changes in treatment while waiting. Compare follow-up intensity across mapping approaches before comparing recurrence rates. A laboratory with systematic monitoring may detect more episodes than one relying on symptoms.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Cardiovascular Medicine and Surgery.

@@ -1,0 +1,141 @@
+# All Medicine Specialty Weekly — Department of General, Trauma and Surgical Critical Care
+
+Edition 2026-12-04 • Evidence window 2026-09-06 through 2026-12-04 • Retrospective review 2026-12-24 (Eastern)
+
+## Where the injured patient goes and what the blood bank must be ready to deliver
+
+### Bottom line up front
+
+Destination and the choice of initial blood product answer different survival questions. The concentration of product use in a small subgroup matters for operational readiness.
+
+Targeted PubMed review of November 2026 records within the edition window. All Med Influence Scores are editorial judgments out of ten weighing study design, decision relevance, applicability and precision. Citation metrics were unavailable. Figures in EQD are reported. Worked examples and case discussions are editorial interpretation.
+
+## 1. Association between direct admission of patients with severe injuries to a level 1 trauma centre and mortality: nationwide cohort study
+
+All Med Influence Score 8.1/10 • November 2026 • PMID 43051920
+
+### PICOTT
+
+Dutch nationwide cohort of EMS-transported patients with Injury Severity Score ≥16. Direct level 1 versus level 2 or 3 admission and 30-day mortality in 2015–19, using instrumental variables.
+
+### Exact quantitative data (EQD)
+
+6,396 patients, 4,065 directly to level 1. Crude mortality 23.8% vs 18.5%. Instrumental-variable adjusted OR 0.61 (95% CI 0.39–0.95).
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+Among nearly sixty-four hundred seriously injured patients, those arriving at the highest level centers had higher crude mortality. The analysis accounting for destination selection pointed the other way, with about forty percent lower estimated odds of death at a month.
+
+### Interpretation, safety and limitations
+
+The sickest patients preferentially reach specialized centers. An instrumental variable can help if it changes destination independently of prognosis and affects death only through that destination. Geography could also influence time to treatment. The abstract cannot establish those assumptions for another trauma system. The estimate supplies no universal bypass time.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43051920/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## 2. Whole blood versus component therapy for traumatic hemorrhage: A systematic review and meta-analysis of randomized trials
+
+All Med Influence Score 7.9/10 • November 2026 • PMID 43103043
+
+### PICOTT
+
+Random-effects synthesis of five trials of whole blood versus components for traumatic hemorrhage. Death at 24 hours and 28–30 days, subsequent product consumption and complications. Search through May 2026.
+
+### Exact quantitative data (EQD)
+
+2,017 participants. Mortality RR at 24 h 1.22 (95% CI 0.95–1.56), P=.12, at 28–30 days 1.16 (0.98–1.38), P=.09. Subsequent packed cells −0.81 units (−1.50 to −0.12), P=.02. Cryoprecipitate −0.20 units, P=.03.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+In five trials with roughly two thousand people, whole blood reduced later red cell use by just under a unit on average. A survival advantage was unproven at one day and at about a month. The estimates also allow meaningful harm. Organ failure, respiratory distress syndrome and infection showed no clear differences.
+
+### Interpretation, safety and limitations
+
+The first product already supplies red cells. A reduction in later component orders does not establish lower total donor exposure. For a fair comparison count the initial resuscitation package, subsequent products, wastage and time until blood reaches the bedside. Rare reactions need dedicated surveillance.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43103043/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## 3. Utilization of blood in patients with gunshot wounds: A Canadian single-center experience
+
+All Med Influence Score 6.9/10 • November 2026 • PMID 43000646
+
+### PICOTT
+
+Toronto trauma registry review of firearm injuries aged 16 and older in 2017–21. Hospital component use among recipients and nonrecipients, with concentration of demand by product.
+
+### Exact quantitative data (EQD)
+
+275 of 5,452 activations. 77 transfused, 1,134 components including 716 red cells, 344 plasma and 74 platelet pools. 41 deaths (14.9%). Eighteen accounted for 70.5% of red cells.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+Of two hundred and seventy-five patients with gunshot wounds, about a quarter received blood. Eighteen patients consumed seven out of ten red cell units. Mortality across the cohort was about fifteen percent.
+
+### Interpretation, safety and limitations
+
+The mean in the abstract does not reconcile exactly with units divided by recipients. Use the reported totals for planning. Exclusions included people arriving without vital signs for whom resuscitation was never started. Local injury patterns and product accounting limit transfer to other services.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43000646/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## Quantitative interpretation
+
+The crude mortality difference is 5.3 percentage points higher at level one centers. The adjusted result reverses direction. Applying the adjusted odds ratio to the lower-level center's crude rate would mix populations and assumptions. In particular, the instrumental estimate may be most informative for patients whose destination changes with the instrument. A patient who would always be taken directly to a specialist center may be poorly represented by that effect.
+
+Consider a hospital planning for a run of firearm injuries. Dividing the total red cell count by all eligible patients yields about 2.6 units per arrival. The eighteen highest consumers together used roughly five hundred units, calculated from the published share. Their average therefore approached twenty-eight units each over the admission. Those estimates describe a distribution of demand. They cannot tell a blood bank how many units to release immediately or how closely together the orders came. For that, reconstruct the first hour from timestamped orders and returns.
+
+## Case conference • illustrative scenario
+
+Two patients arrive within minutes of each other, one after penetrating torso injury and another with suspected brain injury. A transfer request is pending. Separate decisions about destination from decisions about product choice. The Dutch analysis begins with transport and the Canadian series begins with hospital activation. Neither describes the people who never reached a receiving hospital.
+
+Reconstruct a drill from the initial dispatch call. At what point did the receiving surgeon know about both patients? When did the blood bank learn there were two simultaneous demands? A monthly average cannot show whether a single transport cooler was committed elsewhere during the second activation. Record release, arrival and return times for each container.
+
+When reviewing the drill, pair time to hemorrhage control with time to first product and counts of unused units. Compare simultaneous activations with isolated events. A center that shortens release time by sending larger packs might improve availability while increasing waste. The trials leave that local tradeoff open.
+
+## Department of General, Trauma and Surgical Critical Care — synthesis
+
+Destination and the choice of initial blood product answer different survival questions. The concentration of product use in a small subgroup matters for operational readiness.
+
+Foundational reading • https://en.wikipedia.org/wiki/Hemostasis
+
+BEGIN AUDIO NARRATION
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of General, Trauma and Surgical Critical Care.
+
+December 4, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+Where the injured patient goes and what the blood bank must be ready to deliver.
+
+Destination and the choice of initial blood product answer different survival questions. The concentration of product use in a small subgroup matters for operational readiness.
+
+Among nearly sixty-four hundred seriously injured patients, those arriving at the highest level centers had higher crude mortality. The analysis accounting for destination selection pointed the other way, with about forty percent lower estimated odds of death at a month.
+
+The sickest patients preferentially reach specialized centers. An instrumental variable can help if it changes destination independently of prognosis and affects death only through that destination. Geography could also influence time to treatment. The abstract cannot establish those assumptions for another trauma system. The estimate supplies no universal bypass time.
+
+In five trials with roughly two thousand people, whole blood reduced later red cell use by just under a unit on average. A survival advantage was unproven at one day and at about a month. The estimates also allow meaningful harm. Organ failure, respiratory distress syndrome and infection showed no clear differences.
+
+The first product already supplies red cells. A reduction in later component orders does not establish lower total donor exposure. For a fair comparison count the initial resuscitation package, subsequent products, wastage and time until blood reaches the bedside. Rare reactions need dedicated surveillance.
+
+Of two hundred and seventy-five patients with gunshot wounds, about a quarter received blood. Eighteen patients consumed seven out of ten red cell units. Mortality across the cohort was about fifteen percent.
+
+The mean in the abstract does not reconcile exactly with units divided by recipients. Use the reported totals for planning. Exclusions included people arriving without vital signs for whom resuscitation was never started. Local injury patterns and product accounting limit transfer to other services.
+
+The crude mortality difference is 5.3 percentage points higher at level one centers. The adjusted result reverses direction. Applying the adjusted odds ratio to the lower-level center's crude rate would mix populations and assumptions. In particular, the instrumental estimate may be most informative for patients whose destination changes with the instrument. A patient who would always be taken directly to a specialist center may be poorly represented by that effect.
+
+Consider a hospital planning for a run of firearm injuries. Dividing the total red cell count by all eligible patients yields about 2.6 units per arrival. The eighteen highest consumers together used roughly five hundred units, calculated from the published share. Their average therefore approached twenty-eight units each over the admission. Those estimates describe a distribution of demand. They cannot tell a blood bank how many units to release immediately or how closely together the orders came. For that, reconstruct the first hour from timestamped orders and returns.
+
+Two patients arrive within minutes of each other, one after penetrating torso injury and another with suspected brain injury. A transfer request is pending. Separate decisions about destination from decisions about product choice. The Dutch analysis begins with transport and the Canadian series begins with hospital activation. Neither describes the people who never reached a receiving hospital.
+
+Reconstruct a drill from the initial dispatch call. At what point did the receiving surgeon know about both patients? When did the blood bank learn there were two simultaneous demands? A monthly average cannot show whether a single transport cooler was committed elsewhere during the second activation. Record release, arrival and return times for each container.
+
+When reviewing the drill, pair time to hemorrhage control with time to first product and counts of unused units. Compare simultaneous activations with isolated events. A center that shortens release time by sending larger packs might improve availability while increasing waste. The trials leave that local tradeoff open.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of General, Trauma and Surgical Critical Care.
+END AUDIO NARRATION
+
+**Verification coverage:** 3 V1. Abstract access only. No independent clinical review.
+
+Correction history — First retrospective release 2026-12-24. Text only.
+
+Publication approval: AUTO-APPROVED

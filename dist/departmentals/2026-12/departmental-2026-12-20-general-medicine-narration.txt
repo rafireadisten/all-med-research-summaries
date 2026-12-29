@@ -1,0 +1,31 @@
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of General Medicine.
+
+December 20, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+Who can maintain blood pressure control and who needs a closer look?.
+
+Community follow-up maintained control in a large rural trial. A smaller trial tested a more intensive response to medication problems in people still above goal.
+
+Among just over eight hundred adults already at goal, around three quarters remained controlled at one year in each group. Community care met the trial's noninferiority criterion. The data allow a small disadvantage and a meaningful advantage. Deaths and hospitalizations were similar.
+
+The lower bound cleared the prespecified loss of ten points. Superiority would require a different reading of the interval. Assignment occurred by village, so the number of independent units matters. Prescribing authority, training and routes for referral are part of the intervention. The trial cannot justify moving uncontrolled hypertension into a maintenance pathway.
+
+In forty-six people struggling with treatment, the nurse-led group had about nine points more improvement in average systolic pressure after accounting for starting values. The small trial found less therapeutic inertia. Comparative adverse event counts were unavailable.
+
+Selection required both an abnormal ambulatory profile and an adherence problem. More visits, medication changes and attention to adverse effects occurred together. The study cannot apportion their effects. A single practice should anticipate substantial variation around this estimate and check tolerability as actively as pressure.
+
+The community trial allowed a ten-point loss in control before declaring the pathway unacceptable. The confidence interval's lower limit was a loss of less than one point. A service accepting at most a five-point loss would also find that bound reassuring. A service requiring proof of a net gain would reach a different conclusion because the interval crosses zero. The margin is a judgment about acceptable loss in exchange for access, convenience or other benefits. Its selection should precede the comparison.
+
+In the nurse trial the unadjusted fall in the intervention arm was nearly seventeen points. Patients in the comparison arm improved by roughly four. Subtracting leaves about thirteen, and accounting for baseline pressure brings the estimate closer to nine. Each figure answers a different question. Quoting the full fall as the benefit of the visits would credit the program with change also seen under usual care. The adjusted difference is the most relevant figure for discussing the average incremental effect with a similar practice.
+
+One patient requests a refill with a year of stable readings. A second has a similar medication list but takes only part of it on workdays because of symptoms. Routing both to the same refill protocol would miss the distinction between maintaining control and discovering why treatment is difficult.
+
+For the second patient, reconcile what is actually taken with the prescription list and compare the timing of symptoms with out-of-office measurements. A medication count from the chart alone can overstate exposure. Agree on how to report a symptom that threatens continued use. This is a clinical application of the study question, not a trial of any specific medication change.
+
+For a practice audit, start with everyone eligible for maintenance. Count those reaching reassessment and those who lost control, including people who transferred back to a clinician. In the more intensive service, track pressure and burden together. If the only patients returning for monitoring are those doing well, apparent success will conceal the people most in need of contact.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of General Medicine.

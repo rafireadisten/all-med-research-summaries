@@ -1,0 +1,31 @@
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of Interventional Pulmonology and Thoracic Surgery.
+
+December 24, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+From suspected lung cancer to a diagnosis that changes care.
+
+Diagnostic yield, transition to treatment and successful surgical localization are distinct outcomes. Planning the next decision before sampling makes each easier to interpret.
+
+Among nearly six hundred and fifty patients, cancer was diagnosed in a hundred and twenty-four people aged eighty or older and about three hundred and eighty younger patients. Yield was lower in the older group. Older adults less often proceeded to active treatment, especially in stage four disease.
+
+These are counts of diagnoses. Computing age-specific yields requires the number examined in each group. Referral selects patients judged fit enough to undergo bronchoscopy. Similar survival among selected patients cannot tell us what would have happened without biopsy. A decision to forgo therapy may reflect informed preference.
+
+Eighty-three patients underwent marking. Four of sixty-one with combined marking and three of twenty-two with a single marker needed conversion because the nodule could not be located. Seven events leave considerable uncertainty about any advantage.
+
+The groups were unequal and predominantly included subsolid nodules. Similar measured diameters do not rule out differences in difficulty, operator experience or location. Conversion is an operative endpoint. It provides limited information about tissue adequacy, margins, additional radiation exposure or patient recovery.
+
+The two age groups together accounted for five hundred and five primary lung cancer diagnoses among six hundred and forty-seven patients studied. The calculated fraction is about seventy-eight percent. It is tempting to call that the sensitivity of bronchoscopy. Sensitivity would require knowing who truly had cancer, including those missed initially, and the number detected by the test among them. To interpret a negative result, ask whether subsequent sampling, imaging follow-up or another reference standard established the eventual diagnosis.
+
+The calculated difference between the reported conversion percentages is about seven points. One additional conversion in the smaller group would shift its rate by about four and a half points. That sensitivity to a single event is a reason to examine the operative details. Were failures clustered early in experience with one technique? Did the target move, was the signal absent or was it visible but too diffuse? Those questions guide a local review without assigning causes the investigators did not report.
+
+An older patient with a peripheral lesion asks what will happen if a biopsy is inconclusive. Work backward from the choices the patient would consider after each result. A tissue diagnosis may affect systemic therapy, surgical planning or the decision to stop pursuing invasive tests. Define what information would actually change that choice.
+
+At thoracic conference, distinguish reaching a lesion, obtaining useful tissue and finding the lesion again at resection. The two reports start at different places in that sequence. The marking series cannot estimate the chance that bronchoscopy will be diagnostic. The bronchoscopy series cannot determine the best localization technique.
+
+Follow consecutive referrals through the next decision. Record nondiagnostic sampling, repeat procedures, complications and reasons for observation or treatment. For operative localization, retain unsuccessful attempts in the denominator. Review the seven conversions as individual cases before assigning the difference in percentages to the dye.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Interventional Pulmonology and Thoracic Surgery.

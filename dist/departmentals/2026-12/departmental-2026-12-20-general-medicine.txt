@@ -1,0 +1,115 @@
+# All Medicine Specialty Weekly — Department of General Medicine
+
+Edition 2026-12-20 • Evidence window 2026-09-22 through 2026-12-20 • Retrospective review 2026-12-24 (Eastern)
+
+## Who can maintain blood pressure control and who needs a closer look?
+
+### Bottom line up front
+
+Community follow-up maintained control in a large rural trial. A smaller trial tested a more intensive response to medication problems in people still above goal.
+
+Targeted PubMed review of November 2026 records within the edition window. All Med Influence Scores are editorial judgments out of ten weighing study design, decision relevance, applicability and precision. Citation metrics were unavailable. Figures in EQD are reported. Worked examples and case discussions are editorial interpretation.
+
+## 1. Community health worker-led hypertension management with independent prescribing in rural Lesotho: a cluster-randomised non-inferiority trial
+
+All Med Influence Score 8.6/10 • November 2026 • PMID 43025432
+
+### PICOTT
+
+Open cluster-randomized trial across 103 rural Lesotho villages. Adults with treated BP below 140/90 assigned to community workers with prescribing authority or facility care. Maintenance at 12 months, noninferiority margin −10 percentage points.
+
+### Exact quantitative data (EQD)
+
+807 enrolled. Control achieved by 300/386 (78%) vs 303/412 (74%). Adjusted difference +5.1 points (95% CI −0.9 to 11.2), adjusted OR 1.29 (0.93–1.80). Serious events similar.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+Among just over eight hundred adults already at goal, around three quarters remained controlled at one year in each group. Community care met the trial's noninferiority criterion. The data allow a small disadvantage and a meaningful advantage. Deaths and hospitalizations were similar.
+
+### Interpretation, safety and limitations
+
+The lower bound cleared the prespecified loss of ten points. Superiority would require a different reading of the interval. Assignment occurred by village, so the number of independent units matters. Prescribing authority, training and routes for referral are part of the intervention. The trial cannot justify moving uncontrolled hypertension into a maintenance pathway.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43025432/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## 2. Effectiveness of a Nurse-led Intervention Targeting Antihypertensive Treatment-Related Adverse Effects in Apparent Resistant Hypertension: A Randomized Controlled Trial
+
+All Med Influence Score 7.5/10 • November 2026 • PMID 43061824
+
+### PICOTT
+
+Randomized pilot in ambulatory-confirmed apparent resistant hypertension with suboptimal adherence. Six to eight nurse visits focused on adverse effects versus usual care. Mean 24-hour systolic pressure at six months.
+
+### Exact quantitative data (EQD)
+
+46 randomized equally. Change −16.8 vs −4.2 mmHg, crude difference −12.6, P=.015. Baseline-adjusted difference −9.4 mmHg, P=.046. Therapeutic inertia 13.0% vs 56.5%, reported RR 0.23 (95% CI 0.08–0.70), reported P=.040.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+In forty-six people struggling with treatment, the nurse-led group had about nine points more improvement in average systolic pressure after accounting for starting values. The small trial found less therapeutic inertia. Comparative adverse event counts were unavailable.
+
+### Interpretation, safety and limitations
+
+Selection required both an abnormal ambulatory profile and an adherence problem. More visits, medication changes and attention to adverse effects occurred together. The study cannot apportion their effects. A single practice should anticipate substantial variation around this estimate and check tolerability as actively as pressure.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43061824/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## Quantitative interpretation
+
+The community trial allowed a ten-point loss in control before declaring the pathway unacceptable. The confidence interval's lower limit was a loss of less than one point. A service accepting at most a five-point loss would also find that bound reassuring. A service requiring proof of a net gain would reach a different conclusion because the interval crosses zero. The margin is a judgment about acceptable loss in exchange for access, convenience or other benefits. Its selection should precede the comparison.
+
+In the nurse trial the unadjusted fall in the intervention arm was nearly seventeen points. Patients in the comparison arm improved by roughly four. Subtracting leaves about thirteen, and accounting for baseline pressure brings the estimate closer to nine. Each figure answers a different question. Quoting the full fall as the benefit of the visits would credit the program with change also seen under usual care. The adjusted difference is the most relevant figure for discussing the average incremental effect with a similar practice.
+
+## Case conference • illustrative scenario
+
+One patient requests a refill with a year of stable readings. A second has a similar medication list but takes only part of it on workdays because of symptoms. Routing both to the same refill protocol would miss the distinction between maintaining control and discovering why treatment is difficult.
+
+For the second patient, reconcile what is actually taken with the prescription list and compare the timing of symptoms with out-of-office measurements. A medication count from the chart alone can overstate exposure. Agree on how to report a symptom that threatens continued use. This is a clinical application of the study question, not a trial of any specific medication change.
+
+For a practice audit, start with everyone eligible for maintenance. Count those reaching reassessment and those who lost control, including people who transferred back to a clinician. In the more intensive service, track pressure and burden together. If the only patients returning for monitoring are those doing well, apparent success will conceal the people most in need of contact.
+
+## Department of General Medicine — synthesis
+
+Community follow-up maintained control in a large rural trial. A smaller trial tested a more intensive response to medication problems in people still above goal.
+
+Foundational reading • https://en.wikipedia.org/wiki/Blood_pressure
+
+BEGIN AUDIO NARRATION
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of General Medicine.
+
+December 20, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+Who can maintain blood pressure control and who needs a closer look?.
+
+Community follow-up maintained control in a large rural trial. A smaller trial tested a more intensive response to medication problems in people still above goal.
+
+Among just over eight hundred adults already at goal, around three quarters remained controlled at one year in each group. Community care met the trial's noninferiority criterion. The data allow a small disadvantage and a meaningful advantage. Deaths and hospitalizations were similar.
+
+The lower bound cleared the prespecified loss of ten points. Superiority would require a different reading of the interval. Assignment occurred by village, so the number of independent units matters. Prescribing authority, training and routes for referral are part of the intervention. The trial cannot justify moving uncontrolled hypertension into a maintenance pathway.
+
+In forty-six people struggling with treatment, the nurse-led group had about nine points more improvement in average systolic pressure after accounting for starting values. The small trial found less therapeutic inertia. Comparative adverse event counts were unavailable.
+
+Selection required both an abnormal ambulatory profile and an adherence problem. More visits, medication changes and attention to adverse effects occurred together. The study cannot apportion their effects. A single practice should anticipate substantial variation around this estimate and check tolerability as actively as pressure.
+
+The community trial allowed a ten-point loss in control before declaring the pathway unacceptable. The confidence interval's lower limit was a loss of less than one point. A service accepting at most a five-point loss would also find that bound reassuring. A service requiring proof of a net gain would reach a different conclusion because the interval crosses zero. The margin is a judgment about acceptable loss in exchange for access, convenience or other benefits. Its selection should precede the comparison.
+
+In the nurse trial the unadjusted fall in the intervention arm was nearly seventeen points. Patients in the comparison arm improved by roughly four. Subtracting leaves about thirteen, and accounting for baseline pressure brings the estimate closer to nine. Each figure answers a different question. Quoting the full fall as the benefit of the visits would credit the program with change also seen under usual care. The adjusted difference is the most relevant figure for discussing the average incremental effect with a similar practice.
+
+One patient requests a refill with a year of stable readings. A second has a similar medication list but takes only part of it on workdays because of symptoms. Routing both to the same refill protocol would miss the distinction between maintaining control and discovering why treatment is difficult.
+
+For the second patient, reconcile what is actually taken with the prescription list and compare the timing of symptoms with out-of-office measurements. A medication count from the chart alone can overstate exposure. Agree on how to report a symptom that threatens continued use. This is a clinical application of the study question, not a trial of any specific medication change.
+
+For a practice audit, start with everyone eligible for maintenance. Count those reaching reassessment and those who lost control, including people who transferred back to a clinician. In the more intensive service, track pressure and burden together. If the only patients returning for monitoring are those doing well, apparent success will conceal the people most in need of contact.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of General Medicine.
+END AUDIO NARRATION
+
+**Verification coverage:** 2 V1. Abstract access only. No independent clinical review.
+
+Correction history — First retrospective release 2026-12-24. Text only.
+
+Publication approval: AUTO-APPROVED

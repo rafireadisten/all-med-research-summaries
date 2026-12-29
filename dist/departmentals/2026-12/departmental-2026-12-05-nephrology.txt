@@ -1,0 +1,115 @@
+# All Medicine Specialty Weekly — Department of Nephrology
+
+Edition 2026-12-05 • Evidence window 2026-09-07 through 2026-12-05 • Retrospective review 2026-12-24 (Eastern)
+
+## Dialysis tolerance from the treatment chair to the walk home
+
+### Bottom line up front
+
+Frequent hypotension and limited walking capacity each improved in a small trial. The trials measured different aspects of dialysis tolerance and leave the connection between them open.
+
+Targeted PubMed review of November 2026 records within the edition window. All Med Influence Scores are editorial judgments out of ten weighing study design, decision relevance, applicability and precision. Citation metrics were unavailable. Figures in EQD are reported. Worked examples and case discussions are editorial interpretation.
+
+## 1. Sertraline Administration to Prevent Intradialytic Hypotension: A Randomized, Double-Blind, Placebo-Controlled Crossover Study (SLATAN Study)
+
+All Med Influence Score 7.7/10 • November 2026 • PMID 43007857
+
+### PICOTT
+
+SLATAN double-blind crossover trial in hemodialysis patients with hypotension in ≥25% of sessions. Four weeks each of sertraline and placebo with four weeks of washout. Episodes, symptoms and interventions over 12 weeks.
+
+### Exact quantitative data (EQD)
+
+37 participants. Episodes per patient 2.5 vs 4.2, treatment P<.001, period P=.607, sequence P=.577. Symptomatic events 0.5% vs 1.4%, P=.036. Interventions 5.2 vs 8.4, P=.001. Diabetes subgroup 2.5 vs 4.3, P<.001.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+Thirty-seven people with frequent blood pressure drops experienced about two fewer episodes per person during four weeks on sertraline compared with placebo. Symptoms and rescue interventions were also less frequent. Adverse events appeared comparable over this short period.
+
+### Interpretation, safety and limitations
+
+Repeated sessions are correlated within a person. The within-person comparison reduces confounding by stable characteristics but depends on recovery between periods and similar dialysis conditions. An apparent benefit in diabetes alongside an inconclusive result without diabetes needs an interaction test. Thirty-seven participants offer little reassurance about uncommon toxicity.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43007857/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## 2. Effect of Intermittent Pneumatic Compression on Physical Function in Hemodialysis Patients: A Pilot Randomized Controlled Trial
+
+All Med Influence Score 6.8/10 • November 2026 • PMID 43078784
+
+### PICOTT
+
+Pilot randomized comparison of intermittent pneumatic compression during each dialysis session plus usual care versus usual care alone. Six-minute walk, chair stands, grip and quality of life after 12 weeks.
+
+### Exact quantitative data (EQD)
+
+30 randomized (14 vs 16), 26 completed (12 vs 14). Between-group change in walking distance +49.5 m (95% CI 5.40–93.6). No significant chair stand or grip difference. Comparative harms unavailable in abstract.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+Thirty people entered the trial and twenty-six completed follow-up. The compression group gained about fifty meters more on a six-minute walk, with plausible gains ranging from about five to ninety-four meters. Grip and chair stand results were uncertain.
+
+### Interpretation, safety and limitations
+
+Walking integrates endurance, balance and willingness to exert effort. Improvement on that test cannot establish that pressure stabilization mediated the change. Multiple quality-of-life comparisons and a small number of missing assessments invite caution. Device comfort, skin effects and interruptions would matter in a longer trial.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43078784/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## Quantitative interpretation
+
+The calculated change of 1.7 fewer episodes per patient over four weeks is a difference in counts. Imagine two patients, one with five episodes and another with none. Their average is two and a half. The same average could arise from two episodes in one and three in the other. The number of people who remained symptom free differs. A number needed to treat requires a defined patient outcome and risks for that outcome in the comparison groups. The episode average alone cannot supply it.
+
+In the walking trial, two people in each arm missed the final assessment. Balanced counts often sound reassuring. They would be less reassuring if the participants missing from the compression group stopped because walking became difficult and those missing from usual care moved away for unrelated reasons. Those are hypothetical explanations. Before committing to a larger program, ask for reasons for withdrawal, timing of assessments and whether participants needed assistance to complete the test.
+
+## Case conference • illustrative scenario
+
+A patient finishes almost every prescribed session yet needs a ride home because standing after treatment feels precarious. A chart count of pressure drops and a walking test on a different day capture separate experiences. Ask when the difficulty starts, how long it lasts and which daily activity has been lost. A transport barrier can persist even when the recorded nadir improves.
+
+Review several sessions side by side. Align symptoms with fluid removal, measured pressure, interruptions and recovery. If the prescription or target weight changed between observations, document the change before attributing improvement to a new intervention. Distinguish sessions with multiple rescue actions from separate symptomatic days.
+
+For an outcome that matters outside the unit, ask about time to usual activity and arrange repeat functional measurement at comparable times relative to dialysis. A walk measured before treatment at baseline and immediately afterward at follow-up would be difficult to interpret. Neither study establishes prevention of falls or hospital admission.
+
+## Department of Nephrology — synthesis
+
+Frequent hypotension and limited walking capacity each improved in a small trial. The trials measured different aspects of dialysis tolerance and leave the connection between them open.
+
+Foundational reading • https://en.wikipedia.org/wiki/Ultrafiltration_(renal)
+
+BEGIN AUDIO NARRATION
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of Nephrology.
+
+December 5, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+Dialysis tolerance from the treatment chair to the walk home.
+
+Frequent hypotension and limited walking capacity each improved in a small trial. The trials measured different aspects of dialysis tolerance and leave the connection between them open.
+
+Thirty-seven people with frequent blood pressure drops experienced about two fewer episodes per person during four weeks on sertraline compared with placebo. Symptoms and rescue interventions were also less frequent. Adverse events appeared comparable over this short period.
+
+Repeated sessions are correlated within a person. The within-person comparison reduces confounding by stable characteristics but depends on recovery between periods and similar dialysis conditions. An apparent benefit in diabetes alongside an inconclusive result without diabetes needs an interaction test. Thirty-seven participants offer little reassurance about uncommon toxicity.
+
+Thirty people entered the trial and twenty-six completed follow-up. The compression group gained about fifty meters more on a six-minute walk, with plausible gains ranging from about five to ninety-four meters. Grip and chair stand results were uncertain.
+
+Walking integrates endurance, balance and willingness to exert effort. Improvement on that test cannot establish that pressure stabilization mediated the change. Multiple quality-of-life comparisons and a small number of missing assessments invite caution. Device comfort, skin effects and interruptions would matter in a longer trial.
+
+The calculated change of 1.7 fewer episodes per patient over four weeks is a difference in counts. Imagine two patients, one with five episodes and another with none. Their average is two and a half. The same average could arise from two episodes in one and three in the other. The number of people who remained symptom free differs. A number needed to treat requires a defined patient outcome and risks for that outcome in the comparison groups. The episode average alone cannot supply it.
+
+In the walking trial, two people in each arm missed the final assessment. Balanced counts often sound reassuring. They would be less reassuring if the participants missing from the compression group stopped because walking became difficult and those missing from usual care moved away for unrelated reasons. Those are hypothetical explanations. Before committing to a larger program, ask for reasons for withdrawal, timing of assessments and whether participants needed assistance to complete the test.
+
+A patient finishes almost every prescribed session yet needs a ride home because standing after treatment feels precarious. A chart count of pressure drops and a walking test on a different day capture separate experiences. Ask when the difficulty starts, how long it lasts and which daily activity has been lost. A transport barrier can persist even when the recorded nadir improves.
+
+Review several sessions side by side. Align symptoms with fluid removal, measured pressure, interruptions and recovery. If the prescription or target weight changed between observations, document the change before attributing improvement to a new intervention. Distinguish sessions with multiple rescue actions from separate symptomatic days.
+
+For an outcome that matters outside the unit, ask about time to usual activity and arrange repeat functional measurement at comparable times relative to dialysis. A walk measured before treatment at baseline and immediately afterward at follow-up would be difficult to interpret. Neither study establishes prevention of falls or hospital admission.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Nephrology.
+END AUDIO NARRATION
+
+**Verification coverage:** 2 V1. Abstract access only. No independent clinical review.
+
+Correction history — First retrospective release 2026-12-24. Text only.
+
+Publication approval: AUTO-APPROVED

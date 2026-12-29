@@ -1,0 +1,115 @@
+# All Medicine Specialty Weekly — Department of Office Neurology
+
+Edition 2026-12-23 • Evidence window 2026-09-25 through 2026-12-23 • Retrospective review 2026-12-24 (Eastern)
+
+## Migraine prevention when the patient has already tried several therapies
+
+### Bottom line up front
+
+Treatment persistence fell on later courses of targeted migraine prevention. A separate clinic series illustrates the uncertainty of estimating benefit from changes seen after prescribing.
+
+Targeted PubMed review of November 2026 records within the edition window. All Med Influence Scores are editorial judgments out of ten weighing study design, decision relevance, applicability and precision. Citation metrics were unavailable. Figures in EQD are reported. Worked examples and case discussions are editorial interpretation.
+
+## 1. Persistence, effectiveness, and safety of CGRP-targeted therapies across therapeutic lines in resistant migraine: A real-world cohort study
+
+All Med Influence Score 7.5/10 • November 2026 • PMID 43036971
+
+### PICOTT
+
+Single-center retrospective resistant migraine cohort comparing first and later CGRP-targeted treatment episodes. Persistence at 12 months and ≥50% fewer monthly migraine days at six months.
+
+### Exact quantitative data (EQD)
+
+254 people, 312 episodes. Persistence 78.4% (95% CI 73.4–83.7) vs 44.4% (32.1–61.2). Later discontinuation adjusted HR 2.84 (1.73–4.66), P<.001. Response 133/220 vs 10/34, P<.001. Adverse events 33.2%, adverse-event stops 12.5% of episodes.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+About two hundred and fifty people contributed over three hundred treatment courses. Four in five first courses continued at a year compared with fewer than half of later courses. At six months around six in ten versus three in ten evaluable courses cut migraine days by half. Side effects led to stopping about one in eight courses.
+
+### Interpretation, safety and limitations
+
+The first course here means the first within this drug family. A later course requires a reason to change, which selects for difficult disease, poor tolerability or access problems. Some individuals contributed repeatedly. The comparison cannot establish that changing drugs causes poorer outcomes. Two severe or higher grade events were reported.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43036971/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## 2. Amlodipine for Migraine Prevention Among Patients in a Headache Clinic
+
+All Med Influence Score 6.4/10 • November 2026 • PMID 43084808
+
+### PICOTT
+
+Retrospective Vermont headache clinic cohort of adults prescribed amlodipine for prevention. Within-person headache days at initiation versus next follow-up, with no parallel comparator or fixed follow-up duration in the abstract.
+
+### Exact quantitative data (EQD)
+
+128 eligible, 106 continuing. Median changes 6 headache days and 3 severe days monthly, both P<.001. Reported ≥50% reduction 48.11%. Side effects 32.81%, discontinuation for side effects 10.94%.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+In a clinic series of a hundred and twenty-eight adults, the median change was about six headache days per month. About a third reported side effects, commonly swelling, and roughly one in nine stopped for that reason. The series lacked a control group.
+
+### Interpretation, safety and limitations
+
+Initiation during a particularly bad month can make spontaneous improvement look like treatment response. The response percentages should not be multiplied by the entire starting cohort without confirming the analysis denominator. The follow-up interval differs from the fixed six-month comparison in the other report.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43084808/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## Quantitative interpretation
+
+The six-month analysis included thirty-four later episodes out of fifty-eight recorded, compared with two hundred and twenty out of two hundred and fifty-four first episodes. Calculated coverage was therefore about fifty-nine percent versus eighty-seven percent. Some patients may simply have had insufficient observation time. Others may have stopped early. The reason matters because people leaving after inadequate benefit could be systematically missing from the response analysis. Ask to see results by duration of opportunity for follow-up and by reason for discontinuation.
+
+In the second series, imagine a patient starting with twenty headache days who improves by six. That is a thirty percent change. A patient starting with twelve days who improves by the same six reaches a fifty percent reduction. Both have gained six days. A responder threshold highlights one and misses the other. This example uses hypothetical patients and illustrates why frequency, disability and treatment burden deserve separate discussion.
+
+## Case conference • illustrative scenario
+
+A patient describes three prior preventive failures. One medicine worked until coverage changed, another caused unacceptable symptoms and the third had no discernible effect. Counting three identical failures discards information likely to affect the next discussion. Document the reason for stopping and the observation period for each.
+
+Reconstruct a baseline month with headache days, migraine days, severe days and days of lost activity in separate fields. A patient who can now work through a headache may report unchanged frequency and major functional benefit. A diary filled only on bad days can give an inflated impression of average burden.
+
+For a clinic audit, link each treatment episode to a patient, include reasons for missing follow-up and identify who was still taking treatment when response was measured. Never rank these therapies by placing the two reported response percentages side by side. Prior exposure, outcome definition and the timing of observation all differ.
+
+## Department of Office Neurology — synthesis
+
+Treatment persistence fell on later courses of targeted migraine prevention. A separate clinic series illustrates the uncertainty of estimating benefit from changes seen after prescribing.
+
+Foundational reading • https://en.wikipedia.org/wiki/Calcitonin_gene-related_peptide
+
+BEGIN AUDIO NARRATION
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of Office Neurology.
+
+December 23, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+Migraine prevention when the patient has already tried several therapies.
+
+Treatment persistence fell on later courses of targeted migraine prevention. A separate clinic series illustrates the uncertainty of estimating benefit from changes seen after prescribing.
+
+About two hundred and fifty people contributed over three hundred treatment courses. Four in five first courses continued at a year compared with fewer than half of later courses. At six months around six in ten versus three in ten evaluable courses cut migraine days by half. Side effects led to stopping about one in eight courses.
+
+The first course here means the first within this drug family. A later course requires a reason to change, which selects for difficult disease, poor tolerability or access problems. Some individuals contributed repeatedly. The comparison cannot establish that changing drugs causes poorer outcomes. Two severe or higher grade events were reported.
+
+In a clinic series of a hundred and twenty-eight adults, the median change was about six headache days per month. About a third reported side effects, commonly swelling, and roughly one in nine stopped for that reason. The series lacked a control group.
+
+Initiation during a particularly bad month can make spontaneous improvement look like treatment response. The response percentages should not be multiplied by the entire starting cohort without confirming the analysis denominator. The follow-up interval differs from the fixed six-month comparison in the other report.
+
+The six-month analysis included thirty-four later episodes out of fifty-eight recorded, compared with two hundred and twenty out of two hundred and fifty-four first episodes. Calculated coverage was therefore about fifty-nine percent versus eighty-seven percent. Some patients may simply have had insufficient observation time. Others may have stopped early. The reason matters because people leaving after inadequate benefit could be systematically missing from the response analysis. Ask to see results by duration of opportunity for follow-up and by reason for discontinuation.
+
+In the second series, imagine a patient starting with twenty headache days who improves by six. That is a thirty percent change. A patient starting with twelve days who improves by the same six reaches a fifty percent reduction. Both have gained six days. A responder threshold highlights one and misses the other. This example uses hypothetical patients and illustrates why frequency, disability and treatment burden deserve separate discussion.
+
+A patient describes three prior preventive failures. One medicine worked until coverage changed, another caused unacceptable symptoms and the third had no discernible effect. Counting three identical failures discards information likely to affect the next discussion. Document the reason for stopping and the observation period for each.
+
+Reconstruct a baseline month with headache days, migraine days, severe days and days of lost activity in separate fields. A patient who can now work through a headache may report unchanged frequency and major functional benefit. A diary filled only on bad days can give an inflated impression of average burden.
+
+For a clinic audit, link each treatment episode to a patient, include reasons for missing follow-up and identify who was still taking treatment when response was measured. Never rank these therapies by placing the two reported response percentages side by side. Prior exposure, outcome definition and the timing of observation all differ.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Office Neurology.
+END AUDIO NARRATION
+
+**Verification coverage:** 2 V1. Abstract access only. No independent clinical review.
+
+Correction history — First retrospective release 2026-12-24. Text only.
+
+Publication approval: AUTO-APPROVED

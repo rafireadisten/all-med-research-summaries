@@ -1,0 +1,115 @@
+# All Medicine Specialty Weekly — Department of Pulmonary and Sleep Medicine
+
+Edition 2026-12-24 • Evidence window 2026-09-26 through 2026-12-24 • Retrospective review 2026-12-24 (Eastern)
+
+## Remote sleep care and the mask patients actually wear
+
+### Bottom line up front
+
+Remote management met a short-term blood pressure margin. Experienced users also achieved similar nightly use with two interfaces, leaving individual comfort central to the follow-up visit.
+
+Targeted PubMed review of November 2026 records within the edition window. All Med Influence Scores are editorial judgments out of ten weighing study design, decision relevance, applicability and precision. Citation metrics were unavailable. Figures in EQD are reported. Worked examples and case discussions are editorial interpretation.
+
+## 1. The Effect of Telemedicine-Based APAP Management on 24-Hour Ambulatory Blood Pressure in Patients with Obstructive Sleep Apnea: A Randomized Clinical Trial
+
+All Med Influence Score 8.2/10 • November 2026 • PMID 43035945
+
+### PICOTT
+
+Randomized noninferiority trial in suspected obstructive sleep apnea. Telemedicine versus in-person auto-adjusting positive airway pressure management for change in 24-hour mean pressure at three months.
+
+### Exact quantitative data (EQD)
+
+344 randomized, 256 completed. Remote minus in-person change −0.59 mmHg (95% CI −2.42 to 1.25) by intention to treat and −1.21 (−3.24 to 0.81) among completers. Margin +1.5 mmHg.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+Of nearly three hundred and fifty participants, about three quarters completed three months. The average blood pressure difference was under one point in the main analysis. Both analyses met the trial's noninferiority criterion. Adherence and patient-reported outcomes showed no clear separation.
+
+### Interpretation, safety and limitations
+
+The upper limit of the main interval falls only a quarter of a millimeter of mercury below the margin. Completer results offer reassurance but cannot exclude informative loss to follow-up. Comparative harms were not detailed in the abstract. Cardiovascular events and long-term persistence require different follow-up.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43035945/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## 2. Evaluation of the Altis Full Face Mask for positive airway pressure therapy: a randomized crossover study
+
+All Med Influence Score 6.9/10 • November 2026 • PMID 43103370
+
+### PICOTT
+
+Randomized crossover in established AirFit F20 users with obstructive sleep apnea. Altis versus AirFit F20 at home for 15 days each. Leak, comfort, residual events, use and safety.
+
+### Exact quantitative data (EQD)
+
+45 adults. Adjusted leak 11.01 (95% CI 5.80–16.23) vs 6.52 (1.31–11.74) L/min. Residual AHI 2.77 vs 2.61/h. Use 6.96 vs 7.00 h/night. No adverse events reported.
+
+### Approximate outcomes (AQD) and quantitative clinical recall
+
+Forty-five experienced users tried each mask for about two weeks. Both averaged nearly seven hours of use per night with fewer than three residual events per hour. Estimated leak was higher with the new interface, which still met the study's acceptance criteria.
+
+### Interpretation, safety and limitations
+
+These were established users comfortable enough to take part in a crossover. First-time users and those who have already abandoned treatment may encounter different problems. Separate confidence intervals for each mask cannot substitute for a paired comparison. Two weeks provides little information on durability or emerging pressure injury.
+
+**Verification: V1** | **Source access:** Indexed abstract, limited to available text | **References:** https://pubmed.ncbi.nlm.nih.gov/43103370/ | **Review date:** 2026-12-24 (Eastern) | **Reviewer type:** AI source reviewer
+
+## Quantitative interpretation
+
+The trial defined a positive difference as a less favorable change with remote care. The upper limit of the main interval was 1.25 points. Against the prespecified margin of one and a half, the conclusion is favorable. If a health system had required confidence that the disadvantage was below one point, the same main analysis would have been inconclusive. That hypothetical stricter margin shows the clinical judgment behind the statistical result. It also explains how two approaches can meet a noninferiority test while leaving uncertainty about which is better.
+
+Eighty-eight randomized participants did not complete the three-month assessment. For a remote service, missing blood pressure data can arise from difficulty arranging the monitor even when nightly treatment is going well. Missing device data can have a completely different cause. Separate those two gaps when following people who disappear from the dashboard. Otherwise the service may direct mask support toward someone whose main difficulty was obtaining a measurement.
+
+## Case conference • illustrative scenario
+
+A remote download looks reassuring but a patient reports waking repeatedly to adjust the mask. Ask when the problem occurs and whether the person removes the interface for part of the night. An average during recorded use cannot describe sleep after removal. A low residual event rate can coexist with burdensome treatment.
+
+Review individual nights alongside the patient. One long and comfortable night can lift a weekly average while several difficult nights go unexplained. Ask which problems can be demonstrated remotely and what would require a fitting appointment. The remote trial evaluated a care pathway, including the support patients received.
+
+For the service dashboard, keep everyone assigned to remote care in view, including those unable to upload data. Record time to contact, resolution of interface complaints and missing outcome measurements. Separate patients new to treatment from established users changing equipment. Both comparisons would be distorted if only people who returned complete downloads were counted.
+
+## Department of Pulmonary and Sleep Medicine — synthesis
+
+Remote management met a short-term blood pressure margin. Experienced users also achieved similar nightly use with two interfaces, leaving individual comfort central to the follow-up visit.
+
+Foundational reading • https://en.wikipedia.org/wiki/Positive_airway_pressure
+
+BEGIN AUDIO NARRATION
+Audio draft.
+
+Welcome to All Medicine Specialty Weekly, Department of Pulmonary and Sleep Medicine.
+
+December 24, 2026. This retrospective review uses AI source checks with limited access. It has no independent clinical review.
+
+Remote sleep care and the mask patients actually wear.
+
+Remote management met a short-term blood pressure margin. Experienced users also achieved similar nightly use with two interfaces, leaving individual comfort central to the follow-up visit.
+
+Of nearly three hundred and fifty participants, about three quarters completed three months. The average blood pressure difference was under one point in the main analysis. Both analyses met the trial's noninferiority criterion. Adherence and patient-reported outcomes showed no clear separation.
+
+The upper limit of the main interval falls only a quarter of a millimeter of mercury below the margin. Completer results offer reassurance but cannot exclude informative loss to follow-up. Comparative harms were not detailed in the abstract. Cardiovascular events and long-term persistence require different follow-up.
+
+Forty-five experienced users tried each mask for about two weeks. Both averaged nearly seven hours of use per night with fewer than three residual events per hour. Estimated leak was higher with the new interface, which still met the study's acceptance criteria.
+
+These were established users comfortable enough to take part in a crossover. First-time users and those who have already abandoned treatment may encounter different problems. Separate confidence intervals for each mask cannot substitute for a paired comparison. Two weeks provides little information on durability or emerging pressure injury.
+
+The trial defined a positive difference as a less favorable change with remote care. The upper limit of the main interval was 1.25 points. Against the prespecified margin of one and a half, the conclusion is favorable. If a health system had required confidence that the disadvantage was below one point, the same main analysis would have been inconclusive. That hypothetical stricter margin shows the clinical judgment behind the statistical result. It also explains how two approaches can meet a noninferiority test while leaving uncertainty about which is better.
+
+Eighty-eight randomized participants did not complete the three-month assessment. For a remote service, missing blood pressure data can arise from difficulty arranging the monitor even when nightly treatment is going well. Missing device data can have a completely different cause. Separate those two gaps when following people who disappear from the dashboard. Otherwise the service may direct mask support toward someone whose main difficulty was obtaining a measurement.
+
+A remote download looks reassuring but a patient reports waking repeatedly to adjust the mask. Ask when the problem occurs and whether the person removes the interface for part of the night. An average during recorded use cannot describe sleep after removal. A low residual event rate can coexist with burdensome treatment.
+
+Review individual nights alongside the patient. One long and comfortable night can lift a weekly average while several difficult nights go unexplained. Ask which problems can be demonstrated remotely and what would require a fitting appointment. The remote trial evaluated a care pathway, including the support patients received.
+
+For the service dashboard, keep everyone assigned to remote care in view, including those unable to upload data. Record time to contact, resolution of interface complaints and missing outcome measurements. Separate patients new to treatment from established users changing equipment. Both comparisons would be distorted if only people who returned complete downloads were counted.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Pulmonary and Sleep Medicine.
+END AUDIO NARRATION
+
+**Verification coverage:** 2 V1. Abstract access only. No independent clinical review.
+
+Correction history — First retrospective release 2026-12-24. Text only.
+
+Publication approval: AUTO-APPROVED
