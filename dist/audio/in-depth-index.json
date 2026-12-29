@@ -62,5 +62,21 @@
       "review_date": "2026-12-28",
       "reviewer": "See narration script"
     }
+  },
+  "in-depth-2026-12-29": {
+    "file": "audio/in-depth-2026-12-29-bfc38b57632551a7.mp3",
+    "date": "2026-12-29",
+    "type": "In-Depth",
+    "title": "Intravenous iron in HFpEF: exercise capacity, symptoms and the evidence gap",
+    "source_sha256": "79254eff58439fd8b55071726ca78e84f724283df51a84a1b457af656ded15dc",
+    "audio_sha256": "bfc38b57632551a746736c96961c39b94c5cc9e7c5dc0554cd33e466f77a094a",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-29",
+      "reviewer": "See narration script"
+    }
   }
 }
