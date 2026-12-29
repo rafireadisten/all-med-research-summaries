@@ -1,3 +1,7 @@
+## 2026-12-29 — Natural Medicine prototype
+
+Added Natural Medicine and its initial Food as Medicine and Hypertension bibliographic collection to Prototype / In Progress / Discover. Original publication and trial registry links are provided; unreleased clinical review text and audio remain outside the prototype. Existing primary navigation and publication workflows are unchanged.
+
 ## 2026-12-28 — Pediatric Hospital Medicine, Pediatric Emergency Medicine, Pediatric Intensive Care Specialty Weeklies
 
 December 28 specialty written reviews and matching narration TXT passed article-level source and archive-identity checks. V1 AI source review, no independent clinician review. Kokoro eligibility validated; recordings tracked separately.

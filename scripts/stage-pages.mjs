@@ -4,6 +4,7 @@ import path from "node:path";
 import { installEditorialSchedule } from "./editorial-schedule.mjs";
 import { isReleased, readBriefIndex } from "./brief-release.mjs";
 import { installArtworkBanners } from "./install-artwork-banners.mjs";
+import { validateNaturalMedicine } from "./test-natural-medicine.mjs";
 
 const sourceDir = path.resolve("dist");
 const releaseDir = path.resolve("pages-ready");
@@ -305,3 +306,5 @@ for (const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true}))
  const staged=html.replace(/(src=["'][^"']*\bsite\.js)(?:\?[^"']*)?(["'])/gi,(_,src,quote)=>src+"?v="+sharedSiteVersion+quote);
  if(staged!==html)writeFileSync(file,staged);
 }
+
+validateNaturalMedicine(releaseDir,true);
