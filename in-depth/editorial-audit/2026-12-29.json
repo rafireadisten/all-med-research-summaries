@@ -1,0 +1,63 @@
+{
+  "edition": "in-depth-2026-12-29",
+  "checked_at_eastern": "2026-12-29T05:49:16.993336-05:00",
+  "archive_head": "a7303ca919c90070db3db1b0a2df18d43fc15557",
+  "archive_scope": [
+    "dist/briefs",
+    "dist/in-depth",
+    "dist/monthly",
+    "dist/nejm-retrospective",
+    "account-research",
+    "audio_engine/recovered_sources",
+    "departmentals",
+    "retrospective-research"
+  ],
+  "textual_paths_count": 454,
+  "unique_text_blobs": 362,
+  "method": "Direct study identity grep of current main across listed paths, exact DOI, PMID, registry and trial title aliases, then complete draft/script comparison and final recheck. Sole observed match is originating Daily. Distinct publication dates, enrollment and populations checked. No exhaustive private draft or individual patient overlap claim.",
+  "study_dispositions": [
+    {
+      "author": "Lewis",
+      "year": 2026,
+      "doi": "10.1161/CIRCULATIONAHA.126.084009",
+      "pmid": "42999950",
+      "registry": "NCT04945707",
+      "disposition": "intentional same-day Daily anchor, not new study",
+      "matched": [
+        "dist/briefs/2026-12-29.txt"
+      ],
+      "access": "Publisher methods/results and safety table excerpts, PubMed abstract, independent registry identification and primary outcome"
+    },
+    {
+      "author": "von Haehling",
+      "year": 2024,
+      "doi": "10.1093/eurheartj/ehae479",
+      "pmid": "39185895",
+      "disposition": "distinct historical comparator",
+      "matched": [],
+      "access": "PMC methods/results/safety excerpts and PubMed abstract; independent registry identification and 24-week walking endpoint",
+      "registry": "NCT03074591"
+    },
+    {
+      "author": "van de Bovenkamp",
+      "year": 2026,
+      "doi": "10.1093/ejhf/xuag162",
+      "pmid": "42148667",
+      "registry": "2019-003461-17",
+      "disposition": "distinct historical comparator",
+      "matched": [],
+      "access": "Publisher methods/results/safety excerpts and PubMed abstract; registry as reported"
+    }
+  ],
+  "guideline_context": [
+    "ESC 2026 ehag100 section 10.4 table 19; 2022 AHA/ACC/HFSA; FDA 2026 Monoferric and 2025 Injectafer labels"
+  ],
+  "verification": "V1, AI source check only; no independent clinician review",
+  "comparability": "Different timepoints, endpoints, formulations and populations; no pooled or superiority claim; original figure and conceptual diagram",
+  "gate": "PASS",
+  "publication_approval": "AUTO-APPROVED",
+  "sha256": {
+    "2026-12-29-narration.txt": "79254eff58439fd8b55071726ca78e84f724283df51a84a1b457af656ded15dc",
+    "2026-12-29.html": "2987b94531177c99e2958a5f13f7795ce244acac500e127fa8f8e88d0789b4a9"
+  }
+}
