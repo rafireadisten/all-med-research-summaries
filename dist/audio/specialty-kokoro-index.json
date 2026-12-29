@@ -418,5 +418,25 @@
       "review_date": "2026-12-28",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-29-cardiovascular": {
+    "file": "audio/departmental-2026-12-29-cardiovascular-kokoro-77c930e44f452eea.mp3",
+    "date": "2026-12-29",
+    "type": "Departmental weekly",
+    "title": "Cardiology, Electrophysiology and Cardiovascular Surgery • 2026-12-29",
+    "department": "Cardiology, Electrophysiology and Cardiovascular Surgery",
+    "department_id": "cardiac",
+    "source_sha256": "38ec41ba6815450292ce07b66986cfff3859b06b9759036548a8222b5e68c4a8",
+    "script_sha256": "908889f7f2acd5c49d4249bccfa4aa2da15367852d3526880621f457457f2b26",
+    "audio_sha256": "77c930e44f452eea9931323fcf09dd67cea57923ade2528526907f905276a706",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 878.82,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-29",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
