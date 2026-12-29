@@ -1,0 +1,289 @@
+ALL MEDICINE DAILY BRIEF
+Tuesday, December 29, 2026 • America/New_York
+Clinical first-publication window: August 31 through December 29, 2026.
+
+AI review disclosure: AI checked original publications, author abstracts, source metadata and accessible archive records. The verification lines state the material used for each item.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+Primary care
+Evidence gap: No distinct pivotal outpatient study cleared selection. The recent JAMA Network Open THRIVE pilot of a produce prescription enrolled 80 participants and established feasibility, but it did not establish improved DASH adherence. This edition has no eligible Chapter 1 items for the 3:1 target.
+
+Hospital Medicine Update
+Evidence gap: Zero of up to two inpatient articles qualified. Recent ward respiratory-support and inpatient COVID-19 anticoagulation reports were already covered.
+
+2. Emergency Medicine
+
+Tension Pneumopericardium from a Gastrojejunal-Pericardial Fistula Causing Tamponade: A Case Report
+Clinical Practice and Cases in Emergency Medicine, Moscinski et al. | First publication: 2026-08-31 | INPATIENT · EDUCATIONAL CASE REPORT
+General specialty: Emergency Medicine | Subspecialty: Vascular emergencies
+DOI 10.5811/cpcem.63616 | PMID 43014384
+
+BLUF: In a patient with prior Roux-en-Y bypass, chest pain, dyspnea and unexplained shock, CT showed air in the pericardium. The hemodynamic response to drainage and later evidence of an enteric fistula established two distinct problems: tamponade physiology and the need for source control.
+PICO-T: Not applicable — case report.
+Presentation and turning point: A 62-year-old man with prior pulmonary embolism on apixaban presented with chest pain and shortness of breath. Pulmonary embolism and acute aortic pathology were important competing diagnoses. BP fell from 85/59 to 56/48 mm Hg and pulse rose from 110 to 124/min. CT showed pneumopericardium and a small effusion. Pericardial air limited echocardiographic assessment. Elevated pericardial fluid amylase and repeat CT pointed to a fistula from the altered upper gastrointestinal tract.
+EQD: N=1. He received fluids and norepinephrine. Bedside pericardial drainage produced transient improvement. With recurrent shock, he was intubated and further air aspiration improved blood pressure. Endoscopy identified an 18-mm defect. He required endoscopic vacuum treatment, operative drainage with a pericardial window and six weeks of antimicrobials. Ultimate discharge disposition and longer follow-up were not reported. Comparative estimates do not apply.
+AQD: Systolic pressure fell from about 85 to the mid-50s, and endoscopy found a defect just under 2 cm.
+QCR: One post-bypass patient with systolic BP in the 50s improved after pericardial air was aspirated and needed definitive treatment of an 18-mm enteric defect.
+Practice implication and limits: In unexplained shock after upper GI surgery, include a fistula when CT shows pericardial air. Escalate urgently to teams able to address both the hemodynamics and the source. This case illustrates recognition and escalation. It cannot establish a preferred intervention.
+
+Clinical influence score: 6/10. A rare, time-critical cause of shock with a documented diagnostic and stabilization sequence.
+Cited by: Unverified as of 2026-12-29. A usable Crossref or OpenAlex count was unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Original publisher and PubMed Central full text | References: https://escholarship.org/uc/item/72g5m4qp ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13754472/ | Review date: 2026-12-29 (Eastern) | Reviewer type: AI source check
+
+3. Cardiology Research
+
+Iron Repletion in Heart Failure With Preserved Ejection Fraction: The IRONMET-HFpEF Randomized Trial
+AHA · Circulation | First publication: 2026-11-08 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Heart failure
+DOI 10.1161/CIRCULATIONAHA.126.084009 | PMID 42999950 | Registry NCT04945707
+
+BLUF: A single ferric derisomaltose infusion improved measured exercise capacity over 12 weeks in selected adults with HFpEF and iron deficiency. A patient-reported heart-failure health-status advantage was not established.
+PICO-T: Population: adults with HFpEF and ferritin <100 ng/mL, or ferritin <300 ng/mL with transferrin saturation <20% | Intervention: one 1,000-mg IV dose of ferric derisomaltose | Control: IV placebo | Outcomes: peak oxygen uptake, walk distance, NYHA class, health status and safety at 12 weeks | Trial type: double-blind randomized trial.
+EQD: 65 randomized, 44 to iron and 21 to placebo, and 64 completed follow-up. Baseline median peak oxygen uptake was 12.7 vs 12.2 mL/kg/min. At 12 weeks adjusted change was +1.2 (95% CI 0.6 to 1.7) vs +0.1 (−0.7 to 0.9) mL/kg/min. The least-squares mean difference was +1.1 (0.2 to 1.9), P=.02. Six-minute walk distance, uptake at the anaerobic threshold and NYHA class favored iron (each P<.05). The KCCQ difference was +4.4 points (−2.4 to +11.2), P=.20. Transferrin saturation increased 9.4 percentage points (4.9 to 13.9) and ferritin 183 ng/mL (128 to 238) relative to placebo, both P<.001. Adverse events occurred in 15/44 vs 11/21 and serious events in 2/44 vs 4/21. No serious events were judged treatment related. No deaths occurred. NNT and NNH are not estimable for the continuous primary outcome.
+AQD: About 65 patients and three months of follow-up, with roughly 1 mL/kg/min more peak oxygen uptake after iron. Serious events occurred in roughly 1 in 22 vs 1 in 5, with too few events to infer a safety advantage.
+QCR: In 65 adults with HFpEF and trial-defined iron deficiency, one infusion improved peak oxygen uptake by about 1 mL/kg/min over 12 weeks without a statistically significant health-status benefit.
+Practice implication and limits: For an ambulatory patient with HFpEF and persistent exercise limitation, check ferritin and transferrin saturation when iron status could inform care. Discuss the expected functional gain and uncertain durability with the heart-failure team before considering IV repletion. The narrow sample and short follow-up leave admission and survival effects unresolved. FAIR-HFpEF tested a different formulation in a different cohort.
+
+Clinical influence score: 8/10. A blinded trial addresses a common, symptomatic condition using objective exercise testing, with limited power for clinical events.
+Cited by: Unverified as of 2026-12-29. A usable Crossref or OpenAlex count was unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Publisher full text including outcomes and safety tables, PubMed record | References: https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.126.084009 ; https://pubmed.ncbi.nlm.nih.gov/42999950/ | Review date: 2026-12-29 (Eastern) | Reviewer type: AI source check
+
+4. Intensive Care Research
+
+Mortality Effect of Peripheral Perfusion-Guided Resuscitation in Vasodilatory Shock
+Critical Care Medicine, Mendes et al. | First publication: 2026-09-11 | INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Sepsis and shock
+DOI 10.1097/CCM.0000000000007364 | PMID 42725818 | Registry CRD420251229564
+
+BLUF: Randomized studies support reassessing peripheral perfusion alongside the broader assessment of septic shock. The pooled 28-day mortality estimate favored perfusion-guided resuscitation, with uncertainty that crosses no effect in the primary analysis.
+PICO-T: Population: adults with septic shock in eligible trials | Intervention: resuscitation guided by peripheral perfusion | Control: standard care or lactate-guided resuscitation | Outcomes: 28-day mortality | Trial type: systematic review and meta-analysis of randomized trials.
+EQD: Seven trials, N=2,408. Pooled mortality RR 0.87 (95% CI 0.76–1.01), P=.06, I²=0%. The two largest trials, both assessed at low risk of bias, were individually nonsignificant. Prespecified Bayesian analysis estimated a 97.2% posterior probability of RR<1. Arm-level pooled event counts, absolute risk and pooled harms were unavailable in the author abstract, so a reliable NNT or NNH cannot be calculated from the verified data.
+AQD: About 2,400 patients. The pooled point estimate represents roughly 13% lower relative risk, with values ranging from roughly a quarter lower to slightly higher.
+QCR: Across seven trials involving about 2,400 septic-shock patients, peripheral perfusion guidance had a roughly 13% lower mortality point estimate, with the primary analysis falling short of statistical significance.
+Practice implication and limits: Use delayed or improving peripheral perfusion as an additional bedside reassessment signal when deciding whether to reassess fluid responsiveness or look for another driver of hypoperfusion. The data do not establish a survival benefit or support replacing standard hemodynamic assessment. The meta-analysis is a new pooled analysis of published trials, not a newly enrolled cohort.
+
+Clinical influence score: 7/10. A randomized-evidence synthesis informs a frequent ICU decision, with imprecision on mortality.
+Cited by: Unverified as of 2026-12-29. A usable Crossref or OpenAlex count was unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: PubMed author abstract and bibliographic record. Pooled inputs and harms beyond the abstract unavailable | References: https://doi.org/10.1097/CCM.0000000000007364 ; https://pubmed.ncbi.nlm.nih.gov/42725818/ | Review date: 2026-12-29 (Eastern) | Reviewer type: AI source check
+
+5. Diabetes Research
+
+Evidence gap: The scheduled scan found no additional pivotal diabetes study that cleared first-publication and archive checks. The dual-hormone closed-loop trial appeared December 22, and recent CGM reports were also already covered.
+
+6. Cardiovascular Surgery
+
+Comparative Outcomes of Warfarin Versus Direct Oral Anticoagulants for New Atrial Fibrillation Following Cardiac Surgery
+AHA · Journal of the American Heart Association, Catalano et al. | First publication: 2026-12-20 | CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiovascular Surgery | Subspecialty: Postoperative atrial fibrillation
+DOI 10.1161/JAHA.126.050842
+
+BLUF: Among older cardiac-surgery survivors with new atrial fibrillation who filled an oral anticoagulant prescription, one-year bleeding and thrombotic outcomes did not differ statistically between matched warfarin and direct oral anticoagulant groups.
+PICO-T: Population: Medicare beneficiaries aged ≥65 with new AF after bypass, surgical aortic valve replacement or an aortic procedure | Intervention: new direct oral anticoagulant | Control: new warfarin | Outcomes: major bleeding, thrombotic events and survival over one year | Trial type: retrospective propensity-matched cohort.
+EQD: Of 84,011 patients with new AF, 14,690 filled warfarin and 10,429 filled a direct oral anticoagulant. After matching, N=19,758, 9,879 per arm. Major bleeding was 9.9% vs 10.5% in warfarin and direct oral anticoagulant groups, respectively, subdistribution HR 1.07 (95% CI 0.98–1.17), P=.13. Calculated absolute difference +0.6 percentage points for direct oral anticoagulants. Thrombotic events were 2.2% vs 2.3%, subdistribution HR 1.05, P=.60. Survival likewise did not differ significantly. A causal NNH is not appropriate for this comparison.
+AQD: In about 20,000 matched patients, major bleeding was about 1 in 10 and thrombosis about 2 in 100 on either strategy.
+QCR: Among older surgical survivors already started on anticoagulation, about 10 in 100 had a major bleed at one year in either matched group.
+Practice implication and limits: When the team has chosen anticoagulation, weigh drug interactions, renal function, monitoring access and valve-specific indications in selecting an agent and plan early follow-up. This claims analysis cannot settle whether, when or how long to anticoagulate. It excluded mechanical valves and mitral or tricuspid interventions. Residual confounding, filled prescriptions as exposure and variation in postoperative AF burden limit interpretation.
+
+Clinical influence score: 7/10. A large matched Medicare cohort directly informs discharge decisions, with residual confounding.
+Cited by: Unverified as of 2026-12-29. A usable Crossref or OpenAlex count was unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Publisher full-text methods, results and sensitivity discussion | References: https://www.ahajournals.org/doi/10.1161/JAHA.126.050842 | Review date: 2026-12-29 (Eastern) | Reviewer type: AI source check
+
+7. Thoracic Surgery
+
+Single-Level Versus Two-Level Ultrasound-Guided Intercostal Pleural Surface Block for Analgesia After Video-Assisted Thoracoscopic Pulmonary Resection
+Pain and Therapy | First publication: 2026-11-24 | INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Thoracic Surgery | Subspecialty: Perioperative analgesia
+DOI 10.1007/s40122-026-00904-0 | PMID 43077068 | Registry ChiCTR2600122423
+
+BLUF: Splitting the same anesthetic dose over two levels lowered pain with coughing at 24 hours in a small video-assisted thoracic surgery trial. It did not establish a recovery or safety advantage.
+PICO-T: Population: adults undergoing video-assisted thoracoscopic pulmonary resection | Intervention: two-level ultrasound-guided intercostal pleural surface block | Control: single-level block | Outcomes: 24-hour cough pain, pain at rest, puncture complications and length of stay | Trial type: single-center randomized trial.
+EQD: 64 randomized, 32 per arm. Both groups received 75 mg total ropivacaine. Median cough pain on a 0–10 scale at 24 hours was 3 (IQR 2–4) vs 4.5 (3–5) with one level, P=.009. Reported location shift was 1 point (95% CI 0–2). Rest pain medians were 2 vs 3, P=.01. Vascular puncture was reported in 4/32 vs 2/32, and pleural puncture in 5/32 vs 2/32. Length of stay was approximately 8.6 days in both arms, P=.42. The procedure counts are too small for a dependable NNH.
+AQD: About 60 patients. Cough pain improved by about 1 point on a 10-point scale by the reported location-shift estimate.
+QCR: At 24 hours after thoracoscopic resection, two-level blockade had about a one-point cough-pain advantage in a 64-person trial with the same total drug dose.
+Practice implication and limits: For teams already using this block, discuss the modest early analgesia gain alongside additional needle passes and audit local complications if changing the technique. The small study cannot establish a difference in rare harms or recovery.
+
+Clinical influence score: 6/10. The randomized technique comparison measures a relevant acute outcome, with limited precision and generalizability.
+Cited by: Unverified as of 2026-12-29. A usable Crossref or OpenAlex count was unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Publisher full-text outcome and complication tables, PubMed author abstract | References: https://doi.org/10.1007/s40122-026-00904-0 ; https://pubmed.ncbi.nlm.nih.gov/43077068/ | Review date: 2026-12-29 (Eastern) | Reviewer type: AI source check
+
+8. Neurosurgery
+
+Cost-Effectiveness of Anterior and Posterior Surgical Approaches for Cervical Spondylotic Myelopathy: An Economic Evaluation of a Randomized Clinical Trial
+Neurosurgery, Whitmore et al. | First publication: 2026-11-03 | CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Neurosurgery | Subspecialty: Cervical spine surgery
+DOI 10.1227/neu.0000000000004268 | PMID 42975416 | Registry NCT02076113
+
+BLUF: Laminoplasty had the lowest observed one-year societal cost in a US analysis from the CSM-S trial. Its quality-adjusted survival estimate was significantly higher than posterior fusion in the as-treated analysis. The choice of posterior technique was left to the surgeon.
+PICO-T: Population: US patients with cervical spondylotic myelopathy in CSM-S | Intervention: cervical laminoplasty | Control: anterior discectomy with fusion or posterior decompression with fusion | Outcomes: hospitalization cost, total societal cost and quality-adjusted life-years through one year | Trial type: as-treated economic analysis of a randomized anterior-versus-posterior surgery trial.
+EQD: The parent trial enrolled 163. The US analysis included 153 as treated, and 144 with complete economic data: 55 anterior fusion, 61 posterior fusion and 28 laminoplasty. In the order posterior fusion, anterior fusion and laminoplasty, mean hospitalization costs were $33,410, $26,468 and $25,550, P<.001. Mean total costs were $62,383, $53,074 and $47,426, P=.017. QALYs were 0.792 for laminoplasty, 0.698 for posterior fusion (P=.01 vs laminoplasty) and 0.732 for anterior fusion (P=.08 vs laminoplasty). At $150,000 per QALY, modeled cost-effectiveness probabilities for laminoplasty were 99.7% versus posterior fusion and 96% versus anterior fusion. Comparative complications and effect CIs were unavailable in the abstracts checked.
+AQD: About 145 patients had complete cost data. Calculated one-year total cost differences for laminoplasty were roughly $15,000 below posterior fusion and $5,600 below anterior fusion.
+QCR: In about 145 US patients with complete data, mean one-year costs were about $47,000 after laminoplasty versus $62,000 after posterior fusion, with nonrandom allocation between those techniques.
+Practice implication and limits: Ask the spine surgeon whether motion-preserving decompression is technically appropriate when counseling a patient eligible for more than one approach. Alignment, instability and long-term needs remain decisive. This report adds an economic analysis to an existing trial. One-year US cost estimates and surgeon selection of the specific posterior procedure limit a causal conclusion.
+
+Clinical influence score: 7/10. A trial-based analysis adds cost and quality-of-life estimates, with selection bias for the comparison between posterior techniques.
+Cited by: Unverified as of 2026-12-29. A usable Crossref or OpenAlex count was unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: PubMed author abstract and investigator institution abstract, publisher full text unavailable. Parent trial registry and randomization checked in original JAMA trial record | References: https://doi.org/10.1227/neu.0000000000004268 ; https://pubmed.ncbi.nlm.nih.gov/42975416/ ; https://pubmed.ncbi.nlm.nih.gov/33687463/ | Review date: 2026-12-29 (Eastern) | Reviewer type: AI source check
+
+9. General Surgery
+
+Evidence gap: The trocar-site hernia trial and the two appendicitis antibiotic reports were already covered. The new trial of trocar-site local anesthetic timing did not show a multiplicity-adjusted advantage for the opioid comparison.
+
+10. Urology
+
+Evidence gap: The recent sacral neuromodulation report in men with a history of outlet obstruction was a small uncontrolled cohort. It could not settle whether to choose a bladder intervention or an outlet procedure.
+
+11. Oncology
+
+Rucaparib versus docetaxel or second-generation androgen pathway inhibitor therapy for metastatic castration-resistant prostate cancer: final overall survival and safety from the phase III TRITON3 study
+Annals of Oncology, Bryce et al. | First publication: 2026-11-26 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Oncology | Subspecialty: Genitourinary oncology
+DOI 10.1016/j.annonc.2026.11.009 | PMID 43098296 | Registry NCT02975934
+
+BLUF: Final TRITON3 survival estimates did not establish that starting rucaparib extended overall survival compared with physician’s choice. The earlier radiographic progression-free survival benefit remains part of the discussion for eligible patients with BRCA-mutated disease.
+PICO-T: Population: chemotherapy-naive metastatic castration-resistant prostate cancer with BRCA1/2 or ATM alterations after prior androgen receptor pathway inhibition | Intervention: rucaparib | Control: physician’s choice of docetaxel or a second-generation androgen pathway inhibitor | Outcomes: final overall survival, PSA response and long-term safety at median follow-up of 44 months | Trial type: final analysis of open-label randomized phase 3 trial.
+EQD: N=405 randomized 2:1, including 302 with BRCA alterations. BRCA subgroup median survival 23.2 vs 21.2 months, HR 0.91 (95% CI 0.68–1.20). Intention-to-treat medians 22.8 vs 21.7 months, HR 0.99 (0.78–1.26). BRCA subgroup PSA response 54.7% vs 26.7%, calculated difference 28.0 percentage points. Of eligible BRCA control patients, 53 (76%) crossed over. Acute myeloid leukemia or myelodysplastic syndrome incidence was reported at 1% in long-term follow-up. The verified journal abstract did not provide arm-level rates for that signal or a final survival P value. Differences in median survival do not yield an NNT.
+AQD: About 400 participants were followed for a median of nearly four years. BRCA subgroup survival medians were about 23 vs 21 months, with uncertainty that includes no survival advantage.
+QCR: At a median 44 months, TRITON3 had no established overall survival advantage for starting rucaparib, despite a roughly 28-point higher PSA response in the BRCA subgroup.
+Practice implication and limits: Describe the demonstrated progression-control benefit and unresolved survival advantage separately in shared decision-making about sequencing. Most eligible BRCA controls crossed over, and the trial was open label. This is the peer-reviewed final survival report of the same trial, with results previously disclosed in a meeting abstract. It is not a second trial or first public disclosure.
+
+Clinical influence score: 8/10. A mature phase 3 endpoint addresses a consequential treatment discussion, with substantial crossover.
+Cited by: Unverified as of 2026-12-29. A usable Crossref or OpenAlex count was unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: PubMed author abstract and earlier ASCO meeting abstract for cohort identity and prior disclosure. Final journal full text unavailable | References: https://doi.org/10.1016/j.annonc.2026.11.009 ; https://pubmed.ncbi.nlm.nih.gov/43098296/ ; https://clinicaltrials.gov/study/NCT02975934 | Review date: 2026-12-29 (Eastern) | Reviewer type: AI source check
+
+12. Orthopedic Sports Medicine
+
+Evidence gap: Newer ACL follow-up and rehabilitation reports were already covered. No eligible independent trial supported a material change in care.
+
+13. Addiction Psychiatry
+
+Evidence gap: No new eligible controlled study established a change in medication or follow-up. Several prominent alcohol- and opioid-treatment reports first appeared before August 31.
+
+14. CDC / national surveillance
+
+Evidence gap: The latest accessible CDC national measles page still showed the data through December 17, already covered December 21. CDC listed December 29 as its scheduled holiday reporting resumption. The accessible FluView report remained week 49, already covered December 19. No material new national increase, decrease or alert was verified from those sources at review.
+Sources checked: https://www.cdc.gov/measles/data-research/ | https://www.cdc.gov/fluview/surveillance/
+
+15. Medical Humanities
+
+Horses With Stripes: Reframing Rare Disease Care
+JAMA · A Piece of My Mind, Clara Baselga-Garriga | First publication: 2026-10-29 | CROSS-SETTING · NARRATIVE MEDICINE
+General specialty: Medical Humanities | Subspecialty: Diagnostic reasoning
+DOI 10.1001/jama.2026.21582 | PMID 42954983
+
+BLUF: The author contrasts a medical trainee’s excitement at encountering uncommon pathology with a personal experience of rare disease. The available excerpt and synopsis support reflection on whose perspective drives the workup.
+PICO-T: Not applicable — narrative essay.
+EQD, AQD and QCR: Not applicable. The essay supplies no quantitative clinical evidence.
+Practitioner decision: When an initial common diagnosis leaves an important feature unexplained, document what remains unresolved and name one finding or time point that should reopen the differential. This is a reflection on clinical reasoning, with no evidence of a measured diagnostic benefit.
+
+Clinical influence score: Not applicable to a personal essay.
+Verification: V1 | Source access: Publisher-released excerpt and journal synopsis, PubMed metadata. Subscriber full text unavailable | References: https://jamanetwork.com/journals/jama/article-abstract/2855991 ; https://pubmed.ncbi.nlm.nih.gov/42954983/ | Review date: 2026-12-29 (Eastern) | Reviewer type: AI source check
+
+Key Takeaways Review
+
+Cardiology. A single IV iron dose improved exercise testing over twelve weeks in selected adults with HFpEF and low iron stores or availability. Review ferritin and transferrin saturation when the result may change care. Ask whether the patient’s goal is improved exertional function and explain that a patient-reported benefit, fewer admissions and longer survival remain unproven.
+
+Intensive care. The resuscitation meta-analysis points in the same direction under two statistical approaches, but the primary estimate remains compatible with no mortality difference. Repeat the peripheral perfusion examination alongside the rest of the hemodynamic assessment.
+
+Oncology. The final prostate cancer report separates a prior progression benefit from an uncertain survival effect. High crossover matters when explaining what the randomized survival comparison can tell patients.
+
+Emergency medicine. Air limited the ultrasound examination in an unstable post-bypass patient. Timely recognition and escalation enabled both pressure relief and source control.
+
+Closing action
+At the next visit with a patient who has HFpEF and persistent exercise limitation, check ferritin and transferrin saturation if the results could change the treatment discussion.
+
+Evidence identity audit • 2026-12-29, 03:40 AM EST
+Scope: 255 readable GitHub archive and index files at c92d6eae9f0c, including Daily, Departmentals, In-Depth, Monthly and catalogue data, plus three pertinent accessible Library records. The same-date Library title search identified no new edition draft. Unshared or inaccessible drafts are outside this scope.
+Review: AI source check. Article checks used DOI, PMID, registry where documented, normalized title and author, cohort/version and source URLs. Checked the complete written and spoken drafts for within-edition duplicates and material archive overlap. The Key Takeaways Review intentionally reprises selected findings. Current main and date index rechecked before release.
+2. 10.5811/cpcem.63616 | 43014384 — V1, PASS. No matching prior AM review found in checked scope.
+3. 10.1161/CIRCULATIONAHA.126.084009 | 42999950 | NCT04945707 — V1, PASS. No matching prior AM review found in checked scope.
+4. 10.1097/CCM.0000000000007364 | 42725818 | CRD420251229564 — V1, PASS. Distinct pooled analysis. No matching prior AM review found in checked scope.
+6. 10.1161/JAHA.126.050842 — V1, PASS. No matching prior AM review found in checked scope.
+7. 10.1007/s40122-026-00904-0 | 43077068 | ChiCTR2600122423 — V1, PASS. No matching prior AM review found in checked scope.
+8. 10.1227/neu.0000000000004268 | 42975416 | NCT02076113 — V1, PASS. Distinct CSM-S economic analysis. No matching prior AM review found in checked scope.
+11. 10.1016/j.annonc.2026.11.009 | 43098296 | NCT02975934 — V1, PASS. Final journal analysis of TRITON3. No matching prior AM review found in checked scope.
+15. 10.1001/jama.2026.21582 | 42954983 — V1, PASS. No matching prior AM review found in checked scope.
+Replacements: SWEDEGRAFT (10.1001/jamacardio.2026.4222), December 22 by parent trial; FISSH (43078115), December 11; HFNC weaning (42878628), December 12; PET (43167983), December 16; dual-hormone closed-loop (43207695), December 22; OTEMACS (43051187), December 22; trocar-site hernia (43131446), December 12; CASA RELAX (43026015), December 17; complicated appendicitis oral versus IV antibiotics (43021726), December 24; OptiTROP-Breast03 (10.1056/NEJMoa2611997), December 19; ACL graft follow-up (42762953), December 15; The Stories We Tell Ourselves, December 19. FAIR-HFpEF is a separate cohort and formulation. Whole-edition disposition: PASS within the stated scope.
+
+BEGIN AUDIO NARRATION
+Welcome to All Medicine for Tuesday, December twenty-ninth, twenty twenty-six. AI checked the accessible reports, abstracts, and prior editions. Today’s recording is shorter because fewer findings met the editorial standard.
+
+Family Medicine, General Internal Medicine and Hospital Medicine
+
+The primary care search found a small trial in which a produce prescription was feasible. The trial did not establish better adherence to the DASH eating plan. The recent inpatient candidates included studies already covered, and no distinct hospital medicine item qualified today.
+
+Emergency Medicine
+
+A man in his early sixties with a prior gastric bypass and a history of pulmonary embolism came in with chest pain and shortness of breath. His systolic pressure dropped from about eighty-five to the mid-fifties. The team gave fluid and a vasopressor. Pulmonary embolism and acute aortic disease were important competing diagnoses. A CT showed air around the heart and a small amount of pericardial fluid. The air limited ultrasound views of the heart.
+
+Bedside drainage improved circulation briefly. When shock recurred, he needed intubation, and further aspiration of air improved his pressure. The fluid amylase and repeat imaging pointed to a connection with the upper digestive tract. Endoscopy found a defect just under two centimeters. He needed endoscopic vacuum treatment, surgical drainage, and six weeks of antimicrobials. The case describes escalation in the hospital, with no reported discharge destination. It illustrates when to suspect a fistula after bypass and escalate for both circulation and source control.
+
+Cardiology Research
+
+About sixty-five adults with heart failure with preserved ejection fraction and iron deficiency received a single intravenous infusion of ferric derisomaltose or placebo. The trial defined iron deficiency as ferritin below one hundred nanograms per milliliter, or ferritin below three hundred with transferrin saturation below twenty percent.
+
+Over twelve weeks the iron group gained about one milliliter of peak oxygen uptake per kilogram per minute more than placebo. This difference was statistically significant. Walking distance also improved. The patient-reported heart failure score did not differ significantly. Two participants in the iron group and four in the placebo group had serious adverse events. None were attributed to the study intervention. The trial was small and did not establish effects on hospitalizations or survival. In an eligible patient with persistent exercise limitation, iron testing can inform a discussion about whether an infusion is worth considering.
+
+Intensive Care Research
+
+Seven trials with about twenty-four hundred patients compared peripheral perfusion guidance with standard or lactate-guided resuscitation in septic shock. The pooled estimate at twenty-eight days was about thirteen percent lower relative mortality with peripheral perfusion guidance. The primary result was not statistically significant. A second, prespecified statistical analysis also favored use of the peripheral exam, with uncertainty about the true magnitude of benefit. As you reassess someone in shock, use peripheral perfusion alongside the broader assessment and review the response before giving more fluid.
+
+Diabetes Research
+
+No additional pivotal diabetes study cleared the publication-date and archive checks. Recent continuous glucose monitoring and automated insulin delivery studies had already been covered.
+
+Cardiovascular Surgery
+
+A Medicare study compared warfarin with direct oral anticoagulants after new atrial fibrillation following cardiac surgery. About twenty thousand patients were matched. At one year, major bleeding occurred in about one in ten, and thrombosis in about two in a hundred. The differences were not statistically significant. The patients had already filled an anticoagulant prescription. Mechanical valves and mitral or tricuspid operations were excluded. This helps frame drug choice after a decision to anticoagulate. The study leaves the decision to start and the duration of therapy unresolved.
+
+Thoracic Surgery
+
+About sixty patients undergoing minimally invasive lung resection got the same total amount of ropivacaine. One group received a pleural surface block at one level and the other at two. At twenty-four hours the two-level group had about a one-point advantage in pain with coughing on a ten-point scale, and the primary comparison was statistically significant. Vascular and pleural punctures were numerically more frequent with two levels, although few occurred. Length of stay did not differ significantly. A team that already uses this block can weigh the modest early pain benefit against additional needle passes.
+
+Neurosurgery
+
+About one hundred forty-five US patients had complete cost data one year after surgery for cervical myelopathy. Average total costs were about forty-seven thousand dollars after laminoplasty, fifty-three thousand after anterior fusion, and sixty-two thousand after posterior fusion. The overall cost difference was statistically significant. Quality-adjusted survival was higher with laminoplasty than posterior fusion, a statistically significant difference. The difference versus anterior fusion was not statistically significant. Surgeons chose the specific posterior procedure. Discuss laminoplasty when anatomy, alignment and stability make it a reasonable choice.
+
+General Surgery and Urology
+
+Recent appendicitis antibiotic and trocar-site hernia trials were already covered. A new study of local anesthetic timing did not establish an advantage after adjustment for multiple comparisons. In urology, a small uncontrolled neuromodulation study could not settle the choice between a bladder intervention and an outlet procedure.
+
+Oncology
+
+The final TRITON Three report followed about four hundred patients with metastatic castration-resistant prostate cancer and selected DNA repair alterations for nearly four years. Rucaparib was compared with physician’s choice of docetaxel or a second-generation androgen pathway inhibitor. In patients with a BRCA alteration, median overall survival was about twenty-three months versus twenty-one months, a difference that was not statistically significant. Most eligible patients in the comparison arm crossed over to rucaparib. About half had a PSA response with rucaparib, compared with about a quarter with physician’s choice. Acute myeloid leukemia or myelodysplastic syndrome occurred in about one in a hundred in long-term follow-up. Patients weighing treatment sequence should hear separately about the prior progression-control benefit and the uncertain survival benefit.
+
+Orthopedic Sports Medicine and Addiction Psychiatry
+
+The sports medicine search did not find a distinct study that would change a decision. The addiction psychiatry scan found several relevant reports that first appeared before the review window. No new item supported a change to medication or follow-up.
+
+CDC and National Surveillance
+
+The accessible national measles and influenza reports carried the same data already covered. The CDC had scheduled national measles reporting to resume today after the holiday pause. No material update was verified at the time of review.
+
+Medical Humanities
+
+In a JAMA essay, Clara Baselga-Garriga contrasts encountering a rare diagnosis as a trainee with experiencing rare disease personally. When a working diagnosis leaves an important symptom unexplained, document what should prompt the next clinician to revisit it.
+
+Key Takeaways Review
+
+For heart failure with preserved ejection fraction and ongoing symptoms, a ferritin and transferrin saturation result may give the next visit a clearer focus. In the iron infusion trial, the exercise benefit was modest and statistically significant, while a patient-reported benefit was not established. Ask which change in daily function the patient would consider meaningful and explain how little is known about durability.
+
+In septic shock, a repeat peripheral exam can contribute to a decision alongside the full circulation assessment. The pooled mortality estimate favored perfusion guidance, with uncertainty that includes no benefit. Document both the examination and what other signs of perfusion have changed.
+
+After cardiac surgery, deciding whether to anticoagulate comes before deciding which oral drug to use. For those already started on a drug and comparable to the older patients in the Medicare analysis, about one in ten had a major bleed within a year on either strategy. Keep the valve procedure, renal function and monitoring plan in the discharge discussion.
+
+For a patient with metastatic prostate cancer and a BRCA alteration, distinguish time until radiographic progression from overall survival. The final report did not establish a survival difference. Explain that treatment crossover complicates the comparison and discuss the uncommon marrow malignancy signal when weighing next steps.
+
+At the next visit with a patient who has HFpEF and persistent exercise limitation, check ferritin and transferrin saturation if the results could change the treatment discussion.
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 8 | V2 0 | V3 0 | V4 0. Per-item footers disclose abstract- or excerpt-only access, unavailable details and checked sources. Comparable citation counts were unavailable.
+Correction history: Initial edition.
+Publication approval: AUTO-APPROVED

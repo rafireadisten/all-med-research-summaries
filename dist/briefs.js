@@ -967,5 +967,24 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-28.txt",
   "audio": null
+},
+{
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "type": "Daily brief",
+  "title": "Daily brief — December 29, 2026",
+  "summary": "IV iron in HFpEF, septic shock reassessment, postoperative anticoagulation, thoracic analgesia, cervical myelopathy costs, and final TRITON3 survival.",
+  "topics": [
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Cardiovascular surgery",
+    "Thoracic surgery",
+    "Neurosurgery",
+    "Oncology",
+    "Medical humanities"
+  ],
+  "file": "briefs/2026-12-29.txt",
+  "audio": null
 }
 ];
