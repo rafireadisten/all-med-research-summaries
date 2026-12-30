@@ -1,3 +1,7 @@
+
+## 2026-12-30 — General and Restorative Dentistry Specialty Weekly
+
+Published two V1 randomized reports with exact narration TXT after archive and cohort checks; registry-history and earlier cohort-count discrepancies disclosed. No independent clinician review. Kokoro eligibility verified; audio tracked separately.
 ## 2026-12-29 — Cardiovascular Specialty Weekly
 
 Completed the combined Cardiology, Electrophysiology and Cardiovascular Surgery written review and matching narration TXT. After archive deduplication, WHISH and ASYM were excluded as Dec 22 repeats; LIPSIA-STRATEGY and BOX-AF substituted, ABLATION retained. Three V1 source-checked randomized studies; no independent clinician review. Kokoro eligibility validated; audio tracked separately.

@@ -1,0 +1,37 @@
+{
+  "track": "departmental-2026-12-30-general-restorative-dentistry",
+  "status": "PASS",
+  "reviewer": "AI chair source review and AI CMO final editorial check; no independent clinician review",
+  "date_et": "2026-12-30",
+  "policy_blob": "d9e888fff86728797d169340c87205d7280a6551",
+  "index_blob": "be9af09e18d854f684b61ad522a57f56397799b9",
+  "data_blob": "703686fab79e425b7bd9682e7192f3c6997f9448",
+  "article_checks": [
+    {
+      "doi": "10.1007/s00784-026-07209-8",
+      "pmid": "42983131",
+      "trial": "NCT04250142",
+      "V": "V1",
+      "decision": "Distinct; publisher full methods/results checked; registry-derived two primary at 2y vs published primary/secondary 30–36mo, cannot verify dated protocol history, disclosed."
+    },
+    {
+      "doi": "10.1016/j.dental.2026.11.008",
+      "pmid": "43119820",
+      "trial": "NCT03343184",
+      "V": "V1",
+      "decision": "Distinct from first trial; expressly longitudinal extension of PMID31531552 and PMID36790298/PMC9972856; no hits archive; 70 vs79 discrepancy disclosed; older reports contextual only."
+    }
+  ],
+  "scope": "Main c1f64cc1df2804a4746c95151bf5fb1107558b2c: 466 paths, 374 unique blobs across dist/briefs, dist/in-depth, dist/monthly, dist/nejm-retrospective, account-research, audio_engine/recovered_sources, departmentals, retrospective-research. Exact identifiers and author/topic aliases no hits including older cohorts; earlier Library indexed search no hits. No claim of exhaustive unindexed private Library coverage.",
+  "within_draft": "distinct identifiers and populations; spoken block exact match",
+  "remaining": "Direct registry history unavailable; first endpoint hierarchy/time discrepancy and second older participant-count discrepancy disclosed. Not treated as independent cohorts. No independent human review.",
+  "audio": "Eligible after exact script and planner check; delivery not yet generated",
+  "hashes": {
+    "departmental-2026-12-30-general-restorative-dentistry-narration.txt": "5dabaa31e70f0de031b596885e92c4e1dcb9eef81fd096234bcd93c74e19fe1d",
+    "departmental-2026-12-30-general-restorative-dentistry.txt": "840ceab124c92ac7c016bd3b7949ab90ab4ad1690425e9c3f220c6e84999a0a6"
+  },
+  "written_words": 2892,
+  "narration_words": 1800,
+  "archive_head": "c1f64cc1df2804a4746c95151bf5fb1107558b2c",
+  "checked_at_eastern": "2026-12-30T12:35:49.520181-05:00"
+}
