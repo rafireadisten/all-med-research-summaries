@@ -987,5 +987,26 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-29.txt",
   "audio": null
+},
+{
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "type": "Daily brief",
+  "title": "Daily brief — December 30, 2026",
+  "summary": "Pending infection results after discharge, extended TRI-FR outcomes, noninvasive ventilation weaning and evidence across diabetes, vascular surgery, nephrology and care transitions.",
+  "topics": [
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Vascular surgery",
+    "Colorectal surgery",
+    "Nephrology",
+    "Orthopedics",
+    "Health policy"
+  ],
+  "file": "briefs/2026-12-30.txt",
+  "audio": null
 }
 ];

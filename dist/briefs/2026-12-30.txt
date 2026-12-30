@@ -1,0 +1,343 @@
+ALL MEDICINE DAILY BRIEF
+Wednesday, December 30, 2026 • America/New_York
+Clinical first-publication window: September 1 through December 30, 2026.
+
+AI checked original full text where available, indexed author abstracts, bibliographic metadata and accessible archive records. The verification lines identify the scope for each source.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+Primary care
+Evidence gap: No new pivotal outpatient item cleared this scan. The recent mailed FIT and lung-screening smoking-cessation trials had prior coverage. The December AFP scan surfaced guideline summaries and diagnostic commentary. No distinct practice-changing original item from AFP, JOM or OFP cleared the threshold.
+
+Hospital Medicine Update
+One of up to two studies qualified. This edition's Chapter 1 balance is zero outpatient to one inpatient-oriented transition study.
+
+Pharmacist-led Transitions of Care Intervention to Address Infectious Disease Tests Pending at Discharge (TPAD)
+Open Forum Infectious Diseases | First publication: 2026-09-12 | CROSS-SETTING, inpatient discharge decision | POTENTIALLY PRACTICE-CHANGING
+General specialty: Hospital Medicine | Subspecialty: Antimicrobial stewardship and discharge
+Evidence identifiers: 10.1093/ofid/ofag585 | 42765086
+
+BLUF: At one community hospital, a pharmacist-led review of infection tests pending at discharge was associated with more appropriate antibiotics by day seven.
+PICO-T: Population: community hospital discharges with infectious disease tests pending | Intervention: pharmacist review three times weekly, clinical assessment and follow-through with prescriber or patient | Control: historical workflow | Outcomes: appropriate antibiotic therapy by day seven, time to appropriate therapy and infection-related outcomes at 30 days | Trial type: retrospective before-after study.
+EQD: N=191, 93 before and 98 after. Appropriate therapy at seven days was 69% before and 92% after, calculated unadjusted difference 23 percentage points. Adjusted probability difference was 21.3 percentage points (95% CI 10.6–32.0). Among 63 needing a prescription change, median time to appropriate treatment was 7 vs 4 days, HR 5.09 (95% CI 2.13–12.18). Thirty-day outcomes were similar in the report. Exact event counts, a P value for the primary comparison and adverse drug events were not reported in the accessible abstract. No causal NNT derived.
+AQD: Follow-through improved appropriate treatment by about 20 points after adjustment, and those needing a change got appropriate therapy about three days sooner.
+QCR: In about 190 discharges with infection tests pending, appropriate antibiotics at seven days rose from roughly 7 in 10 to 9 in 10 after the pharmacist program.
+Practice implication: Before discharge, name who will receive pending microbiology results, contact the patient and change or stop a prescription. Give the outpatient clinician the pending test and the responsible service.
+Limits: Different time periods and patient selection can confound the result. The primary outcome measures prescribing quality. The study did not establish fewer readmissions or deaths.
+
+Clinical influence score: 7/10. Directly actionable discharge process with a large improvement in a treatment-appropriateness outcome.
+Cited by: Unverified as of 2026-12-30. Usable Crossref counts unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Indexed author abstract and publication metadata. Full outcome tables unavailable. | References: https://pubmed.ncbi.nlm.nih.gov/42765086/ | Review date: 2026-12-30 (Eastern) | Reviewer type: AI source check
+
+2. Emergency Medicine — Daily Emergency Medicine Case Review
+
+The Stellate Ganglion Nerve Block: A Novel Use for Electrical Storm in the Emergency Department: A Case Report
+Clinical Practice and Cases in Emergency Medicine, Smith et al. | First publication: 2026-09-08 | INPATIENT | EDUCATIONAL CASE REPORT
+General specialty: Emergency Medicine | Subspecialty: Cardiovascular emergencies
+Evidence identifiers: 10.5811/cpcem.62964 | 43014361 | PMC13754462
+
+BLUF: In a patient with repeated implantable defibrillator shocks and preserved blood pressure, telemetry established recurrent monomorphic ventricular tachycardia. A stellate ganglion block was followed by cessation of shocks in this single case.
+PICO-T: Not applicable — case report.
+Presentation and turning point: A 60-year-old man with kidney failure, coronary disease, prior ventricular arrhythmic arrest and LVEF 30–35% presented after two device shocks at home. Initial BP was 181/107 mm Hg and pulse 82/min. Telemetry documented VT during two further device therapies, followed by nine additional appropriate cardioversions within minutes. Rhythm confirmation distinguished recurrent VT from inappropriate device therapy.
+EQD: N=1. VT recurred after 150 mg IV amiodarone and 2 g magnesium. The emergency team used a left stellate ganglion block. Miosis and ptosis developed within 5–10 minutes. The report describes no further VT or shocks in the ED or during the admission. He declined additional procedures and left the hospital on day 4 taking oral amiodarone. Longer follow-up and comparative estimates are unavailable.
+AQD: A man around 60 with an ejection fraction near one-third had roughly a dozen shocks across home and ED before the arrhythmia settled.
+QCR: In one patient with recurrent VT despite initial medication, device shocks stopped after a block and he was discharged on day 4.
+Educational implication: Repeated shocks warrant monitored emergency evaluation even when the patient looks stable. Ask the receiving team to document rhythm, device therapy and the evaluation for reversible triggers. One case cannot establish the effectiveness or safety of the block or its role relative to standard electrical-storm care.
+
+Clinical influence score: 6/10. Shows how a stable presentation can conceal an urgent arrhythmic emergency.
+Cited by: Unverified as of 2026-12-30. Usable Crossref counts unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Original journal issue full text with case presentation, ED treatment and discharge, plus indexed metadata. | References: https://escholarship.org/content/qt3mr0755p/qt3mr0755p.pdf#page=87 | https://pubmed.ncbi.nlm.nih.gov/43014361/ | Review date: 2026-12-30 (Eastern) | Reviewer type: AI source check
+
+3. Cardiology Research
+
+Transcatheter Edge-to-Edge Repair for Severe Isolated Tricuspid Regurgitation After Extended Follow-Up: The TRI-FR Randomized Clinical Trial
+AHA Circulation | First publication: 2026-11-23 | CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Structural heart disease
+Evidence identifiers: 10.1161/CIRCULATIONAHA.126.080397 | 43074159 | NCT04646811
+
+BLUF: The TRI-FR extension suggests that transcatheter tricuspid edge-to-edge repair plus optimized medical therapy can reduce heart-failure hospitalizations in selected patients with severe symptomatic isolated tricuspid regurgitation. A mortality benefit remains uncertain.
+PICO-T: Population: adults with severe symptomatic isolated tricuspid regurgitation | Intervention: transcatheter edge-to-edge repair plus optimized medical therapy | Control: optimized medical therapy alone | Outcomes: time to first heart-failure admission, tricuspid surgery or cardiovascular death, recurrent heart-failure admissions and residual regurgitation | Trial type: secondary extended follow-up of a multicenter randomized trial.
+EQD: N=300, 152 repair and 148 control. Median follow-up 30.8 months. Across arms, 101 heart-failure admissions (17 fatal), 5 additional cardiovascular deaths and 11 tricuspid surgeries were recorded. In 81 patients with a first composite event, HR 0.56 (95% CI 0.36–0.88), P=.0109. Recurrent hospitalization rate ratio 0.52 (95% CI 0.32–0.84), P=.0073. Cardiovascular death or tricuspid surgery HR 0.75 (95% CI 0.33–1.71), P=.4911. At the final core-lab assessment, severe or worse regurgitation remained in 6.77% vs 53.5%, P<.0001. Arm-level composite risks and extended procedural harms were unavailable in the abstract. NNT and NNH were not estimated.
+AQD: In about 300 participants followed for about two and a half years, the relative hazard of a first composite event fell about 44% and recurrent heart-failure admissions fell about 48%. Both are relative estimates.
+QCR: In TRI-FR's 300 patients, repair plus optimized therapy roughly halved recurrent heart-failure admission rates over about 31 months.
+Practice implication: Refer suitable patients with severe symptomatic isolated disease and recurrent congestion despite medical management to an experienced valve team. The admission result provides a concrete outcome to discuss alongside symptom relief and procedural risk.
+Limits and cohort update: This is the longer-term analysis of the same cohort first reported in JAMA in 2024. The parent result should count once. The material addition is the longer-term clinical event signal and its separate recurrent admission analysis. Referral selection and open-label care can influence hospitalizations. Survival benefit is unconfirmed.
+Technical context: Edge-to-edge repair brings valve leaflets together to reduce the regurgitant orifice. The final echo result measures residual regurgitation and the admission endpoint measures clinical burden.
+
+Clinical influence score: 9/10. Randomized cohort with clinically important hospitalization outcomes over extended follow-up.
+Cited by: Unverified as of 2026-12-30. Usable Crossref counts unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Indexed author abstract and bibliographic record for the extended analysis. Original parent trial abstract consulted for cohort identity. | References: https://pubmed.ncbi.nlm.nih.gov/43074159/ | https://jamanetwork.com/journals/jama/fullarticle/2827209 | Review date: 2026-12-30 (Eastern) | Reviewer type: AI source check
+
+4. Intensive Care Research — Critical Care Update
+
+Immediate versus gradual noninvasive ventilatory pressure-or-duration step-down in chronic obstructive pulmonary disease patients: a randomized trial
+Monaldi Archives for Chest Disease | First publication: 2026-10-15 | INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Noninvasive ventilation
+Evidence identifiers: 10.4081/monaldi.2026.4092 | 42885332
+
+BLUF: In stabilized COPD patients recovering from acute hypercapnic respiratory failure, a gradual step-down strategy was associated with greater 48-hour noninvasive ventilation weaning success than immediate withdrawal in a small randomized trial.
+PICO-T: Population: adults with COPD stabilized on NIV for acute hypercapnic respiratory failure | Intervention: gradual duration reduction or gradual pressure reduction | Control: immediate NIV withdrawal | Outcomes: successful weaning within 48 hours, NIV duration, length of stay and complications | Trial type: three-arm randomized trial.
+EQD: N=105, 35 per arm. Success was 82.9% with duration step-down, 74.3% with pressure step-down and 54.3% with immediate discontinuation, omnibus P<.01. Calculated absolute differences versus immediate withdrawal were 28.6 and 20.0 points, respectively. Duration of NIV was shorter with immediate withdrawal, P<.001. The abstract reported similar complications and post-discharge outcomes without arm counts or the post-discharge follow-up interval. Pairwise CIs and P values were unavailable, so precision of individual comparisons and NNT were not reported here.
+AQD: About 8, 7 and 5 of every 10 patients, respectively, weaned successfully within two days.
+QCR: In 105 patients, about 83% weaned successfully after gradual duration reduction versus 54% after immediate withdrawal, with a significant overall three-group difference.
+Practice implication: In a monitored patient newly stabilized on NIV, discuss a planned step-down and define signs that should prompt reassessment before discontinuation. The approach is aimed at acute hypercapnic COPD.
+Limits: Small trial and short primary follow-up. The overall result does not establish which gradual method is superior. Longer time using NIV is a trade-off, and the data do not establish a survival or readmission benefit.
+Technical context: Duration step-down reduces time on the mask while retaining the support level during use. Pressure step-down reduces delivered support. The two approaches test different ways to uncover limited ventilatory reserve.
+
+Clinical influence score: 7/10. Randomized evidence directly addresses a monitored respiratory ICU decision.
+Cited by: Unverified as of 2026-12-30. Usable Crossref counts unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Indexed author abstract and metadata. Full outcome and adverse-event tables unavailable. | References: https://pubmed.ncbi.nlm.nih.gov/42885332/ | Review date: 2026-12-30 (Eastern) | Reviewer type: AI source check
+
+5. Diabetes Research
+
+Initiation of FreeStyle Libre 2 Versus Blood Glucose Monitoring in People With Type 2 Diabetes Attending a Diabetes Day Care Center: Randomized Controlled Trial
+JMIR Diabetes | First publication: 2026-12-17 | OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Type 2 diabetes and glucose monitoring
+Evidence identifiers: 10.2196/92206 | 43204737
+
+BLUF: In a closely supported diabetes day-care setting, initiating sensor monitoring improved three-month treatment satisfaction compared with fingersticks. A between-group HbA1c benefit was not established.
+PICO-T: Population: adults with type 2 diabetes starting glucose monitoring in a diabetes day care center | Intervention: FreeStyle Libre 2 | Control: blood glucose monitoring by fingerstick | Outcomes: treatment satisfaction at three months, HbA1c and safety | Trial type: exploratory open-label randomized trial.
+EQD: N=50 randomized, 25 per arm, 46 in the primary analysis. Twenty-seven (54%) had newly diagnosed diabetes. Median baseline HbA1c 10.7% vs 11.0%. Median three-month Diabetes Treatment Satisfaction Questionnaire score 35 (IQR 32–36) vs 24 (13–30), P<.001, standardized mean difference 1.63 (95% CI 0.96–2.31). HbA1c at three months 6.6% (6.1–7.0) vs 6.4% (6.2–6.8), P=.54. Participants reported higher perceived frequency of low glucose on the sensor measure. The abstract did not quantify confirmed severe hypoglycemia or give arm-level safety rates. NNT and NNH are not applicable to these verified continuous outcomes.
+AQD: About 50 patients, with an 11-point difference between reported satisfaction medians and HbA1c around 6.5% in both groups at follow-up.
+QCR: In 50 day-care patients, three-month satisfaction was about 35 vs 24 with a sensor versus fingersticks, with no statistically significant HbA1c difference.
+Practice implication: Discuss the monitoring burden, training and cost with patients starting home checks after intensive education. A sensor is a reasonable option to discuss when convenience matters, with glycemic response and hypoglycemia reviewed separately.
+Limits and identity: Small exploratory study, supported setting, open-label satisfaction and short follow-up. The primary question is early satisfaction during day-care initiation in a separate cohort, distinct from prior primary-care CGM trials testing a sustained HbA1c effect.
+
+Clinical influence score: 6/10. A randomized comparison addresses treatment burden during initiation, with modest sample and open-label measurement.
+Cited by: Unverified as of 2026-12-30. Usable Crossref counts unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Indexed author abstract and metadata. Full adverse-event and hypoglycemia tables unavailable. | References: https://pubmed.ncbi.nlm.nih.gov/43204737/ | Review date: 2026-12-30 (Eastern) | Reviewer type: AI source check
+
+6. Vascular Surgery
+
+Repair Durability following Fenestrated Versus Chimney Endovascular Repair for Elective Juxtarenal Abdominal Aortic Aneurysms: A Multicenter Cohort Study
+Annals of Vascular Surgery | First publication: 2026-11-06 | CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Vascular Surgery | Subspecialty: Aortic aneurysm repair
+Evidence identifiers: 10.1016/j.avsg.2026.10.053 | 42994585
+
+BLUF: Fenestrated endovascular repair was associated with fewer proximal type Ia endoleaks and secondary interventions than chimney repair in an elective juxtarenal aneurysm cohort from five centers.
+PICO-T: Population: adults undergoing elective juxtarenal abdominal aortic aneurysm repair at five referral centers | Intervention: fenestrated endovascular repair | Control: chimney endovascular repair | Outcomes: endoleaks, technical success, reintervention, sac size and target-vessel patency | Trial type: retrospective multicenter cohort, with sac size reported at 24 months.
+EQD: N=130, 77 fenestrated and 53 chimney. Technical success 98.7% vs 98.1%, P=.76. Type Ia endoleak 1.3% vs 22.6%, P<.001. All type I endoleaks 7.8% vs 26.4%, P=.006. Secondary intervention 10.4% vs 30.2%, P=.006. Target-vessel patency exceeded 95% in both groups, P=.38. Mean sac regression was 11 mm at 24 months after fenestrated repair. Calculated differences were 21.3 percentage points for proximal leak and 19.8 for reintervention. The abstract did not provide CIs for these comparisons. No causal NNT or NNH was derived.
+AQD: Proximal endoleak was uncommon after fenestrated repair and occurred in just over one in five after chimney repair. About one in ten versus three in ten had a secondary intervention.
+QCR: In 130 elective repairs, the observed reintervention rates were about 10% with fenestrated and 30% with chimney repair.
+Practice implication: If anatomy and timing permit multiple options, ask the aortic team about proximal seal durability, the likelihood of another procedure and how the chosen repair changes follow-up.
+Limits: Allocation was not randomized. Anatomy and other selection factors may explain some of the difference. The elective comparison does not resolve urgent repair decisions or specify a validated imaging interval.
+Technical context: A type Ia endoleak is flow into the aneurysm sac at the proximal graft seal. Fenestrations keep branch vessels perfused through openings in the main graft, while a chimney graft runs alongside it. The seal finding matters because a pressurized sac can still need treatment.
+
+Clinical influence score: 7/10. The multicenter comparison informs procedure counseling and follow-up, with important confounding.
+Cited by: Unverified as of 2026-12-30. Usable Crossref counts unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Indexed author abstract including methods and outcomes. Full text unavailable. | References: https://pubmed.ncbi.nlm.nih.gov/42994585/ | Review date: 2026-12-30 (Eastern) | Reviewer type: AI source check
+
+7. Pulmonary
+
+Evidence gap: The OBERON/TITANIA tozorakimab report already appeared in the NEJM retrospective catalogue. PERFORM asthma step-up results were previously covered December 12. A new uncontrolled mepolizumab before-after claims study could not establish an incremental treatment benefit in patients with concurrent COPD and asthma.
+
+8. Neurology — Daily Neurology Update
+
+Evidence gap: The rimegepant dose comparison appeared December 21, the sphenopalatine ganglion trial in the December 9 Departmental, and X-TOLE2 in November. No distinct candidate cleared the evidence threshold.
+
+9. Colorectal Surgery
+
+Early versus delayed diverting ileostomy closure after low anterior resection for rectal cancer: a systematic review of randomised controlled trials
+Scandinavian Journal of Gastroenterology | First publication: 2026-12-08 | CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Colorectal Surgery | Subspecialty: Rectal cancer and ostomy care
+Evidence identifiers: 10.1080/00365521.2026.2774089 | 43153205
+
+BLUF: Early reversal after low anterior resection lowered stoma-related morbidity in the reviewed trials, but safety varied across protocols even within similar timing bands. Avoid treating an early calendar date as sufficient evidence that reversal is safe.
+PICO-T: Population: rectal cancer patients with diverting ileostomy after low anterior resection | Intervention: earlier closure with timing and eligibility defined by each trial | Control: later closure | Outcomes: postoperative morbidity, anastomotic leak, quality of life and bowel function | Trial type: systematic review of randomized trials, with variable follow-up.
+EQD: Seven trials. Four targeted 14 days or less. Three found benefits or no detected difference and one stopped for accumulating anastomotic leaks. Of two targeting days 15–30, one stopped for excess 30-day morbidity (27.9% vs 7.9%, a calculated 20-point difference) while the other found no excess. Five trials were rated low risk of bias. Only 50% allocated to early closure received it in the trial randomizing before initial surgery. No trial demonstrated an advantage in quality of life or bowel function. Total patients, arm counts, CIs and P values for the 27.9% versus 7.9% comparison were not available in the abstract. No pooled estimates or valid pooled NNT/NNH.
+AQD: In one trial stopped early, about 28 in 100 patients in the early group versus 8 in 100 in the comparison group had 30-day morbidity.
+QCR: Seven trials gave mixed safety results, including one early-closure study stopped after about 28% versus 8% 30-day morbidity.
+Practice implication: When asked about early closure, confirm that the colorectal team has reviewed anastomotic integrity, postoperative recovery and the cancer-treatment schedule. Use trial-specific eligibility and safeguards rather than the calendar alone.
+Limits: Timing groups were constructed post hoc, intervention schedules were heterogeneous and findings were synthesized narratively. This is an evidence synthesis, with no new patient cohort.
+Technical context: Diversion limits stool passing through the healing anastomosis. Reversal brings back flow, which makes postoperative healing and occult leak central to timing.
+
+Clinical influence score: 7/10. The randomized evidence synthesis exposes clinically important variation in early-reversal safety.
+Cited by: Unverified as of 2026-12-30. Usable Crossref counts unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Indexed author abstract and metadata, including trial grouping and early stopping signals. Full text unavailable. | References: https://pubmed.ncbi.nlm.nih.gov/43153205/ | Review date: 2026-12-30 (Eastern) | Reviewer type: AI source check
+
+10. Nephrology — Daily Nephrology Update
+
+Severe hyperkalemia in the emergency department: Factors associated with dialysis and mortality
+The American Journal of the Medical Sciences | First publication: 2026-11-04 | INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Nephrology | Subspecialty: Hyperkalemia and acute kidney injury
+Evidence identifiers: 10.1016/j.amjms.2026.11.004 | 42982375
+
+BLUF: In emergency patients with potassium at least 7.0 mmol/L who were not already on maintenance dialysis, ECG changes were common and urgent dialysis was used in 12.2%. Stage III AKI and stage V CKD were independently associated with urgent dialysis. These are risk markers within an already high-risk population.
+PICO-T: Population: adults presenting to a single ED with plasma potassium ≥7.0 mmol/L from 2010–2024, excluding maintenance dialysis | Intervention: measured potassium, kidney function and clinical features (exposures) | Control: patients without those features or with lower levels within the eligible range | Outcomes: ECG abnormalities, urgent dialysis, and in-hospital mortality | Trial type: retrospective cohort with adjusted models.
+EQD: N=378. Urgent dialysis 46/378 (12.2%). Any ECG abnormality in 52.9% and severe changes in 28.0%. In-hospital mortality 23.0%. Admission potassium was independently associated with ECG abnormalities but not with dialysis or mortality after adjustment. Stage III AKI, stage V CKD and younger age were associated with dialysis. Mean arterial pressure <70 mm Hg, older age, malignancy and female sex were associated with in-hospital death. The abstract did not report adjusted coefficients, confidence intervals, P values, a treatment comparison or post-discharge follow-up. NNT/NNH are inapplicable.
+AQD: Roughly one in eight needed dialysis, more than one in four had severe ECG changes, and nearly one in four died during the admission.
+QCR: Among about 380 ED patients with potassium at least 7.0, about 12% had urgent dialysis and 23% died in hospital.
+Practice implication: During emergency treatment, bring in nephrology early when filtration is severely impaired or potassium control is difficult, and communicate the ECG, hemodynamics and serial potassium. The study entry value is a cohort definition. It does not set a dialysis threshold or support delaying stabilization.
+Limits: Single-center retrospective data spanning practice changes. Dialysis reflects clinician decisions as well as illness severity. Hospital mortality cannot be attributed to hyperkalemia alone.
+Technical context: ECG findings help characterize the immediate cardiac effect of hyperkalemia. A single potassium value alone cannot show whether redistribution therapy will hold or whether the patient can clear potassium.
+
+Clinical influence score: 7/10. A high-risk cohort supports integrating renal trajectory and circulation into escalation decisions.
+Cited by: Unverified as of 2026-12-30. Usable Crossref counts unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Indexed original author abstract and metadata. Adjusted coefficients and full tables unavailable. | References: https://pubmed.ncbi.nlm.nih.gov/42982375/ | Review date: 2026-12-30 (Eastern) | Reviewer type: AI source check
+
+11. Hematology
+
+Evidence gap: The red-cell exchange trial and ENERGY autoimmune hemolytic anemia trial were previously covered. CLIMB THAL-111 final results appeared in the December 27 Departmental. The sapablursen publication first appeared August 18, before this window.
+
+12. Orthopedic Reconstructive / Joint Surgery
+
+Clinical, Radiological, and Quality of Life Outcomes of Robotic-Assisted Functional Alignment Versus Conventional Mechanical Alignment in Total Knee Arthroplasty: A Randomized Controlled Trial
+The Journal of Arthroplasty | First publication: 2026-12-22 | CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Orthopedic Surgery | Subspecialty: Knee arthroplasty
+Evidence identifiers: 10.1016/j.arth.2026.12.043 | NCT07212296
+
+BLUF: At two years, a small randomized trial found no statistically significant patient-outcome advantage of robotic-assisted functional alignment over conventional mechanical alignment for primary total knee arthroplasty.
+PICO-T: Population: adults with primary knee osteoarthritis undergoing total knee arthroplasty | Intervention: robotic-assisted functional alignment | Control: conventional mechanical alignment | Outcomes: Knee Society Score at two years, quality of life, operative time, complications and radiographic loosening | Trial type: randomized, assessor-blinded, per-protocol comparison.
+EQD: N=100 randomized, 52 vs 48. Post-randomization exclusions were 1 vs 9, leaving 51 vs 39 in the complete-case sample (calculated). Both groups improved, with no statistically significant between-group difference reported for final Knee Society Score, other functional scores or SF-12. Operative time was 113.9 ± 2.3 vs 101.7 ± 3.1 minutes, P=.002, or 12.2 minutes longer (calculated). Grade I complications were more common in the robotic group, P=.039. No between-group difference in major complications or loosening was demonstrated. Hip–knee–ankle alignment was 176.5° vs 177.9°, P=.015. A clinically reliable NNT or NNH was not established.
+AQD: About 100 randomized, with roughly 12 extra operating minutes and no demonstrated two-year functional gain from the robotic strategy.
+QCR: In this 100-patient randomized comparison, robotic surgery added about 12 minutes without a statistically significant Knee Society Score advantage at two years.
+Practice implication: Describe the uncertainty about added functional benefit when counseling an otherwise standard primary knee replacement candidate. Compare outcomes and alignment strategy with the treating surgeon.
+Limits: Differential attrition and complete-case analysis can bias the comparison. The trial jointly changed robotic assistance and the alignment strategy, so their independent effects cannot be isolated. Long-term implant survival was not addressed.
+
+Clinical influence score: 7/10. A clinically relevant effectiveness comparison addresses expectations for a widely marketed technique.
+Cited by: Unverified as of 2026-12-30. Usable Crossref counts unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: Publisher abstract and accessible methods, results and limitations. | References: https://doi.org/10.1016/j.arth.2026.12.043 | Review date: 2026-12-30 (Eastern) | Reviewer type: AI source check
+
+13. General Psychiatry — Daily Psychiatry Update
+
+Evidence gap: The December 7 group CBT trial was covered December 26. The 51-patient sham-controlled trial of personalized accelerated theta burst stimulation did not establish an antidepressant benefit. A larger independent study is needed to guide choice of personalization.
+
+14. Public Health Surveillance — NYS Department of Health
+
+Evidence gap: The latest NYSDOH respiratory report accessible in this review covered the week ending December 12, already covered December 23. No material new state bulletin was verified for New York communities. Statewide and Hudson Valley comparative changes could not be established from newer data. Official sources checked: https://www.health.ny.gov/diseases/communicable/influenza/surveillance.htm and https://www.health.ny.gov/press/releases/2026/.
+
+15. Health Systems / Health Policy
+
+Health Care Utilization and Cost of Care in a Medicaid Housing Pilot Program
+JAMA Network Open | First publication: 2026-12-01 | CROSS-SETTING | POTENTIALLY PRACTICE-CHANGING
+General specialty: Health Systems | Subspecialty: Medicaid and housing support
+Evidence identifiers: 10.1001/jamanetworkopen.2026.48487 | 43171094 | PMC13863032
+
+BLUF: A Portland-area Medicaid housing pilot was associated with lower modeled health-care expenditures after enrollment. Including housing-program spending makes the time horizon important. The estimate that combined spending would fall below baseline at month 13 was a projection.
+PICO-T: Population: Medicaid members in the Portland, Oregon metropolitan area | Intervention: pilot enrollment for 6–12 months of rent assistance, housing navigation and related supports | Control: nonparticipants meeting coverage criteria | Outcomes: service use and Medicaid expenditures up to 12 months after index | Trial type: observational case-control analysis of claims.
+EQD: 418 participants and 278,064 nonparticipants. Relative change in health spending in the month following enrollment was −$1,051 per member per month (95% CI −$1,345 to −$756). The reported model estimated a downward post-enrollment trend in combined costs of $282 per member per month (95% CI $242 to $321 lower). Below-baseline combined spending at month 13 was projected beyond 12 months of post-index follow-up. The study did not furnish a causal NNT, a patient-level adverse-event comparison, or a verified New York cost estimate.
+AQD: About 420 participants. Modeled health-care spending fell about $1,050 per member in the month after enrollment.
+QCR: In a housing pilot involving about 420 Medicaid members, monthly health-care spending fell by roughly $1,000 immediately after enrollment, while combined savings were only projected beyond one year.
+Practice implication: If a patient qualifies for local housing navigation or rent support, include the referral in the care transition and document who will close the loop. Health-system evaluation should measure engagement, utilization and the housing-program costs together.
+Limits: Nonrandom enrollment, a single regional program and claims-based estimates limit causal interpretation and transferability to New York. The study does not prove net savings over the observed year.
+
+Clinical influence score: 7/10. A directly relevant housing-benefit evaluation informs care coordination and how to measure costs.
+Cited by: Unverified as of 2026-12-30. Usable Crossref counts unavailable.
+Citation score: Not assigned. Overall rank score: Not calculable.
+Verification: V1 | Source access: PubMed Central full text including program design and study limitations, and indexed author abstract. | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13863032/ | https://pubmed.ncbi.nlm.nih.gov/43171094/ | Review date: 2026-12-30 (Eastern) | Reviewer type: AI source check
+
+Key Takeaways Review
+
+First, put a name next to every pending infection result at discharge. In the community-hospital study, timely appropriate antibiotics improved substantially after a pharmacist-led program, with no established reduction in 30-day clinical events.
+
+Second, when severe symptomatic tricuspid regurgitation continues despite optimized therapy, discuss valve-center referral. TRI-FR's extended follow-up showed fewer heart-failure admissions. The estimate for cardiovascular death or tricuspid surgery remained uncertain.
+
+Third, separate prevention of an early NIV relapse from reducing mask time. In stabilized hypercapnic COPD, a small trial favored gradual step-down on the overall 48-hour comparison. The best gradual strategy and longer-term effects remain uncertain.
+
+Finally, after elective juxtarenal aortic repair, the proximal seal and follow-up plan warrant explicit discussion. The fenestrated and chimney cohorts had different leak and reintervention rates, with important selection uncertainty.
+
+Closing action
+Before the next hospital discharge with an infection test pending, document who will receive the result, contact the patient and change treatment if needed.
+
+Evidence identity audit • 2026-12-30 Eastern
+Scope: 231 readable GitHub archive and index files at 77435d94f2ce, including Daily, Departmentals, In-Depth, Monthly, evidence indexes and catalogue. Four pertinent Library records were accessible and checked. Today's title search found no additional edition draft. Unshared or inaccessible drafts are outside this scope.
+Reviewer: AI source check. Reviewed DOI, PMID, registry where documented, normalized title and author, direct references and related cohorts/versions. Repeated study-identity and text checks after the written draft and spoken script. Recap repetition is intentional.
+1. 10.1093/ofid/ofag585 | 42765086 — V1, PASS. No matching prior All Medicine study in checked scope.
+2. 10.5811/cpcem.62964 | 43014361 | PMC13754462 — V1, PASS. No matching prior All Medicine study in checked scope.
+3. 10.1161/CIRCULATIONAHA.126.080397 | 43074159 | NCT04646811 — V1, PASS. No matching prior All Medicine study in checked scope.
+4. 10.4081/monaldi.2026.4092 | 42885332 — V1, PASS. No matching prior All Medicine study in checked scope.
+5. 10.2196/92206 | 43204737 — V1, PASS. No matching prior All Medicine study in checked scope.
+6. 10.1016/j.avsg.2026.10.053 | 42994585 — V1, PASS. No matching prior All Medicine study in checked scope.
+9. 10.1080/00365521.2026.2774089 | 43153205 — V1, PASS. No matching prior All Medicine study in checked scope.
+10. 10.1016/j.amjms.2026.11.004 | 42982375 — V1, PASS. No matching prior All Medicine study in checked scope.
+12. 10.1016/j.arth.2026.12.043 | NCT07212296 — V1, PASS. No matching prior All Medicine study in checked scope.
+15. 10.1001/jamanetworkopen.2026.48487 | 43171094 | PMC13863032 — V1, PASS. No matching prior All Medicine study in checked scope.
+Related checks: TRI-FR is the defined extended analysis of its 2024 JAMA parent. The Libre day-care study is a separate cohort and a satisfaction trial, distinct from the prior primary-care HbA1c studies. The juxtarenal cohort differs from the December 21 branched thoracic arch follow-up. The ileostomy article synthesizes earlier trials, with no new patient cohort. Excluded duplicates: tozorakimab (10.1056/NEJMoa2606998, NEJM retrospective), PERFORM (43037944, December 12), X-TOLE2 (10.1001/jamaneurol.2026.4141, November 10), rimegepant (43056654, December 21 by title and schedule), sphenopalatine ganglion block (NCT04069897, December 9 Departmental), ENERGY (42664110, December 16), red-cell exchange (43183201, December 14), CLIMB THAL-111 (43187780, December 27 Departmental), and group CBT (43156896, December 26). No unresolved material candidate was carried into this edition.
+Whole-edition disposition: PASS within the stated scope.
+
+BEGIN AUDIO NARRATION
+Welcome to All Medicine for Wednesday, December thirtieth, twenty twenty-six. AI checked the available original reports and author abstracts and compared the findings with prior coverage. This is a shorter edition based on the reports that qualified.
+
+Family Medicine, General Internal Medicine and Hospital Medicine
+
+No distinct pivotal primary care study cleared this edition's review. The hospital medicine selection looks at a familiar problem. A patient leaves, a culture is still pending, and the result becomes final after the inpatient team has moved on.
+
+At a community hospital, pharmacists reviewed pending infection results three times a week, assessed their implications and contacted prescribers or patients. In about one hundred ninety discharges, appropriate antibiotics by day seven rose from about seven in ten before the program to about nine in ten after it. The adjusted difference was about twenty percentage points and was statistically significant. Among patients who needed a prescription change, the median time to appropriate treatment went from about one week to four days. Thirty-day outcomes did not show a clear difference. The study was retrospective. The practical change is to assign follow-up, make sure the receiving clinician knows which result is pending, and specify who can act on it.
+
+Emergency Medicine
+
+A sixty-year-old man with prior ventricular arrhythmic arrest and reduced left ventricular function came to the emergency department after two shocks from his implanted device. On arrival he looked well and had preserved blood pressure. The turning point was telemetry showing recurrent monomorphic ventricular tachycardia during further shocks. That made inappropriate device therapy an unlikely explanation for the events documented in the department.
+
+The rhythm kept recurring after intravenous amiodarone and magnesium. The emergency team performed a left stellate ganglion block, which temporarily interrupts sympathetic signaling. No further ventricular tachycardia or device shocks were recorded in the emergency department or on the ward. He declined additional procedures and was discharged on oral amiodarone on hospital day four. This is a single case, with no comparative safety or effectiveness estimate. Repeated implantable defibrillator shocks merit urgent monitoring even in someone who looks stable.
+
+Cardiology Research
+
+Severe tricuspid regurgitation can contribute to recurrent congestion and admissions. Transcatheter edge-to-edge repair brings the valve leaflets together to reduce the backward leak. In the TRI-FR extension, about three hundred patients assigned to valve repair plus optimized treatment or optimized treatment alone were followed for a median of about two and a half years.
+
+Repair lowered the relative hazard of the first composite event by about forty-four percent and the recurrent heart-failure hospitalization rate by about half. Both differences were statistically significant. Cardiovascular death or tricuspid surgery did not differ significantly. Residual severe regurgitation was reported in about seven in a hundred after repair and more than half with medical therapy alone at the final core laboratory assessment. This is extended follow-up of the same trial. The longer-term admission data add context to earlier findings. They are a reason to discuss valve-center referral for recurrent congestion despite optimized care, with separate discussion of procedure risks and uncertain survival effects.
+
+Intensive Care Research
+
+More than one hundred patients with acute hypercapnic respiratory failure from COPD were randomized after stabilization on noninvasive ventilation. Gradual shortening of time on the mask, gradual reduction of pressure and immediate mask removal led to successful weaning in roughly eight, seven and five out of ten patients respectively at forty-eight hours. The overall comparison was statistically significant. Immediate withdrawal required less total mask time. Complications and post-discharge outcomes did not show a clear difference in the accessible report.
+
+When a patient has just stabilized, make explicit whether you will reduce duration or support, and what evidence of recurrent distress would prompt reassessment. The small trial does not determine which gradual approach is superior, and its primary outcome was measured at two days.
+
+Diabetes Research
+
+About fifty adults initiating glucose monitoring in a diabetes day-care center were assigned either a FreeStyle Libre sensor or fingersticks. More than half were newly diagnosed. At three months, satisfaction scores were around thirty-five versus twenty-four, a statistically significant difference favoring the sensor. Typical hemoglobin A one C values were around six and a half percent in both groups. The between-group difference was not statistically significant. Participants with sensors reported perceiving low glucose more often. The abstract did not establish how often severe hypoglycemia occurred. The study helps frame monitoring burden and convenience after an intensive education visit. Glycemic and low-glucose outcomes still need separate follow-up.
+
+Vascular Surgery
+
+For elective juxtarenal aneurysms, a fenestrated graft supplies branches through openings in the main graft. Chimney grafts run beside it. A proximal type one endoleak leaves blood flow into the aneurysm sac at the upper seal. In a five-center comparison of about one hundred thirty patients, this leak occurred in about one in a hundred after fenestrated repair and just over one in five after chimney repair. About one in ten versus three in ten needed another aortic procedure. The differences were statistically significant, but treatment selection was observational. Discuss seal durability and the surveillance plan if several elective approaches are feasible.
+
+Pulmonary Research and Neurology
+
+A prominent COPD biologic trial and the asthma inhaler step-up report had already been covered. The remaining before-after biologic evidence could not establish how much benefit came from treatment in a population with both asthma and COPD. Recent migraine prevention and epilepsy candidates also matched prior work. Neither section had an additional qualifying study.
+
+Colorectal Surgery
+
+Seven randomized trials evaluated earlier closure of a diverting ileostomy after rectal cancer surgery. Earlier closure can shorten exposure to stoma problems, but bringing stool back through a healing anastomosis makes the condition of that join important. In one trial stopped early, about twenty-eight in a hundred patients had early postoperative morbidity, compared with about eight in a hundred under the comparison strategy. A separate trial stopped for accumulating anastomotic leaks. The review did not pool the outcomes, and quality-of-life or bowel-function benefits were not established. Ask about anastomotic integrity, recovery and the cancer treatment schedule when weighing reversal timing.
+
+Nephrology
+
+Among about three hundred eighty emergency patients with potassium of at least seven millimoles per liter who were not on maintenance dialysis, roughly one in eight had urgent dialysis. More than one in four had severe ECG abnormalities. Nearly one in four died in hospital. Severe acute or chronic kidney dysfunction was associated with urgent dialysis after adjustment. The potassium level was associated with ECG abnormalities, while its independent association with dialysis or mortality was not established in this cohort. The entry value describes who was studied. It does not set a dialysis trigger. Treat the emergency and communicate the ECG findings, circulation, renal function and potassium trend when involving nephrology.
+
+Hematology, Orthopedic Reconstructive Surgery and General Psychiatry
+
+The strongest hematology trials had prior coverage or were outside the eligibility window. The orthopedic selection randomized about one hundred patients having knee replacement to robotic functional alignment or conventional mechanical alignment. At two years, function and quality of life did not differ significantly. The robotic group had about twelve more minutes in the operating room, a statistically significant difference. Minor complications were more frequent, and the study did not establish a major complication or implant-loosening difference. More conventional-group patients were excluded after randomization. Use the results to set realistic expectations while acknowledging that software assistance and alignment strategy were changed together.
+
+In psychiatry, a previously covered group therapy trial was excluded. The small sham-controlled study of personalized accelerated stimulation did not establish an antidepressant advantage.
+
+New York State Surveillance
+
+The most recent state respiratory report available to review covered the week ending December twelfth and had already been briefed. No material new state bulletin was verified.
+
+Health Systems and Health Policy
+
+About four hundred twenty Medicaid members participated in a Portland-area housing program that offered temporary rent assistance and navigation. They were compared with a large group of nonparticipants. The month after enrollment had a modeled relative reduction of about one thousand dollars in health spending per member. This was an observational result. A combined health and housing spending figure below baseline was projected after about thirteen months, beyond the observed follow-up. For eligible patients, make the housing referral concrete and document follow-through. A health system evaluating the program should count both care and housing costs.
+
+Key Takeaways Review
+
+Start with the hospital discharge. Across about one hundred ninety cases, appropriate antibiotics at seven days went from around seventy to ninety percent after a service took responsibility for pending results. The lesson is to close the gap between receiving a laboratory result and acting on it. Decide which service will review the result and how a change will reach the patient.
+
+In tricuspid valve disease, distinguish the outcomes patients ask about. Extended trial follow-up supports fewer heart-failure admissions after transcatheter repair in selected patients. A significant difference in the death-or-surgery endpoint was not established. When the patient is still congested despite optimized care, send the valve team the echocardiogram, symptom trajectory and admission history.
+
+Think about how you withdraw noninvasive ventilation after acute hypercapnic COPD. The overall short-term comparison favored gradual strategies, while immediate withdrawal shortened mask time. That trade-off matters more than a label like fast weaning. Plan reassessment in advance and keep uncertainty about the best taper in view.
+
+Finally, bring the chosen repair into the long-term care plan after an aortic procedure. The retrospective comparison found far more proximal leaks after elective chimney repair. It cannot tell us that a different operation would have worked for the same anatomy. It can help the team explain why the seal and surveillance plan matter.
+
+Before the next hospital discharge with an infection test pending, document who will receive the result, contact the patient and change treatment if needed.
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 10 | V2 0 | V3 0 | V4 0. Some sources were accessible only as indexed author abstracts. Per-item footers identify the checked references and available scope. Crossref counts could not be retrieved. The state surveillance material is an evidence-gap notice.
+Correction history: Initial edition.
+Publication approval: AUTO-APPROVED
