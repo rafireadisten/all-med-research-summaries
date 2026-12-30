@@ -94,5 +94,261 @@
       "review_date": "2026-12-30",
       "reviewer": "See narration script"
     }
+  },
+  "in-depth-2026-11-30": {
+    "file": "audio/in-depth-2026-11-30-e6d05105408e0ccf.mp3",
+    "date": "2026-11-30",
+    "type": "In-Depth",
+    "title": "Home blood pressure monitoring and treatment adjustment",
+    "source_sha256": "ce2543d426d566c96d5f668724d112c472b3e939126dc2a3237f1dc894aeda8c",
+    "audio_sha256": "e6d05105408e0ccff47a05dc66791f1e4568a365b05fc9be32d954bf1e0e1e36",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-01": {
+    "file": "audio/in-depth-2026-12-01-dbd2838f4a713c5e.mp3",
+    "date": "2026-12-01",
+    "type": "In-Depth",
+    "title": "Denosumab, tooth extraction and fracture risk",
+    "source_sha256": "da856964429d437a42de8f4001b7fd12acd218abb271cc695daaf5dfadaca32f",
+    "audio_sha256": "dbd2838f4a713c5ed337657cc984fef1fac6f2b74d50e2ddb814a50f36b6dd93",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-02": {
+    "file": "audio/in-depth-2026-12-02-1cd0afd37a267530.mp3",
+    "date": "2026-12-02",
+    "type": "In-Depth",
+    "title": "Confirming and treating resistant hypertension",
+    "source_sha256": "da0861f6d64404cc0044d0612456b83198400f9458faeab693e90591565a641d",
+    "audio_sha256": "1cd0afd37a267530c54663a814f70ac6c4f9164f31d734ebcacf5d977d655d40",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-03": {
+    "file": "audio/in-depth-2026-12-03-9a1c571d8ff81857.mp3",
+    "date": "2026-12-03",
+    "type": "In-Depth",
+    "title": "CFTR carrier screening and residual reproductive risk",
+    "source_sha256": "4e74ff754131bf77a041bb3a4fa04b530718edf21850ed55c73181b4aa95e8fa",
+    "audio_sha256": "9a1c571d8ff81857312957a64f4ef935749a0473c39adf4edd4bb23ca363cd34",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-04": {
+    "file": "audio/in-depth-2026-12-04-55061d015508cb7c.mp3",
+    "date": "2026-12-04",
+    "type": "In-Depth",
+    "title": "Antibiotic route and duration after orthopedic infection surgery",
+    "source_sha256": "5d2bb76f6e866bec640715f5f47291010289c5e6fa2b6c2df890da61e162f9da",
+    "audio_sha256": "55061d015508cb7cee5cbbe0133366dc4afc554b74ce9d896b6cfef450336104",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-05": {
+    "file": "audio/in-depth-2026-12-05-668df67807306b07.mp3",
+    "date": "2026-12-05",
+    "type": "In-Depth",
+    "title": "Nodal prostate cancer recurrence and radiation fractionation",
+    "source_sha256": "b48312353626a5419e4d574324333629c90333d90b541d021adfef29a0c53e8c",
+    "audio_sha256": "668df67807306b07e204f74c45f7a0bd3533d670efe1fd5755e7fecb88fac506",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-06": {
+    "file": "audio/in-depth-2026-12-06-a686a2612a54c0fd.mp3",
+    "date": "2026-12-06",
+    "type": "In-Depth",
+    "title": "Evaluating suspected acute thoracic aortic dissection",
+    "source_sha256": "329a7833dcc8b5bd98ebafb430557183c96677d4c37bee3412139369da501e7d",
+    "audio_sha256": "a686a2612a54c0fd07aec08a382639884209bcdc56c4d91a4c06a7b046ff4fd8",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-07": {
+    "file": "audio/in-depth-2026-12-07-a6e38c70207a7456.mp3",
+    "date": "2026-12-07",
+    "type": "In-Depth",
+    "title": "Rifabutin interactions and the timing of HIV treatment",
+    "source_sha256": "4264e1ef8a59e457f5591823df45cc182ed90e705476da6cfa25ea9b284ecd13",
+    "audio_sha256": "a6e38c70207a7456dfac8f2ded725a4f230c578a5d4d53fec62845870a2e4959",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-08": {
+    "file": "audio/in-depth-2026-12-08-c84d26cecada7962.mp3",
+    "date": "2026-12-08",
+    "type": "In-Depth",
+    "title": "Early recurrence after symptomatic intracranial stenosis",
+    "source_sha256": "0c25f4e880ce74f917a1eaed6729f4e3b5e94a129aa5b19476515e31587a5ec9",
+    "audio_sha256": "c84d26cecada7962ec1ad7368f2c348b90f5da21863b7ba922e0797c7092bcd4",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-09": {
+    "file": "audio/in-depth-2026-12-09-7462a3cb873840bc.mp3",
+    "date": "2026-12-09",
+    "type": "In-Depth",
+    "title": "Follow-up after hospitalization for infant bronchiolitis",
+    "source_sha256": "48f22f9ce865b0ebfc917e3966a12102c58f59ef20c20dd20af625cdcaf69b92",
+    "audio_sha256": "7462a3cb873840bc884313d95c8131fe9bc986525d85d57de1d4d422687b8bf1",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-10": {
+    "file": "audio/in-depth-2026-12-10-cb57757b9986cde5.mp3",
+    "date": "2026-12-10",
+    "type": "In-Depth",
+    "title": "Statins for primary prevention across three decades",
+    "source_sha256": "ce1521cba58b79cd1d58f28b575b794183397d1bfef1e696ffb41b9a8535aa30",
+    "audio_sha256": "cb57757b9986cde572b38b551d263894e7b7310d66cb50fb11ed3d48b95aa2b0",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-11": {
+    "file": "audio/in-depth-2026-12-11-a982a8adc074ffbf.mp3",
+    "date": "2026-12-11",
+    "type": "In-Depth",
+    "title": "Glucose monitoring in gestational diabetes",
+    "source_sha256": "341815d4025b578edcfb9276b6011532a6c63278a08fc092eed10f1b50196528",
+    "audio_sha256": "a982a8adc074ffbffe1806e3519b9d38209ca3a7b5ed26d8b8ddc70c8ae78db0",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-12": {
+    "file": "audio/in-depth-2026-12-12-11c8f4b5dfe33786.mp3",
+    "date": "2026-12-12",
+    "type": "In-Depth",
+    "title": "Primary pyruvate dehydrogenase complex deficiency",
+    "source_sha256": "e4a99e7d2ed73275ac953b66828a832034f861d8425f25f2c4a4badebd4e3b4b",
+    "audio_sha256": "11c8f4b5dfe33786c10f0b65520bbb0547d3128aa625b7f683a592c1ccd71127",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-13": {
+    "file": "audio/in-depth-2026-12-13-0a9cb68b762c7e7f.mp3",
+    "date": "2026-12-13",
+    "type": "In-Depth",
+    "title": "Radiotherapy for high-risk localized pancreatic cancer",
+    "source_sha256": "42fd622634b078262e65121493c38e1c1c1d22b906e72ab3df9760bbda0bc8be",
+    "audio_sha256": "0a9cb68b762c7e7f374b8c2b37dac4f3a199c7fc4b8acc4210ece37831309210",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-17",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-19": {
+    "file": "audio/in-depth-2026-12-19-23a78d70cedb4221.mp3",
+    "date": "2026-12-19",
+    "type": "In-Depth",
+    "title": "Closing the statin refill gap: what two reminders can and cannot do",
+    "source_sha256": "72f134f9ab7d0f9dd7fb649550589b916f94dd3aeb72a772c4d15e23bef11fcd",
+    "audio_sha256": "23a78d70cedb422117a24423f3c30628758a99f67e70b5be259fce0a106a7d9e",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-19",
+      "reviewer": "See narration script"
+    }
+  },
+  "in-depth-2026-12-20": {
+    "file": "audio/in-depth-2026-12-20-1857f2e811bea1fd.mp3",
+    "date": "2026-12-20",
+    "type": "In-Depth",
+    "title": "Myocardial scar with an ejection fraction of 36%–50%: is it enough for a defibrillator?",
+    "source_sha256": "8deb62b3d0d58a7332b112dee805050fb945ad5cb49121bbb467be593a23ab82",
+    "audio_sha256": "1857f2e811bea1fd693becd222487c09f8687d2a784756a54a0e438e4431b971",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-20",
+      "reviewer": "See narration script"
+    }
   }
 }
