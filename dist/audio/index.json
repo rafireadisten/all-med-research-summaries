@@ -1109,5 +1109,13 @@
     "provider": "ElevenLabs",
     "publication_status": "approved",
     "narration_mode": "humanized-summary"
+  },
+  "2026-12-30": {
+    "file": "audio/2026-12-30-47320777069127a3.mp3",
+    "fingerprint": "47320777069127a39941e6deb9d879f1c7b4ac394dc5a33b3bf1e230dedad0c7",
+    "source_sha256": "5fd7e0110fca9fc91f844cabbab9142213e667524af1907912713b4ebe3c559f",
+    "provider": "ElevenLabs",
+    "publication_status": "approved",
+    "narration_mode": "humanized-summary"
   }
 }
