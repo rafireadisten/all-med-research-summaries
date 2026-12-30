@@ -478,5 +478,45 @@
       "review_date": "2026-12-30",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-30-oral-maxillofacial-surgery": {
+    "file": "audio/departmental-2026-12-30-oral-maxillofacial-surgery-kokoro-93b06eef0a009724.mp3",
+    "date": "2026-12-30",
+    "type": "Departmental weekly",
+    "title": "Oral and Maxillofacial Surgery • 2026-12-30",
+    "department": "Oral and Maxillofacial Surgery",
+    "department_id": "oral-maxillofacial",
+    "source_sha256": "b6d0580e333f490851dd4ded42f705a74685f50e3bc56fdbe244312da0ac3753",
+    "script_sha256": "56642aa8b4f3c176f79acab4c574b0e631ce60177f6ec10e584b8e9f2284a141",
+    "audio_sha256": "93b06eef0a009724e950b3e5a681edc284a903d26150928da3dfac9e93325462",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 841.54,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-30",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-30-periodontics": {
+    "file": "audio/departmental-2026-12-30-periodontics-kokoro-2231a2fb49243e71.mp3",
+    "date": "2026-12-30",
+    "type": "Departmental weekly",
+    "title": "Periodontics • 2026-12-30",
+    "department": "Periodontics",
+    "department_id": "dentistry",
+    "source_sha256": "2f7ee5a7657fa28111871b619d61893fcd50dde1df37fc518524aa88eb007ec0",
+    "script_sha256": "4d32cac56f637a568ba3082960b68d8c3df02902d2b45de85e8639e52a05c0fd",
+    "audio_sha256": "2231a2fb49243e7155d384621c095bd01a9410a15c360e6d23ad131cd0249474",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 847.98,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-30",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
