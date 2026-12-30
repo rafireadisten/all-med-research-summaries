@@ -438,5 +438,25 @@
       "review_date": "2026-12-29",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-30-general-restorative-dentistry": {
+    "file": "audio/departmental-2026-12-30-general-restorative-dentistry-kokoro-ce6c38e0195e979f.mp3",
+    "date": "2026-12-30",
+    "type": "Departmental weekly",
+    "title": "General and Restorative Dentistry • 2026-12-30",
+    "department": "General and Restorative Dentistry",
+    "department_id": "dentistry",
+    "source_sha256": "840ceab124c92ac7c016bd3b7949ab90ab4ad1690425e9c3f220c6e84999a0a6",
+    "script_sha256": "5dabaa31e70f0de031b596885e92c4e1dcb9eef81fd096234bcd93c74e19fe1d",
+    "audio_sha256": "ce6c38e0195e979fcedde65693a21dca3024d6c6032c2f7c71d76393676fa6b2",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 756.96,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-30",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
