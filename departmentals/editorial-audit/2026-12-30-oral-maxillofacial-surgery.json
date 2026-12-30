@@ -1,0 +1,36 @@
+{
+  "track": "departmental-2026-12-30-oral-maxillofacial-surgery",
+  "status": "PASS",
+  "reviewer": "AI chair source review and AI CMO final editorial check; no independent clinician review",
+  "date_et": "2026-12-30",
+  "policy_blob": "d9e888fff86728797d169340c87205d7280a6551",
+  "index_blob": "be9af09e18d854f684b61ad522a57f56397799b9",
+  "data_blob": "703686fab79e425b7bd9682e7192f3c6997f9448",
+  "article_checks": [
+    {
+      "doi": "10.1007/s10006-026-01641-6",
+      "pmid": "42955100",
+      "trial": "RBR-10vc6r63",
+      "V": "V1",
+      "decision": "Full publisher and direct registry checked; identity matched via sponsor and ethics 4.863.219; split-mouth 40 enrolled/35 analyzed, excluded infection explicit. Registration chronology and secondary outcomes discrepancy; CT VOI confirmed, table measurement units unstated, no clinical physical magnitude inference. No archive match."
+    },
+    {
+      "doi": "10.1016/j.ijom.2026.10.014",
+      "pmid": "42971876",
+      "V": "V1",
+      "decision": "Publisher and indexed abstracts only. Registry not found, paired unit and masking unresolved, no quantified contact difference or clinical complication estimates. Related 41890664 retrospective 157 patients/314 osteotomies, overlap unknown, contextual only, no pooling. No archive hit."
+    }
+  ],
+  "scope": "Main 602b124e668d013129ba165e6a781b84fd081d53: 475 paths, 383 unique blobs across dist/briefs, dist/in-depth, dist/monthly, dist/nejm-retrospective, account-research, audio_engine/recovered_sources, departmentals, retrospective-research. Exact DOI/PMID/ReBEC/UTN/author/title and 41890664 older report identifiers: no matching paths. Earlier Library indexed search no exact hits; unindexed private material not exhaustive.",
+  "within_draft": "distinct studies and populations; no shared DOI or PMID across four current drafts; exact script match",
+  "remaining": "Rodrigues Table 2 units absent, registry initial enrollment and sample/age/design discrepancies, no registered secondary endpoints. Suassuna abstract only, registration/methods/paired allocation unresolved, prior retrospective possible overlap unconfirmed and not independently counted. No independent clinical review.",
+  "audio": "Eligible after exact script and planner check; audio not generated",
+  "hashes": {
+    "departmental-2026-12-30-oral-maxillofacial-surgery.txt": "b6d0580e333f490851dd4ded42f705a74685f50e3bc56fdbe244312da0ac3753",
+    "departmental-2026-12-30-oral-maxillofacial-surgery-narration.txt": "56642aa8b4f3c176f79acab4c574b0e631ce60177f6ec10e584b8e9f2284a141"
+  },
+  "written_words": 3332,
+  "narration_words": 1927,
+  "archive_head": "602b124e668d013129ba165e6a781b84fd081d53",
+  "checked_at_eastern": "2026-12-30T12:46:36.312095-05:00"
+}
