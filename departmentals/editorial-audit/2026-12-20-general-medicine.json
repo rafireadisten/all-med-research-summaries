@@ -1,0 +1,102 @@
+{
+  "track": "departmental-2026-12-20-general-medicine",
+  "status": "PASS",
+  "reviewer": "AI chair source and editorial review; CMO parent final check pending; no independent human or clinician review",
+  "date_et": "2026-12-30",
+  "edition_date": "2026-12-20",
+  "retrospective": true,
+  "policy_blob": "d9e888fff86728797d169340c87205d7280a6551",
+  "index_blob": "7b8053f0dbb558ed56f6226cb02151ee7de66f4c",
+  "data_blob": "703686fab79e425b7bd9682e7192f3c6997f9448",
+  "article_checks": [
+    {
+      "doi": "10.1136/bmjment-2026-302797",
+      "pmid": "42843928",
+      "pmc": "PMC13646939",
+      "trial": "NCT04820283",
+      "V": "V1",
+      "publication": "2026-10-07",
+      "decision": "Distinct current primary trial. Exact DOI/PMID/PMCID/title/author/GSH-CBT/registry/OSF ID absent baseline. Direct registry API confirms submitted 2021-03-24, posted 2021-03-29, start 2021-04-29, 172 actual; PSS-10, prespecified d=0.30 noninferiority and one-sided 95% CI. Full publisher PDF and PMC source excerpts checked. Related Sennerstam DOI10.1159/000546221 PMID40334656 NCT04797273 has distinct comparator (general health promotion), 300 participants and separate protocol; same investigators/center, so individual overlap cannot be determined; no added cohort count. Trial primary NI failed; no inferiority/superiority assertion; all abstracts and table sign differences reconciled; primary point estimate d=0.22 favor GSH-CBT, one-sided upper 0.52, threshold 0.30. Repeated models under missing-at-random, no per-protocol complement; amendments after first 20, sensitivity unchanged. Negative events descriptive, denominator rounded inference disclosed.",
+      "related_ids": [
+        "10.1159/000546221",
+        "40334656",
+        "NCT04797273",
+        "10.17605/OSF.IO/F872T"
+      ],
+      "verified_sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42843928/",
+        "https://mentalhealth.bmj.com/content/29/1/e302797.full.pdf",
+        "https://clinicaltrials.gov/api/v2/studies/NCT04820283",
+        "https://pubmed.ncbi.nlm.nih.gov/40334656/",
+        "https://clinicaltrials.gov/api/v2/studies/NCT04797273"
+      ]
+    },
+    {
+      "doi": "10.1111/pai.70517",
+      "pmid": "42973282",
+      "pmc": "PMC13728885",
+      "trial": "NCT03871998",
+      "V": "V1",
+      "publication": "2026-11",
+      "decision": "Distinct from Kontio, no previous archive hits for exact IDs, title/author, STOP-AD alias. Same cohort as Ni Chaoimh original 2023 (online 2022) DOI10.1111/all.15491 PMID35997592 PMC10952678, not counted as another trial. Registry API submitted 2019-03-07, posted 2019-03-12, started 2019-04-16; n321 and parent primary 12m AD incidence and 2y IgE food allergy; 5y point prevalence is follow-up, separate plan not verified. Five-year 177/321 assessed, 81/161 vs 96/160, 10/81 vs 23/96 RR0.52 CI0.26–1.02 p=.048, multiple imputation OR0.45 CI0.19–1.03 p=.060. Disclosed p/CI mismatch and attrition, no firm durable prevention or safety equivalence. Parent adverse event and contextual BEEP safety retained; no class-wide claim, no promotion.",
+      "related_ids": [
+        "10.1111/all.15491",
+        "35997592",
+        "PMC10952678"
+      ],
+      "verified_sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42973282/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728885/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10952678/",
+        "https://clinicaltrials.gov/api/v2/studies/NCT03871998"
+      ]
+    }
+  ],
+  "scope": "Main 4b94ebc09fbd541e7a485b080d55c3faddc196ce: 569 tracked text, md, JSON, JS, HTML, CSV, TSV paths and 477 unique Git blobs (all text paths outside fonts/music/assets/node_modules). Full archive through Dec30 checked via git cat-file batch and git grep, including past and later dates, audio source/index, monthly, in-depth, departmental and retrospective paths. DOI, PMID, PMCID, registry, authors and topic/title aliases; both selected anchor families absent. STOP AD broad string false hit was 'stop adds' in Dec22, word-boundary alias negative. No claim of exhaustive unindexed private Library coverage.",
+  "discarded_candidates": [
+    {
+      "id": "43084300",
+      "doi": "10.1001/jamanetworkopen.2026.45941",
+      "reason": "Already covered November 30 Daily/in-depth and audio sources."
+    },
+    {
+      "id": "42961875",
+      "doi": "10.1371/journal.pone.0361464",
+      "reason": "Already covered December 18 Daily."
+    },
+    {
+      "id": "42878622",
+      "doi": "10.1056/NEJMoa2608571",
+      "reason": "Already October monthly/NEJM retrospectives."
+    },
+    {
+      "id": "42927175",
+      "alias": "STARKIDS",
+      "reason": "Already December 16 Daily."
+    },
+    {
+      "id": "43000001",
+      "doi": "10.1001/jama.2026.24169",
+      "reason": "PMID hit November monthly."
+    }
+  ],
+  "within_draft": "Two distinct trials; parent STOP-AD and contextual older studies not counted as current-window studies; comparator Sennerstam distinct registered trial but individual overlap unknown. Script matches written block exactly; no source URLs, exact p values, CI notation, scores or reference announcement in spoken text; exact opening/closure. Dates and source availability before cut-off. Direct registry current record, historical document versions not independently accessed.",
+  "remaining": "Full supplemental/OSF analysis files, historical registry revisions, individual data and STOP-AD separate 5-year registration not verified. Publisher article and source identifiers sufficient V1; limitations noted. CMO parent release check pending; no independent clinician review. Historical audio policy requires root authorization/guard; no rendering performed.",
+  "audio": "Exact input_data PASS via baseline specialty-kokoro.py; 2093 narration words. Historical schedule confirms due on 2026-12-20. Current prospective planner excludes this historical edition unless scoped authorization added by root. No audio produced.",
+  "hashes": {
+    "departmental-2026-12-20-general-medicine.txt": "c4e844455513cda76bd9af526dce775bd46f82ddd4bf8137fb00887c0fc77b90",
+    "departmental-2026-12-20-general-medicine-narration.txt": "70797fb51e9ac74423a3e4cdc23606b98b868ee0c8900ac7049378dbd6b16135"
+  },
+  "written_words": 2857,
+  "narration_words": 2093,
+  "archive_head": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+  "checked_at_eastern": "2026-12-30T15:48:24.631457-05:00",
+  "cmo_final_check": {
+    "review_date": "2026-12-30",
+    "archive_head": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+    "status": "PASS",
+    "source_sha256": "c4e844455513cda76bd9af526dce775bd46f82ddd4bf8137fb00887c0fc77b90",
+    "narration_sha256": "70797fb51e9ac74423a3e4cdc23606b98b868ee0c8900ac7049378dbd6b16135",
+    "reviewer": "AI CMO editorial review; no independent clinician review"
+  }
+}

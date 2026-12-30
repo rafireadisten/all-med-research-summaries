@@ -1,0 +1,86 @@
+{
+  "track": "departmental-2026-12-23-outpatient-neurology",
+  "status": "PASS",
+  "reviewer": "AI specialty chair source and editorial verification; no independent clinician review; CMO release review pending",
+  "date_et": "2026-12-30",
+  "edition_date": "2026-12-23",
+  "source_window": [
+    "2026-09-25",
+    "2026-12-23"
+  ],
+  "policy_blob": "d9e888fff86728797d169340c87205d7280a6551",
+  "index_blob": "7b8053f0dbb558ed56f6226cb02151ee7de66f4c",
+  "data_blob": "703686fab79e425b7bd9682e7192f3c6997f9448",
+  "article_checks": [
+    {
+      "doi": "10.1111/jgs.70838",
+      "pmid": "43046128",
+      "trial": "NCT03786471",
+      "V": "V1",
+      "publication_date": "2026-11-17",
+      "sources": [
+        "https://doi.org/10.1111/jgs.70838",
+        "https://pubmed.ncbi.nlm.nih.gov/43046128/",
+        "https://cdn.clinicaltrials.gov/large-docs/71/NCT03786471/SAP_000.pdf",
+        "https://doi.org/10.1001/jama.2024.25056",
+        "https://www.nice.org.uk/guidance/ng97"
+      ],
+      "decision": "No archive hit including prior parent report PMID39878968/DOI10.1001/jama.2024.25056, design DOI10.1111/jgs.16862, registry and aliases. Same cohort parent report referenced only, not counted. Original full JAGS article and JAMA parent report checked. Actual 2176 randomized, 1968 claims-linked, 924/913/131, 18-month tertiary exploratory outcome, adjusted 98.3% CIs crossing zero. Enrollment end year differs across parent abstract and current report; disclose. SAP checked via official-hosted PDF excerpts; registry direct page CAPTCHA. No equivalence or causality overreach; missingness, small UC, pandemic and ascertainment limitations documented. Score 7.7."
+    },
+    {
+      "doi": "10.1007/s00415-026-14262-6",
+      "pmid": "43067617",
+      "trial": "ChiCTR2100049370",
+      "V": "V1",
+      "publication_date": "2026-11-21",
+      "sources": [
+        "https://doi.org/10.1007/s00415-026-14262-6",
+        "https://pubmed.ncbi.nlm.nih.gov/43067617/",
+        "https://doi.org/10.1186/s12906-026-05254-0",
+        "https://www.nice.org.uk/guidance/ng71",
+        "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease",
+        "https://en.wikipedia.org/wiki/Supplementary_motor_area"
+      ],
+      "decision": "No archive hit for DOI/PMID/registry, protocol PMID41645156 DOI10.1186/s12906-026-05254-0, SMA-rTMS aliases. Protocol published after follow-up, registry history inaccessible; same cohort, not counted. Original full article checked, 52 randomized (50 mITT); 4-week primary NFOG-Q difference -2.36 (CI -3.47 to -1.25), P<.001; 4 weeks later -2.57 (CI -5.01 to -0.12), P=.040. Individual-level MDC 9.95 points cited in source; no MCID asserted. Safety per-session denominators inconsistent with plan; actual 324 vs max 312 active flagged; no individual risk or safety equivalence. No proof fewer falls or imaging causality. Score 6.8."
+    }
+  ],
+  "excluded_duplicates": [
+    {
+      "title": "Hearing Intervention for Older Adults With Mild Cognitive Impairment: CHOICE",
+      "doi": "10.1001/jamaneurol.2026.3395",
+      "pmid": "42804222",
+      "trial": "ChiCTR2000036139",
+      "existing": "dist/data.js id choice-hearing-mci, 2026-09-28"
+    },
+    {
+      "title": "OnabotulinumtoxinA Injections Targeting the Sphenopalatine Ganglion for Chronic Migraine",
+      "pmid": "43156265",
+      "existing": "dist/briefs/departmental-2026-12-09-outpatient-neurology.md"
+    },
+    {
+      "title": "Efficacy and Safety of 2 Rimegepant Dosing Regimens for the Prevention of Episodic Migraine",
+      "pmid": "43056654",
+      "existing": "dist/briefs/2026-12-21.txt"
+    }
+  ],
+  "scope": "Main 4b94ebc09fbd541e7a485b080d55c3faddc196ce: 569 text/JSON/Markdown/HTML/JS/CSV/TSV paths, 477 unique Git blobs, all such files except .github/ and dist/vendor/. Exact identifiers, title/aliases and same-cohort related reports checked. No claim of exhaustive unindexed private draft coverage.",
+  "within_draft": "two distinct study programs, populations and outcomes; no pooling, contextual sources not counted as additional studies",
+  "remaining": "Primary D-CARE enrollment year discrepancy and direct registry history not resolved; rTMS registration history and unclarified active safety session denominator; no source supplements or participant-level data independently validated. No independent clinical review.",
+  "audio": "Exact matching narration TXT prepared and validated; retrospective synthesis pending one-time authorized manifest; no audio generated.",
+  "hashes": {
+    "departmental-2026-12-23-outpatient-neurology.txt": "327ed20c38f5b9a50a28e02a6ae593b831ae122a049e207079a53c7158538f04",
+    "departmental-2026-12-23-outpatient-neurology-narration.txt": "a873735e47ec71523d6ac9520549ddff753022c6f4bc9d7c9a97c30158ce22b8"
+  },
+  "written_words": 3349,
+  "narration_words": 2170,
+  "archive_head": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+  "checked_at_eastern": "2026-12-30T15:47:30.956370-05:00",
+  "cmo_final_check": {
+    "review_date": "2026-12-30",
+    "archive_head": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+    "status": "PASS",
+    "source_sha256": "327ed20c38f5b9a50a28e02a6ae593b831ae122a049e207079a53c7158538f04",
+    "narration_sha256": "a873735e47ec71523d6ac9520549ddff753022c6f4bc9d7c9a97c30158ce22b8",
+    "reviewer": "AI CMO editorial review; no independent clinician review"
+  }
+}

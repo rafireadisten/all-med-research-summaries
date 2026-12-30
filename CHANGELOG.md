@@ -1,4 +1,8 @@
 
+## 2026-12-30 — December 20–23 Specialty Weekly archive recovery
+
+Completed 5 missing historical editions, with 12 V1 AI-source-checked reports and matching narration TXT. Historical edition dates retained; actual preparation and verification date December 30, 2026. Archive identity and related-cohort checks, limitations and source access recorded in per-edition audit. No independent clinician review. Audio eligibility is separately governed.
+
 ## 2026-12-30 — Oral and Maxillofacial Surgery Specialty Weekly
 
 Published two qualified V1 randomized reports with matching narration TXT and editorial audit. Incomplete registry reconciliation, unlabeled bone measurements, possible earlier cohort relationship and surrogate outcome limitations disclosed. No independent clinician review. Kokoro eligibility verified separately.

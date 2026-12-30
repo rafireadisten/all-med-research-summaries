@@ -1,0 +1,212 @@
+{
+  "edition": "departmental-2026-12-22-cardiovascular",
+  "date": "2026-12-22",
+  "track": "cardiovascular",
+  "group": "cardiac",
+  "chair": "CHAIR-cardiovascular",
+  "checked_at_eastern": "2026-12-30T15:49:31.836262-05:00",
+  "archive_head": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+  "archive_scope": [
+    "All repository text assets with .txt, .md, .json, .html, .csv, .js extensions including public site, evidence records, indexes, account research, editorials, scripts and changelog; binary archives/MP3 and inaccessible private files not searched"
+  ],
+  "textual_paths": 569,
+  "unique_text_blobs": 477,
+  "dedup_method": "Fetched exact public main revision and read each candidate extension through git cat-file batch. Exact DOI, PMID, trial registrations, protocol identifiers, trial and title aliases, author/cohort/site phrases checked case-insensitively, no hits on retained research. Literal separators tolerated where relevant. Candidate related reports examined through PubMed and publisher searches. No exhaustive inaccessible private library/cohort data claim.",
+  "dedup_results": {
+    "SEASON-AR": {
+      "42965504": [],
+      "10\\.1161/CIRCULATIONAHA\\.126\\.082827": [],
+      "NCT04864145": [],
+      "38412895": [],
+      "10\\.1016/j\\.ahj\\.2024\\.02\\.022": [],
+      "NFH20210325": [],
+      "SEASON[- ]AR": [],
+      "VitaFlow": [],
+      "Gao.{0,80}aortic regurgitation": []
+    },
+    "DAPT-SHOCK-AMI": {
+      "42998670": [],
+      "10\\.1016/S0140-6736\\(26\\)00976-1": [],
+      "NCT03551964": [],
+      "39432252": [],
+      "10\\.4244/EIJ-D-24-00203": [],
+      "PMC11472137": [],
+      "13062017-23-1": [],
+      "2018-002161-19": [],
+      "DAPT[- ]SHOCK[- ]AMI": [],
+      "Motovska": [],
+      "cangrelor": []
+    },
+    "Qin AF PFA cohort": {
+      "43196883": [],
+      "10\\.1016/j\\.jacep\\.2026\\.11\\.005": [],
+      "S2405-500X\\(26\\)01065-0": [],
+      "clinical outcomes and resource utilization after pulsed.field ablation": [],
+      "Massachusetts General Hospital": [],
+      "Qin.{0,80}ablation": []
+    }
+  },
+  "library_recovery": "Title-only Library query for exact Dec22 cardiovascular edition returned no matching original, similar filenames only. Created new retrospective edition; no pre-existing repo source file for this date/track.",
+  "excluded": [
+    {
+      "trial": "WHISH",
+      "disposition": "Prior Dec22 Daily review, exact cohort already included; not repeated."
+    },
+    {
+      "trial": "ASYM",
+      "doi": "10.1001/jamacardio.2026.5737",
+      "pmid": "43197424",
+      "disposition": "Prior Dec22 Daily review; not repeated."
+    },
+    {
+      "trial": "COAST-AF",
+      "pmid": "42999998",
+      "disposition": "Prior Nov9 Daily and Dec15 Departmental."
+    },
+    {
+      "trial": "SIMPLAAFY",
+      "pmid": "42970643",
+      "disposition": "Prior Nov3 Daily."
+    },
+    {
+      "trial": "LATENT",
+      "pmid": "42998297",
+      "disposition": "Prior Dec7 In-Depth."
+    },
+    {
+      "trial": "PIFPAF-PFA",
+      "pmid": "42667231",
+      "disposition": "Dec26 Daily subsequently included it; avoid duplicate archive release."
+    },
+    {
+      "trial": "LEAP-Block",
+      "pmid": "42949742",
+      "disposition": "Earlier account-research October review trial phrase hit, avoid repeat."
+    },
+    {
+      "trial": "LIPSIA-STRATEGY, ABLATION, BOX-AF",
+      "disposition": "Dec29 Cardiovascular Departmental; not reselected."
+    },
+    {
+      "trial": "DEEP-PFA",
+      "pmid": "42845271",
+      "disposition": "Journal paper indexed without abstract; only conference extract retrieved. Replaced with Qin primary cohort with direct official abstract."
+    }
+  ],
+  "retained": [
+    {
+      "title": "SEASON-AR",
+      "first_author": "Gao",
+      "doi": "10.1161/CIRCULATIONAHA.126.082827",
+      "pmid": "42965504",
+      "published_online": "2026-10-31",
+      "trial_registration": "NCT04864145",
+      "protocol_registration": "NFH20210325",
+      "influence_score": 8.0,
+      "design": "RCT, open-label, registry mask outcome assessor",
+      "verification": "V1",
+      "source_access": "Official original PubMed eFetch abstract, original publisher abstract and support disclosure, 2024 protocol abstract, direct clinicaltrials.gov API; full results tables and harms unavailable.",
+      "primary_sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42965504/",
+        "https://doi.org/10.1161/CIRCULATIONAHA.126.082827",
+        "https://clinicaltrials.gov/study/NCT04864145",
+        "https://pubmed.ncbi.nlm.nih.gov/38412895/",
+        "https://doi.org/10.1016/j.ahj.2024.02.022"
+      ],
+      "cohort": {
+        "n": 210,
+        "arms": [
+          109,
+          101
+        ],
+        "centers": 18,
+        "earlier_protocol_same_trial": true,
+        "no_duplicate_archive_hit": true
+      },
+      "checked_data": "1-year KM composite 8.3% versus 24.8%; HR .31 (95% CI .14-.66) P=.001. HF rehospitalization 3.7% vs21.3%; HR .16 (.06-.47) P<.001. Higher major/life-threatening bleeding and pacemaker need mainly 30-day; exact components unavailable. Calculated KM differences 16.5pp and17.6pp; illustrative NNT reciprocal about6.1, no derived CI or raw counts.",
+      "limitations": "Registry still recruiting, primary completion estimated Dec30 versus Oct31 published 1-year result; primary endpoint and target n match. Protocol target at least 20 sites vs18 analyzed. Not resolved; explicitly disclosed. Open-label admission bias, no surgery comparator, no survival or cross-device equivalence. Official FDA Trilogy P250024 differs from studied VitaFlow."
+    },
+    {
+      "title": "DAPT-SHOCK-AMI",
+      "first_author": "Motovska",
+      "doi": "10.1016/S0140-6736(26)00976-1",
+      "pmid": "42998670",
+      "published_online": "2026-11-07",
+      "trial_registration": "NCT03551964",
+      "secondary_id": "2018-002161-19",
+      "influence_score": 7.8,
+      "design": "Randomized double-blind clinical noninferiority",
+      "verification": "V1",
+      "source_access": "Official original PubMed eFetch abstract, publisher indexed excerpts, directly retrieved registry, original published 2024 design excerpts and posted SAP sections 7–8, 15–16; full tables unavailable.",
+      "primary_sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42998670/",
+        "https://doi.org/10.1016/S0140-6736(26)00976-1",
+        "https://clinicaltrials.gov/study/NCT03551964",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11472137/",
+        "https://cdn.clinicaltrials.gov/large-docs/64/NCT03551964/SAP_000.pdf"
+      ],
+      "cohort": {
+        "n": 605,
+        "arms": [
+          298,
+          307
+        ],
+        "centers": 29,
+        "earlier_protocol_same_trial": true,
+        "no_duplicate_archive_hit": true
+      },
+      "checked_data": "Lab subset 56/56 vs15/68 effective PRI<50%, P<.0001. Clinical composite 112/298 vs126/307 at30d; reported RD -4pp 90% CI -10 to3; margin +1pp PNI=.13, NI not met. Major bleeding 19 vs16. No clinical superiority, equivalence, mortality proof or causal NNT.",
+      "limitations": "SAP target 124 selected-center lab tests, actual124/605; original 5pp NI margin revised to1pp in amended sample planning per SAP, official posting after enrollment (timing incomplete). Component, detailed bleed and transition outcome data inaccessible. Clinical outcome CI includes benefit and potential harm. Official guideline 2b B-R in ACS PCI pre-P2Y12-naive population, not shock-specific universal regimen."
+    },
+    {
+      "title": "Clinical Outcomes and Resource Utilization After Pulsed-Field Ablation vs Radiofrequency Ablation for Atrial Fibrillation",
+      "first_author": "Qin",
+      "doi": "10.1016/j.jacep.2026.11.005",
+      "pmid": "43196883",
+      "published_online": "2026-12-16",
+      "pubmed_electronic_date": "2026-12-03",
+      "trial_registration": null,
+      "influence_score": 6.9,
+      "design": "Single-center retrospective observational cohort",
+      "verification": "V1",
+      "source_access": "Official original PubMed eFetch abstract and conflict statement; original JACC publisher indexed abstract and publication metadata; no full methods or harms table. No registration verified.",
+      "primary_sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43196883/",
+        "https://doi.org/10.1016/j.jacep.2026.11.005"
+      ],
+      "cohort": {
+        "n": 2000,
+        "arms": [
+          1000,
+          1000
+        ],
+        "site": "Massachusetts General Hospital",
+        "dates": [
+          "2022-12-01",
+          "2025-01-31"
+        ],
+        "no_duplicate_archive_hit": true
+      },
+      "checked_data": "Atrial arrhythmia recurrence beyond60 days HR .735 CI .616-.876 P<.001. Cardioversions 15.3 vs23.7/100person-years adjusted IRR .624(.477-.818), repeat ablation5.6 vs7.7 IRR .667(.461-.964), HF/AF-related not interchangeable: AF-related hospitalizations5.3 vs9.4 IRR .475(.297-.759). No demonstrated ED visits or adjusted class I/III AAD difference. Different lesion sets and comorbidity. Device model and harms not extracted.",
+      "limitations": "Single-center nonrandom, confounding by indication, time trends, lesion sets, surveillance. Rate ≠ absolute risk; no proven superiority, cost or safety. Earlier same-center congenital case searched distinct (PMID41837931), repeat intervention and different indication, no evidence of overlap. PubMed/publisher publication metadata mismatch both in eligible window; disclosed."
+    }
+  ],
+  "written_word_count": 3472,
+  "narration_word_count": 2128,
+  "source_sha256": "606ecc6b2f39135c86bf48f9c723fe611a654841a1884eca4ccce525f091b2e4",
+  "script_sha256": "e2d798b676ecfd7038ed2c6faeae0e2bf345e856d78c7cdaa875f81cf898a5b0",
+  "validation": {
+    "exact_markers": true,
+    "exact_export": true,
+    "specialty_kokoro_input_data": "PASS exact current script; actual source and narration SHA verified, spoken 1500–3000; no url/raw p-value/influence scores; required opening and closure. Retrospective queue authorization not present in current engine; planner expected to exclude until root adds exact owner-authorized scope. No synthesis or repository writes done."
+  },
+  "publication_approval": "AUTO-APPROVED written editorial release after actual V1 and disclosure checks; root final check before committing. No independent clinician review.",
+  "cmo_final_check": {
+    "review_date": "2026-12-30",
+    "archive_head": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+    "status": "PASS",
+    "source_sha256": "606ecc6b2f39135c86bf48f9c723fe611a654841a1884eca4ccce525f091b2e4",
+    "narration_sha256": "e2d798b676ecfd7038ed2c6faeae0e2bf345e856d78c7cdaa875f81cf898a5b0",
+    "reviewer": "AI CMO editorial review; no independent clinician review"
+  }
+}

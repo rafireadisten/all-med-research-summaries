@@ -1,0 +1,118 @@
+{
+  "id": "departmental-2026-12-21-hospital-medicine",
+  "status": "PASS — written and narration source validation; no independent human review and no audio synthesis",
+  "chair": "CHAIR-hospital-medicine",
+  "reviewer": "AI department chair; proposed for supervising CMO final reconciliation",
+  "edition_date": "2026-12-21",
+  "verification_date": "2026-12-30",
+  "window": [
+    "2026-09-23",
+    "2026-12-21"
+  ],
+  "archive_head": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+  "article_checks": [
+    {
+      "title": "Acute Treatment of Hyperkalemia in the Emergency Department: A Randomized Clinical Trial",
+      "doi": "10.1001/jamainternmed.2026.6614",
+      "pmid": "43185201",
+      "trial": "NCT04012138",
+      "first_online": "2026-12-14",
+      "V": "V1",
+      "source_access": "Publisher and PubMed primary abstract, protocol, CTIS indexed record, KDIGO report; article detail and direct registry record/history not accessible",
+      "related": [
+        "32847923",
+        "10.1136/bmjopen-2020-039277",
+        "2019-002710-39",
+        "2024-514889-40-00"
+      ],
+      "decision": "No archive match; 2020 protocol and 2026 conference abstract same study; threshold amendment and enrollment gap disclosed. No hard-outcome benefit."
+    },
+    {
+      "title": "ICare-FASTER: A Stepped-Wedge Cluster-Randomized Trial",
+      "doi": "10.1161/CIRCULATIONAHA.126.080866",
+      "pmid": "42895015",
+      "trial": "ACTRN12619001189112",
+      "first_online": "2026-10-19",
+      "V": "V1",
+      "source_access": "Publisher original methods, results, Table 2 and limitations excerpts, original protocol, ANZCTR registration and ACC guidance; funding/supplements/SAP not independently verified",
+      "related": [
+        "38871661",
+        "39403951",
+        "10.64898/2026.04.21.26351433",
+        "10.1136/bmjopen-2023-083752"
+      ],
+      "decision": "No archive match; earlier protocol, preliminary sentinel report and preprint same trial. Distinguish 59980 including run-in, 52601 comparative ED visits, 44747 individuals, discharge outcome denominators and sentinel site sensitivity; no general safety equivalence."
+    },
+    {
+      "title": "Cyclosporine treatment of ARDS due to severe COVID-19: The I-SPY COVID Adaptive Platform Trial",
+      "doi": "10.1093/annalsats/aaoag321",
+      "pmid": "42924420",
+      "trial": "NCT04488081",
+      "first_online": "2026-10-23",
+      "V": "V1",
+      "source_access": "Original accepted manuscript abstract and indexed primary text, primary flow diagram caption excerpt, platform registry excerpts, 2022 trial team announcement and IDSA guidelines. Full manuscript data and analysis plan not retrieved.",
+      "related": [
+        "I-SPY COVID trial",
+        "2022 cyclosporine arm termination"
+      ],
+      "decision": "No archive match; earlier termination report is same intervention arm, not new patients; analyzed 238 mITT after exclusions and withdrawals. Flow arithmetic discrepancy disclosed. Neither efficacy threshold reached and serious-event signal retained."
+    }
+  ],
+  "dedup": {
+    "scope": "git grep across 569 tracked .txt/.md/.html/.json/.csv/.js paths (477 unique Git blobs), including public archives, research inventories and audio metadata; both contemporary and later coverage; no exact title/identifier/alias hits for selected three or identified related IDs; Library title query did not find exact Dec21 draft. No exhaustive claim for hidden/unindexed/private drafts.",
+    "queries": [
+      "43185201",
+      "10.1001/jamainternmed.2026.6614",
+      "NCT04012138",
+      "2024-514889-40-00",
+      "2019-002710-39",
+      "32847923",
+      "10.1136/bmjopen-2020-039277",
+      "INSAKA",
+      "Montassier",
+      "Acute Treatment of Hyperkalemia",
+      "42895015",
+      "10.1161/CIRCULATIONAHA.126.080866",
+      "ACTRN12619001189112",
+      "ICare-FASTER",
+      "39403951",
+      "38871661",
+      "26351433",
+      "10.1136/bmjopen-2023-083752",
+      "Point-of-Care Troponin in Patients Presenting",
+      "42924420",
+      "10.1093/annalsats/aaoag321",
+      "NCT04488081",
+      "I-SPY COVID",
+      "Haczku",
+      "Cyclosporine treatment of ARDS"
+    ],
+    "result": "zero matching tracked paths; three distinct selected intervention populations; reported prior publications contextual only",
+    "prior_coverage_excluded": [
+      "FISSH",
+      "Casamento ketamine",
+      "HFNC weaning",
+      "trauma postextubation respiratory support",
+      "SAVE-ICU",
+      "EVER"
+    ]
+  },
+  "hashes": {
+    "departmental-2026-12-21-hospital-medicine.txt": "065d200148e6dc6fca55bb7c3c55f858d2f57563ea750ba6c3b77a75ddbae30f",
+    "departmental-2026-12-21-hospital-medicine-narration.txt": "62aadbe856928f5c81cb78b17cd1aa53698091a4153b74869c33a3667e6fa551"
+  },
+  "written_words": 3487,
+  "narration_words": 2130,
+  "script_exact_match": true,
+  "human_review": false,
+  "publication": "Proposed approved row for parent CMO archival commit; not yet pushed",
+  "audio": "No synthesis, requires appropriately authorized historical backfill and exact source/script guard",
+  "cmo_final_check": {
+    "review_date": "2026-12-30",
+    "archive_head": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+    "status": "PASS",
+    "source_sha256": "065d200148e6dc6fca55bb7c3c55f858d2f57563ea750ba6c3b77a75ddbae30f",
+    "narration_sha256": "62aadbe856928f5c81cb78b17cd1aa53698091a4153b74869c33a3667e6fa551",
+    "reviewer": "AI CMO editorial review; no independent clinician review"
+  }
+}

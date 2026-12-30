@@ -1,0 +1,97 @@
+{
+  "track": "departmental-2026-12-23-colorectal-surgery",
+  "status": "PASS_WITH_QUALIFICATIONS",
+  "reviewer": "AI chair source/editorial review; no independent clinician review; CMO final review pending",
+  "date_et": "2026-12-30",
+  "edition_date": "2026-12-23",
+  "evidence_window": [
+    "2026-09-25",
+    "2026-12-23"
+  ],
+  "archive_head": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+  "scope": "581 text-type paths; 489 unique blobs, all tracked textlike files at baseline; DOI/PMID/NCT/title/topic/author aliases; no hits for included two studies; duplicates excluded COLRAR Dec23 Daily and three-week ileostomy closure Dec16 Daily; earlier Xie/Deng records no hits in briefs/in-depth/departmentals; Library title lookup no matching exact draft. Unindexed private drafts not exhaustive.",
+  "archive_check": {
+    "base": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+    "scope": "All tracked text-like files (.txt/.md/.html/.json/.js/.csv/.tsv/.jsonl/.xml/.yaml/.yml), deduplicated by git blob SHA; archive and current/later dates inclusive; no unindexed private drafts",
+    "paths": 581,
+    "unique_blobs": 489,
+    "patterns": {
+      "stops": "42905730|10\\.1001/jamasurg\\.2026\\.4932|NCT05352074|\\bSTOPS\\s+(?:randomi[sz]ed|trial)|subtotal colectomy.{0,70}slow.transit|10\\.1186/s13063-025-09049-5|41074220|Guo.{0,100}cecorectal",
+      "moaz": "42875765|10\\.1186/s12893-026-04248-6|NCT07722533|Moaz.{0,100}ileostomy|CRP.{0,10}CT.{0,20}guided selective|selective ileostomy.{0,70}routine",
+      "duplicates": "42929021|10\\.1093/bjs/znag114|NCT01423214|\\bCOLRAR\\b|42944996|10\\.1007/s10151-026-03416-3|NCT05192018|three.week ileostomy"
+    },
+    "hits": {
+      "stops": [],
+      "moaz": [],
+      "duplicates": [
+        {
+          "paths": [
+            "dist/briefs/2026-12-16.txt"
+          ],
+          "matched": [
+            "42944996",
+            "Three-week ileostomy"
+          ]
+        },
+        {
+          "paths": [
+            "dist/briefs/2026-12-23.txt"
+          ],
+          "matched": [
+            "42929021",
+            "COLRAR"
+          ]
+        }
+      ]
+    }
+  },
+  "article_checks": [
+    {
+      "doi": "10.1001/jamasurg.2026.4932",
+      "pmid": "42905730",
+      "trial": "NCT05352074",
+      "V": "V1",
+      "publication_date": "2026-10-21",
+      "influence_score": 7.3,
+      "source_urls": [
+        "https://jamanetwork.com/journals/jamasurgery/fullarticle/2855646",
+        "https://pubmed.ncbi.nlm.nih.gov/42905730/",
+        "https://link.springer.com/article/10.1186/s13063-025-09049-5",
+        "https://clinicaltrials.gov/api/v2/studies/NCT05352074"
+      ],
+      "decision": "Distinct STOPS cohort; 2025 protocol same cohort. Registry confirms 252, primary WCS through 36mo, enrollment began before first posting. Published 12mo WCS noninferiority 1.32 point boundary vs protocol v2 6mo/36mo primary, sample size delta .15, no clear 1.32. Registry primary completion May 2025 vs final follow-up Apr2026. Result only qualified as authors-reported NI, no independent prospective verification. PP actual model denominators not independently reconciled; clinically significant exploratory incontinence finding, safety uncertain. Prior Xie cohort dated 2005–2015, Deng 2023 different authors/center; not counted; individual overlap with latter unverified."
+    },
+    {
+      "doi": "10.1186/s12893-026-04248-6",
+      "pmid": "42875765",
+      "trial": "NCT07722533",
+      "V": "V1",
+      "publication_date": "2026-10-14",
+      "influence_score": 6.1,
+      "source_urls": [
+        "https://link.springer.com/article/10.1186/s12893-026-04248-6",
+        "https://pubmed.ncbi.nlm.nih.gov/42875765/",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07722533"
+      ],
+      "decision": "Distinct Egyptian cohort; registry first submitted after completion; article primary 12mo any stoma avoidance vs registry 30d stoma formation, secondary registry 90d stoma-free status distinct. 22 delayed rescue diversions and only one confirmed leak total, no safety NI/equivalence; no baseline QoL; limited diagnostic confirmation on rescue. Prior Talboom 2021 topical antecedent not same cohort. Qualified implementation evidence only."
+    }
+  ],
+  "within_draft": "Distinct trials/clinical questions; exact narration marker alignment; source and spoken outcomes reconciled; no external references or influence scores read aloud.",
+  "remaining": "No independent clinician review. Registry amendment history and supplementary analyses not independently accessed. Both qualifying reports require explicit caveats.",
+  "audio": "Exact standalone narration TXT prepared; no synthesis or publish performed; retrospective eligibility depends on owner-approved runner handling.",
+  "hashes": {
+    "departmental-2026-12-23-colorectal-surgery.txt": "51b570289ffbd8f2b9df57db8278fefb36c35ae44402923e96db708c5756092d",
+    "departmental-2026-12-23-colorectal-surgery-narration.txt": "49a2305e0b33673d4a5f7591a5be7de49257a18b635cccd7ae9a90bdb8f64091"
+  },
+  "written_words": 3389,
+  "narration_words": 2112,
+  "checked_at_eastern": "2026-12-30T15:47:33.634146-05:00",
+  "cmo_final_check": {
+    "review_date": "2026-12-30",
+    "archive_head": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+    "status": "PASS",
+    "source_sha256": "51b570289ffbd8f2b9df57db8278fefb36c35ae44402923e96db708c5756092d",
+    "narration_sha256": "49a2305e0b33673d4a5f7591a5be7de49257a18b635cccd7ae9a90bdb8f64091",
+    "reviewer": "AI CMO editorial review; no independent clinician review"
+  }
+}
