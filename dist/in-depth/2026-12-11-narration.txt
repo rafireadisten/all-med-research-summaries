@@ -1,3 +1,4 @@
+BEGIN AUDIO NARRATION
 All Medicine In Depth. Glucose monitoring in gestational diabetes.
 
 This educational review was prepared and source-checked by AI.
@@ -5,5 +6,10 @@ This educational review was prepared and source-checked by AI.
 In a trial of 100 women with gestational diabetes, both monitoring groups spent about ninety-five percent of their time within the pregnancy glucose range by week thirty-six. The difference was not statistically significant. Another trial enrolled 154 women with relatively low starting A1c. More women using sensors gained weight within recommendations, while average glucose measures were similar. The practical question is whether extra readings will change care for an individual patient.
 
 Reference links are available in the written chapter.
+END AUDIO NARRATION
 
-Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-11.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
+Verification: V1 | AI source review; no independent clinician review.
+Review date: 2026-12-17
+Original metadata: Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-11.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
+Backfill authorization: 2026-12-30, owner-requested Kokoro synthesis of the existing approved script only. Historically auto-approved written narration script; archived chapter and script verification retained.
+Publication approval: AUTO-APPROVED

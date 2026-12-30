@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "authorized_on": "2026-12-30",
+  "authorization": "Owner requested Kokoro narration backfill for existing In-Depth review articles dated 2026-11-30 through 2026-12-20. No paid synthesis.",
+  "source_commit": "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056",
+  "range_start": "2026-11-30",
+  "range_end": "2026-12-20",
+  "editions": {
+    "2026-11-30": {
+      "script": "2026-11-30-narration.txt",
+      "original_script_sha256": "bdf2f9daf7386e27764632960fadd36fefece9fa1cdd8e3cf62d17dfd7696c5e",
+      "script_sha256": "ce2543d426d566c96d5f668724d112c472b3e939126dc2a3237f1dc894aeda8c",
+      "spoken_sha256": "c5b0b156f9ec5ddd286502b76b8dfd35d37917c42ea23161ba016e9214c0607a",
+      "spoken_words": 135,
+      "chapter_sha256": "9a61ce84f69234d245cc7573bcbdd35bb4ea2f191b03e6fff58397b94242ee3f",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-01": {
+      "script": "2026-12-01-narration.txt",
+      "original_script_sha256": "420c0bc6437eded9be84d83a734d50ed6c66c2bd69d5e7637ed3ec8b02df1bf1",
+      "script_sha256": "da856964429d437a42de8f4001b7fd12acd218abb271cc695daaf5dfadaca32f",
+      "spoken_sha256": "c02b606331570fe3daa5a6368992d04585ab967d09f7aab9e3cae9459d558f5e",
+      "spoken_words": 106,
+      "chapter_sha256": "8521e4cc86a678350866fee42824ed36a33c2d5e3e82b635feb0aebea344b7f8",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-02": {
+      "script": "2026-12-02-narration.txt",
+      "original_script_sha256": "39fb453c46d1a8bac6307a29ff88e93d0aad584b3549da7103b24fab5fe24e6c",
+      "script_sha256": "da0861f6d64404cc0044d0612456b83198400f9458faeab693e90591565a641d",
+      "spoken_sha256": "bb4df15d8d64f9794dfd2b2eeef191f230018fad8824465d3d6a2f6e1cfb7b8e",
+      "spoken_words": 108,
+      "chapter_sha256": "c55adc7600be85f01ff3c79cfaa0b918f6c48988f43e702199b477f6007c4ee6",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-03": {
+      "script": "2026-12-03-narration.txt",
+      "original_script_sha256": "0faeb60f5329a698d95212f8aa6793f815b2791b344caa6166d5e98130329ab3",
+      "script_sha256": "4e74ff754131bf77a041bb3a4fa04b530718edf21850ed55c73181b4aa95e8fa",
+      "spoken_sha256": "820f32ea369850e42f88cbb1b2fa760987794bf46c706e2399912f868ae1ffd6",
+      "spoken_words": 108,
+      "chapter_sha256": "c07be2b9c6c81bd9d1ed1c9fa6b1ce701f0e22a1742dc642859ace0b9ece05cc",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-04": {
+      "script": "2026-12-04-narration.txt",
+      "original_script_sha256": "98ba6716489d07788844dd7c5f0c35d4ae95a22466c07ab1503e09fe432a2c9a",
+      "script_sha256": "5d2bb76f6e866bec640715f5f47291010289c5e6fa2b6c2df890da61e162f9da",
+      "spoken_sha256": "81ffafd45ac70b5ada9e3257a6015c65c8d4b1f40d832c94f6d5af89bb8c295e",
+      "spoken_words": 116,
+      "chapter_sha256": "f1998907e0365ca980c5ad25a2368056e97bc7b7bf2d3af0fd9d788a247fa7f9",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-05": {
+      "script": "2026-12-05-narration.txt",
+      "original_script_sha256": "27dc45b0c0f59105bade18e2db796013fd5676c812cdf393e6e540ffbea0cb26",
+      "script_sha256": "b48312353626a5419e4d574324333629c90333d90b541d021adfef29a0c53e8c",
+      "spoken_sha256": "645845ec6dc36247826f29fbdccffab25de16dfae4129a0fd916a962cdcac822",
+      "spoken_words": 107,
+      "chapter_sha256": "8a0f87497fe2882a8802014e54cff58d913f65ad88755a1c8698f50aaea768d7",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-06": {
+      "script": "2026-12-06-narration.txt",
+      "original_script_sha256": "416851746cbfdc249ecc8abc53554ad13b5d55fcc3114963c8ef04d69072ed92",
+      "script_sha256": "329a7833dcc8b5bd98ebafb430557183c96677d4c37bee3412139369da501e7d",
+      "spoken_sha256": "7d2d68f4909d0951c61dffcd0024f587faa02fa1160329ec50f345d5740c5240",
+      "spoken_words": 95,
+      "chapter_sha256": "940e202a4ed3a4e4480b68c35688a7e66f43ae0e74a10f2330465c3edf476819",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-07": {
+      "script": "2026-12-07-narration.txt",
+      "original_script_sha256": "06147a7d9439a580c05e448bf95ca09b1fd37810d438576cb7b9d1da42278a3b",
+      "script_sha256": "4264e1ef8a59e457f5591823df45cc182ed90e705476da6cfa25ea9b284ecd13",
+      "spoken_sha256": "9bec33a182acd1ae1b91bdc6a54ff9d4280c354811eebd72d26d354a8370013e",
+      "spoken_words": 97,
+      "chapter_sha256": "0d86d413927827dcc3d8bf8f0c964ccec7c745d14ea58e4d1bccaad80516eec7",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-08": {
+      "script": "2026-12-08-narration.txt",
+      "original_script_sha256": "e420c208f2eed1d05ba2e5dfc43c5db207b6e5c478ab8084802411ee89554092",
+      "script_sha256": "0c25f4e880ce74f917a1eaed6729f4e3b5e94a129aa5b19476515e31587a5ec9",
+      "spoken_sha256": "f7f0284f79fa08a06470926e3ac6ffcf3b7cc577ddf60bcba608c3453eb65349",
+      "spoken_words": 111,
+      "chapter_sha256": "c30c6f22724b8c767fc678e0693b1693c104cdca31e655102369881337adaf3a",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-09": {
+      "script": "2026-12-09-narration.txt",
+      "original_script_sha256": "e9c0ec7352b28b812d5b6661c9229e1d2bbd765dfcaf373996dfc389c770b3f4",
+      "script_sha256": "48f22f9ce865b0ebfc917e3966a12102c58f59ef20c20dd20af625cdcaf69b92",
+      "spoken_sha256": "97bcdf9f24f369ae40f0ab3d285037bd7af4f89048a92296acdaca1413171c65",
+      "spoken_words": 101,
+      "chapter_sha256": "0b3d9ede3b2297acddda31185c52b12f4aa710c56cd3ddf3c9fd2669a4ed2f54",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-10": {
+      "script": "2026-12-10-narration.txt",
+      "original_script_sha256": "f65341b20b473f52b88fa913606b0f71cb781e9b5862672f80a794cf910ef21c",
+      "script_sha256": "ce1521cba58b79cd1d58f28b575b794183397d1bfef1e696ffb41b9a8535aa30",
+      "spoken_sha256": "adb960d5b3c6259e66f35c1c9a46bcfac7574c4082f72da2f4fddb50f1f61da7",
+      "spoken_words": 104,
+      "chapter_sha256": "82d7910d59b5382db1dfc37977ef291a8d23e33fd21d67a43d454328a841613b",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-11": {
+      "script": "2026-12-11-narration.txt",
+      "original_script_sha256": "698427afdcb086957c9d801cf04c564b4f83ffa0e94f2db0cb6b3441afb49946",
+      "script_sha256": "341815d4025b578edcfb9276b6011532a6c63278a08fc092eed10f1b50196528",
+      "spoken_sha256": "e161829c9d31cccee894e994acf1b4ac8f01a1577034da54099e227daf79ad5e",
+      "spoken_words": 97,
+      "chapter_sha256": "4ee733f130093717caa2b949ee3e8d3b970a7a6ad0af8f82c79428327c37aa4b",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-12": {
+      "script": "2026-12-12-narration.txt",
+      "original_script_sha256": "88142ef6d367efbf8a8ef48ef3ea25c97dcae61ad63dda72fcb1dc17277825dc",
+      "script_sha256": "e4a99e7d2ed73275ac953b66828a832034f861d8425f25f2c4a4badebd4e3b4b",
+      "spoken_sha256": "54cccf0d103c9457bbbb3bb1787659b4d25b11ca0e2b922de1934fb1088b6b98",
+      "spoken_words": 104,
+      "chapter_sha256": "36a090f7c783c9c9ad9d54e5c54aca02e03c531e632a6d122ca6b9b098af15a4",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-13": {
+      "script": "2026-12-13-narration.txt",
+      "original_script_sha256": "e7e995953740c5141a3d06dc827ca6b13d46e2ab2f331bcb0a837b7f7a949765",
+      "script_sha256": "42fd622634b078262e65121493c38e1c1c1d22b906e72ab3df9760bbda0bc8be",
+      "spoken_sha256": "8a9a73bda7b5969ffad524ff9640fd1ab86365a9a034cac33a7a1a9804ee28bf",
+      "spoken_words": 103,
+      "chapter_sha256": "14df3ed9c562d82412ec6de120e2ca3e322117b7f739e5b4793d35a321ecbcce",
+      "verification": "V1",
+      "review_date": "2026-12-17"
+    },
+    "2026-12-19": {
+      "script": "2026-12-19-narration.txt",
+      "original_script_sha256": "19ee14ede18bef8b72531c09a728b90d533cc4beceb000a409f86f48ae4c4b91",
+      "script_sha256": "72f134f9ab7d0f9dd7fb649550589b916f94dd3aeb72a772c4d15e23bef11fcd",
+      "spoken_sha256": "74dfe10db1c5b201ced7a1df5a689bdaaafac5b5f2f8311fe74576ad0832b7db",
+      "spoken_words": 503,
+      "chapter_sha256": "76fcb6d754f18a40e287b832a724e4b789d79cc677f15109b43118f8d7c9bad0",
+      "verification": "V1",
+      "review_date": "2026-12-19"
+    },
+    "2026-12-20": {
+      "script": "2026-12-20-narration.txt",
+      "original_script_sha256": "1376a72f55dfce603348d81b14ed3d7c2febae82bfe9c87a9eb5860b9349b870",
+      "script_sha256": "8deb62b3d0d58a7332b112dee805050fb945ad5cb49121bbb467be593a23ab82",
+      "spoken_sha256": "cb8456a6e907bae63c2deb6b88c197935c51a8a667bee629a2e62dd1ff968ea6",
+      "spoken_words": 464,
+      "chapter_sha256": "dbf42ea49c35edc55ed1af8a5a7eef37653f3ae70e308f364843b71e26a4ba0d",
+      "verification": "V1",
+      "review_date": "2026-12-20"
+    }
+  },
+  "no_existing_chapter": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+  ]
+}

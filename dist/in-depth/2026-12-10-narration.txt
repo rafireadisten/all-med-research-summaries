@@ -1,3 +1,4 @@
+BEGIN AUDIO NARRATION
 All Medicine In Depth. Statins for primary prevention across three decades.
 
 This educational review was prepared and source-checked by AI.
@@ -5,5 +6,10 @@ This educational review was prepared and source-checked by AI.
 The original West of Scotland trial randomized nearly 6,600 middle-aged men with elevated LDL cholesterol. Randomized treatment lasted about five years. Over nearly thirty years, about eighteen in a hundred originally assigned pravastatin died from cardiovascular causes, compared with about twenty in a hundred assigned placebo. The difference was statistically significant. Many men in both groups used statins after the trial. The follow-up supports an advantage to an early start while leaving the optimal duration unanswered.
 
 Reference links are available in the written chapter.
+END AUDIO NARRATION
 
-Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-10.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
+Verification: V1 | AI source review; no independent clinician review.
+Review date: 2026-12-17
+Original metadata: Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-10.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
+Backfill authorization: 2026-12-30, owner-requested Kokoro synthesis of the existing approved script only. Historically auto-approved written narration script; archived chapter and script verification retained.
+Publication approval: AUTO-APPROVED

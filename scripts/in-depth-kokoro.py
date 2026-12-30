@@ -11,6 +11,27 @@ from zoneinfo import ZoneInfo
 
 START_DATE = "2026-12-24"
 VOICE = "af_heart"
+# One-time, checksum-bound exception for existing owner-authorized historical chapters.
+BACKFILL_MANIFEST = "kokoro-backfill-2026-12-30.json"
+BACKFILL_DATES = frozenset((
+    "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04",
+    "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09",
+    "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-19",
+    "2026-12-20",
+))
+
+
+def backfill_entries(chapters, today):
+    path = chapters / BACKFILL_MANIFEST
+    if today < "2026-12-30" or not path.is_file() or path.is_symlink():
+        return {}
+    manifest = json.loads(path.read_text(encoding="utf-8"))
+    if (manifest.get("schema") != 1 or manifest.get("authorized_on") != "2026-12-30"
+            or manifest.get("range_start") != "2026-11-30"
+            or manifest.get("range_end") != "2026-12-20"
+            or set(manifest.get("editions", {})) != BACKFILL_DATES):
+        raise ValueError("Invalid historical In-Depth backfill manifest")
+    return manifest["editions"]
 LEGACY_END = "--- END OF SPOKEN SCRIPT; EDITORIAL METADATA (DO NOT NARRATE) ---"
 DATE_PATTERN = r"\d{4}-\d{2}-\d{2}"
 SCRIPT_NAME = re.compile(rf"({DATE_PATTERN})-narration\.txt")
@@ -60,12 +81,13 @@ def existing_record(dist, item, source_hash, date):
 def plan(dist, index, today):
     chapters = dist / "in-depth"
     catalog = (chapters / "index.html").read_text(encoding="utf-8")
+    backfill = backfill_entries(chapters, today)
     for script in sorted(chapters.glob("*-narration.txt")):
         match = SCRIPT_NAME.fullmatch(script.name)
         if not match or script.is_symlink():
             continue
         date = match[1]
-        if not START_DATE <= date <= today:
+        if not START_DATE <= date <= today and date not in backfill:
             continue
         chapter = chapters / (date + ".html")
         if not chapter.is_file() or chapter.is_symlink():
@@ -75,6 +97,14 @@ def plan(dist, index, today):
         source = script.read_bytes()
         ident = "in-depth-" + date
         source_hash = digest(source)
+        if date in backfill:
+            entry = backfill[date]
+            if (entry.get("script") != script.name or entry.get("script_sha256") != source_hash
+                    or entry.get("chapter_sha256") != digest(chapter.read_bytes())
+                    or entry.get("verification") != "V1"
+                    or not re.fullmatch(DATE_PATTERN, entry.get("review_date", ""))):
+                print(f"Held {ident}: historical chapter or script differs from the authorized manifest")
+                continue
         if existing_record(dist, index.get(ident, {}), source_hash, date):
             continue
         try:
@@ -157,6 +187,7 @@ def main():
             print("Kokoro CPU synthesis and MP3 decode succeeded")
             return
         staged = []
+        historical = backfill_entries(args.dist / "in-depth", today)
         for ident, date, title, source_hash, paragraphs, level in jobs:
             track = temp / (ident + ".mp3")
             render_mp3(engine, paragraphs, track)
@@ -166,7 +197,7 @@ def main():
                 "file": "audio/" + name, "date": date, "type": "In-Depth", "title": unescape(title),
                 "source_sha256": source_hash, "audio_sha256": audio_hash, "provider": "Kokoro",
                 "voice": VOICE, "publication_status": "approved",
-                "verification": {"level": level, "review_date": date, "reviewer": "See narration script"},
+                "verification": {"level": level, "review_date": historical.get(date, {}).get("review_date", date), "reviewer": "See narration script"},
             }
             staged.append((track, index_path.parent / name))
             print(f"Rendered and verified {ident}")

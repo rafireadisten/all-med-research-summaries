@@ -1,3 +1,4 @@
+BEGIN AUDIO NARRATION
 Closing the statin refill gap: what two reminders can and cannot do.
 
 This All Medicine In Depth chapter was checked against original study abstracts, selected publisher material, and the official guideline using AI. It has not undergone independent clinician review.
@@ -17,3 +18,10 @@ In practice, confirm what is on the medication list. Use the patient's preferred
 The takeaway: verify the gap, make refilling easy, and use the second contact to solve a problem rather than simply sending more messages.
 
 Reference source links for the studies and guideline are available in the written chapter.
+END AUDIO NARRATION
+
+Verification: V1 | AI source review; no independent clinician review.
+Review date: 2026-12-19
+Source verification and references: 2026-12-19-release.json (historical approval and original source-access details retained).
+Backfill authorization: 2026-12-30, owner-requested Kokoro synthesis of the existing approved script only. Historically auto-approved written chapter and separate narration script; original release manifest retained.
+Publication approval: AUTO-APPROVED

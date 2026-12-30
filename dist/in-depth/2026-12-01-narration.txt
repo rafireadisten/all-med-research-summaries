@@ -1,3 +1,4 @@
+BEGIN AUDIO NARRATION
 All Medicine In Depth. Denosumab, tooth extraction and fracture risk.
 
 This educational review was prepared and source-checked by AI.
@@ -5,5 +6,10 @@ This educational review was prepared and source-checked by AI.
 A Korean cohort followed more than 42,000 adults receiving denosumab who needed a tooth extraction. Later elective extractions were associated with less jaw osteonecrosis than extractions in the first three months after an injection. The timing was chosen in practice. Dental infection or urgency could explain some of the difference. Meanwhile, prolonged interruption of osteoporosis therapy can expose someone to fractures. The dentist and prescribing team need a shared plan for the procedure, healing assessment and the next treatment.
 
 Reference links are available in the written chapter.
+END AUDIO NARRATION
 
-Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-01.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
+Verification: V1 | AI source review; no independent clinician review.
+Review date: 2026-12-17
+Original metadata: Verification: V1 | Source access: See the annotated bibliography for this chapter | References: https://github.com/rafireadisten/all-med-research-summaries/blob/main/dist/in-depth/2026-12-01.txt | Review date: 2026-12-17 (Eastern) | Reviewer type: AI source reviewer | Publication approval: AUTO-APPROVED (written script).
+Backfill authorization: 2026-12-30, owner-requested Kokoro synthesis of the existing approved script only. Historically auto-approved written narration script; archived chapter and script verification retained.
+Publication approval: AUTO-APPROVED

@@ -1,3 +1,4 @@
+BEGIN AUDIO NARRATION
 Myocardial scar and the decision to implant a defibrillator.
 
 This All Medicine In Depth chapter was checked with AI against original trial reports and official guidelines. It has not had independent clinician review.
@@ -15,3 +16,10 @@ Established guidelines still support a defibrillator for selected patients with 
 The practical takeaway: when the scan shows scar and the ejection fraction is above thirty-five percent, use the result to inform an individualized discussion with the cardiology team. Consider the underlying disease, symptoms, rhythm history, other health risks, and what the patient wants. Scar alone is not a reason to implant routinely.
 
 Reference source links for the studies and guidelines are available in the written chapter.
+END AUDIO NARRATION
+
+Verification: V1 | AI source review; no independent clinician review.
+Review date: 2026-12-20
+Source verification and references: 2026-12-20-release.json (historical approval and original source-access details retained).
+Backfill authorization: 2026-12-30, owner-requested Kokoro synthesis of the existing approved script only. Historically auto-approved written chapter and separate narration script; original release manifest retained.
+Publication approval: AUTO-APPROVED
