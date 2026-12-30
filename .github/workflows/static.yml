@@ -44,6 +44,11 @@ jobs:
           ref: main
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Test playlist read-along and continuity
+        run: |
+          node scripts/test-specialty-read-along.mjs
+          node scripts/test-playlist-loop.mjs
+          node scripts/test-weekly-read-along.mjs
       - name: Stage approved public content
         run: node scripts/stage-pages.mjs
       - name: Upload artifact

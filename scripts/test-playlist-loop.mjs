@@ -6,6 +6,7 @@ class Element {
   constructor(){this.children=[];this.events={};this.attrs={};this.paused=true;this.checked=false;this.volume=1;this.value='1';}
   get firstChild(){return this.children[0]}
   append(...nodes){this.children.push(...nodes)}
+  replaceChildren(...nodes){this.children=nodes}
   setAttribute(k,v){this.attrs[k]=v}
   removeAttribute(k){delete this.attrs[k]}
   addEventListener(k,fn){this.events[k]=fn}
@@ -52,7 +53,7 @@ for(const name of ['playlists.html','weekly-playlist.html','all-specialties-play
 // The Weekly queue's real read-along regression exercises week boundaries, single-track
 // loops, matching text and fallback errors separately.
 {
-  const {nodes,context}=fixture(specialties,['specialty-audio','specialty-tracks','specialty-status','specialty-count','specialty-now','specialty-prev','specialty-next','specialty-play','specialty-volume','specialty-volume-down','specialty-volume-up','specialty-volume-level','specialty-volume-note','playlist-loop']);
+  const {nodes,context}=fixture(specialties,['specialty-audio','specialty-tracks','specialty-status','specialty-count','specialty-now','specialty-prev','specialty-next','specialty-play','specialty-volume','specialty-volume-down','specialty-volume-up','specialty-volume-level','specialty-volume-note','playlist-loop','specialty-reader-title','specialty-reader-status','specialty-reader-area','specialty-reader-download','specialty-reader-written']);
   const code=read('all-specialties-playlist.html').match(/<script>\(function playerApp[\s\S]*?<\/script>/)[0].slice(8,-9);
   await runInNewContext(code,context);
   const p=nodes['specialty-audio'];

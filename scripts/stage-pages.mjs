@@ -131,7 +131,7 @@ for (const item of Object.values(releaseAudio).filter(item => item.type === "In-
 // Version the filtered index so caches cannot serve the unchecked archive list.
 const index = readFileSync(path.join(releaseDir, "briefs.js"));
 const fingerprint = createHash("sha256").update(index).digest("hex").slice(0, 12);
-for (const page of ["index.html", "archive.html", "texts.html", "prototype/index.html", "listen.html", "read.html", "recently.html", "today.html", "specialty-weekly.html", "weekly-playlist.html"].filter(page => existsSync(path.join(releaseDir, page)))) {
+for (const page of ["index.html", "archive.html", "texts.html", "prototype/index.html", "listen.html", "read.html", "recently.html", "today.html", "specialty-weekly.html", "weekly-playlist.html", "all-specialties-playlist.html"].filter(page => existsSync(path.join(releaseDir, page)))) {
   const htmlFile = path.join(releaseDir, page);
   writeFileSync(htmlFile, readFileSync(htmlFile, "utf8").replace(/src="briefs\.js(?:\?v=[\w-]+)?"/, `src="briefs.js?v=${fingerprint}"`));
 }
