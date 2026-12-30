@@ -458,5 +458,25 @@
       "review_date": "2026-12-30",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-30-endodontics": {
+    "file": "audio/departmental-2026-12-30-endodontics-kokoro-05c42bbe2b8f2143.mp3",
+    "date": "2026-12-30",
+    "type": "Departmental weekly",
+    "title": "Endodontics • 2026-12-30",
+    "department": "Endodontics",
+    "department_id": "dentistry",
+    "source_sha256": "135e0375d4205992ebb261c54739122f9c2a36c68bd890770da83cf74129f29d",
+    "script_sha256": "06abd79871c9dbc6d4fb3e13fbf26091bee87b4611c863eafd451605ace05840",
+    "audio_sha256": "05c42bbe2b8f214392c4a5fbc0e53711c80686bd27f3d6d0a6f287ab1748d028",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 805.27,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-30",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
