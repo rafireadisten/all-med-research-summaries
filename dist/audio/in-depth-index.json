@@ -78,5 +78,21 @@
       "review_date": "2026-12-29",
       "reviewer": "See narration script"
     }
+  },
+  "in-depth-2026-12-30": {
+    "file": "audio/in-depth-2026-12-30-22f04b2a79548b8c.mp3",
+    "date": "2026-12-30",
+    "type": "In-Depth",
+    "title": "Tricuspid edge-to-edge repair: from symptom relief to fewer heart failure admissions",
+    "source_sha256": "c57dccaacfa278f93e7e6bf9dce515e257c3cb650f05500960d969f9976b7bc1",
+    "audio_sha256": "22f04b2a79548b8c0f159becd98f37fa319f4ae73ca4ba3f0603b463a8ca8582",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-30",
+      "reviewer": "See narration script"
+    }
   }
 }
