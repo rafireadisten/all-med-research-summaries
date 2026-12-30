@@ -1,0 +1,39 @@
+{
+  "track": "departmental-2026-12-30-periodontics",
+  "status": "PASS",
+  "reviewer": "AI chair source review and AI CMO final editorial check; no independent clinician review",
+  "date_et": "2026-12-30",
+  "policy_blob": "d9e888fff86728797d169340c87205d7280a6551",
+  "index_blob": "be9af09e18d854f684b61ad522a57f56397799b9",
+  "data_blob": "703686fab79e425b7bd9682e7192f3c6997f9448",
+  "article_checks": [
+    {
+      "doi": "10.1177/03000605261489340",
+      "pmid": "42969670",
+      "trial": "researchregistry12005",
+      "V": "V1",
+      "decision": "No archive hit. Full publisher report checked; all 120 randomized analyzed; short-term probing efficacy, baseline-adjusted recession increase and glycemic secondary endpoints disclosed; minor harms extracted including irritation/burn composite, not safety equivalence. No formal sample calculation, retrospective registration."
+    },
+    {
+      "doi": "10.1186/s40510-026-00656-9",
+      "pmid": "43153170",
+      "trial": "ChiCTR2600118344",
+      "V": "V1",
+      "decision": "No archive hit. Publisher article checked; 22 independent participants/132 nested sites; patient-level crest/mid-root supported, apical/vertical uncertainty; no clinical benefit established; CT cannot distinguish residual graft from new bone; late trial interpretive rule. Ma 2022 PMID36209217 distinct center, dates/comparator; contextual only."
+    }
+  ],
+  "scope": "Main 99c151067daa17cac08cb5d68664e6eb8d79e2fa: 472 paths, 380 unique blobs across dist/briefs, dist/in-depth, dist/monthly, dist/nejm-retrospective, account-research, audio_engine/recovered_sources, departmentals, retrospective-research. DOI/PMID/registry/ethics identifiers and title aliases no hits; Ma 2022 identifier no hits. Prior Library indexed searches no matches; unindexed private Library scope not exhaustive.",
+  "within_draft": "distinct identifiers and populations; no overlap in identifiers with dentistry/endodontics drafts; exact script match",
+  "remaining": "Retrospective registration for both trials; direct dated registry history unavailable. Liu post hoc domain criterion and no separate SAP; original supplemental protocol not extracted. No human clinical review.",
+  "audio": "Eligible after exact script and planner check; audio not generated",
+  "hashes": {
+    "departmental-2026-12-30-periodontics.txt": "2f7ee5a7657fa28111871b619d61893fcd50dde1df37fc518524aa88eb007ec0",
+    "departmental-2026-12-30-periodontics-narration.txt": "4d32cac56f637a568ba3082960b68d8c3df02902d2b45de85e8639e52a05c0fd"
+  },
+  "written_words": 3226,
+  "narration_words": 1986,
+  "archive_head": "99c151067daa17cac08cb5d68664e6eb8d79e2fa",
+  "checked_at_eastern": "2026-12-30T12:42:48.683167-05:00",
+  "final_head": "5b56b57719c481245d80650686c545cc37848ff9",
+  "final_head_check": "Concurrent change after dedup only adds earlier dental Kokoro MP3 and specialty index; no article identity change; briefs.js and CHANGELOG.md exact match to prior committed versions."
+}

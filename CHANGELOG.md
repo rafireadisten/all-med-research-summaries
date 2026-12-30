@@ -1,4 +1,8 @@
 
+## 2026-12-30 — Periodontics Specialty Weekly
+
+Published two qualified V1 randomized reports with matching narration TXT and audit. Short-term probing and radiographic results, minor harms, retrospective registrations and sensitivity limitations disclosed. No independent clinician review. Kokoro eligibility verified separately.
+
 ## 2026-12-30 — Endodontics Specialty Weekly
 
 Published two qualified V1 randomized reports with matching narration TXT and editorial audit; possible earlier cohort relationship, registration limitations, differential attrition and rescue procedures disclosed. No independent clinician review. Kokoro eligibility verified separately.
