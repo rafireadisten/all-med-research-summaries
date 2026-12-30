@@ -168,7 +168,7 @@ const specialtyHTML=readFileSync('dist/all-specialties-playlist.html','utf8');
 const specialtyScript=specialtyHTML.match(/<script>([\s\S]*?)<\/script>/)[1];
 for(const ios of [false,true]){
   const els=new Map();
-  function el(){const e={children:[],append(...nodes){this.children.push(...nodes);this.firstChild=this.children[0]},setAttribute(){},removeAttribute(){}};return e}
+  function el(){const e={children:[],append(...nodes){this.children.push(...nodes);this.firstChild=this.children[0]},replaceChildren(...nodes){this.children=nodes;this.firstChild=nodes[0]},setAttribute(){},removeAttribute(){}};return e}
   const doc={getElementById(id){if(!els.has(id))els.set(id,el());return els.get(id)},createElement:el};
   const a=doc.getElementById('specialty-audio'),events=new Map(),storage=new Map([['allmed-specialty-narration-volume-v1','0.7'],['allmed-radio-volume','0.25']]);
   Object.assign(a,{paused:true,load(){},play(){this.paused=false;events.get('play')?.();return Promise.resolve()},pause(){this.paused=true;events.get('pause')?.()},addEventListener(name,fn){events.set(name,fn)}});
