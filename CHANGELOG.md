@@ -1,4 +1,8 @@
 
+## 2026-12-30 — Endodontics Specialty Weekly
+
+Published two qualified V1 randomized reports with matching narration TXT and editorial audit; possible earlier cohort relationship, registration limitations, differential attrition and rescue procedures disclosed. No independent clinician review. Kokoro eligibility verified separately.
+
 ## 2026-12-30 — General and Restorative Dentistry Specialty Weekly
 
 Published two V1 randomized reports with exact narration TXT after archive and cohort checks; registry-history and earlier cohort-count discrepancies disclosed. No independent clinician review. Kokoro eligibility verified; audio tracked separately.

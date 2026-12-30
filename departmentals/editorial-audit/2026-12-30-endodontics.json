@@ -1,0 +1,36 @@
+{
+  "track": "departmental-2026-12-30-endodontics",
+  "status": "PASS",
+  "reviewer": "AI chair source review and AI CMO final editorial check; no independent clinician review",
+  "date_et": "2026-12-30",
+  "policy_blob": "d9e888fff86728797d169340c87205d7280a6551",
+  "index_blob": "be9af09e18d854f684b61ad522a57f56397799b9",
+  "data_blob": "703686fab79e425b7bd9682e7192f3c6997f9448",
+  "article_checks": [
+    {
+      "doi": "10.1016/j.jdent.2026.107218",
+      "pmid": "43132211",
+      "V": "V1",
+      "decision": "No archive hit. Primary abstract. Possible related 2024 PMID39013938 NCT05168553 and 2025 PMID40210873; identities unresolved, do not count separately; no pooling."
+    },
+    {
+      "doi": "10.65717/eej.2026.26129",
+      "pmid": "43202572",
+      "trial": "NCT06767371",
+      "V": "V1",
+      "decision": "Full PDF reviewed; no archive hit. Separate cohort from Elheeny; registry submission before first enrolment, public posting after; AI protocol/endpoint history not reconciled. Deliberate pre-random exclusions, differential missingness and rescue failures explicitly stated."
+    }
+  ],
+  "scope": "Main 01a65cf1249b74234526e3d2962a3d0638ea434e: 469 paths, 377 unique blobs across dist/briefs, dist/in-depth, dist/monthly, dist/nejm-retrospective, account-research, audio_engine/recovered_sources, departmentals, retrospective-research; exact DOI/PMID/registry/author aliases including two earlier reports, no matches. Prior Library indexed searches no exact matches; unindexed private material not exhaustive.",
+  "within_draft": "distinct identifiers/populations; no overlap with dentistry draft; exact script match",
+  "remaining": "Elheeny current trial registration not confirmed; possibly overlaps 2024 earlier trial, not counted independently; full methods unavailable. Sherif registry publicly posted after recruitment; AI endpoint/clinical stratification history unresolved; no AI performance claim. Independent clinical review absent.",
+  "audio": "Eligible after exact script and planner check; audio not generated",
+  "hashes": {
+    "departmental-2026-12-30-endodontics-narration.txt": "06abd79871c9dbc6d4fb3e13fbf26091bee87b4611c863eafd451605ace05840",
+    "departmental-2026-12-30-endodontics.txt": "135e0375d4205992ebb261c54739122f9c2a36c68bd890770da83cf74129f29d"
+  },
+  "written_words": 2959,
+  "narration_words": 1890,
+  "archive_head": "01a65cf1249b74234526e3d2962a3d0638ea434e",
+  "checked_at_eastern": "2026-12-30T12:39:12.458186-05:00"
+}
