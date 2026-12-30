@@ -1,0 +1,87 @@
+{
+  "edition": "in-depth-2026-12-30",
+  "checked_at_eastern": "2026-12-30T05:57:42.639195-05:00",
+  "archive_head": "247ba1ad3680995fba79873c23b6e780f56db02b",
+  "archive_scope": [
+    "dist/briefs",
+    "dist/in-depth",
+    "dist/monthly",
+    "dist/nejm-retrospective",
+    "account-research",
+    "audio_engine/recovered_sources",
+    "departmentals",
+    "retrospective-research"
+  ],
+  "textual_paths_count": 451,
+  "unique_text_blobs": 359,
+  "method": "Direct exact identity and trial/title alias grep on public main before and after each study-family drafting checkpoint, full final text/script review and latest main re-fetch. Sole hit current Daily; private drafts not exhaustive. Two distinct randomized trial families, not five independent populations.",
+  "study_dispositions": [
+    {
+      "author": "Donal",
+      "year": 2026,
+      "doi": "10.1161/CIRCULATIONAHA.126.080397",
+      "pmid": "43074159",
+      "registry": "NCT04646811",
+      "disposition": "intentional same-day Daily anchor, extended cohort, not new independent study",
+      "matched": [
+        "dist/briefs/2026-12-30.txt"
+      ],
+      "access": "PubMed author abstract; publisher excerpts; full extended tables unavailable"
+    },
+    {
+      "author": "Donal",
+      "year": 2024,
+      "doi": "10.1001/jama.2024.21189",
+      "pmid": "39602173",
+      "registry": "NCT04646811",
+      "disposition": "same parent TRI-FR cohort, intentional context",
+      "matched": [
+        "dist/briefs/2026-12-30.txt via parent link"
+      ],
+      "access": "JAMA original methods/results/safety excerpts"
+    },
+    {
+      "author": "Sorajja",
+      "year": 2023,
+      "doi": "10.1056/NEJMoa2300525",
+      "pmid": "36876753",
+      "registry": "NCT03904147",
+      "disposition": "distinct trial family; first 350 of later 572",
+      "matched": [],
+      "access": "NEJM publisher abstract and selected full-text methods/safety excerpts"
+    },
+    {
+      "author": "Tang",
+      "year": 2024,
+      "issue_year": 2025,
+      "doi": "10.1016/j.jacc.2024.10.086",
+      "pmid": "39471883",
+      "registry": "NCT03904147",
+      "disposition": "expanded cohort includes initial 350; not independent",
+      "matched": [],
+      "access": "indexed primary author abstract"
+    },
+    {
+      "author": "Kar",
+      "year": 2025,
+      "doi": "10.1161/CIRCULATIONAHA.125.074536",
+      "pmid": "40159089",
+      "registry": "NCT03904147",
+      "disposition": "two-year same expanded 572; not independent",
+      "matched": [],
+      "access": "indexed primary author abstract"
+    }
+  ],
+  "verification": "V1, AI source check, no independent clinician review. Direct registry pages CAPTCHA; registration identities as reported and historical TRILUMINATE listing available.",
+  "guideline_context": [
+    "ESC/EACTS 2025 recommendation table 9 DOI 10.1093/eurheartj/ehaf194",
+    "FDA PMA P230007 2024 SSED; manufacturer documentation for device context only"
+  ],
+  "comparability": "separate HR vs recurrent-event RR; no pooling across trials or counting reports as distinct cohorts; no mortality inference. Echo severity threshold differs in reports, explicitly disclosed; extended exact definition/denominator/harms unresolved, no graph of ambiguous echo percentages.",
+  "gate": "PASS for qualified editorial release, access limitations clearly disclosed",
+  "publication_approval": "AUTO-APPROVED",
+  "sha256": {
+    "2026-12-30.html": "cb527ac21e4c782cef70e26173dc2a32aa3bb135adc7fe2d0c2d5894df1f9221",
+    "2026-12-30-narration.txt": "c57dccaacfa278f93e7e6bf9dce515e257c3cb650f05500960d969f9976b7bc1"
+  }
+}
