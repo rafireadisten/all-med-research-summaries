@@ -40,6 +40,7 @@ for (const brief of published) {
   cpSync(path.join(sourceDir, expected), path.join(releaseDir, expected));
 }
 writeFileSync(path.join(releaseDir, "briefs.js"), `window.BRIEFS = ${JSON.stringify(published, null, 2)};\n`);
+writeFileSync(path.join(releaseDir, "briefs-index.json"), JSON.stringify(published, null, 2) + "\n");
 
 const audioIndexPath = path.join(releaseDir, "audio", "index.json");
 const chapterAudioPath = path.join(releaseDir, "audio", "in-depth-index.json");
@@ -296,6 +297,16 @@ for(const p of ["index.html","listen.html","read.html","recently.html","today.ht
 }
 
 installEditorialSchedule(releaseDir);
+// TODAY reads refreshed, release-filtered JSON and the same canonical schedule as the calendar.
+const todayPage=path.join(releaseDir,"today.html");
+let todayHtml=readFileSync(todayPage,"utf8");
+for(const asset of ["today.js","editorial-schedule-model.js"]){
+ const version=createHash("sha256").update(readFileSync(path.join(releaseDir,asset))).digest("hex").slice(0,12);
+ todayHtml=todayHtml.replace(new RegExp('src="'+asset.replace(".","\\.")+'(?:\\?[^"]*)?"'),'src="'+asset+'?v='+version+'"');
+}
+if(!todayHtml.includes('src="today.js?v=')||!todayHtml.includes('src="editorial-schedule-model.js?v='))throw Error("Today cache version regression");
+writeFileSync(todayPage,todayHtml);
+
 installArtworkBanners(releaseDir);
 // Invalidate stale copies of the former independent reader-font controller.
 const sharedSiteVersion = createHash("sha256").update(readFileSync(path.join(releaseDir,"site.js"))).digest("hex").slice(0,12);
