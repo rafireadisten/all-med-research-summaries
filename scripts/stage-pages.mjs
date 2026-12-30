@@ -5,6 +5,7 @@ import { installEditorialSchedule } from "./editorial-schedule.mjs";
 import { isReleased, readBriefIndex } from "./brief-release.mjs";
 import { installArtworkBanners } from "./install-artwork-banners.mjs";
 import { validateNaturalMedicine } from "./test-natural-medicine.mjs";
+import { validateView } from "./validate-view.mjs";
 
 const sourceDir = path.resolve("dist");
 const releaseDir = path.resolve("pages-ready");
@@ -319,3 +320,11 @@ for (const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true}))
 }
 
 validateNaturalMedicine(releaseDir,true);
+validateView(releaseDir);
+const viewPage=path.join(releaseDir,"view.html");
+let viewHtml=readFileSync(viewPage,"utf8");
+for(const asset of ["view/view.js","view/view.css"]){
+ const version=createHash("sha256").update(readFileSync(path.join(releaseDir,asset))).digest("hex").slice(0,12);
+ viewHtml=viewHtml.replace(asset,asset+"?v="+version);
+}
+writeFileSync(viewPage,viewHtml);

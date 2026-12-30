@@ -1,0 +1,305 @@
+{
+  "schema": 1,
+  "start_date": "2026-12-15",
+  "prepared_date": "2026-12-29",
+  "assets": {
+    "lungs": {
+      "file": "view/assets/lungs.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2301_Major_Respiratory_Organs.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/2301_Major_Respiratory_Organs.jpg",
+      "sha256": "a27132e0e2aba6fdb726436b10de8462497c860a7711d5dbc81d9bd93c3b367f",
+      "bytes": 823123,
+      "author": "OpenStax College",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "None; original JPEG."
+    },
+    "platelets": {
+      "file": "view/assets/platelets.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1908_Platelet_Development.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/1908_Platelet_Development.jpg",
+      "sha256": "9e45c9f210abc0982d535dadeea16862e54a994d0a1cef27ae622ac98444b100",
+      "bytes": 219343,
+      "author": "OpenStax College",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "None; original JPEG."
+    },
+    "atherosclerosis": {
+      "file": "view/assets/atherosclerosis.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2113ab_Atherosclerosis.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/2113ab_Atherosclerosis.jpg",
+      "sha256": "a1b72f553c1c0081bce6590347ca58befe6057ea6a3bfaca07880c97a28d9bfd",
+      "bytes": 1591094,
+      "author": "OpenStax College",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "None; original JPEG."
+    }
+  },
+  "editions": [
+    {
+      "date": "2026-12-29",
+      "prepared_date": "2026-12-29",
+      "retrospective": false,
+      "source_id": "departmental-2026-12-29-cardiovascular",
+      "source_file": "briefs/departmental-2026-12-29-cardiovascular.txt",
+      "source_sha256": "38ec41ba6815450292ce07b66986cfff3859b06b9759036548a8222b5e68c4a8",
+      "source_edition_note": "Companion indexed by the All Medicine source edition date; not a new primary study.",
+      "topic": "Cardiology · physiology-guided revascularization",
+      "study": "Majunke, LIPSIA-STRATEGY (2026)",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/43033171/",
+      "verification": "V1 inherited from published review; not independent clinician review.",
+      "image_license": "CC BY 3.0",
+      "figures": [
+        {
+          "id": "VIEW-2026-12-29-F01",
+          "kind": "image",
+          "title": "Anatomical orientation",
+          "image": "atherosclerosis",
+          "caption": "Coronary atherosclerosis supplies context for intermediate stenosis. It is not a depiction of a fractional flow reserve measurement."
+        },
+        {
+          "id": "VIEW-2026-12-29-F02",
+          "kind": "diagram",
+          "title": "How the study was structured",
+          "steps": [
+            {
+              "label": "Population",
+              "text": "1,053 randomized adults with an intermediate coronary stenosis requiring physiological assessment"
+            },
+            {
+              "label": "Comparison",
+              "text": "Angiography-derived vessel FFR strategy vs Pressure-wire FFR strategy"
+            },
+            {
+              "label": "Outcome",
+              "text": "Cardiac death, nonfatal MI or unplanned clinically driven revascularization at one year"
+            }
+          ],
+          "caption": "This original study map compares Angiography-derived vessel FFR strategy with Pressure-wire FFR strategy in 1,053 randomized adults with an intermediate coronary stenosis requiring physiological assessment. It measures Cardiac death, nonfatal MI or unplanned clinically driven revascularization at one year."
+        },
+        {
+          "id": "VIEW-2026-12-29-F03",
+          "kind": "chart",
+          "title": "One-year composite among assessed patients (%)",
+          "unit": "%",
+          "values": [
+            {
+              "label": "Image-derived FFR",
+              "value": 3.0
+            },
+            {
+              "label": "Wire FFR",
+              "value": 4.1
+            }
+          ],
+          "caption": "Roughly three versus four per hundred had a composite event. The trial met its original absolute noninferiority criterion but not the stricter relative criterion in the main analysis."
+        },
+        {
+          "id": "VIEW-2026-12-29-T01",
+          "kind": "table",
+          "title": "Exact quantitative statistics and data",
+          "rows": [
+            {
+              "measure": "Events",
+              "result": "15/493 vs 20/493"
+            },
+            {
+              "measure": "Absolute noninferiority",
+              "result": "RD −1.01 pp; one-sided 97.5% upper bound +1.29 pp vs +3.5 pp margin; P NI<.001"
+            },
+            {
+              "measure": "Relative estimate",
+              "result": "RR 0.75 (95% CI 0.39–1.45); post hoc relative margin not met in primary analysis"
+            },
+            {
+              "measure": "Revascularization",
+              "result": "41.2% vs 35.5%"
+            }
+          ],
+          "caption": "The prespecified absolute noninferiority margin was met at low event rates; the tighter relative test failed in the primary analysis. Neither superiority nor benefit from extra procedures is established."
+        }
+      ],
+      "caption_file": "view/captions/2026-12-29.txt",
+      "caption_sha256": "28141ff251654f3457c6ddc7276ab240de2e56f5ca52997539cc92aeef415b32",
+      "publication_status": "approved"
+    },
+    {
+      "date": "2026-12-28",
+      "prepared_date": "2026-12-29",
+      "retrospective": true,
+      "source_id": "departmental-2026-12-28-pediatric-hospital-medicine",
+      "source_file": "briefs/departmental-2026-12-28-pediatric-hospital-medicine.txt",
+      "source_sha256": "4b7d75b2339b2191ba9bd09b6e4c666aaea1b665ae34778b7cb1fd3d93c4774d",
+      "source_edition_note": "Companion indexed by the All Medicine source edition date; not a new primary study.",
+      "topic": "Pediatric hospital medicine · bronchiolitis and disparities",
+      "study": "Jackson, bronchiolitis hospitalization disparities (2026)",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/43181378/",
+      "verification": "V1 inherited from published review; not independent clinician review.",
+      "image_license": "CC BY 3.0",
+      "figures": [
+        {
+          "id": "VIEW-2026-12-28-F01",
+          "kind": "image",
+          "title": "Anatomical orientation",
+          "image": "lungs",
+          "caption": "Airway and lung anatomy provides orientation for bronchiolitis; the illustration is not a pediatric patient image."
+        },
+        {
+          "id": "VIEW-2026-12-28-F02",
+          "kind": "diagram",
+          "title": "How the study was structured",
+          "steps": [
+            {
+              "label": "Population",
+              "text": "2,217 observed infant bronchiolitis hospitalizations in a metropolitan Ohio county"
+            },
+            {
+              "label": "Comparison",
+              "text": "Post-immunization seasons vs Pre-immunization baseline"
+            },
+            {
+              "label": "Outcome",
+              "text": "Reported reduction in seasonal hospitalization rate"
+            }
+          ],
+          "caption": "This original study map compares Post-immunization seasons with Pre-immunization baseline in 2,217 observed infant bronchiolitis hospitalizations in a metropolitan Ohio county. It measures Reported reduction in seasonal hospitalization rate."
+        },
+        {
+          "id": "VIEW-2026-12-28-F03",
+          "kind": "chart",
+          "title": "Lower seasonal hospitalization rate versus baseline (%)",
+          "unit": "%",
+          "values": [
+            {
+              "label": "2024–25",
+              "value": 38
+            },
+            {
+              "label": "2025–26",
+              "value": 52
+            }
+          ],
+          "caption": "Hospitalization rates were about half the baseline rate in the most recent season versus baseline, but the publicly insured group still had a rate over three times the privately insured group."
+        },
+        {
+          "id": "VIEW-2026-12-28-T01",
+          "kind": "table",
+          "title": "Exact quantitative statistics and data",
+          "rows": [
+            {
+              "measure": "Public/private rate ratio",
+              "result": "3.09 at baseline; 2.74, 4.07, 3.65 in successive post-immunization seasons"
+            },
+            {
+              "measure": "Insurance mix",
+              "result": "67% publicly insured; 32% privately insured"
+            },
+            {
+              "measure": "Design",
+              "result": "Interrupted time series; no differential impact by insurance group established"
+            }
+          ],
+          "caption": "The population-level pattern is observational. Persistent insurance-associated disparity is not proof of individual vaccine failure or efficacy."
+        }
+      ],
+      "caption_file": "view/captions/2026-12-28.txt",
+      "caption_sha256": "e32d7533089611fc6d261e5ad7506da0e9e256e828ef468527da5dea7d24fb91",
+      "publication_status": "approved"
+    },
+    {
+      "date": "2026-12-27",
+      "prepared_date": "2026-12-29",
+      "retrospective": true,
+      "source_id": "departmental-2026-12-27-hematology",
+      "source_file": "briefs/departmental-2026-12-27-hematology.txt",
+      "source_sha256": "7b7749773abe968fef3c634571c564853f271f03f71ca39077a2e926222575ee",
+      "source_edition_note": "Companion indexed by the All Medicine source edition date; not a new primary study.",
+      "topic": "Hematology · chemotherapy thrombocytopenia",
+      "study": "Qin, rafutrombopag (2026)",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/43098165/",
+      "verification": "V1 inherited from published review; not independent clinician review.",
+      "image_license": "CC BY 3.0",
+      "figures": [
+        {
+          "id": "VIEW-2026-12-27-F01",
+          "kind": "image",
+          "title": "Anatomical orientation",
+          "image": "platelets",
+          "caption": "Platelet production illustrates the biological context of thrombocytopenia. It is not a figure from the randomized trial."
+        },
+        {
+          "id": "VIEW-2026-12-27-F02",
+          "kind": "diagram",
+          "title": "How the study was structured",
+          "steps": [
+            {
+              "label": "Population",
+              "text": "213 adults with solid tumors and prior platinum-chemotherapy delay due to thrombocytopenia"
+            },
+            {
+              "label": "Comparison",
+              "text": "Continuous treatment or correction-only treatment vs Placebo"
+            },
+            {
+              "label": "Outcome",
+              "text": "Composite platelet recovery and cycle-one delivery"
+            }
+          ],
+          "caption": "This original study map compares Continuous treatment or correction-only treatment with Placebo in 213 adults with solid tumors and prior platinum-chemotherapy delay due to thrombocytopenia. It measures Composite platelet recovery and cycle-one delivery."
+        },
+        {
+          "id": "VIEW-2026-12-27-F03",
+          "kind": "chart",
+          "title": "Composite response (%)",
+          "unit": "%",
+          "values": [
+            {
+              "label": "Continuous",
+              "value": 75.7
+            },
+            {
+              "label": "Correction only",
+              "value": 48.6
+            },
+            {
+              "label": "Placebo",
+              "value": 39.4
+            }
+          ],
+          "caption": "About seventy-six, forty-nine, and thirty-nine in a hundred met the composite. Only continuous treatment clearly improved the comparison with placebo."
+        },
+        {
+          "id": "VIEW-2026-12-27-T01",
+          "kind": "table",
+          "title": "Exact quantitative statistics and data",
+          "rows": [
+            {
+              "measure": "Composite response",
+              "result": "53/70; 35/72; 28/71"
+            },
+            {
+              "measure": "Continuous vs placebo",
+              "result": "36.2 pp (95% CI 21.0–51.3), P<.0001"
+            },
+            {
+              "measure": "Correction only vs placebo",
+              "result": "9.0 pp (−7.2 to 25.1), P=.28"
+            },
+            {
+              "measure": "Serious AEs",
+              "result": "5/70; 8/71; 10/70"
+            }
+          ],
+          "caption": "This is a composite trial response, not proof of reduced bleeding or survival benefit. Long-term and event-specific harms were incompletely reported."
+        }
+      ],
+      "caption_file": "view/captions/2026-12-27.txt",
+      "caption_sha256": "ec2983618961475c6cb054120e8ca87a5642b04b1eb3d23108ddaecfbbad9d1e",
+      "publication_status": "approved"
+    }
+  ],
+  "pilot_release": true,
+  "expected_edition_count": 15
+}
