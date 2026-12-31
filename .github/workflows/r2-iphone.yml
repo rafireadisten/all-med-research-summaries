@@ -1,0 +1,45 @@
+name: R2 iPhone simulator playback
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  playback:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - name: Stream two published MP3s through iOS AVPlayer
+        run: |
+          set -eu
+          phone=$(xcrun simctl list devices available -j | python3 -c 'import sys,json;print(next(d["udid"] for k,v in json.load(sys.stdin)["devices"].items() if "iOS" in k for d in v if d["name"].startswith("iPhone")))')
+          xcrun simctl bootstatus "$phone" -b
+          cat > main.swift <<'SWIFT'
+          import Foundation
+          import AVFoundation
+
+          func requirePlayback(_ condition: @autoclosure () -> Bool) {
+              let end = Date().addingTimeInterval(45)
+              while !condition() {
+                  if Date() > end { fatalError("Timed out waiting for playback or seek") }
+                  RunLoop.main.run(until: Date().addingTimeInterval(0.1))
+              }
+          }
+
+          for key in ["audio/departmental-2026-12-24-pulmonary-sleep-kokoro-51464bbc45efc410.mp3","audio/in-depth-2026-12-25-cc706d149ef9b91e.mp3"] {
+              let player = AVPlayer(url: URL(string: "https://audio.allmedopenmed.io/" + key)!)
+              player.play()
+              requirePlayback(player.currentTime().seconds > 2)
+              player.pause()
+              let target = player.currentTime().seconds + 30
+              var done = false
+              player.seek(to: CMTime(seconds: target, preferredTimescale: 600),
+                          toleranceBefore: .zero, toleranceAfter: .zero) { done = $0 }
+              requirePlayback(done && abs(player.currentTime().seconds - target) < 2)
+              player.play()
+              requirePlayback(player.currentTime().seconds > target + 2)
+              player.pause()
+              print("AVPlayer streamed, sought and resumed", key, player.currentTime().seconds)
+          }
+          SWIFT
+          xcrun --sdk iphonesimulator swiftc -sdk "$(xcrun --sdk iphonesimulator --show-sdk-path)" -target "$(uname -m)-apple-ios17.0-simulator" main.swift -o probe
+          xcrun simctl spawn "$phone" "$PWD/probe"
