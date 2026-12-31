@@ -7,9 +7,10 @@ on:
       - 'dist/briefs.js'
       - 'EDITORIAL_POLICY.md'
       - 'scripts/specialty-kokoro.py'
+      - 'scripts/specialty-batch.py'
       - '.github/workflows/specialty-kokoro.yml'
   schedule:
-    - cron: '10 5,13,17,21 * * *'
+    - cron: '10 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -21,7 +22,7 @@ concurrency:
 jobs:
   narrate:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,14 +32,18 @@ jobs:
             /dist/briefs/
             /dist/briefs.js
             /EDITORIAL_POLICY.md
-            /dist/audio/
+            /dist/audio/*.json
+            /departmentals/kokoro-queue.json
             /scripts/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Find eligible validated specialty editions
         id: plan
-        run: python scripts/specialty-kokoro.py --plan
+        run: |
+          git config user.name "all-medicine-audio[bot]"
+          git config user.email "all-medicine-audio@users.noreply.github.com"
+          python scripts/specialty-batch.py --plan
       - name: Restore verified model files
         if: steps.plan.outputs.pending == 'true'
         uses: actions/cache@v4
@@ -71,26 +76,9 @@ jobs:
           fi
       - name: Generate and validate specialty MP3s
         if: steps.plan.outputs.pending == 'true'
-        run: python scripts/specialty-kokoro.py --model-cache "$RUNNER_TEMP/allmed-kokoro"
-      - name: Publish recordings and refresh Pages
-        if: steps.plan.outputs.pending == 'true'
+        run: python scripts/specialty-batch.py --batch
+      - name: Refresh Pages for successful recordings, including partial batches
+        if: always() && steps.plan.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          git config user.name "all-medicine-audio[bot]"
-          git config user.email "all-medicine-audio@users.noreply.github.com"
-          git add -- dist/audio/specialty-kokoro-index.json 'dist/audio/departmental-*-kokoro-*.mp3'
-          if git diff --cached --quiet; then
-            exit 0
-          fi
-          git commit -m "Publish approved Kokoro specialty narrations"
-          git pull --rebase origin main
-          git push origin HEAD:main
-          for attempt in 1 2 3; do
-            if gh api "repos/$GITHUB_REPOSITORY/dispatches" -f event_type=specialty-kokoro-published; then
-              exit 0
-            fi
-            sleep "$((attempt * 3))"
-          done
-          exit 1
+        run: python scripts/specialty-batch.py --refresh

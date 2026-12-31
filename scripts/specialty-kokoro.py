@@ -123,6 +123,18 @@ def plan(root,today):
         jobs.append((row,*data))
     return jobs
 
+def render_one(engine, d, job):
+    row, source_hash, script_hash, body = job
+    ident=row["id"]; output=Path(d)/(ident+".mp3")
+    paragraphs=[" ".join(p.split()) for p in re.split(r"\n\s*\n",body)]+[NOTICE]
+    renderer.render_mp3(engine, paragraphs, output)
+    duration=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(output)]))
+    if not 600<=duration<=1500: raise ValueError(f"Unexpected duration {duration}")
+    ah=digest(output.read_bytes()); name=f"{ident}-kokoro-{ah[:16]}.mp3"
+    record={"file":"audio/"+name,"date":row["date"],"type":"Departmental weekly","title":row["title"],"department":row["department"],"department_id":row.get("department_id"),"source_sha256":source_hash,"script_sha256":script_hash,"audio_sha256":ah,"provider":"Kokoro","voice":renderer.VOICE,"publication_status":"approved","duration_seconds":round(duration,2),"verification":{"level":"V1","review_date":row.get("prepared_date",row["date"]),"reviewer":"AI source review; see written edition for actual verification and sources"}}
+    print(f"Rendered and decoded {ident}, {duration:.1f} seconds")
+    return record, output
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--root",type=Path,default=Path("."))
@@ -141,14 +153,8 @@ def main():
     audio=root/"dist/audio"; index_path=audio/"specialty-kokoro-index.json"; index=read_json(index_path)
     with TemporaryDirectory(dir=audio) as d:
         for row,source_hash,script_hash,body in jobs:
-            ident=row["id"]; output=Path(d)/(ident+".mp3")
-            paragraphs=[" ".join(p.split()) for p in re.split(r"\n\s*\n",body)]+[NOTICE]
-            renderer.render_mp3(engine, paragraphs, output)
-            duration=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(output)]))
-            if not 600<=duration<=1500: raise ValueError(f"Unexpected duration {duration}")
-            ah=digest(output.read_bytes()); name=f"{ident}-kokoro-{ah[:16]}.mp3"
-            index[ident]={"file":"audio/"+name,"date":row["date"],"type":"Departmental weekly","title":row["title"],"department":row["department"],"department_id":row.get("department_id"),"source_sha256":source_hash,"script_sha256":script_hash,"audio_sha256":ah,"provider":"Kokoro","voice":renderer.VOICE,"publication_status":"approved","duration_seconds":round(duration,2),"verification":{"level":"V1","review_date":row.get("prepared_date",row["date"]),"reviewer":"AI source review; see written edition for actual verification and sources"}}
-            output.replace(audio/name)
-            print(f"Rendered and decoded {ident}, {duration:.1f} seconds")
+            record, output = render_one(engine, d, (row, source_hash, script_hash, body))
+            index[row["id"]] = record
+            output.replace(audio.parent / record["file"])
         index_path.write_text(json.dumps(index,indent=2,ensure_ascii=False)+"\n")
 if __name__=="__main__": main()
