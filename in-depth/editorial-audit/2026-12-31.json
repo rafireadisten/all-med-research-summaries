@@ -1,0 +1,75 @@
+{
+  "edition": "in-depth-2026-12-31",
+  "checked_at_eastern": "2026-12-31T05:49:22.595888-05:00",
+  "archive_head": "7f34b0a02b900a96ef91df7be8aca45d1b3302e6",
+  "archive_scope": [
+    "dist/briefs",
+    "dist/in-depth",
+    "dist/nejm-retrospective",
+    "dist/monthly",
+    "account-research",
+    "audio_engine/recovered_sources",
+    "departmentals/editorial-audit",
+    "research/archive and named PICOT/evidence text paths where present"
+  ],
+  "textual_paths_count": 496,
+  "unique_blobs_per_scan": {
+    "primary": 301,
+    "supplemental": 103
+  },
+  "errors": [],
+  "method": "Exact DOI/PMID/title identities and anchor author against pinned textual archive, followed by study summary, same-day anchor cross-reference, and final review of whole manuscript and narration. Separate supplemental paths scanned; unique blob counts across scans not assumed disjoint. No other identified matches; distinct clinical populations. Private unpublished work not exhaustively searched.",
+  "study_dispositions": [
+    {
+      "author": "Fessehaie",
+      "year": 2026,
+      "doi": "10.1001/jamanetworkopen.2026.49823",
+      "pmid": "43210542",
+      "disposition": "Intentional same-day Daily anchor and new in-depth analysis; not a separate new study.",
+      "matched": [
+        "dist/briefs/2026-12-31.txt"
+      ],
+      "access": "Publisher full article text including methods, Table 2 and Table 3, and sensitivity analysis. Supplement not independently extracted."
+    },
+    {
+      "author": "Singer",
+      "year": 2011,
+      "doi": "10.1111/j.1553-2712.2011.01236.x",
+      "pmid": "22168198",
+      "disposition": "Distinct older Stony Brook observational cohort; indirect comparison only.",
+      "matched": [],
+      "access": "Original indexed author abstract; pairwise adjusted estimates not extracted."
+    },
+    {
+      "author": "Yousufuddin",
+      "year": 2026,
+      "online_year": 2025,
+      "doi": "10.1016/j.ajem.2025.09.043",
+      "pmid": "41016086",
+      "disposition": "Distinct Minnesota multicenter propensity-matched study; abstract/body flag-count discrepancy disclosed.",
+      "matched": [],
+      "access": "Indexed abstract and publisher excerpt; full matched denominators unavailable."
+    },
+    {
+      "author": "Jones",
+      "year": 2022,
+      "doi": "10.1136/emermed-2021-211572",
+      "pmid": "35042695",
+      "disposition": "Distinct national English cohort; arrival-to-bed rather than post-order exposure; approximate N given minor count discrepancy.",
+      "matched": [],
+      "access": "Indexed abstract and publisher report excerpts."
+    }
+  ],
+  "limitations": "Anchor primary association attenuated after adjustment for admission year. No randomization, no causal absolute risk reduction or NNH, no pooled estimate. Publisher date Dec18 vs December issue date in Daily; no changes to originating Daily. Comparator source discrepancies disclosed.",
+  "guideline_context": [
+    "ACEP EDAc Gold Level I common criteria, June 2026 applicant guide",
+    "ACEP 2024 advocacy statement (not binding regulation)"
+  ],
+  "verification": "V1, AI source check, no independent clinician review",
+  "gate": "PASS for qualified editorial release, no unsupported clinical claims",
+  "publication_approval": "AUTO-APPROVED",
+  "sha256": {
+    "2026-12-31.html": "763964e36ef2c81940aa62f37cfa9c50b6a7aea17b396216cc1794e7c4ed8b2b",
+    "2026-12-31-narration.txt": "b3b508b0e483fcbd5cdf8bfacc90ee586a0c7f2185d3a40e66588f6971c487e5"
+  }
+}
