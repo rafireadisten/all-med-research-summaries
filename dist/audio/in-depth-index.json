@@ -350,5 +350,21 @@
       "review_date": "2026-12-20",
       "reviewer": "See narration script"
     }
+  },
+  "in-depth-2026-12-31": {
+    "file": "audio/in-depth-2026-12-31-e04ddf1ce0088f9d.mp3",
+    "date": "2026-12-31",
+    "type": "In-Depth",
+    "title": "Emergency department boarding: a high-risk transition, not a safe waiting period",
+    "source_sha256": "b3b508b0e483fcbd5cdf8bfacc90ee586a0c7f2185d3a40e66588f6971c487e5",
+    "audio_sha256": "e04ddf1ce0088f9db330e53fa4d1b4aa4d7bd2198881b74b567e0b7a43fb57e9",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-31",
+      "reviewer": "See narration script"
+    }
   }
 }
