@@ -518,5 +518,105 @@
       "review_date": "2026-12-30",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-23-colorectal-surgery": {
+    "file": "audio/departmental-2026-12-23-colorectal-surgery-kokoro-4cd8d9ef687d4e55.mp3",
+    "date": "2026-12-23",
+    "type": "Departmental weekly",
+    "title": "Colorectal Surgery • 2026-12-23",
+    "department": "Colorectal Surgery",
+    "department_id": "colorectal",
+    "source_sha256": "51b570289ffbd8f2b9df57db8278fefb36c35ae44402923e96db708c5756092d",
+    "script_sha256": "49a2305e0b33673d4a5f7591a5be7de49257a18b635cccd7ae9a90bdb8f64091",
+    "audio_sha256": "4cd8d9ef687d4e55008975f1ee16a44fbac066aa1d00bddc0a99d4e9c03e1f1d",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 906.65,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-30",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-23-outpatient-neurology": {
+    "file": "audio/departmental-2026-12-23-outpatient-neurology-kokoro-8ef7a6a4b90abfaf.mp3",
+    "date": "2026-12-23",
+    "type": "Departmental weekly",
+    "title": "Office Neurology • 2026-12-23",
+    "department": "Office Neurology, Movement Disorders, Parkinson's Disease, Cognitive Disorders, Headache and Neuropathy",
+    "department_id": "office-neurology",
+    "source_sha256": "327ed20c38f5b9a50a28e02a6ae593b831ae122a049e207079a53c7158538f04",
+    "script_sha256": "a873735e47ec71523d6ac9520549ddff753022c6f4bc9d7c9a97c30158ce22b8",
+    "audio_sha256": "8ef7a6a4b90abfafe41fd16426913b005427bb9d05d2e54b60d9d545b4b95c70",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 904.06,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-30",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-22-cardiovascular": {
+    "file": "audio/departmental-2026-12-22-cardiovascular-kokoro-dd44c954418341e6.mp3",
+    "date": "2026-12-22",
+    "type": "Departmental weekly",
+    "title": "Cardiology, Electrophysiology and Cardiovascular Surgery • 2026-12-22",
+    "department": "Cardiology, Electrophysiology and Cardiovascular Surgery",
+    "department_id": "cardiac",
+    "source_sha256": "606ecc6b2f39135c86bf48f9c723fe611a654841a1884eca4ccce525f091b2e4",
+    "script_sha256": "e2d798b676ecfd7038ed2c6faeae0e2bf345e856d78c7cdaa875f81cf898a5b0",
+    "audio_sha256": "dd44c954418341e6d1f5b1d31458198b87807f0c81d38acafd889c1ed844759d",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 957.82,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-30",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-21-hospital-medicine": {
+    "file": "audio/departmental-2026-12-21-hospital-medicine-kokoro-1c1695cf085e223f.mp3",
+    "date": "2026-12-21",
+    "type": "Departmental weekly",
+    "title": "Hospital Medicine, inpatient Internal Medicine, Critical Care and Emergency Medicine • 2026-12-21",
+    "department": "Hospital Medicine, inpatient Internal Medicine, Critical Care and Emergency Medicine",
+    "department_id": "hospital",
+    "source_sha256": "065d200148e6dc6fca55bb7c3c55f858d2f57563ea750ba6c3b77a75ddbae30f",
+    "script_sha256": "62aadbe856928f5c81cb78b17cd1aa53698091a4153b74869c33a3667e6fa551",
+    "audio_sha256": "1c1695cf085e223f2890afe76cdbdcba4c099786125111da99997379484550ad",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 929.48,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-30",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
+  },
+  "departmental-2026-12-20-general-medicine": {
+    "file": "audio/departmental-2026-12-20-general-medicine-kokoro-224f5d0d59b48b20.mp3",
+    "date": "2026-12-20",
+    "type": "Departmental weekly",
+    "title": "General Medicine • 2026-12-20",
+    "department": "General Medicine",
+    "department_id": "general",
+    "source_sha256": "c4e844455513cda76bd9af526dce775bd46f82ddd4bf8137fb00887c0fc77b90",
+    "script_sha256": "70797fb51e9ac74423a3e4cdc23606b98b868ee0c8900ac7049378dbd6b16135",
+    "audio_sha256": "224f5d0d59b48b20d2fbe18bc22c1a059a4181db8775f73608a32a5011b16b9d",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 895.72,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-30",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
