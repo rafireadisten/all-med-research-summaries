@@ -1,0 +1,39 @@
+name: Verify or mirror released narrations
+on:
+  workflow_dispatch:
+    inputs:
+      copy_audio:
+        description: Copy missing files into private R2 and verify all eligible objects
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+concurrency: r2-narration-mirror
+jobs:
+  mirror:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/test_r2_mirror.py
+      - run: node scripts/stage-pages.mjs
+      - name: Check staged audio locally
+        run: python scripts/r2_mirror.py
+      - if: inputs.copy_audio
+        run: python -m pip install boto3==1.40.50
+      - if: inputs.copy_audio
+        env:
+          COPY_AUDIO: 'true'
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: python scripts/r2_mirror.py
