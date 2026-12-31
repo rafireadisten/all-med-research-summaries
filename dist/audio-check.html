@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Audio playback check | All Medicine</title>
-<style>body{font:1.1rem/1.5 system-ui;color:#153346;max-width:38rem;margin:7vh auto;padding:1rem}audio{width:100%}button{font:inherit;padding:.6rem 1rem;border-radius:.6rem;background:#075961;color:white;border:none}section{border-top:1px solid #ccc;margin:2rem 0}h2{font-size:1.2rem}output{display:block;margin:1rem 0;font-variant-numeric:tabular-nums}</style>
+<style>main{font:1.1rem/1.5 system-ui;color:#153346;max-width:38rem;margin:7vh auto;padding:1rem}audio{width:100%}section button{font:inherit;padding:.6rem 1rem;border-radius:.6rem;background:#075961;color:white;border:none}main section{border-top:1px solid #ccc;margin:2rem 0}section h2{font-size:1.2rem}output{display:block;margin:1rem 0;font-variant-numeric:tabular-nums}</style></head><body>
 <main><strong>All Medicine · Audio QA</strong><h1>Check R2 playback</h1>
 <p>Play each sample, skip ahead and pause. On iPhone, lock the screen during playback and resume from the lock screen. Confirm that you hear the narration.</p>
 <p id="report" role="status">Loading published recordings…</p></main>
@@ -28,4 +28,4 @@ a.src='https://audio.allmedopenmed.io/'+row.file;
 document.querySelector('main').append(section);
 }
 })().catch(e=>document.querySelector('#report').textContent=e.message);
-</script></html>
+</script></body></html>
