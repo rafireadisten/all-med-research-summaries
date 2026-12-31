@@ -1,0 +1,115 @@
+All Medicine Departmentals — Orthopedic Surgery & Musculoskeletal Medicine
+Hand & Upper Extremity Surgery | 2026-12-18 | Retrospective edition prepared 2026-12-31 ET
+90-day window 2026-09-20 through 2026-12-18
+
+How much splint does a repaired finger need?
+
+BLUF
+Similar reported function does not establish identical rupture risk.
+
+1. Emma Bamford et al. Comparative effectiveness of three splints for rehabilitation after finger flexor tendon repair (FIRST): randomised controlled trial
+All Med Influence Score 5/5 (editorial priority within this series, multicenter randomized comparison with directly relevant safety data). One selected study, no claim of exhaustive coverage.
+
+PICOTT
+FIRST randomized superiority trial at 26 UK hospitals. Age ≥16, primary zone 1 or 2 finger flexor repair. Long, Manchester short and relative motion flexion mini splints. Mean Patient-Rated Wrist and Hand Evaluation across 6, 12, 26 and 52 weeks.
+
+Exact quantitative data (EQD)
+430 randomized, 403 in reported intention-to-treat analysis. Long, short, mini means 24.5, 23.5, 22.4. Adjusted differences (98.3% CI): long minus short 0.3 (−4.0 to 4.6), p=0.88. Long minus mini 2.3 (−1.9 to 6.5), p=0.19. Short minus mini 2.0 (−2.2 to 6.3), p=0.25. Adherence 118/143, 106/140, 115/147. Patients with primary repair rupture 10/143, 7/140, 15/147.
+
+Approximate quantitative data (AQD)
+Patient scores clustered around 22–25. About 7%, 5% and 10% had a rupture, respectively.
+
+Quantitative clinical recall (QCR)
+Similar reported function does not establish identical rupture risk.
+
+Interpretation, safety and limitations
+A patient arrives in hand therapy after a finger tendon repair. The forearm splint makes it awkward to put on a jacket, wash, or use a keyboard. The patient has seen a much smaller splint online and asks whether wearing that would give the same result. The question sounds simple until we separate the result the patient wants from the complication the surgeon most wants to avoid.
+
+Emma Bamford and colleagues asked how three splint designs compared after a primary repair of the tendons that bend the fingers. The trial was called First. It took place in twenty six hospitals across the United Kingdom. Four hundred and thirty people aged sixteen or older were randomized. Their repairs involved one or two fingers in the regions hand surgeons call zones one and two. That anatomical detail limits how far we can take the findings. A repair at another level, a thumb injury, or a reconstruction after a previous failure can present a different mechanical problem.
+
+One group wore a longer splint based on the forearm. Another used the Manchester short design. The third used a small relative motion flexion splint. The assigned plan included continuous use for five weeks, followed by a further week of intermittent protection at night and in situations where the hand might be vulnerable. These were three structured approaches to protection. There was no group simply told to dispense with the splint.
+
+The principal question was how patients judged pain and difficulty using the wrist and hand. The investigators combined assessments at six weeks, twelve weeks, half a year, and a year. Just over four hundred people contributed to the reported main analysis. Average scores were around twenty five with the long design, twenty four with the short design, and twenty two with the smallest design. None of the adjusted pairwise comparisons showed statistically convincing superiority.
+
+Why combine several visits? Think of a patient who finds the first six weeks exceptionally difficult but has an excellent result at a year. A final visit by itself loses much of that early burden. An average across visits carries some of that experience forward. It can also hide a temporary advantage that disappears by the end. If the patient is asking about typing during the first month, a score collected from six weeks onward only partly addresses the question.
+
+Now turn to the repair itself. The published safety table gives two kinds of counts. One is the number of events. The other is the number of participants affected. In the mini splint group there were seventeen rupture events involving fifteen people. It is the second number that belongs in a discussion about how many people experienced a rupture. Ten people in the long group, seven in the short group, and fifteen in the mini group experienced rupture of the primary repair. Those proportions are roughly seven, five, and ten percent.
+
+The numerical spread deserves a conversation. Relatively few patients experienced the complication, and the main comparison concerned a patient reported score. We cannot rank the splints by proven safety on the strength of those counts. We also cannot use the similarity in average scores to dismiss the counts. Someone who has a rupture and later recovers function after additional treatment may contribute a favorable late score despite a substantial disruption to recovery.
+
+There is a mechanical reason to care about the context of protection. A flexor tendon has to transmit force to bend the finger and move relative to the tissues around it. A surgeon and therapist are trying to protect a healing repair while preserving useful motion. How much of the hand and wrist a splint includes changes what is easy to do while wearing it. The trial evaluates the whole experience of being assigned to a design. It does not give a direct measurement of the force across a particular patient's repair during a particular household task.
+
+Adherence adds another layer. About eighty three percent of the long group met the study definition of wearing the splint for at least five weeks. The corresponding proportions were around seventy six percent for the short group and seventy eight percent for the mini group. The smallest device did not have the highest observed adherence. We should be wary of assuming that a smaller splint will always be easier to live with. The adherence measure also cannot tell us what happened during every hour of a working day.
+
+Suppose we looked only at people who wore the assigned splint throughout. That might sound like a cleaner experiment. But someone with discomfort, an early complication, or difficulty obtaining a refitting might be more likely to stop. Removing those people can systematically remove important consequences of the assignment. Keeping the original groups together gives a practical estimate of what happens when a service offers each approach.
+
+Back in the clinic, I would ask the patient to describe the hardest part of the day in the splint. Is it getting dressed, keeping the device dry, traveling on a crowded train, or looking after a child? A detailed answer may give the hand team a way to address the problem without changing the protection plan. A change in design should be discussed with the team that knows the repair. A similar average score across groups does not authorize a patient to shorten an existing splint at home.
+
+Clinical application • illustrative discussion
+There is a subtle point about what it takes to call two approaches equivalent. Imagine that, before starting the trial, patients and therapists agree on the largest difference in hand scores they would tolerate in exchange for a lighter device. A study designed to establish equivalence would ask whether the entire range of plausible differences fit inside agreed boundaries. The First trial asked whether one design was superior. Failing to identify a winner in that contest does not automatically satisfy the different test of equivalence.
+
+The trial also adjusted its comparisons for the fact that three pairings were possible. With three groups, each can be compared with two others. Testing enough combinations makes it easier to find an apparently positive result by chance. The wider intervals used here help account for that. For the patient sitting in front of us, the important question is whether those intervals rule out differences that would change a choice. The answer depends in part on the outcome we choose.
+
+Think of a violinist and a delivery driver. Both might give the same overall rating of hand difficulty. The violinist may be particularly concerned about fine independent movement. The driver may be most concerned about handling parcels safely. A general questionnaire is valuable precisely because it lets many different people contribute to a common comparison. The clinician still has to translate the score back into the task that matters to this person.
+
+For a service considering a change in its usual splint, I would want to know how much experience therapists have fitting each design, how quickly people can return for an adjustment, and whether unexpected changes in function are being captured. Those practical details might influence local results even if a large multicenter study found broadly similar average scores. Reviewing complications by patient as well as by event would keep the safety discussion aligned with the way the trial reported the data.
+
+Source • PMID 42946338 • DOI 10.1136/bmj-2026-100953
+https://pubmed.ncbi.nlm.nih.gov/42946338/
+Safety table https://www.bmj.com/content/395/bmj-2026-100953.full-text.print
+Foundational reading only • https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle
+
+**Verification: V1** | **Source access:** PubMed abstract and BMJ safety table, limited to accessible material. Wikipedia for background only. | **References:** direct PubMed record checked, BMJ table checked. | **Review date:** 2026-12-31 Eastern | **Reviewer type:** AI source review, no independent physician review
+
+Department of Orthopedic Surgery & Musculoskeletal Medicine • Synthesis
+The central finding is reassuring in a limited sense. Across a broad group of patients in routine hospital practice, no design clearly led on the main patient reported measure. The reasons to choose a design still include the nature of the repair, the feasibility of wearing it, the patient's priorities, and a candid discussion of complications.
+
+BEGIN AUDIO NARRATION
+Welcome to All Medicine Specialty Weekly, Department of Orthopedic Surgery and Musculoskeletal Medicine. This is the Hand and Upper Extremity Surgery review for December eighteenth, twenty twenty six, prepared on December thirty first. How much splint does a repaired finger need?
+
+This focused journal club is an AI review of one study. I checked the available abstract and the published safety table. The discussion has not had independent physician review. The clinical situations are illustrations for teaching. They are separate from the experiences actually reported by the researchers.
+
+A patient arrives in hand therapy after a finger tendon repair. The forearm splint makes it awkward to put on a jacket, wash, or use a keyboard. The patient has seen a much smaller splint online and asks whether wearing that would give the same result. The question sounds simple until we separate the result the patient wants from the complication the surgeon most wants to avoid.
+
+Emma Bamford and colleagues asked how three splint designs compared after a primary repair of the tendons that bend the fingers. The trial was called First. It took place in twenty six hospitals across the United Kingdom. Four hundred and thirty people aged sixteen or older were randomized. Their repairs involved one or two fingers in the regions hand surgeons call zones one and two. That anatomical detail limits how far we can take the findings. A repair at another level, a thumb injury, or a reconstruction after a previous failure can present a different mechanical problem.
+
+One group wore a longer splint based on the forearm. Another used the Manchester short design. The third used a small relative motion flexion splint. The assigned plan included continuous use for five weeks, followed by a further week of intermittent protection at night and in situations where the hand might be vulnerable. These were three structured approaches to protection. There was no group simply told to dispense with the splint.
+
+The principal question was how patients judged pain and difficulty using the wrist and hand. The investigators combined assessments at six weeks, twelve weeks, half a year, and a year. Just over four hundred people contributed to the reported main analysis. Average scores were around twenty five with the long design, twenty four with the short design, and twenty two with the smallest design. None of the adjusted pairwise comparisons showed statistically convincing superiority.
+
+Why combine several visits? Think of a patient who finds the first six weeks exceptionally difficult but has an excellent result at a year. A final visit by itself loses much of that early burden. An average across visits carries some of that experience forward. It can also hide a temporary advantage that disappears by the end. If the patient is asking about typing during the first month, a score collected from six weeks onward only partly addresses the question.
+
+Now turn to the repair itself. The published safety table gives two kinds of counts. One is the number of events. The other is the number of participants affected. In the mini splint group there were seventeen rupture events involving fifteen people. It is the second number that belongs in a discussion about how many people experienced a rupture. Ten people in the long group, seven in the short group, and fifteen in the mini group experienced rupture of the primary repair. Those proportions are roughly seven, five, and ten percent.
+
+The numerical spread deserves a conversation. Relatively few patients experienced the complication, and the main comparison concerned a patient reported score. We cannot rank the splints by proven safety on the strength of those counts. We also cannot use the similarity in average scores to dismiss the counts. Someone who has a rupture and later recovers function after additional treatment may contribute a favorable late score despite a substantial disruption to recovery.
+
+There is a mechanical reason to care about the context of protection. A flexor tendon has to transmit force to bend the finger and move relative to the tissues around it. A surgeon and therapist are trying to protect a healing repair while preserving useful motion. How much of the hand and wrist a splint includes changes what is easy to do while wearing it. The trial evaluates the whole experience of being assigned to a design. It does not give a direct measurement of the force across a particular patient's repair during a particular household task.
+
+Adherence adds another layer. About eighty three percent of the long group met the study definition of wearing the splint for at least five weeks. The corresponding proportions were around seventy six percent for the short group and seventy eight percent for the mini group. The smallest device did not have the highest observed adherence. We should be wary of assuming that a smaller splint will always be easier to live with. The adherence measure also cannot tell us what happened during every hour of a working day.
+
+Suppose we looked only at people who wore the assigned splint throughout. That might sound like a cleaner experiment. But someone with discomfort, an early complication, or difficulty obtaining a refitting might be more likely to stop. Removing those people can systematically remove important consequences of the assignment. Keeping the original groups together gives a practical estimate of what happens when a service offers each approach.
+
+Back in the clinic, I would ask the patient to describe the hardest part of the day in the splint. Is it getting dressed, keeping the device dry, traveling on a crowded train, or looking after a child? A detailed answer may give the hand team a way to address the problem without changing the protection plan. A change in design should be discussed with the team that knows the repair. A similar average score across groups does not authorize a patient to shorten an existing splint at home.
+
+There is a subtle point about what it takes to call two approaches equivalent. Imagine that, before starting the trial, patients and therapists agree on the largest difference in hand scores they would tolerate in exchange for a lighter device. A study designed to establish equivalence would ask whether the entire range of plausible differences fit inside agreed boundaries. The First trial asked whether one design was superior. Failing to identify a winner in that contest does not automatically satisfy the different test of equivalence.
+
+The trial also adjusted its comparisons for the fact that three pairings were possible. With three groups, each can be compared with two others. Testing enough combinations makes it easier to find an apparently positive result by chance. The wider intervals used here help account for that. For the patient sitting in front of us, the important question is whether those intervals rule out differences that would change a choice. The answer depends in part on the outcome we choose.
+
+Think of a violinist and a delivery driver. Both might give the same overall rating of hand difficulty. The violinist may be particularly concerned about fine independent movement. The driver may be most concerned about handling parcels safely. A general questionnaire is valuable precisely because it lets many different people contribute to a common comparison. The clinician still has to translate the score back into the task that matters to this person.
+
+For a service considering a change in its usual splint, I would want to know how much experience therapists have fitting each design, how quickly people can return for an adjustment, and whether unexpected changes in function are being captured. Those practical details might influence local results even if a large multicenter study found broadly similar average scores. Reviewing complications by patient as well as by event would keep the safety discussion aligned with the way the trial reported the data.
+
+Let us close the case with a conversation between the therapist and the patient. The patient asks whether the smallest device won the trial because its average score was the lowest. The therapist can explain that the numbers were close, and the adjusted comparisons left enough uncertainty that the researchers could not show one design was better. The patient then asks whether the smallest design must be unsafe because more people had a rupture in that group. Here too, the distinction between a count and a reliable comparison matters. The counts should be shared without treating them as a definitive judgment.
+
+There is a practical way to check understanding. Ask the patient to explain what the study compared and what is still part of the individual care plan. A helpful answer might be that people in the study had different protective devices, that each approach involved several weeks of protection, and that a decision to change devices belongs with the treating team. If the answer is that any amount of protection will work, the conversation has missed its mark.
+
+For the next hand surgery meeting, consider bringing a case where a patient struggled with a splint even though the repair was progressing well. Ask whether the difficulty was related to fit, understanding of the plan, or the demands of a particular task. Then ask which of those problems a different design could realistically solve. This makes the evidence useful without expecting a group average to settle a highly personal choice.
+
+The central finding is reassuring in a limited sense. Across a broad group of patients in routine hospital practice, no design clearly led on the main patient reported measure. The reasons to choose a design still include the nature of the repair, the feasibility of wearing it, the patient's priorities, and a candid discussion of complications.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Orthopedic Surgery and Musculoskeletal Medicine.
+END AUDIO NARRATION
+
+Verification coverage: 1 V1, 0 V0, 0 V2, 0 V3, 0 V4. Limited source access as specified above. Illustrations are editorial, not patient records.
+Correction history: First retrospective edition prepared 2026-12-31. No earlier release replaced.
+Publication approval: AUTO-APPROVED

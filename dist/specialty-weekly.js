@@ -1,4 +1,5 @@
 const DEPTS = {
+ orthopedics:["Orthopedics","Orthopedic Surgery & Musculoskeletal Medicine"],
  pediatrics:["Pediatrics","Pediatric Medicine"],
  dentistry:["Dentistry","Dentistry"],
  "oral-maxillofacial":["Oral / Maxillofacial Surgery","Oral and Maxillofacial Surgery"],
@@ -14,6 +15,14 @@ const DEPTS = {
 };
 // The calendar groups scheduling slots; the archive lists the actual disciplines.
 const TRACKS = {
+ "spine-surgery":"Spinal Neurosurgery & Orthopedic Spine Surgery",
+ "orthopedic-trauma":"Orthopedic Trauma Surgery",
+ "rehabilitation-medicine":"Rehabilitation Medicine (PM&R)",
+ "adult-reconstruction":"Adult Reconstruction & Arthroplasty",
+ "orthopedic-sports":"Sports Medicine & Arthroscopy",
+ "hand-upper-extremity":"Hand & Upper Extremity Surgery",
+ "orthopedic-foot-ankle":"Foot & Ankle Surgery",
+ "orthopedic-oncology":"Orthopedic Oncology & Complex Reconstruction",
  "outpatient-pediatrics":"General Outpatient Pediatrics",
  "pediatric-hospital-medicine":"Pediatric Hospital Medicine",
  "pediatric-emergency-medicine":"Pediatric Emergency Medicine",

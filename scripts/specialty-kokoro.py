@@ -65,6 +65,28 @@ NEW_BACKFILL_IDS = frozenset({
     "departmental-2026-12-23-colorectal-surgery",
     "departmental-2026-12-23-outpatient-neurology",
 })
+# One-time, source-bound orthopedic recovery. Other dates stay excluded.
+ORTHOPEDIC_IDS = frozenset({
+    "departmental-2026-12-18-orthopedic-trauma",
+    "departmental-2026-12-18-rehabilitation-medicine",
+    "departmental-2026-12-18-hand-upper-extremity",
+    "departmental-2026-12-24-spine-surgery",
+    "departmental-2026-12-25-orthopedic-trauma",
+    "departmental-2026-12-25-rehabilitation-medicine",
+    "departmental-2026-12-25-orthopedic-foot-ankle",
+    "departmental-2026-12-31-spine-surgery",
+})
+def orthopedic_backfill(root, today):
+    path = root/"dist/briefs/specialty-kokoro-orthopedics-2026-12-31.json"
+    if today < date(2026, 12, 31) or not path.exists():
+        return {}
+    raw = path.read_bytes()
+    if digest(raw) != "c1cf027d3cca47e28eca11d7e99c911a18bcbc58961bdcb63516ba21efef101a":
+        print("Held orthopedic recovery: manifest mismatch")
+        return {}
+    records = json.loads(raw)["entries"]
+    return records if set(records) == ORTHOPEDIC_IDS else {}
+
 def authorized_backfill(root, today):
     if today < date(2026, 12, 26):
         return {}
@@ -82,6 +104,15 @@ def authorized_backfill(root, today):
     return entries
 def validate_backfill(root, row, record, source_hash, script_hash):
     ident = row["id"]
+    if ident in ORTHOPEDIC_IDS:
+        if (row.get("retrospective") is not True
+                or row.get("prepared_date") != "2026-12-31"
+                or row.get("file") != record["source_file"]
+                or row.get("narration_file") != record["script_file"]
+                or source_hash != record["source_sha256"]
+                or script_hash != record["script_sha256"]):
+            raise ValueError("Orthopedic backfill source or script mismatch")
+        return
     if ident in NEW_BACKFILL_IDS:
         if (row.get("retrospective") is not True
                 or row.get("prepared_date") != "2026-12-30"
@@ -107,7 +138,8 @@ def validate_backfill(root, row, record, source_hash, script_hash):
 
 def plan(root,today):
     config=policy(root); allowed=planned_ids(config,today)
-    backfill=authorized_backfill(root,today)
+    allowed -= ORTHOPEDIC_IDS
+    backfill=authorized_backfill(root,today) | orthopedic_backfill(root,today)
     audio=root/"dist/audio"
     current=read_json(audio/"index.json")|read_json(audio/"backup-index.json")|read_json(audio/"specialty-kokoro-index.json")
     jobs=[]
@@ -122,6 +154,15 @@ def plan(root,today):
             print(f"Held {ident}: {exc}"); continue
         jobs.append((row,*data))
     return jobs
+
+class OrthopedicVoice:
+    """Allow time for clinical numbers and case discussions in this series."""
+    def __init__(self, engine):
+        self.engine = engine
+
+    def create(self, paragraph, **kwargs):
+        kwargs["speed"] = 0.86
+        return self.engine.create(paragraph, **kwargs)
 
 def main():
     parser=argparse.ArgumentParser()
@@ -143,7 +184,8 @@ def main():
         for row,source_hash,script_hash,body in jobs:
             ident=row["id"]; output=Path(d)/(ident+".mp3")
             paragraphs=[" ".join(p.split()) for p in re.split(r"\n\s*\n",body)]+[NOTICE]
-            renderer.render_mp3(engine, paragraphs, output)
+            voice = OrthopedicVoice(engine) if ident in ORTHOPEDIC_IDS else engine
+            renderer.render_mp3(voice, paragraphs, output)
             duration=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(output)]))
             if not 600<=duration<=1500: raise ValueError(f"Unexpected duration {duration}")
             ah=digest(output.read_bytes()); name=f"{ident}-kokoro-{ah[:16]}.mp3"
