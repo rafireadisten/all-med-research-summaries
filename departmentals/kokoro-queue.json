@@ -1,10 +1,4 @@
 {
-  "queue": {
-    "departmental-2026-12-31-pulmonary-sleep": {
-      "source": "150caf795f207620cd37885547cf24f332f8bc2952838a55b3c43fccd08c4e2b",
-      "script": "f28159e4e44008d5aea37eb118d9c5b27929060c32e49dadcd3d4efa0f9c000e",
-      "admitted": "2026-12-31",
-      "tries": 0
-    }
-  }
+  "queue": {},
+  "refresh": true
 }

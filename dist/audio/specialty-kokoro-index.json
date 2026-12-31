@@ -618,5 +618,25 @@
       "review_date": "2026-12-30",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-31-pulmonary-sleep": {
+    "file": "audio/departmental-2026-12-31-pulmonary-sleep-kokoro-cd6b2ef7e8dcd562.mp3",
+    "date": "2026-12-31",
+    "type": "Departmental weekly",
+    "title": "General Pulmonary and Sleep Medicine • 2026-12-31",
+    "department": "General Pulmonary and Sleep Medicine",
+    "department_id": "pulmonary",
+    "source_sha256": "150caf795f207620cd37885547cf24f332f8bc2952838a55b3c43fccd08c4e2b",
+    "script_sha256": "f28159e4e44008d5aea37eb118d9c5b27929060c32e49dadcd3d4efa0f9c000e",
+    "audio_sha256": "cd6b2ef7e8dcd562ee5c269720cc0ac169547f9361b524afb4fb82d7b77fe110",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 694.79,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-31",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
