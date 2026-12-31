@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "authorization": "Owner approved on Dec 30, 2026 Eastern: generate and publish all five December 20\u201323 Specialty Weekly recordings via Kokoro. Existing V1 scripts only; no paid fallback or other dates.",
+  "authorized_on": "2026-12-30",
+  "source_commit": "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056",
+  "entries": {
+    "departmental-2026-12-20-general-medicine": {
+      "source_file": "briefs/departmental-2026-12-20-general-medicine.txt",
+      "source_sha256": "c4e844455513cda76bd9af526dce775bd46f82ddd4bf8137fb00887c0fc77b90",
+      "script_file": "briefs/departmental-2026-12-20-general-medicine-narration.txt",
+      "script_sha256": "70797fb51e9ac74423a3e4cdc23606b98b868ee0c8900ac7049378dbd6b16135",
+      "prepared_date": "2026-12-30",
+      "spoken_words": 2093
+    },
+    "departmental-2026-12-21-hospital-medicine": {
+      "source_file": "briefs/departmental-2026-12-21-hospital-medicine.txt",
+      "source_sha256": "065d200148e6dc6fca55bb7c3c55f858d2f57563ea750ba6c3b77a75ddbae30f",
+      "script_file": "briefs/departmental-2026-12-21-hospital-medicine-narration.txt",
+      "script_sha256": "62aadbe856928f5c81cb78b17cd1aa53698091a4153b74869c33a3667e6fa551",
+      "prepared_date": "2026-12-30",
+      "spoken_words": 2130
+    },
+    "departmental-2026-12-22-cardiovascular": {
+      "source_file": "briefs/departmental-2026-12-22-cardiovascular.txt",
+      "source_sha256": "606ecc6b2f39135c86bf48f9c723fe611a654841a1884eca4ccce525f091b2e4",
+      "script_file": "briefs/departmental-2026-12-22-cardiovascular-narration.txt",
+      "script_sha256": "e2d798b676ecfd7038ed2c6faeae0e2bf345e856d78c7cdaa875f81cf898a5b0",
+      "prepared_date": "2026-12-30",
+      "spoken_words": 2128
+    },
+    "departmental-2026-12-23-outpatient-neurology": {
+      "source_file": "briefs/departmental-2026-12-23-outpatient-neurology.txt",
+      "source_sha256": "327ed20c38f5b9a50a28e02a6ae593b831ae122a049e207079a53c7158538f04",
+      "script_file": "briefs/departmental-2026-12-23-outpatient-neurology-narration.txt",
+      "script_sha256": "a873735e47ec71523d6ac9520549ddff753022c6f4bc9d7c9a97c30158ce22b8",
+      "prepared_date": "2026-12-30",
+      "spoken_words": 2170
+    },
+    "departmental-2026-12-23-colorectal-surgery": {
+      "source_file": "briefs/departmental-2026-12-23-colorectal-surgery.txt",
+      "source_sha256": "51b570289ffbd8f2b9df57db8278fefb36c35ae44402923e96db708c5756092d",
+      "script_file": "briefs/departmental-2026-12-23-colorectal-surgery-narration.txt",
+      "script_sha256": "49a2305e0b33673d4a5f7591a5be7de49257a18b635cccd7ae9a90bdb8f64091",
+      "prepared_date": "2026-12-30",
+      "spoken_words": 2112
+    }
+  }
+}

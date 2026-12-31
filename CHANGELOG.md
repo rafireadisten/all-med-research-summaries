@@ -1,4 +1,8 @@
 
+## 2026-12-30 — Owner-approved December 20–23 Specialty Weekly narration recovery
+
+Authorized Kokoro CPU-only rendering of the five already published V1 written reviews and exact narration scripts (10,633 spoken words). The historical manifest binds both SHA-256 hashes and actual preparation date; older exceptions and the prospective calendar are unchanged. Existing recordings remain intact; no paid fallback. Audio availability remains contingent on successful synthesis, decode and public deployment.
+
 ## 2026-12-30 — December 20–23 Specialty Weekly archive recovery
 
 Completed 5 missing historical editions, with 12 V1 AI-source-checked reports and matching narration TXT. Historical edition dates retained; actual preparation and verification date December 30, 2026. Archive identity and related-cohort checks, limitations and source access recorded in per-edition audit. No independent clinician review. Audio eligibility is separately governed.

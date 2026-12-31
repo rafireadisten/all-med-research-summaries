@@ -57,16 +57,43 @@ BACKFILL_IDS = {
     "departmental-2026-12-16-cerebrovascular",
     "departmental-2026-12-16-hepatopancreatobiliary",
 }
+# Separate exact source-bound owner-approved audio-only recovery of five new written editions.
+NEW_BACKFILL_IDS = frozenset({
+    "departmental-2026-12-20-general-medicine",
+    "departmental-2026-12-21-hospital-medicine",
+    "departmental-2026-12-22-cardiovascular",
+    "departmental-2026-12-23-colorectal-surgery",
+    "departmental-2026-12-23-outpatient-neurology",
+})
 def authorized_backfill(root, today):
     if today < date(2026, 12, 26):
         return {}
     manifest = read_json(root/"dist/briefs/specialty-kokoro-backfill-2026-12-26.json")
     if manifest.get("authorized_on") != "2026-12-26":
         return {}
-    return {ident: record for ident, record in manifest.get("entries", {}).items()
-            if ident in BACKFILL_IDS}
+    entries = {ident: record for ident, record in manifest.get("entries", {}).items()
+               if ident in BACKFILL_IDS}
+    if today >= date(2026, 12, 30):
+        new = read_json(root/"dist/briefs/specialty-kokoro-backfill-2026-12-30.json")
+        if (new.get("schema") == 1 and new.get("authorized_on") == "2026-12-30"
+                and new.get("source_commit") == "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056"
+                and set(new.get("entries", {})) == NEW_BACKFILL_IDS):
+            entries.update(new["entries"])
+    return entries
 def validate_backfill(root, row, record, source_hash, script_hash):
     ident = row["id"]
+    if ident in NEW_BACKFILL_IDS:
+        if (row.get("retrospective") is not True
+                or row.get("prepared_date") != "2026-12-30"
+                or record.get("prepared_date") != "2026-12-30"
+                or row.get("original_file") is not None
+                or row.get("file") != f"briefs/{ident}.txt"
+                or row.get("file") != record.get("source_file")
+                or row.get("narration_file") != record.get("script_file")
+                or source_hash != record.get("source_sha256")
+                or script_hash != record.get("script_sha256")):
+            raise ValueError("New one-time backfill source or script authorization mismatch")
+        return
     original = f"briefs/{ident}.md"
     if (row.get("retrospective") is not True
             or row.get("original_file") != original
