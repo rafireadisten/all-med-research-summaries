@@ -64,6 +64,7 @@
       <div class="search-results" id="search-results" aria-live="polite" hidden>
         <a id="search-brief-count" href="#briefs"></a>
         <a id="search-publication-count" href="#evidence"></a>
+        <a id="search-research-bites" href="nejm-retrospective/#h1-2026">Search research bites</a>
         <button class="text-button" id="clear-search" type="button">Clear search</button>
       </div>
     </section>
@@ -158,5 +159,5 @@
     <div id="brief-dialog-content" class="dialog-scroll"></div>
   </dialog>
 <script src="background-player.js?v=2"></script>
-</body>
+<script>(()=>{const q=document.getElementById('archive-search'),a=document.getElementById('search-research-bites');if(!q||!a)return;function sync(){a.href='nejm-retrospective/?q='+encodeURIComponent(q.value)+'#h1-2026'}q.addEventListener('input',sync);document.getElementById('search-form')?.addEventListener('submit',sync);sync();})();</script></body>
 </html>
