@@ -332,7 +332,10 @@ The following machine-readable schedule is the canonical publication coverage ca
         "label": "Podiatric Medicine and Surgery",
         "group": "podiatry",
         "day": 5,
-        "ordinals": [2, 4],
+        "ordinals": [
+          2,
+          4
+        ],
         "from": "2027-01-08"
       },
       {
@@ -418,9 +421,80 @@ The following machine-readable schedule is the canonical publication coverage ca
         "onlyDates": [
           "2026-12-30"
         ]
+      },
+      {
+        "id": "spine-surgery",
+        "label": "Spinal Neurosurgery & Orthopedic Spine Surgery",
+        "group": "orthopedics",
+        "day": 4,
+        "from": "2026-12-18"
+      },
+      {
+        "id": "orthopedic-trauma",
+        "label": "Orthopedic Trauma Surgery",
+        "group": "orthopedics",
+        "day": 5,
+        "from": "2026-12-18"
+      },
+      {
+        "id": "rehabilitation-medicine",
+        "label": "Rehabilitation Medicine (PM&R)",
+        "group": "orthopedics",
+        "day": 5,
+        "from": "2026-12-18"
+      },
+      {
+        "id": "adult-reconstruction",
+        "label": "Adult Reconstruction & Arthroplasty",
+        "group": "orthopedics",
+        "day": 5,
+        "from": "2026-12-18",
+        "ordinals": [
+          1
+        ]
+      },
+      {
+        "id": "orthopedic-sports",
+        "label": "Sports Medicine & Arthroscopy",
+        "group": "orthopedics",
+        "day": 5,
+        "from": "2026-12-18",
+        "ordinals": [
+          2
+        ]
+      },
+      {
+        "id": "hand-upper-extremity",
+        "label": "Hand & Upper Extremity Surgery",
+        "group": "orthopedics",
+        "day": 5,
+        "from": "2026-12-18",
+        "ordinals": [
+          3
+        ]
+      },
+      {
+        "id": "orthopedic-foot-ankle",
+        "label": "Foot & Ankle Surgery",
+        "group": "orthopedics",
+        "day": 5,
+        "from": "2026-12-18",
+        "ordinals": [
+          4
+        ]
+      },
+      {
+        "id": "orthopedic-oncology",
+        "label": "Orthopedic Oncology & Complex Reconstruction",
+        "group": "orthopedics",
+        "day": 5,
+        "from": "2026-12-18",
+        "ordinals": [
+          5
+        ]
       }
     ],
-    "notes": "First/third Wednesday cerebrovascular; second/fourth Wednesday office neurology. GI rotation uses ordinal Wednesdays. Fifth Sunday and fifth Wednesday have no mandatory base specialty editions. Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics). Separate inaugural pediatric and dental/OMFS editions are authorized only on the exact dates shown (December 27, 28 and 30, 2026). They do not activate the January 1 revised calendar early."
+    "notes": "First/third Wednesday cerebrovascular; second/fourth Wednesday office neurology. GI rotation uses ordinal Wednesdays. Fifth Sunday and fifth Wednesday have no mandatory base specialty editions. Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics). Separate inaugural pediatric and dental/OMFS editions are authorized only on the exact dates shown (December 27, 28 and 30, 2026). They do not activate the January 1 revised calendar early. Orthopedic Surgery & Musculoskeletal Medicine follows the Thursday spine and Friday trauma, rehabilitation and ordinal subspecialty schedule. Coordinate fourth-Friday orthopedic operative coverage with podiatry to avoid duplicate studies."
   },
   "inDepth": {
     "time": "05:00",
@@ -446,7 +520,7 @@ The following machine-readable schedule is the canonical publication coverage ca
     "perWeek": null,
     "targetMinutes": 15,
     "rotation": [],
-    "notes": "All current-day scheduled approved specialty editions; Kokoro CPU only, no weekly cap, no retrospective synthesis or paid fallback.",
+    "notes": "All current-day scheduled approved specialty editions; Kokoro CPU only, no weekly cap, no retrospective synthesis or paid fallback. One exception for the eight orthopedic editions dated December 18–31, 2026 is restricted to the exact validated source and script hashes in the orthopedic recovery manifest.",
     "provider": "Kokoro",
     "mode": "all-current-day-approved"
   }
@@ -470,3 +544,7 @@ Owner authorization: execute this gate automatically for every research-writing 
 4. Release only when the applicable gate and all existing source verification and clinical-fidelity requirements pass. If archives are unavailable or a material duplicate remains unresolved, preserve drafts and exact scripts, mark HOLD on affected material, continue independent eligible work and retry automatically in the existing production run or its next eligible execution. No invented clearance, no destructive historical edits, no routine approval interruption, no new paid service or audio rule. A HOLD is not approval for retrospective synthesis. No changes to the old/new calendar transition or other program schedules.
 
 This policy adds sequential verification stages to existing writers; it does not by itself install a separate event-triggered executable or prove an independent reviewer ran.
+
+## Orthopedic Surgery & Musculoskeletal Medicine — December 31, 2026
+
+Apply the eight added tracks to the ongoing Departmentals writing queue. The one-time retrospective window covers December 18–31 inclusive. Publish under original edition dates with the actual preparation date. Use Kokoro CPU only. All standard verification, duplicate checks and audio requirements apply. No changes to other specialties.

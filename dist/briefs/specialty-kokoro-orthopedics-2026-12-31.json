@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "authorized_on": "2026-12-31",
+  "entries": {
+    "departmental-2026-12-18-orthopedic-trauma": {
+      "source_file": "briefs/departmental-2026-12-18-orthopedic-trauma.txt",
+      "script_file": "briefs/departmental-2026-12-18-orthopedic-trauma-narration.txt",
+      "prepared_date": "2026-12-31",
+      "source_sha256": "0b199ffbd37aa2d95b22fadf1c84d9054badce5d54adf9956011ebac3338369b",
+      "script_sha256": "41dcad3ba6b88f175932c93429252f00b1a785da8f4ef5905a03b1d2244ac314"
+    },
+    "departmental-2026-12-18-rehabilitation-medicine": {
+      "source_file": "briefs/departmental-2026-12-18-rehabilitation-medicine.txt",
+      "script_file": "briefs/departmental-2026-12-18-rehabilitation-medicine-narration.txt",
+      "prepared_date": "2026-12-31",
+      "source_sha256": "e8de2a53c250e834ad0a1ff9c26b53e3feda87c0fecec85b63a807784edcf634",
+      "script_sha256": "668d3f204482b44590a8bc7cbb8da7577a7aaddb9e179122bf9b949f657ecbe2"
+    },
+    "departmental-2026-12-18-hand-upper-extremity": {
+      "source_file": "briefs/departmental-2026-12-18-hand-upper-extremity.txt",
+      "script_file": "briefs/departmental-2026-12-18-hand-upper-extremity-narration.txt",
+      "prepared_date": "2026-12-31",
+      "source_sha256": "279ba180dc78e259368c4476d60f212e590c2141b1bd2e35e7b6189a367dd580",
+      "script_sha256": "9800ca627d6f41ff6ad52fadc9b0aaa2c39c7f3da6f22b2c55e27ecb782016dc"
+    },
+    "departmental-2026-12-24-spine-surgery": {
+      "source_file": "briefs/departmental-2026-12-24-spine-surgery.txt",
+      "script_file": "briefs/departmental-2026-12-24-spine-surgery-narration.txt",
+      "prepared_date": "2026-12-31",
+      "source_sha256": "1a865fe4e997372b9857d55e643424fea6583a1f78e0f01650be24f4eaba3a8c",
+      "script_sha256": "1948b10c5bf54776c4e1cf9c2fc71aa18ea97b603657ec27b2bb048c57a0e058"
+    },
+    "departmental-2026-12-25-orthopedic-trauma": {
+      "source_file": "briefs/departmental-2026-12-25-orthopedic-trauma.txt",
+      "script_file": "briefs/departmental-2026-12-25-orthopedic-trauma-narration.txt",
+      "prepared_date": "2026-12-31",
+      "source_sha256": "76f0bf4535208c78beb36ed702651c380f855a6e2f52b17825ba76698a290721",
+      "script_sha256": "a13d8780d149675462a0257a434ffe5e903ba5d814e31ba39bd68a6754c31ec3"
+    },
+    "departmental-2026-12-25-rehabilitation-medicine": {
+      "source_file": "briefs/departmental-2026-12-25-rehabilitation-medicine.txt",
+      "script_file": "briefs/departmental-2026-12-25-rehabilitation-medicine-narration.txt",
+      "prepared_date": "2026-12-31",
+      "source_sha256": "d5ee64b73ce721983f8eac75e74b7463f5348e1043d6d0c672b9f08947e51f3d",
+      "script_sha256": "30118f9db75d1667529863b5308aaf9658a7dbf3d99b5f68ded31d3c0b57b0ef"
+    },
+    "departmental-2026-12-25-orthopedic-foot-ankle": {
+      "source_file": "briefs/departmental-2026-12-25-orthopedic-foot-ankle.txt",
+      "script_file": "briefs/departmental-2026-12-25-orthopedic-foot-ankle-narration.txt",
+      "prepared_date": "2026-12-31",
+      "source_sha256": "92cddb22ef661f047b78a8516c5b338a1aeb31ba4a34253fd0a29ad5c6b31a28",
+      "script_sha256": "92bfe182708e711211354f8e2914895e7bd8980ad0958b415458820819966c2c"
+    },
+    "departmental-2026-12-31-spine-surgery": {
+      "source_file": "briefs/departmental-2026-12-31-spine-surgery.txt",
+      "script_file": "briefs/departmental-2026-12-31-spine-surgery-narration.txt",
+      "prepared_date": "2026-12-31",
+      "source_sha256": "2dd16ce89131a752c546366345f17bdab94fd5bf6abce25b41bce25a59e0092e",
+      "script_sha256": "f05dd9dae024d4c9c25cadfc92991a64b2a1280f7b513753442784af926f2c33"
+    }
+  }
+}
