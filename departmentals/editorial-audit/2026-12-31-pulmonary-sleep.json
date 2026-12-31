@@ -1,0 +1,98 @@
+{
+  "edition": "departmental-2026-12-31-pulmonary-sleep",
+  "date": "2026-12-31",
+  "track": "pulmonary-sleep",
+  "group": "pulmonary",
+  "chair": "CHAIR-pulmonary-sleep",
+  "role_path": "departmentals/agents/current/pulmonary-sleep/AGENTS.md",
+  "archive_head": "24a9b03cc8374beb5468bdaaf5ce8fc69d048db2",
+  "review_date_eastern": "2026-12-31",
+  "writer": "existing Departmentals writer, supervising AI acting as logical chair; no independent subagent/human review",
+  "archive_scope": [
+    "dist/briefs.js",
+    "Dec 10,17,24 pulmonary editions",
+    "Dec 24-31 Daily texts",
+    "Nov 10 recovered Daily source",
+    "October November December monthly texts",
+    "dist/in-depth/index.html; Dec 9,22,26 chapters",
+    "targeted default branch code search and mounted drafts"
+  ],
+  "dedup_method": "Per-article DOI, PMID, registry, title/trial term searches, direct relevant text reads, within-draft distinct identity checks. Rechecked PMID searches and current main before release; no matching retained identities in scope. Search not exhaustive; unindexed private drafts not accessible. In-Depth JSON index 404 recovered via actual HTML index.",
+  "studies": [
+    {
+      "author": "Patel",
+      "year": 2026,
+      "title": "Aroxybutynin/atomoxetine (AD109) for obstructive sleep apnea: pooled analysis of the phase 3 SynAIRgy and LunAIRo trials",
+      "doi": "10.1093/ajrccm/aamag651",
+      "pmid": "43207291",
+      "registry": [
+        "NCT05813275",
+        "NCT05811247"
+      ],
+      "related": [
+        "42148495"
+      ],
+      "verification": "V1",
+      "source_access": "indexed and publisher abstract; prior SynAIRgy abstract and ATS summary; registry identifiers as reported",
+      "decision": "distinct pooled analysis; not a third independent trial; no match in checked AM scope",
+      "clinical_influence_provisional": 7
+    },
+    {
+      "author": "Casaburi",
+      "year": 2026,
+      "title": "The effect of dupilumab on exercise tolerance in patients with moderate-to-severe asthma",
+      "doi": "10.1016/j.rmed.2026.109341",
+      "pmid": "43148742",
+      "registry": [
+        "NCT04203797"
+      ],
+      "verification": "V1",
+      "source_access": "indexed and publisher abstract and dates; full numerical safety tables unavailable",
+      "decision": "unique in checked scope",
+      "clinical_influence_provisional": 5
+    }
+  ],
+  "excluded": [
+    {
+      "pmid": "42933455",
+      "trial": "EFZO-FIT",
+      "decision": "prior Dec 10 pulmonary and Dec 11 daily as documented Dec 24 edition"
+    },
+    {
+      "pmid": "43002161",
+      "trial": "ATTAIN-OSA",
+      "decision": "Dec 10 pulmonary and Nov 10 recovered daily exact trial overlap"
+    }
+  ],
+  "clinical_fidelity": "Abstract-level outcome/safety disclosures, no efficacy equivalence or regulatory claims; guidelines and physiology context checked; exact script match.",
+  "gate": "PASS; current archive 496 text paths / 404 unique blobs, zero hits or scan errors; primary abstract recheck and exact Kokoro input_data gate PASS; private unindexed material not exhaustive.",
+  "publication_approval": "AUTO-APPROVED",
+  "narration_words": 1524,
+  "narration_exact_match": true,
+  "kokoro_input_gate": "Checked against retrieved input_data conditions locally; actual workflow pending",
+  "source_sha256": "150caf795f207620cd37885547cf24f332f8bc2952838a55b3c43fccd08c4e2b",
+  "script_sha256": "f28159e4e44008d5aea37eb118d9c5b27929060c32e49dadcd3d4efa0f9c000e",
+  "source_git_blob_sha1": "812e9435ff57c1e8451951eb2a916bc839b82a0c",
+  "script_git_blob_sha1": "f5c9f0604513d81b953c80d0f4bfd4d5302fc5e7",
+  "audio_status": "not generated or verified",
+  "public_status": "not deployed at draft creation",
+  "recovery": {
+    "prior_checkpoint_source_sha256": "57eafb69007ef2dee73c780a778d1933a4b4706c61515e0a1c2a04c8fb2f5e93",
+    "prior_checkpoint_script_sha256": "f6aa48632c24fa1d9f352b3e467f39619e022f3b1e9758a0099ff124541ac70e",
+    "pinned_current_main": "b97d8fa4f36a1ff70836e487827a1901ea37d34b",
+    "role_readback": "departmentals/agents/current/pulmonary-sleep/AGENTS.md",
+    "archive_scan": {
+      "head": "b97d8fa4f36a1ff70836e487827a1901ea37d34b",
+      "paths": 496,
+      "unique_blobs": 404,
+      "hits": [],
+      "errors": []
+    },
+    "primary_abstract_recheck": [
+      "https://pubmed.ncbi.nlm.nih.gov/43207291/",
+      "https://pubmed.ncbi.nlm.nih.gov/43148742/"
+    ],
+    "edits": "Removed draft label and spoken research-selection explanation; retains clinical implications and numerical outcomes. Both original files preserved privately.",
+    "actual_verification": "V1 AI source check; no independent human review"
+  }
+}

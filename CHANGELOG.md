@@ -1,3 +1,7 @@
+## 2026-12-31 — General Pulmonary and Sleep Medicine Specialty Weekly
+
+Published two V1 source-checked reports on pooled AD109 sleep-apnea trials and exploratory dupilumab exercise endpoints, with limitations, harms, exact quantitative data, matching narration TXT and study identity audit. No independent clinician review. Kokoro CPU audio follows existing current-day eligibility workflow.
+
 ## 2026-12-31 — In-Depth: emergency department boarding and inpatient outcomes
 
 Published qualified V1 review of Fessehaie et al. and three distinct comparator cohorts, with a conceptual admission-handoff schematic, original adjusted-odds chart, comparative data, sensitivity analysis and professional criteria. Exact source-linked narration TXT and study-identity audit preserved. No independent clinician review; observational results do not establish a causal 24-hour threshold. Kokoro CPU audio follows existing approved workflow.
