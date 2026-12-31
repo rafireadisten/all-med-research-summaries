@@ -1,0 +1,182 @@
+{
+  "edition": "departmental-2026-12-31-interventional-thoracic",
+  "date": "2026-12-31",
+  "track": "interventional-thoracic",
+  "group": "pulmonary",
+  "chair": "CHAIR-interventional-thoracic",
+  "role_path": "departmentals/agents/current/interventional-thoracic/AGENTS.md",
+  "archive_head": "814df58c26b23a326e2b5f4c3240edf306c8fd35",
+  "writer": "bounded AI chair subagent, release solely by CMO",
+  "review_date_eastern": "2026-12-31",
+  "archive_scan": {
+    "head": "814df58c26b23a326e2b5f4c3240edf306c8fd35",
+    "paths": 496,
+    "unique_blobs": 404,
+    "hits": [
+      {
+        "paths": [
+          "departmentals/editorial-audit/2026-12-24-editorial-audit.json"
+        ],
+        "hits": [
+          "43138091"
+        ]
+      },
+      {
+        "paths": [
+          "dist/briefs/2026-12-15.txt"
+        ],
+        "hits": [
+          "10.1007/s00464-026-13507-9"
+        ]
+      },
+      {
+        "paths": [
+          "dist/briefs/2026-12-17.txt"
+        ],
+        "hits": [
+          "42951789"
+        ]
+      },
+      {
+        "paths": [
+          "dist/briefs/departmental-2026-12-10-interventional-thoracic.md"
+        ],
+        "hits": [
+          "42928610",
+          "43162066",
+          "Comparative Diagnostic Yield and Safety",
+          "Electromagnetic Bronchoscopy Versus CT"
+        ]
+      },
+      {
+        "paths": [
+          "dist/briefs/departmental-2026-12-17-interventional-thoracic.md"
+        ],
+        "hits": [
+          "10.1007/s00464-026-13507-9",
+          "42951789",
+          "43132945",
+          "Effects of perioperative esketamine infusion",
+          "NCT04923412",
+          "Pulmonary vagus nerve preservation"
+        ]
+      },
+      {
+        "paths": [
+          "dist/briefs/departmental-2026-12-24-interventional-thoracic.txt"
+        ],
+        "hits": [
+          "10.1159/res/aepag036",
+          "43138091"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "source_access": "Primary indexed abstracts, ATS/ACCP research statement and ERS/ESTS guidance; no independent clinician review",
+  "studies": [
+    {
+      "author": "Wang",
+      "title": "A Multimodal Perioperative Respiratory Rehabilitation Program for Patients Undergoing Lung Cancer Resection: A Randomized Controlled Trial",
+      "year": 2026,
+      "first_publication": "2026-12-16",
+      "doi": "10.1016/j.apmr.2026.11.015",
+      "pmid": "43198759",
+      "registry": null,
+      "verification": "V1",
+      "source_access": "indexed abstract; full text/protocol not accessible",
+      "decision": "unique in scanned scope",
+      "clinical_influence_provisional": 6.7
+    },
+    {
+      "author": "Chae",
+      "title": "First Korean experience with shape-sensing robotic-assisted bronchoscopy integrated with mobile cone-beam CT: Results from the prospective ULSAN-ION study",
+      "year": 2026,
+      "first_publication": "2026-10-31",
+      "doi": "10.1016/j.lungcan.2026.109674",
+      "pmid": "42967372",
+      "registry": [
+        "NCT07057648"
+      ],
+      "verification": "V1",
+      "source_access": "indexed abstract; direct registry not independently verified",
+      "decision": "unique in scanned scope",
+      "clinical_influence_provisional": 6.1
+    }
+  ],
+  "contextual_prior": [
+    {
+      "pmid": "43162066",
+      "doi": "10.1097/RTI.0000000000000921",
+      "decision": "prior December 10 thoracic; context only, not new study"
+    }
+  ],
+  "excluded": [
+    "43132945 prior Dec15 Daily and Dec17 thoracic",
+    "42951789 prior Dec17 Daily/Thoracic",
+    "43138091 prior Dec24 Thoracic",
+    "42928610 prior Dec10 Thoracic"
+  ],
+  "clinical_fidelity": "Baseline-adjusted FVC primary not statistically significant; secondary complication signal exploratory. Chae single arm; no indirect comparative causes inferred. Explicit denominators and safety. No new medical advice.",
+  "publication_approval": "AUTO-APPROVED",
+  "gate": "PASS: 496 archived text paths / 404 distinct blobs, zero errors, two new retained studies plus prior context only; exact head delta check and source review passed.",
+  "narration_words": 1831,
+  "narration_exact_match": true,
+  "source_sha256": "942cd238477d3e861dd295f334078e929b6b987ebd6128fb270cd01e57a8fdd1",
+  "script_sha256": "8361a6221436dfd87ef1a1e804387f9fb63667cc66aae5738cbbbb0a836f6ce4",
+  "audio_status": "not generated",
+  "public_status": "not published",
+  "recovery_cmo": {
+    "prior_chair_source_sha256": "e6c505a66a454243174351fca39f386266bff97ae0a79528d75e21e2c9d93527",
+    "prior_chair_script_sha256": "8361a6221436dfd87ef1a1e804387f9fb63667cc66aae5738cbbbb0a836f6ce4",
+    "current_head_delta_check": {
+      "head": "44f9704fe2f9fd98bb35daee9fc057f0b4cf609c",
+      "tree": "31117e8dba00d006a5ce432931f64e4a9a914d0d",
+      "changed_text_paths": [
+        "CHANGELOG.md",
+        "departmentals/editorial-audit/2026-12-31-pulmonary-sleep.json",
+        "departmentals/kokoro-queue.json",
+        "dist/audio/specialty-kokoro-index.json",
+        "dist/briefs.js",
+        "dist/briefs/departmental-2026-12-31-pulmonary-sleep-narration.txt",
+        "dist/briefs/departmental-2026-12-31-pulmonary-sleep.txt"
+      ],
+      "hits": [
+        [
+          "CHANGELOG.md",
+          []
+        ],
+        [
+          "departmentals/editorial-audit/2026-12-31-pulmonary-sleep.json",
+          []
+        ],
+        [
+          "departmentals/kokoro-queue.json",
+          []
+        ],
+        [
+          "dist/audio/specialty-kokoro-index.json",
+          []
+        ],
+        [
+          "dist/briefs.js",
+          []
+        ],
+        [
+          "dist/briefs/departmental-2026-12-31-pulmonary-sleep-narration.txt",
+          []
+        ],
+        [
+          "dist/briefs/departmental-2026-12-31-pulmonary-sleep.txt",
+          []
+        ]
+      ]
+    },
+    "rechecked_primary_abstracts": [
+      "https://pubmed.ncbi.nlm.nih.gov/43198759/",
+      "https://pubmed.ncbi.nlm.nih.gov/42967372/"
+    ],
+    "added_foundation_reference": "https://en.wikipedia.org/wiki/Spirometry cross-checked with https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/",
+    "edits": "Added per-article V1 disclosures, basic science links, comparative alt text; unchanged spoken block."
+  }
+}

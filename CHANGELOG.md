@@ -1,3 +1,7 @@
+## 2026-12-31 — Interventional Pulmonary and Thoracic Surgery Specialty Weekly
+
+Published two V1 source-checked reports on perioperative respiratory rehabilitation and prospective ULSAN-ION robotic bronchoscopy, preserving adjusted endpoint uncertainty, single-arm limitations and a prior archive comparison only as context. Exact narration TXT and editorial identity audit; no independent clinician review. Kokoro CPU follows current approved policy.
+
 ## 2026-12-31 — General Pulmonary and Sleep Medicine Specialty Weekly
 
 Published two V1 source-checked reports on pooled AD109 sleep-apnea trials and exploratory dupilumab exercise endpoints, with limitations, harms, exact quantitative data, matching narration TXT and study identity audit. No independent clinician review. Kokoro CPU audio follows existing current-day eligibility workflow.
