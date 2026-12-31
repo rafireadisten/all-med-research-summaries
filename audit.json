@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "head": "5a7160307e7a63d246933444be89667909e13221",
+  "head": "24a9b03cc8374beb5468bdaaf5ce8fc69d048db2",
   "commits": [
     {
       "commit": "7cadf019c924a279d0937b1e59a87fbbc74812c5",
@@ -35500,6 +35500,3252 @@
           }
         }
       ]
+    },
+    {
+      "commit": "079f79c69a8fc9e4d5bde8bc8dccc03825fbb217",
+      "tree": "e1580c907901d0f2e745eff9d8d10c1d1c6620cc",
+      "parents": [
+        "5a7160307e7a63d246933444be89667909e13221"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798651775,
+      "files": [
+        {
+          "path": "scripts/stage-pages.mjs",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "f5c7cbad153b1b9a696a10d17d197ffc00662efc",
+            "kind": "blob",
+            "sha256": "be0eb79584e5ac7d8a19cb692ba4bffe5adfbe1bd5c1d528388ba06e9ea8d7c4",
+            "bytes": 24568
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "83d7aab2d83a1cebad04e749d7968539084579ad",
+            "kind": "blob",
+            "sha256": "cf36c189b907dfb9763b538114c1022c0f53c39ef9853f67b4c2313dc05cfcf1",
+            "bytes": 24826
+          }
+        }
+      ]
+    },
+    {
+      "commit": "c1f64cc1df2804a4746c95151bf5fb1107558b2c",
+      "tree": "3c999e9f04eae8504ebe389e34d50906bd292139",
+      "parents": [
+        "079f79c69a8fc9e4d5bde8bc8dccc03825fbb217"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798651781,
+      "files": [
+        {
+          "path": "dist/navigation-test/developer.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "a621c356224dd924ba47b42729a943d9fb8ec578",
+            "kind": "blob",
+            "sha256": "42d8545c9e62c0a8f895b122c1d3e93b02ed128e64164dcc496b885dcbf9d5f3",
+            "bytes": 769
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "a614d42400475f2baf66103b1e2e5ae6c1da521e",
+            "kind": "blob",
+            "sha256": "533168f516056ed3efcfa3c15cb1452e0356c5796962513098b0deb2d8a2ba7c",
+            "bytes": 1147
+          }
+        }
+      ]
+    },
+    {
+      "commit": "01a65cf1249b74234526e3d2962a3d0638ea434e",
+      "tree": "17ae7976af1addf9327a886ad22a82da3f5339c2",
+      "parents": [
+        "c1f64cc1df2804a4746c95151bf5fb1107558b2c"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798652162,
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "e6f6354490c104e1a532738365f3955d530ad50f",
+            "kind": "blob",
+            "sha256": "d6c208143c9144feefbacd3b97d93d54884b0e0653760f9f92d800eace2e7d53",
+            "bytes": 9682
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "48d04e23ce0fb58e4a6342043fb5e4f3c468fa3d",
+            "kind": "blob",
+            "sha256": "9c17af405b42e5c269fb5b7cecdcebd663ce5623793b1547d1f8810f3be61b21",
+            "bytes": 10002
+          }
+        },
+        {
+          "path": "departmentals/editorial-audit/2026-12-30-general-restorative-dentistry.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "effa6856d48f4da11df40eb2753d621b34abfe27",
+            "kind": "blob",
+            "sha256": "e160b7033d45d27893c7a51ebc80d632b057c807c705424e6d3d7b47875ed8c3",
+            "bytes": 2377
+          }
+        },
+        {
+          "path": "dist/briefs.js",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "be9af09e18d854f684b61ad522a57f56397799b9",
+            "kind": "blob",
+            "sha256": "00f78021f2e7e2258884ec4ecb91fa78d905b767fa71a6e911c9dcf0119b90f7",
+            "bytes": 63441
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "159b55775e02efa0dbc1f5a5f02a84d58a646e07",
+            "kind": "blob",
+            "sha256": "1f191a15cdfe1ae59ae026a2ed4fcd06ecc1e463f11801935abd2cecc0913fbe",
+            "bytes": 64272
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-30-general-restorative-dentistry-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "17f754202b4c31a16ae1ae87f1b79cdcf50065ab",
+            "kind": "blob",
+            "sha256": "5dabaa31e70f0de031b596885e92c4e1dcb9eef81fd096234bcd93c74e19fe1d",
+            "bytes": 12037
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-30-general-restorative-dentistry.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "1a4c962fdedb625c5b1686f587527f6ed88bca78",
+            "kind": "blob",
+            "sha256": "840ceab124c92ac7c016bd3b7949ab90ab4ad1690425e9c3f220c6e84999a0a6",
+            "bytes": 33962
+          }
+        }
+      ]
+    },
+    {
+      "commit": "99c151067daa17cac08cb5d68664e6eb8d79e2fa",
+      "tree": "4137730cc9465cb2be884f100c2c3f2b33b05822",
+      "parents": [
+        "01a65cf1249b74234526e3d2962a3d0638ea434e"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798652368,
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "48d04e23ce0fb58e4a6342043fb5e4f3c468fa3d",
+            "kind": "blob",
+            "sha256": "9c17af405b42e5c269fb5b7cecdcebd663ce5623793b1547d1f8810f3be61b21",
+            "bytes": 10002
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "ebd3dc25bd564df04d3db523d0aa7d85e7961570",
+            "kind": "blob",
+            "sha256": "c873346cc97d7547ecc7abc698098213bb159ba6f5a71af1540e40c45612954c",
+            "bytes": 10339
+          }
+        },
+        {
+          "path": "departmentals/editorial-audit/2026-12-30-endodontics.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "fc234a304e1c58c516ef6d671cb2c3dd7c0ca163",
+            "kind": "blob",
+            "sha256": "6db53ba43c4e1bb91c354f81fe5d160d480253ca4b3e4039d4cc46639e84800e",
+            "bytes": 2489
+          }
+        },
+        {
+          "path": "dist/briefs.js",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "159b55775e02efa0dbc1f5a5f02a84d58a646e07",
+            "kind": "blob",
+            "sha256": "1f191a15cdfe1ae59ae026a2ed4fcd06ecc1e463f11801935abd2cecc0913fbe",
+            "bytes": 64272
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "232bdd0134b64691d80678177819d6cfedc1f544",
+            "kind": "blob",
+            "sha256": "e07c9e8188769fd6842666a6114c46b881186e906327168fc0d0e56d15f995b9",
+            "bytes": 64960
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-30-endodontics-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "f7aa10dc5eca7c29bd4cecf6065d9e5e345a7300",
+            "kind": "blob",
+            "sha256": "06abd79871c9dbc6d4fb3e13fbf26091bee87b4611c863eafd451605ace05840",
+            "bytes": 12852
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-30-endodontics.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "7a3de6de15c7faaf5badaac14c2cef52b9d1b16f",
+            "kind": "blob",
+            "sha256": "135e0375d4205992ebb261c54739122f9c2a36c68bd890770da83cf74129f29d",
+            "bytes": 35817
+          }
+        }
+      ]
+    },
+    {
+      "commit": "5b56b57719c481245d80650686c545cc37848ff9",
+      "tree": "b1750bce7b63deb12bf98cf5921dcd5dda0076c1",
+      "parents": [
+        "99c151067daa17cac08cb5d68664e6eb8d79e2fa"
+      ],
+      "author": "all-medicine-audio[bot]",
+      "committer": "all-medicine-audio[bot]",
+      "committed_unix": 1798652563,
+      "files": [
+        {
+          "path": "dist/audio/departmental-2026-12-30-general-restorative-dentistry-kokoro-ce6c38e0195e979f.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "794067e428c8ee3625875d2503db7b9c4a270384",
+            "kind": "blob",
+            "sha256": "ce6c38e0195e979fcedde65693a21dca3024d6c6032c2f7c71d76393676fa6b2",
+            "bytes": 9084716
+          }
+        },
+        {
+          "path": "dist/audio/specialty-kokoro-index.json",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "d9ed386866c7e3e6afcf84d5650bbf2b646a5f84",
+            "kind": "blob",
+            "sha256": "106582ad4a550579ca04ad629571db1946b65b527548deedc5aa55d978716493",
+            "bytes": 20128
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "b6daa0b07b69a4211975e8c42c2724cedc950564",
+            "kind": "blob",
+            "sha256": "dc5edd49d455848d878289c44c732a879c25c918f57e7aec905a740a11a52a9b",
+            "bytes": 21077
+          }
+        }
+      ]
+    },
+    {
+      "commit": "602b124e668d013129ba165e6a781b84fd081d53",
+      "tree": "fe2cf3efe110027373c3dcd81b7b0b218606dac2",
+      "parents": [
+        "5b56b57719c481245d80650686c545cc37848ff9"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798652599,
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "ebd3dc25bd564df04d3db523d0aa7d85e7961570",
+            "kind": "blob",
+            "sha256": "c873346cc97d7547ecc7abc698098213bb159ba6f5a71af1540e40c45612954c",
+            "bytes": 10339
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "9a232b36c76fe1f4037e0b894452a5268e12b1a7",
+            "kind": "blob",
+            "sha256": "e8b5c74d885291b46e93c4452b4897c74cdfcd0df04014487dac017f80ce82a0",
+            "bytes": 10672
+          }
+        },
+        {
+          "path": "departmentals/editorial-audit/2026-12-30-periodontics.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "09958a171bfecbf7cf06f32c36c02934460a72a4",
+            "kind": "blob",
+            "sha256": "5b023b947687b3af2763cc04d9c430285fd86c3e9c7cb18e041517771cdfe038",
+            "bytes": 2983
+          }
+        },
+        {
+          "path": "dist/briefs.js",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "232bdd0134b64691d80678177819d6cfedc1f544",
+            "kind": "blob",
+            "sha256": "e07c9e8188769fd6842666a6114c46b881186e906327168fc0d0e56d15f995b9",
+            "bytes": 64960
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "2a70bac667550a228b73e98dfb5f1b3eedb6fe16",
+            "kind": "blob",
+            "sha256": "f47413cb433979d69689ac22597c27c581c06aa0080c0f2bbd54f41ce8d365cc",
+            "bytes": 65674
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-30-periodontics-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "1230b96ccd3467a583da535e35dc541b2f675528",
+            "kind": "blob",
+            "sha256": "4d32cac56f637a568ba3082960b68d8c3df02902d2b45de85e8639e52a05c0fd",
+            "bytes": 13479
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-30-periodontics.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "ee5aec42d5166e2d004112f903cba99f6268ac1f",
+            "kind": "blob",
+            "sha256": "2f7ee5a7657fa28111871b619d61893fcd50dde1df37fc518524aa88eb007ec0",
+            "bytes": 38165
+          }
+        }
+      ]
+    },
+    {
+      "commit": "34851619f4308a0371dc99463de3429e094f8272",
+      "tree": "d731175c29d742ca5aafb121111a1d2dbb8400a6",
+      "parents": [
+        "602b124e668d013129ba165e6a781b84fd081d53"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798652810,
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "9a232b36c76fe1f4037e0b894452a5268e12b1a7",
+            "kind": "blob",
+            "sha256": "e8b5c74d885291b46e93c4452b4897c74cdfcd0df04014487dac017f80ce82a0",
+            "bytes": 10672
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "a675e7dddf456991fccd27e8842cb61cc58815a2",
+            "kind": "blob",
+            "sha256": "1f986d905970e02d9e9199392409997827be01d672ca31874960648d7fd0a470",
+            "bytes": 11055
+          }
+        },
+        {
+          "path": "departmentals/editorial-audit/2026-12-30-oral-maxillofacial-surgery.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "d1fd7a544fb007be82c81f0f89d304c7878f8285",
+            "kind": "blob",
+            "sha256": "17fc5f3e692b17c17935ac17df7a8709abd1e06fa14244e0ce3f3c57197aaf70",
+            "bytes": 2756
+          }
+        },
+        {
+          "path": "dist/briefs.js",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "2a70bac667550a228b73e98dfb5f1b3eedb6fe16",
+            "kind": "blob",
+            "sha256": "f47413cb433979d69689ac22597c27c581c06aa0080c0f2bbd54f41ce8d365cc",
+            "bytes": 65674
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "7b8053f0dbb558ed56f6226cb02151ee7de66f4c",
+            "kind": "blob",
+            "sha256": "09e03da9e58e994893ca4043c13f35907948a6772dee2b84749ea0cb60d8dccc",
+            "bytes": 66541
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-30-oral-maxillofacial-surgery-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0a7bf208ef19992351d16633ef0af12814f496df",
+            "kind": "blob",
+            "sha256": "56642aa8b4f3c176f79acab4c574b0e631ce60177f6ec10e584b8e9f2284a141",
+            "bytes": 13276
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-30-oral-maxillofacial-surgery.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "15a9fe139af2f17f5822c02a7c9c215c714bbfde",
+            "kind": "blob",
+            "sha256": "b6d0580e333f490851dd4ded42f705a74685f50e3bc56fdbe244312da0ac3753",
+            "bytes": 38560
+          }
+        }
+      ]
+    },
+    {
+      "commit": "9380f7efd7abb9bf441b705f0b6c0ac4deaba202",
+      "tree": "c62822f5c42c3389cf7ba4ef2f517d6ccc112fe1",
+      "parents": [
+        "34851619f4308a0371dc99463de3429e094f8272"
+      ],
+      "author": "all-medicine-audio[bot]",
+      "committer": "all-medicine-audio[bot]",
+      "committed_unix": 1798652979,
+      "files": [
+        {
+          "path": "dist/audio/departmental-2026-12-30-endodontics-kokoro-05c42bbe2b8f2143.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "16b85e4dc6fe3a9a7457b88b06b777e5b64b122d",
+            "kind": "blob",
+            "sha256": "05c42bbe2b8f214392c4a5fbc0e53711c80686bd27f3d6d0a6f287ab1748d028",
+            "bytes": 9664460
+          }
+        },
+        {
+          "path": "dist/audio/specialty-kokoro-index.json",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "b6daa0b07b69a4211975e8c42c2724cedc950564",
+            "kind": "blob",
+            "sha256": "dc5edd49d455848d878289c44c732a879c25c918f57e7aec905a740a11a52a9b",
+            "bytes": 21077
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "5070a0ecaf3b63de6f86300c0d3618ffc600fd64",
+            "kind": "blob",
+            "sha256": "7ca900f687866c986b8f23a68edd094f3eb0ddcb7676f0b9b45aa287a0d47616",
+            "bytes": 21946
+          }
+        }
+      ]
+    },
+    {
+      "commit": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+      "tree": "a77f49692202b350e101835f156b15eb501d64d7",
+      "parents": [
+        "9380f7efd7abb9bf441b705f0b6c0ac4deaba202"
+      ],
+      "author": "all-medicine-audio[bot]",
+      "committer": "all-medicine-audio[bot]",
+      "committed_unix": 1798653670,
+      "files": [
+        {
+          "path": "dist/audio/departmental-2026-12-30-oral-maxillofacial-surgery-kokoro-93b06eef0a009724.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "d893234cf8d78757fbd7e79d90f70e8a6ba07ecf",
+            "kind": "blob",
+            "sha256": "93b06eef0a009724e950b3e5a681edc284a903d26150928da3dfac9e93325462",
+            "bytes": 10099628
+          }
+        },
+        {
+          "path": "dist/audio/departmental-2026-12-30-periodontics-kokoro-2231a2fb49243e71.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "62f58a1c73a382e8846e0a599f639c6884860dcd",
+            "kind": "blob",
+            "sha256": "2231a2fb49243e7155d384621c095bd01a9410a15c360e6d23ad131cd0249474",
+            "bytes": 10176812
+          }
+        },
+        {
+          "path": "dist/audio/specialty-kokoro-index.json",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "5070a0ecaf3b63de6f86300c0d3618ffc600fd64",
+            "kind": "blob",
+            "sha256": "7ca900f687866c986b8f23a68edd094f3eb0ddcb7676f0b9b45aa287a0d47616",
+            "bytes": 21946
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "d48d5b4035ebc394b698a6a1721c2af7ddf32cdb",
+            "kind": "blob",
+            "sha256": "9f8356372bcb1c046ec11eed5ac131551f1a33bc7bf8990405ce640b13d26244",
+            "bytes": 23765
+          }
+        }
+      ]
+    },
+    {
+      "commit": "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056",
+      "tree": "a2bad585afd581d9bdaf969bf61535970cf80fbc",
+      "parents": [
+        "4b94ebc09fbd541e7a485b080d55c3faddc196ce"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798663798,
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "a675e7dddf456991fccd27e8842cb61cc58815a2",
+            "kind": "blob",
+            "sha256": "1f986d905970e02d9e9199392409997827be01d672ca31874960648d7fd0a470",
+            "bytes": 11055
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "164f3f96dc295c91c87858d02d2c0d710047dbf8",
+            "kind": "blob",
+            "sha256": "1e760515ef74427ccd67b845bd09234c61d7078101d8fa0d47aa598a097ecf56",
+            "bytes": 11507
+          }
+        },
+        {
+          "path": "departmentals/editorial-audit/2026-12-20-general-medicine.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "b8598dc3b011c36d0085ef196298f2f82f0c4c28",
+            "kind": "blob",
+            "sha256": "7e732ba49ef3aa3b2ff665995142cfab00c747ca8fafedd46f74aa4053ea7482",
+            "bytes": 6789
+          }
+        },
+        {
+          "path": "departmentals/editorial-audit/2026-12-21-hospital-medicine.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "a2295b7a225fcd9b2b0e0c0800fb879c7b26df6b",
+            "kind": "blob",
+            "sha256": "1915052f7c4fa1f5db5388bcab1b5d8ab882694731cb3a7db52c6b4b8f8a37d9",
+            "bytes": 5492
+          }
+        },
+        {
+          "path": "departmentals/editorial-audit/2026-12-22-cardiovascular.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "d32cafcfbefb0589c94832d4775ed10c7191744d",
+            "kind": "blob",
+            "sha256": "fb56537f9347dcb509833af4ff6ffd40ef061f5f424757b9942e4236254abd9d",
+            "bytes": 10745
+          }
+        },
+        {
+          "path": "departmentals/editorial-audit/2026-12-23-colorectal-surgery.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "eb5b0aabcf01dfdd97c0b9d255fe0b4091d3fa98",
+            "kind": "blob",
+            "sha256": "7a80c7c9909b9a3bc648ed481e9ebed19cc14147e8ee56a0abeec88d54bd4627",
+            "bytes": 5534
+          }
+        },
+        {
+          "path": "departmentals/editorial-audit/2026-12-23-outpatient-neurology.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "f4ada08109f82159caa80207eaf85da951ab2ab3",
+            "kind": "blob",
+            "sha256": "9448b1a086cef608eb1a0be4cf9923c75a7663cf84f204ef9a319e24914fcea3",
+            "bytes": 5373
+          }
+        },
+        {
+          "path": "dist/briefs.js",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "7b8053f0dbb558ed56f6226cb02151ee7de66f4c",
+            "kind": "blob",
+            "sha256": "09e03da9e58e994893ca4043c13f35907948a6772dee2b84749ea0cb60d8dccc",
+            "bytes": 66541
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "396dff169c158fdad17b2c838e8c61fc3360f1a1",
+            "kind": "blob",
+            "sha256": "02b3b9f13d0dcd9fc23fe9a944869cd12414a922afc393d4b4410f0e8a53cd02",
+            "bytes": 70881
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-20-general-medicine-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "6ed6b83f4dbb29980fcf7bd3f5324c0aa0f42d4d",
+            "kind": "blob",
+            "sha256": "70797fb51e9ac74423a3e4cdc23606b98b868ee0c8900ac7049378dbd6b16135",
+            "bytes": 14200
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-20-general-medicine.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "f753dae952d0bfb529605430b3ea59aacdb26a38",
+            "kind": "blob",
+            "sha256": "c4e844455513cda76bd9af526dce775bd46f82ddd4bf8137fb00887c0fc77b90",
+            "bytes": 36366
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-21-hospital-medicine-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "68c49571a54ecec2ea55ee202f9ff887a5f12c30",
+            "kind": "blob",
+            "sha256": "62aadbe856928f5c81cb78b17cd1aa53698091a4153b74869c33a3667e6fa551",
+            "bytes": 14444
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-21-hospital-medicine.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "396d8af9e0241a8dbd3e7df4980c93807ff687bb",
+            "kind": "blob",
+            "sha256": "065d200148e6dc6fca55bb7c3c55f858d2f57563ea750ba6c3b77a75ddbae30f",
+            "bytes": 41641
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-22-cardiovascular-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "fb553aca560f7f3bc3dc6c4fcb32a36cccece2fd",
+            "kind": "blob",
+            "sha256": "e2d798b676ecfd7038ed2c6faeae0e2bf345e856d78c7cdaa875f81cf898a5b0",
+            "bytes": 14862
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-22-cardiovascular.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "1a838a2a3b036fc8e825a27b1f7905639a12fcf4",
+            "kind": "blob",
+            "sha256": "606ecc6b2f39135c86bf48f9c723fe611a654841a1884eca4ccce525f091b2e4",
+            "bytes": 42345
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-23-colorectal-surgery-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "342e51d577347fd2d1d04f30c93a958e788cc014",
+            "kind": "blob",
+            "sha256": "49a2305e0b33673d4a5f7591a5be7de49257a18b635cccd7ae9a90bdb8f64091",
+            "bytes": 14253
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-23-colorectal-surgery.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "2e3cc371e28337159e9a8d58c9c0681f7edc854f",
+            "kind": "blob",
+            "sha256": "51b570289ffbd8f2b9df57db8278fefb36c35ae44402923e96db708c5756092d",
+            "bytes": 40362
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-23-outpatient-neurology-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "4f11c5aa13ba507551d217ed59320bc113968e50",
+            "kind": "blob",
+            "sha256": "a873735e47ec71523d6ac9520549ddff753022c6f4bc9d7c9a97c30158ce22b8",
+            "bytes": 14304
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-23-outpatient-neurology.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "911da32ffbca3ad2b7cb9932fbf7350996d5f1c6",
+            "kind": "blob",
+            "sha256": "327ed20c38f5b9a50a28e02a6ae593b831ae122a049e207079a53c7158538f04",
+            "bytes": 39864
+          }
+        }
+      ]
+    },
+    {
+      "commit": "741297c54f3cff340cef089641851b6643c05c09",
+      "tree": "a280efb8bc3981dc111ffdce41c23a00168de000",
+      "parents": [
+        "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798666213,
+      "files": [
+        {
+          "path": "dist/in-depth/2026-11-30-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "0a5aec4781b5072629bec5b25875dec71d3321ab",
+            "kind": "blob",
+            "sha256": "bdf2f9daf7386e27764632960fadd36fefece9fa1cdd8e3cf62d17dfd7696c5e",
+            "bytes": 1184
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "541f404daa57b800e9b2e71e1ccffef3ef7fa919",
+            "kind": "blob",
+            "sha256": "ce2543d426d566c96d5f668724d112c472b3e939126dc2a3237f1dc894aeda8c",
+            "bytes": 1586
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-01-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "329921256df14454d05dd68e1b2d92d32d44d835",
+            "kind": "blob",
+            "sha256": "420c0bc6437eded9be84d83a734d50ed6c66c2bd69d5e7637ed3ec8b02df1bf1",
+            "bytes": 1054
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "ea20256b9818cb6cab7677c7124a783559831ea8",
+            "kind": "blob",
+            "sha256": "da856964429d437a42de8f4001b7fd12acd218abb271cc695daaf5dfadaca32f",
+            "bytes": 1456
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-02-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "c01401c34ff846a148e7352b3913ead83def79d7",
+            "kind": "blob",
+            "sha256": "39fb453c46d1a8bac6307a29ff88e93d0aad584b3549da7103b24fab5fe24e6c",
+            "bytes": 1072
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "5b87ee2c030beac2b1be9073f0ba46520583aa7f",
+            "kind": "blob",
+            "sha256": "da0861f6d64404cc0044d0612456b83198400f9458faeab693e90591565a641d",
+            "bytes": 1474
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-03-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "0f1d444e4a651dc473d8a3f8540628b26012a07e",
+            "kind": "blob",
+            "sha256": "0faeb60f5329a698d95212f8aa6793f815b2791b344caa6166d5e98130329ab3",
+            "bytes": 1044
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "4026eb64afaa05051b9dd8a74dbb7df5ba6290c5",
+            "kind": "blob",
+            "sha256": "4e74ff754131bf77a041bb3a4fa04b530718edf21850ed55c73181b4aa95e8fa",
+            "bytes": 1446
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-04-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "2274543686bcd351ce100c8f4eb3aebd2b236f1d",
+            "kind": "blob",
+            "sha256": "98ba6716489d07788844dd7c5f0c35d4ae95a22466c07ab1503e09fe432a2c9a",
+            "bytes": 1135
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "018711d3d75dbb9f116cb3fe0309e70ee3af0919",
+            "kind": "blob",
+            "sha256": "5d2bb76f6e866bec640715f5f47291010289c5e6fa2b6c2df890da61e162f9da",
+            "bytes": 1537
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-05-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "bffd0f06477c9bae97ad2c639cfb702a0206fe24",
+            "kind": "blob",
+            "sha256": "27dc45b0c0f59105bade18e2db796013fd5676c812cdf393e6e540ffbea0cb26",
+            "bytes": 1048
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "8f532ceb5d18a45b21fe40053cd701d0c14a0cd1",
+            "kind": "blob",
+            "sha256": "b48312353626a5419e4d574324333629c90333d90b541d021adfef29a0c53e8c",
+            "bytes": 1450
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-06-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "e273436966c576b8c21ace4c7ba0996638a12724",
+            "kind": "blob",
+            "sha256": "416851746cbfdc249ecc8abc53554ad13b5d55fcc3114963c8ef04d69072ed92",
+            "bytes": 1023
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "53ea1fc365ead8e09c0242a1ac2b212a2be7fc66",
+            "kind": "blob",
+            "sha256": "329a7833dcc8b5bd98ebafb430557183c96677d4c37bee3412139369da501e7d",
+            "bytes": 1425
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-07-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "f4fd6612b96791fa4a54dc9e2c91f5ae585eb1e2",
+            "kind": "blob",
+            "sha256": "06147a7d9439a580c05e448bf95ca09b1fd37810d438576cb7b9d1da42278a3b",
+            "bytes": 1038
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "d5e175351f165c0753768fe12706525347eef75b",
+            "kind": "blob",
+            "sha256": "4264e1ef8a59e457f5591823df45cc182ed90e705476da6cfa25ea9b284ecd13",
+            "bytes": 1440
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-08-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "dedc2171e7086ae22ff0769cd27fdb706444dde7",
+            "kind": "blob",
+            "sha256": "e420c208f2eed1d05ba2e5dfc43c5db207b6e5c478ab8084802411ee89554092",
+            "bytes": 1106
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "a3eb2fa5ac76efcff5c39b69798a08c8028623e0",
+            "kind": "blob",
+            "sha256": "0c25f4e880ce74f917a1eaed6729f4e3b5e94a129aa5b19476515e31587a5ec9",
+            "bytes": 1508
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-09-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "0db0265e3dbdaef0407dd5ba9730c082425daaa4",
+            "kind": "blob",
+            "sha256": "e9c0ec7352b28b812d5b6661c9229e1d2bbd765dfcaf373996dfc389c770b3f4",
+            "bytes": 1068
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "6be389043fa1d4265dd21a8c396ec9dc24394c0f",
+            "kind": "blob",
+            "sha256": "48f22f9ce865b0ebfc917e3966a12102c58f59ef20c20dd20af625cdcaf69b92",
+            "bytes": 1470
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-10-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "78890f305c6a79244329862ce25a71c139ade15d",
+            "kind": "blob",
+            "sha256": "f65341b20b473f52b88fa913606b0f71cb781e9b5862672f80a794cf910ef21c",
+            "bytes": 1051
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "2daa107beba57575e7da785acaa944a91187f115",
+            "kind": "blob",
+            "sha256": "ce1521cba58b79cd1d58f28b575b794183397d1bfef1e696ffb41b9a8535aa30",
+            "bytes": 1453
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-11-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "fca54cb90ed96fb5e30144c489689824d682b536",
+            "kind": "blob",
+            "sha256": "698427afdcb086957c9d801cf04c564b4f83ffa0e94f2db0cb6b3441afb49946",
+            "bytes": 1004
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "1c83c8f88a4898ae917f97ccd82cff998691892f",
+            "kind": "blob",
+            "sha256": "341815d4025b578edcfb9276b6011532a6c63278a08fc092eed10f1b50196528",
+            "bytes": 1406
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-12-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "5422355fdd00df945e413ef6f4e798d11befeab8",
+            "kind": "blob",
+            "sha256": "88142ef6d367efbf8a8ef48ef3ea25c97dcae61ad63dda72fcb1dc17277825dc",
+            "bytes": 1088
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "a291d0aba1091b2c83a89b23702c824fdcc088d5",
+            "kind": "blob",
+            "sha256": "e4a99e7d2ed73275ac953b66828a832034f861d8425f25f2c4a4badebd4e3b4b",
+            "bytes": 1490
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-13-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "06fa9d6ae4b83cdcf7bc1568bf5bb132139f71f3",
+            "kind": "blob",
+            "sha256": "e7e995953740c5141a3d06dc827ca6b13d46e2ab2f331bcb0a837b7f7a949765",
+            "bytes": 1087
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "9aab51562611f9d301368d49ff614b233a0c79bc",
+            "kind": "blob",
+            "sha256": "42fd622634b078262e65121493c38e1c1c1d22b906e72ab3df9760bbda0bc8be",
+            "bytes": 1489
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-19-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "07e5c36d2819843a1b0e1da347eaca298ca840ee",
+            "kind": "blob",
+            "sha256": "19ee14ede18bef8b72531c09a728b90d533cc4beceb000a409f86f48ae4c4b91",
+            "bytes": 3141
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "89c70cb907fcc68f771b5519664406f9a7ad49cc",
+            "kind": "blob",
+            "sha256": "72f134f9ab7d0f9dd7fb649550589b916f94dd3aeb72a772c4d15e23bef11fcd",
+            "bytes": 3658
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-20-narration.txt",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "37f07b0e13d5ed36adb8ae0a12cb669204e752fb",
+            "kind": "blob",
+            "sha256": "1376a72f55dfce603348d81b14ed3d7c2febae82bfe9c87a9eb5860b9349b870",
+            "bytes": 3034
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "8549b5ae1c9ef0fe2d6121e91182b88cbf740e58",
+            "kind": "blob",
+            "sha256": "8deb62b3d0d58a7332b112dee805050fb945ad5cb49121bbb467be593a23ab82",
+            "bytes": 3551
+          }
+        },
+        {
+          "path": "dist/in-depth/kokoro-backfill-2026-12-30.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "c8e85248ddce7cfb6d3aeb539235d65ac34f965b",
+            "kind": "blob",
+            "sha256": "129c617118e12cdf1b30cd4608226d49e24cd40097500d9a494c802f7eab462c",
+            "bytes": 9014
+          }
+        },
+        {
+          "path": "scripts/in-depth-kokoro.py",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "f39d1c4e790b0f93c6a16e8910fee3c8959fc24b",
+            "kind": "blob",
+            "sha256": "ea829399adfb832710a725dde61ea25d20e8112c7c5fecf46fdb003d3f237ccf",
+            "bytes": 7847
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "230beb7b16645ba46517086a7d40571e7817018c",
+            "kind": "blob",
+            "sha256": "2ef2246c1509505e5dc1cbac52a582747d1be8a600c7670749df1f85794c7f75",
+            "bytes": 9573
+          }
+        }
+      ]
+    },
+    {
+      "commit": "718e811e16bdf9c8ecff7185a5fca3a7c623d50e",
+      "tree": "093f1cd8ac60b6d251031a0a03bea7f158e393bc",
+      "parents": [
+        "741297c54f3cff340cef089641851b6643c05c09"
+      ],
+      "author": "all-medicine-audio[bot]",
+      "committer": "all-medicine-audio[bot]",
+      "committed_unix": 1798666724,
+      "files": [
+        {
+          "path": "dist/audio/in-depth-2026-11-30-e6d05105408e0ccf.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "46070b281bfac606d13138ef61e8bb653fbfdcc3",
+            "kind": "blob",
+            "sha256": "e6d05105408e0ccff47a05dc66791f1e4568a365b05fc9be32d954bf1e0e1e36",
+            "bytes": 658700
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-01-dbd2838f4a713c5e.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "1cb1e93e8fb760b8f19146a69ab2f5c8084dd394",
+            "kind": "blob",
+            "sha256": "dbd2838f4a713c5ed337657cc984fef1fac6f2b74d50e2ddb814a50f36b6dd93",
+            "bytes": 591308
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-02-1cd0afd37a267530.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "bb0a9e6b60921a292082f8f5629c02f9356271e0",
+            "kind": "blob",
+            "sha256": "1cd0afd37a267530c54663a814f70ac6c4f9164f31d734ebcacf5d977d655d40",
+            "bytes": 589580
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-03-9a1c571d8ff81857.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "f8f030186fc3d286101ab899d61689b3fcd35db0",
+            "kind": "blob",
+            "sha256": "9a1c571d8ff81857312957a64f4ef935749a0473c39adf4edd4bb23ca363cd34",
+            "bytes": 611468
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-04-55061d015508cb7c.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "342da2b36a9fc7c1dd6f5a971ec39053ebabeb07",
+            "kind": "blob",
+            "sha256": "55061d015508cb7cee5cbbe0133366dc4afc554b74ce9d896b6cfef450336104",
+            "bytes": 663020
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-05-668df67807306b07.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "a4a3bc5842faeda3fd1a79fac69af24e426ab33a",
+            "kind": "blob",
+            "sha256": "668df67807306b07e204f74c45f7a0bd3533d670efe1fd5755e7fecb88fac506",
+            "bytes": 589868
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-06-a686a2612a54c0fd.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "2264ee1c4811fa67c8d748d0864235bacd69733f",
+            "kind": "blob",
+            "sha256": "a686a2612a54c0fd07aec08a382639884209bcdc56c4d91a4c06a7b046ff4fd8",
+            "bytes": 576044
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-07-a6e38c70207a7456.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0a7aab50b662286307946e37cbe3b2351328d4c7",
+            "kind": "blob",
+            "sha256": "a6e38c70207a7456dfac8f2ded725a4f230c578a5d4d53fec62845870a2e4959",
+            "bytes": 589868
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-08-c84d26cecada7962.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "205324d65302417d18c4119ce299d1519d02ffae",
+            "kind": "blob",
+            "sha256": "c84d26cecada7962ec1ad7368f2c348b90f5da21863b7ba922e0797c7092bcd4",
+            "bytes": 658124
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-09-7462a3cb873840bc.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "bb8e38c3f4600f2500422abb9d5d0b401e352fbc",
+            "kind": "blob",
+            "sha256": "7462a3cb873840bc884313d95c8131fe9bc986525d85d57de1d4d422687b8bf1",
+            "bytes": 584684
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-10-cb57757b9986cde5.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "df8e14c74537ad2aa58e143d8c9eff4c89917f16",
+            "kind": "blob",
+            "sha256": "cb57757b9986cde572b38b551d263894e7b7310d66cb50fb11ed3d48b95aa2b0",
+            "bytes": 584108
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-11-a982a8adc074ffbf.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0eab60c18a925294425f5b6059a7cb26049d9e48",
+            "kind": "blob",
+            "sha256": "a982a8adc074ffbffe1806e3519b9d38209ca3a7b5ed26d8b8ddc70c8ae78db0",
+            "bytes": 548396
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-12-11c8f4b5dfe33786.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "cc0d12b72730dccc375a16795deb293e7e213366",
+            "kind": "blob",
+            "sha256": "11c8f4b5dfe33786c10f0b65520bbb0547d3128aa625b7f683a592c1ccd71127",
+            "bytes": 625004
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-13-0a9cb68b762c7e7f.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "698817daaa65b990e6af5f690a21673824e9956b",
+            "kind": "blob",
+            "sha256": "0a9cb68b762c7e7f374b8c2b37dac4f3a199c7fc4b8acc4210ece37831309210",
+            "bytes": 620396
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-19-23a78d70cedb4221.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "354aca290fb321ee5a6a58bfe9ff257335ea0f49",
+            "kind": "blob",
+            "sha256": "23a78d70cedb422117a24423f3c30628758a99f67e70b5be259fce0a106a7d9e",
+            "bytes": 2324204
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-2026-12-20-1857f2e811bea1fd.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "2364e70118bb02abd61e90a307cedcb458a0d03c",
+            "kind": "blob",
+            "sha256": "1857f2e811bea1fd693becd222487c09f8687d2a784756a54a0e438e4431b971",
+            "bytes": 2251628
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-index.json",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "c99904aaf2b941335001c62f979ebb1c49ae7077",
+            "kind": "blob",
+            "sha256": "214aceb8c09ebf2a70b9efbb0aab2c40e1957706f84e8c83be467b0f84b01aab",
+            "bytes": 3865
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "9e958777f741a1e792fa6c9421406e9c0edb2d62",
+            "kind": "blob",
+            "sha256": "5a30b52e94ec560943f94308909335b895295d00fba39f73d9ecd5b64403c629",
+            "bytes": 13591
+          }
+        }
+      ]
+    },
+    {
+      "commit": "d2ae55eb76f247dae6abcba58bd4998260547e08",
+      "tree": "d1494dd255a7c2226ef5f8ed2a0fe2b2c46e577e",
+      "parents": [
+        "718e811e16bdf9c8ecff7185a5fca3a7c623d50e"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798688374,
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "164f3f96dc295c91c87858d02d2c0d710047dbf8",
+            "kind": "blob",
+            "sha256": "1e760515ef74427ccd67b845bd09234c61d7078101d8fa0d47aa598a097ecf56",
+            "bytes": 11507
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "22a12659033b4534f811c2cf4e896aaa59b9800c",
+            "kind": "blob",
+            "sha256": "6a5d51268738c887a34cd02d5e3d01fa8869a621d3e765aeb1518ea3818fcfa9",
+            "bytes": 12018
+          }
+        },
+        {
+          "path": "dist/briefs/specialty-kokoro-backfill-2026-12-30.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "5b97acca6bd65fe68af6ff93bfe9b7ab56917479",
+            "kind": "blob",
+            "sha256": "cb845f2e72bd171ed069eb3c1f8d997f8d80a1f75d3eeacb5f6e21c85f0448d0",
+            "bytes": 2684
+          }
+        },
+        {
+          "path": "scripts/specialty-kokoro.py",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "b8c754584782d1ebfaac09c9719a6037b1644451",
+            "kind": "blob",
+            "sha256": "bfad2372d2262c2697bc8e7a738d96e39e5a3184e138c7c16a6e01f6735498fd",
+            "bytes": 8285
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "4d748ccac8949afde684641f3cc3777fd27b9c78",
+            "kind": "blob",
+            "sha256": "f3253d29a7dc19de15de8464aacbf67490a331136c9a40c959ef1c65da2a58fa",
+            "bytes": 9785
+          }
+        }
+      ]
+    },
+    {
+      "commit": "6c588387bd41c86ca9e23d3e4655e38b954e639b",
+      "tree": "a2cc5cc8412152865289fdeea66f59f5e43aa42d",
+      "parents": [
+        "d2ae55eb76f247dae6abcba58bd4998260547e08"
+      ],
+      "author": "all-medicine-audio[bot]",
+      "committer": "all-medicine-audio[bot]",
+      "committed_unix": 1798689326,
+      "files": [
+        {
+          "path": "dist/audio/departmental-2026-12-20-general-medicine-kokoro-224f5d0d59b48b20.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "b64e54450f9a7bca2f1cc3df5e23080266d09036",
+            "kind": "blob",
+            "sha256": "224f5d0d59b48b20d2fbe18bc22c1a059a4181db8775f73608a32a5011b16b9d",
+            "bytes": 10749644
+          }
+        },
+        {
+          "path": "dist/audio/departmental-2026-12-21-hospital-medicine-kokoro-1c1695cf085e223f.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "801827f145d94db8e92b5c49e400569305c1465e",
+            "kind": "blob",
+            "sha256": "1c1695cf085e223f2890afe76cdbdcba4c099786125111da99997379484550ad",
+            "bytes": 11154860
+          }
+        },
+        {
+          "path": "dist/audio/departmental-2026-12-22-cardiovascular-kokoro-dd44c954418341e6.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "e2545d49c0d78b8ebf7c0118d00c77247fa6aaf9",
+            "kind": "blob",
+            "sha256": "dd44c954418341e6d1f5b1d31458198b87807f0c81d38acafd889c1ed844759d",
+            "bytes": 11494988
+          }
+        },
+        {
+          "path": "dist/audio/departmental-2026-12-23-colorectal-surgery-kokoro-4cd8d9ef687d4e55.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "66118c4a7e0937aa0c5af8d6d73fb561d0bc6cc9",
+            "kind": "blob",
+            "sha256": "4cd8d9ef687d4e55008975f1ee16a44fbac066aa1d00bddc0a99d4e9c03e1f1d",
+            "bytes": 10880972
+          }
+        },
+        {
+          "path": "dist/audio/departmental-2026-12-23-outpatient-neurology-kokoro-8ef7a6a4b90abfaf.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "7b1b9a7e65c7cda12fc7a7d9c48a83f51efa8423",
+            "kind": "blob",
+            "sha256": "8ef7a6a4b90abfafe41fd16426913b005427bb9d05d2e54b60d9d545b4b95c70",
+            "bytes": 10849580
+          }
+        },
+        {
+          "path": "dist/audio/specialty-kokoro-index.json",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "d48d5b4035ebc394b698a6a1721c2af7ddf32cdb",
+            "kind": "blob",
+            "sha256": "9f8356372bcb1c046ec11eed5ac131551f1a33bc7bf8990405ce640b13d26244",
+            "bytes": 23765
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "d4cfd6a86ecf50b4eb8ad0862af72e537fbe8f7c",
+            "kind": "blob",
+            "sha256": "ca7135438be018b7accd7903883a192010f1f2dfa37739a0ae5dcbb3a0d24fed",
+            "bytes": 28530
+          }
+        }
+      ]
+    },
+    {
+      "commit": "11ae8307242133848a7141a940edcdf76f0d99af",
+      "tree": "155e4b05a1855151bbea0f3809441bdeff0c0ebf",
+      "parents": [
+        "6c588387bd41c86ca9e23d3e4655e38b954e639b"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798699222,
+      "files": [
+        {
+          "path": "EDITORIAL_POLICY.md",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "d9e888fff86728797d169340c87205d7280a6551",
+            "kind": "blob",
+            "sha256": "e9ab9aeeee4b003f87d2e98eb10b5a2ca83a5bac15226d8525d92034622070a9",
+            "bytes": 24375
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "e9b9d47b5980640fa76ae82b83bfc2d7479849b5",
+            "kind": "blob",
+            "sha256": "5bd8347545935fa2e093623e1f4dd3320a2c3c495504fdca7976825f4e03faaf",
+            "bytes": 26948
+          }
+        },
+        {
+          "path": "audits/orthopedic-backfill-2026-12-31.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "750e3788064223f4ecb4b8af400445833dea9f2c",
+            "kind": "blob",
+            "sha256": "dfe1749e8ae86fcbb5973edd29fbf1ac3c1e126d914af0572c19d3ff5f2a93c9",
+            "bytes": 9715
+          }
+        },
+        {
+          "path": "dist/briefs.js",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "396dff169c158fdad17b2c838e8c61fc3360f1a1",
+            "kind": "blob",
+            "sha256": "02b3b9f13d0dcd9fc23fe9a944869cd12414a922afc393d4b4410f0e8a53cd02",
+            "bytes": 70881
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "faf7077cb737d1e989a0658bd9d027afd807710c",
+            "kind": "blob",
+            "sha256": "a1e3ac239f1aff5c70c064106c269ac3cba74223a68d4463ced757fc0dfb4961",
+            "bytes": 77017
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-18-hand-upper-extremity-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "35730356af6563f751775d7eb346419b457e004e",
+            "kind": "blob",
+            "sha256": "9800ca627d6f41ff6ad52fadc9b0aaa2c39c7f3da6f22b2c55e27ecb782016dc",
+            "bytes": 9984
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-18-hand-upper-extremity.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "9cb4929bb31129ee5af5c5c9f82ed1b6771558d7",
+            "kind": "blob",
+            "sha256": "279ba180dc78e259368c4476d60f212e590c2141b1bd2e35e7b6189a367dd580",
+            "bytes": 20371
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-18-orthopedic-trauma-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "26623d8b810c0f7ac8e79563ed085de513377630",
+            "kind": "blob",
+            "sha256": "41dcad3ba6b88f175932c93429252f00b1a785da8f4ef5905a03b1d2244ac314",
+            "bytes": 10311
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-18-orthopedic-trauma.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "04b6b238c884538c45e435b2587e4a013771f1ba",
+            "kind": "blob",
+            "sha256": "0b199ffbd37aa2d95b22fadf1c84d9054badce5d54adf9956011ebac3338369b",
+            "bytes": 20892
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-18-rehabilitation-medicine-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "6e245821d39d9f86d9165a1920338226607ec1ba",
+            "kind": "blob",
+            "sha256": "668d3f204482b44590a8bc7cbb8da7577a7aaddb9e179122bf9b949f657ecbe2",
+            "bytes": 9987
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-18-rehabilitation-medicine.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "28975a0fc9f84dfbc6cbbe25950896aa6f79ec84",
+            "kind": "blob",
+            "sha256": "e8de2a53c250e834ad0a1ff9c26b53e3feda87c0fecec85b63a807784edcf634",
+            "bytes": 20280
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-24-spine-surgery-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "b656116af82ec6a1769814b3e8919188644ae164",
+            "kind": "blob",
+            "sha256": "1948b10c5bf54776c4e1cf9c2fc71aa18ea97b603657ec27b2bb048c57a0e058",
+            "bytes": 10221
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-24-spine-surgery.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "d4cc29ac55e24d6ffbdfd6e35e61e3b81f8dbe2c",
+            "kind": "blob",
+            "sha256": "1a865fe4e997372b9857d55e643424fea6583a1f78e0f01650be24f4eaba3a8c",
+            "bytes": 20713
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-25-orthopedic-foot-ankle-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "5d373df8d45a8d3d3930f7ec781e36616a60e8ac",
+            "kind": "blob",
+            "sha256": "92bfe182708e711211354f8e2914895e7bd8980ad0958b415458820819966c2c",
+            "bytes": 10247
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-25-orthopedic-foot-ankle.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "473c55cd9b68a19537322e2427449f558d7d50c0",
+            "kind": "blob",
+            "sha256": "92cddb22ef661f047b78a8516c5b338a1aeb31ba4a34253fd0a29ad5c6b31a28",
+            "bytes": 20739
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-25-orthopedic-trauma-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "be9fd3239cf9db6920756e1566e89aca32a2f1b6",
+            "kind": "blob",
+            "sha256": "a13d8780d149675462a0257a434ffe5e903ba5d814e31ba39bd68a6754c31ec3",
+            "bytes": 10171
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-25-orthopedic-trauma.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "fde20aaafe69749b3c231e4cfb4bd1ea5a76d46c",
+            "kind": "blob",
+            "sha256": "76f0bf4535208c78beb36ed702651c380f855a6e2f52b17825ba76698a290721",
+            "bytes": 20748
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-25-rehabilitation-medicine-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "18cc543b17baa550f04683e9537c27b6966bbb35",
+            "kind": "blob",
+            "sha256": "30118f9db75d1667529863b5308aaf9658a7dbf3d99b5f68ded31d3c0b57b0ef",
+            "bytes": 10168
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-25-rehabilitation-medicine.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "961f24a18b1152a9cdb775fe2c669de5cddf2638",
+            "kind": "blob",
+            "sha256": "d5ee64b73ce721983f8eac75e74b7463f5348e1043d6d0c672b9f08947e51f3d",
+            "bytes": 20913
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-31-spine-surgery-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "8bb81fdfdcec2c1dfb3f66a1f28a226b4f686311",
+            "kind": "blob",
+            "sha256": "f05dd9dae024d4c9c25cadfc92991a64b2a1280f7b513753442784af926f2c33",
+            "bytes": 10107
+          }
+        },
+        {
+          "path": "dist/briefs/departmental-2026-12-31-spine-surgery.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "be3de724b7423898c9e6f7aa956046674cab0479",
+            "kind": "blob",
+            "sha256": "2dd16ce89131a752c546366345f17bdab94fd5bf6abce25b41bce25a59e0092e",
+            "bytes": 20686
+          }
+        },
+        {
+          "path": "dist/briefs/specialty-kokoro-orthopedics-2026-12-31.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "3547ffdcfa80c10f9acfda37a86538553a286483",
+            "kind": "blob",
+            "sha256": "c1cf027d3cca47e28eca11d7e99c911a18bcbc58961bdcb63516ba21efef101a",
+            "bytes": 3623
+          }
+        },
+        {
+          "path": "dist/specialty-weekly.js",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "95d35da104ee34349669e0ba97323693b17598ea",
+            "kind": "blob",
+            "sha256": "97a44ffd6c76eadf98bbbcce1bbab4c23e2ed0c5ecc96ea283f12d5a0fab9aef",
+            "bytes": 18501
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "5b630d3e230e53578bc3513576baa72d846eb2ea",
+            "kind": "blob",
+            "sha256": "d494a9394bd84805f560a2c84715d8154dd8b168f2bc123292ba9843de1b4338",
+            "bytes": 19052
+          }
+        },
+        {
+          "path": "scripts/specialty-kokoro.py",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "4d748ccac8949afde684641f3cc3777fd27b9c78",
+            "kind": "blob",
+            "sha256": "f3253d29a7dc19de15de8464aacbf67490a331136c9a40c959ef1c65da2a58fa",
+            "bytes": 9785
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "c0358ac5b4a76eba855c26edb0cd3b9c34a0126e",
+            "kind": "blob",
+            "sha256": "4b5d1fcb92c0e914c5ea707340f4b61128f70886385cab260cb3201549951f97",
+            "bytes": 11702
+          }
+        }
+      ]
+    },
+    {
+      "commit": "92d071b92347b0900f1c727d99fc2e45323ea15b",
+      "tree": "a517404b07dc833a5870d41e4aa02cff219d5e1e",
+      "parents": [
+        "6c588387bd41c86ca9e23d3e4655e38b954e639b"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798699602,
+      "files": [
+        {
+          "path": "departmentals/agents/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "7cb2cb25ba2f0279e427cd0f7f1ebb549dc5468b",
+            "kind": "blob",
+            "sha256": "2e6b46710ab6b5598f0747ee4fc714b01abcce8d82bb4f9c21584fca07843624",
+            "bytes": 5483
+          }
+        },
+        {
+          "path": "departmentals/agents/README.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "4da2034cda0b0f72571cae5d2440c80c718fa744",
+            "kind": "blob",
+            "sha256": "cf6ba01a7ae688c1a1bee1d21b19502cb86aa0edf2893fd0f7e797bc81554a45",
+            "bytes": 11821
+          }
+        },
+        {
+          "path": "departmentals/agents/cmo/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "e4f96945b677694bb1b0870d8dd0d9c82f6e2543",
+            "kind": "blob",
+            "sha256": "e82e7121532db838965a3612e56cacfd8105802e3f3f2a6a8b09d66a882b90cc",
+            "bytes": 2913
+          }
+        },
+        {
+          "path": "departmentals/agents/current/breast-medicine-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "c7255249e41b147d8efc5257fb184745dc60ff5b",
+            "kind": "blob",
+            "sha256": "ab8245d44219639d26bf61534e595e7de1cb6de54d2edfb4879ef063b6177a02",
+            "bytes": 1510
+          }
+        },
+        {
+          "path": "departmentals/agents/current/cardiovascular/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "f70b6a92c17d07519b615fdd7d2ef85224a61d53",
+            "kind": "blob",
+            "sha256": "860b224bd5388f2c24b8d38f988d842957da752519098a253fc127acc3a5d2b8",
+            "bytes": 1613
+          }
+        },
+        {
+          "path": "departmentals/agents/current/cerebrovascular/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "c6e08d8f6441c1b2b9e737b919fe28d3e3fa96c4",
+            "kind": "blob",
+            "sha256": "7d3772bca52df7714dd2305a702705ea342cc34d4b64a0e29b9ba07fba889365",
+            "bytes": 1609
+          }
+        },
+        {
+          "path": "departmentals/agents/current/colorectal-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "63c47650e4388925d9ef19093eead5bbb1901731",
+            "kind": "blob",
+            "sha256": "1dc7307902e3f977410e48848bd5cfa7ed84cb6e8b25094b160db9a72fcbccfb",
+            "bytes": 1507
+          }
+        },
+        {
+          "path": "departmentals/agents/current/endodontics/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "3880ac422bce07cadf4408801754f2476c435373",
+            "kind": "blob",
+            "sha256": "59fecfe6c279b33b013c8ed8be4abc2c59d6f21be93fb455f0c5e022959508ab",
+            "bytes": 1525
+          }
+        },
+        {
+          "path": "departmentals/agents/current/general-gi/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "abcb75305240208cd4b4b2c69e92ff5cc3058fd1",
+            "kind": "blob",
+            "sha256": "bc4b4b21a55decd0cda70fa49a9f6ef1116253344f2945b748f61a84f20e222f",
+            "bytes": 1554
+          }
+        },
+        {
+          "path": "departmentals/agents/current/general-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "51b82f0086cba1f352c6c6aae98b9abf69a445de",
+            "kind": "blob",
+            "sha256": "08988dba08b0a16f184a51f301c0187858d95e351054f6ae1b9403c92f747bd4",
+            "bytes": 1686
+          }
+        },
+        {
+          "path": "departmentals/agents/current/general-restorative-dentistry/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "45aef14c6946fad1ef1e30cb97389179126ac2e7",
+            "kind": "blob",
+            "sha256": "6fe20a76b27bbf9a8330ce8c1bb481ed6b1ba467c7c0260f808bb7e48f6a4881",
+            "bytes": 1627
+          }
+        },
+        {
+          "path": "departmentals/agents/current/general-trauma-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "c3d50755030f55f5658b9ec4a2b469d90d806446",
+            "kind": "blob",
+            "sha256": "82c7f0e8239e46e0707da040ca550eb80a9c4b05894c48e377d7d449c4075f1b",
+            "bytes": 1611
+          }
+        },
+        {
+          "path": "departmentals/agents/current/gynecology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "336934260ec0c2477bb810e6fab7c6a1cf6f44e0",
+            "kind": "blob",
+            "sha256": "79391dc840e6a485fada3fca7bb781143f09cab45224667efb6ede34775e8a87",
+            "bytes": 1453
+          }
+        },
+        {
+          "path": "departmentals/agents/current/hematology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "ae76da5c35cf91d38f944fb608682e69358a806b",
+            "kind": "blob",
+            "sha256": "8a20b1d6aaa9fc6bcfde2e76ce2b685724c7cf16194559f0ec2026d32302180a",
+            "bytes": 1435
+          }
+        },
+        {
+          "path": "departmentals/agents/current/hepatopancreatobiliary/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "40f22ed08fe9a309ea4934629f8e750bc5d2c85f",
+            "kind": "blob",
+            "sha256": "6a5d752272af08fdae217a12c6488abf57dab60b4ba6ccdbddfe6f71c46b150e",
+            "bytes": 1596
+          }
+        },
+        {
+          "path": "departmentals/agents/current/hospital-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "8b20dc45b5d531eee68ebec5a663b76644b833f9",
+            "kind": "blob",
+            "sha256": "8149250511a30ebdd27fedfc497d198549e24c2e63c2cabf6e9452b1ba2fd524",
+            "bytes": 1673
+          }
+        },
+        {
+          "path": "departmentals/agents/current/interventional-thoracic/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0e30035ead5167ea8394fcb4df04e19ee3a6eb93",
+            "kind": "blob",
+            "sha256": "854ff7d7fd84c7d11ea851d890c36fca8c597b2ddba05a66e52a78255a460132",
+            "bytes": 1598
+          }
+        },
+        {
+          "path": "departmentals/agents/current/nephrology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "d2e60d2c8b19fe7fe15bab251b293ca5468f96f4",
+            "kind": "blob",
+            "sha256": "47cfa08098ea69d3e716fba5b48ec358a4540f9e5a961e5939977f10a63e608d",
+            "bytes": 1452
+          }
+        },
+        {
+          "path": "departmentals/agents/current/oncology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "5f5a35294b33647f957878ffbf39024f5ad6c248",
+            "kind": "blob",
+            "sha256": "ae4e7a79d4ef163579cfe68594fbf9c80323cfeed625d858fb009aa79fcc9003",
+            "bytes": 1425
+          }
+        },
+        {
+          "path": "departmentals/agents/current/oral-maxillofacial-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "412b0cbff747463e42b826c5915a47ebe1c18998",
+            "kind": "blob",
+            "sha256": "bcc64d866f7eab95d4c40167b34fe8adcfdd089fa4b3fbb7a15f9e8d8d2cc1e5",
+            "bytes": 1501
+          }
+        },
+        {
+          "path": "departmentals/agents/current/outpatient-neurology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "82075cd16f9c48b895c7af0e08382df9ea6b625c",
+            "kind": "blob",
+            "sha256": "a1de955a1b4d43a20801cd0e8b7c00f783efd4a122733db35faaa51b994ce997",
+            "bytes": 1739
+          }
+        },
+        {
+          "path": "departmentals/agents/current/outpatient-pediatrics/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "86b506aacac9153a49e803ddca2cfe1c00ab9158",
+            "kind": "blob",
+            "sha256": "25caaa2d7e7efa30d2cf610b412d91c89745ff95858c74b37f73c2eb53644356",
+            "bytes": 1509
+          }
+        },
+        {
+          "path": "departmentals/agents/current/pediatric-emergency-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0acf79159d625714810696d626e34aa6416f8c80",
+            "kind": "blob",
+            "sha256": "5463a3dcabb73bd3f309d8c7eca6718ce683377d8479795d2514b6b30b6c7efe",
+            "bytes": 1520
+          }
+        },
+        {
+          "path": "departmentals/agents/current/pediatric-hospital-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "a68e07810c46af3016bf58691a7c781788d99571",
+            "kind": "blob",
+            "sha256": "3c717022ac6e4f5283177d209826dae2350b3bdb6758d961153a4a8adcf9bf5b",
+            "bytes": 1515
+          }
+        },
+        {
+          "path": "departmentals/agents/current/pediatric-intensive-care/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "c62c3a65b4e12ce4248c059e3c8eb8b31e181be5",
+            "kind": "blob",
+            "sha256": "994bd2cf08d14c03ef5ce60010e9c70711f8f80a9e8f8efb0391dd7445f88986",
+            "bytes": 1500
+          }
+        },
+        {
+          "path": "departmentals/agents/current/periodontics/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "72c107bf11a96a0da8737432961bd643fe643c34",
+            "kind": "blob",
+            "sha256": "e8bec26caa12dcc6f568c5766f030ce4f2720cc4f7b78be2eb880cc46a8d8cfb",
+            "bytes": 1530
+          }
+        },
+        {
+          "path": "departmentals/agents/current/podiatry/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "8e6c7f240dc55fcadbef3e3e5f1da0bcc3341a7e",
+            "kind": "blob",
+            "sha256": "225cf1ec0f3764fe469d1ad3f6b252de526e6ccfb590044d5caafd3a523b3ce3",
+            "bytes": 1462
+          }
+        },
+        {
+          "path": "departmentals/agents/current/pulmonary-sleep/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "c6791668bc6cecd9b58fbbe1e8852dcb9e3bbac8",
+            "kind": "blob",
+            "sha256": "be5b0df8616b6812f12c10f9485163938a36431d592e02653f12700707b1e0a7",
+            "bytes": 1533
+          }
+        },
+        {
+          "path": "departmentals/agents/current/urology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "9ae403d45694bcf480c7675b06124ec5c07228d3",
+            "kind": "blob",
+            "sha256": "2eca6f6865ba66b2a0b223723c32c477b26ce9106365ed614fd4c3966ef47be1",
+            "bytes": 1437
+          }
+        },
+        {
+          "path": "departmentals/agents/current/vascular-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "a9742ce4e842d6b3b28a6b09ec40cd430e12c61f",
+            "kind": "blob",
+            "sha256": "f51e1f5139e7f9a2e3cca6041ff10ffffa9bf435f096b95b7d21fe589fab7038",
+            "bytes": 1497
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/allergy-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "580725058a968ca5fcd459861805089295f90aff",
+            "kind": "blob",
+            "sha256": "7717f5d44b4efc8ddf05c597f56fc3cbb17df014fb8e8a215162747da7047a24",
+            "bytes": 1638
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/anesthesiology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "bc13300c1dc7af5e9c519ecda6e5cfc00e9eba6a",
+            "kind": "blob",
+            "sha256": "b7d4e60094e3883cbd258958fa6718e24c62dd96a8c95bcd352f03e69360b4d3",
+            "bytes": 1626
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/breast-oncology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "e053c146f4d52ead9fdddc92f07aaa8019ccb50f",
+            "kind": "blob",
+            "sha256": "3b5c700768bfad866f371d08556cf28ba434192eaa95c27656f9409e72e8478a",
+            "bytes": 1592
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/cardiovascular-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "9f1148899002389928dc505be289288a769eb57f",
+            "kind": "blob",
+            "sha256": "1484cb37de775da679c90d4193a6a2ad5abc9c90bab8439f6983cd559ad43754",
+            "bytes": 1652
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/cardiovascular-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "edbd897179fe0d2bb260adf96ff2fb43e2bfe490",
+            "kind": "blob",
+            "sha256": "0974e63e657c77f2e602777efdae37723c3992eb3366362724af8feba9dee206",
+            "bytes": 1653
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/cerebrovascular-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "bf77b6ac17a1300aaac7c3078494931496fc3c31",
+            "kind": "blob",
+            "sha256": "3f73b9d852cb9707e5a21a1f8e4198ac2745b0e8f66d23a6e738bd9f117f40c6",
+            "bytes": 1658
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/clinical-cardiac-electrophysiology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0e418e58d0981065cda21d828e79386254b2f3ab",
+            "kind": "blob",
+            "sha256": "0ada286802f715d045f5e0f1b01a9252477fef5a925938461bda949f885d7062",
+            "bytes": 1720
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/clinical-immunology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "ec5f3c1b933047ec517e9f3dbee2b92b77a2c52c",
+            "kind": "blob",
+            "sha256": "24d05a7fa95ea014a812767e28c063471d488438d49b55099a9d78aabf1dbf07",
+            "bytes": 1629
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/colorectal-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "c5100045ffb7c9105ba2d418ad5ff9d1fd960b3e",
+            "kind": "blob",
+            "sha256": "d82c6a8a8a9b7642482ee1503ad39c1336256963c6d1e91afa67a1aad400d0d8",
+            "bytes": 1655
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/cranial-neuroendovascular-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "df54d4d29ef3494d55b8a4cd64bcaf6fed86a8fb",
+            "kind": "blob",
+            "sha256": "280e06e459a2444636a4d5395ba2948c7da70e7a1f7b05989ec42dd40fd21bb5",
+            "bytes": 1698
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/critical-care/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "11a122e8bb69870d34f5121502ba25c547cb69d2",
+            "kind": "blob",
+            "sha256": "ab3bee492e40d1fe915a6483b0714fd2640caa9238dc926a56398959b335df27",
+            "bytes": 1586
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/dermatology-and-dermatologic-surgery-mohs/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "828db8c900f943ee67e46c944e50bbed9bd2a865",
+            "kind": "blob",
+            "sha256": "d041ea3241702a4cd5038125cfe2a8143aa99f382363fc90b5d653a24f759c5b",
+            "bytes": 1756
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/diagnostic-radiology-and-nuclear-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "241eca4623618171bfbd7a74fc4102cb6231afab",
+            "kind": "blob",
+            "sha256": "e107a7bd0ae2f8110da2863f05e3b97f989e7143f4db4d235f92d3af6ccc83fa",
+            "bytes": 1720
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/emergency-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "79fea463f2f4e414ca8f8d82cf783054405baf7a",
+            "kind": "blob",
+            "sha256": "ad171f331b5b22650848393ccfd71a7c8f99d5ba129847b056d0099c3b6fc7ef",
+            "bytes": 1606
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/endocrinology-and-metabolism/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "3d6e2c65eeebaa6b41db520987e5c5d0f955d62a",
+            "kind": "blob",
+            "sha256": "8aa2d3091bfbb3cde6fec73b9042d98ed0a9e8aa928d2d354bb7a517c7c89501",
+            "bytes": 1623
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/endodontics/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "a2ef0570caae486e6a012e6581327e1e62df2517",
+            "kind": "blob",
+            "sha256": "f2cec6dfe4367ab683186319c2d27f56b97ba5878ffe63eb23b9a9197bd96227",
+            "bytes": 1711
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/ent-head-and-neck-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "9655fa860f24f875d878edf3c34b2dbbbd4e71f7",
+            "kind": "blob",
+            "sha256": "9322c5257de0399622d91473534bbf652a294d16bab939795109bb0cc7400d39",
+            "bytes": 1689
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/gastroenterology-and-hpb-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "5ec5be631c1c86e90835bfd69648f866d30e8fdd",
+            "kind": "blob",
+            "sha256": "7c905a045ddf02edfa8f2b92023309be2939d7c0391096b1b92afc4bfc26db80",
+            "bytes": 1693
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/general-and-restorative-dentistry/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "7ca7dd5089dc6ec7a100049eead0083184d58125",
+            "kind": "blob",
+            "sha256": "2fbc6e341c367dff5565edab2094c2c09a10b77459022d8436af125ae524a020",
+            "bytes": 1799
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/general-cranial-neurosurgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "2b373c14f91ca273964ad3174545b78d71e91c0c",
+            "kind": "blob",
+            "sha256": "6a6c4620f9015188c0b38a74b3a9695757208a452b99196c4f46ce06c0c7a7ee",
+            "bytes": 1717
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/general-orthopedic-surgery-and-sports-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "a3f6439f89103f4796cabdb43726bef6dddba446",
+            "kind": "blob",
+            "sha256": "b839b8392eb9199b3d57b98a0f90f92d958abb6adf731ec56c2f135249839cb4",
+            "bytes": 1781
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/general-outpatient-pediatrics/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "308a34de905f46b53f2a1cb8baee337ede5680a0",
+            "kind": "blob",
+            "sha256": "8b46546d8ef09ebb28eec8a223a53f008baeaf5ed674c8d2e979c1f0292edd3d",
+            "bytes": 1674
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/general-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "ec07e39a8dbcacba52b88656070852f4220744a3",
+            "kind": "blob",
+            "sha256": "8a32c0507255bf6170873b3af247c707dc995bf367e7c203183283aa366a754d",
+            "bytes": 1624
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/geriatric-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "e16ecfe250b87a4069444083f178eb76702bb847",
+            "kind": "blob",
+            "sha256": "f433a7d7c31a1edc76741f936c977a6393c6420948e14468d71256d31efeb847",
+            "bytes": 1618
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/gynecologic-oncology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "abf6cdab6d2a737a8f16a24cb4da9f5c1bef7c57",
+            "kind": "blob",
+            "sha256": "02f75c06fab2bfb940c8136cab7bc8e1ff4b6d8a9faa7eb4247e4059bc77b5bd",
+            "bytes": 1612
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/hand-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "cb804debdfcbbde09b5fde0b9881b85b105faffb",
+            "kind": "blob",
+            "sha256": "7e0cf96cf9a4a443c97e6e732b8d3587721105a3353d27f3d98b0c2bca79a6b7",
+            "bytes": 1628
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/hematology-and-complex-vte/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "4b0a88c7a592927f8c1506b4c56b858dd267537f",
+            "kind": "blob",
+            "sha256": "dd5fe57143767544bcb362625b997e24b5a81d30acc97da3b1bced940dee3b15",
+            "bytes": 1638
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/hepatobiliary-and-pancreatic-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "77abae1958f30d8a100c4e697318e6cf4e117563",
+            "kind": "blob",
+            "sha256": "ea478a02b0b9e7fb019e534092994a97fdf292558169738aef89b0be5293d5df",
+            "bytes": 1727
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/hospital-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "35321992b7271974bf542de8007844ba543bf74f",
+            "kind": "blob",
+            "sha256": "c1217f39dd27175ed32d189df993f203794d00711ea395a1df9d21bfa853586c",
+            "bytes": 1652
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/infectious-disease/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "2f94b3e47434d7926b0de2e4b35fdaceedf87af0",
+            "kind": "blob",
+            "sha256": "698df3a8447a6f83b642ba76148099d071cfebf8153af37459f02ed992e61c2e",
+            "bytes": 1652
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/integrative-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "f2c826c8ab03d0156edf18797f21b2cf704bd7c9",
+            "kind": "blob",
+            "sha256": "17d0e343e970a3eb7e6dde743fa53f6f05fa9c6a6211b3cdca7dbdb0f8e2aa94",
+            "bytes": 1627
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/interventional-cardiology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0e36cd6149233e66c418e82576aa2641da151560",
+            "kind": "blob",
+            "sha256": "a122c0d94f8030f3d48916b01cc7500dab6a0c0c5e00df4fa4a95b8fd61e4e0f",
+            "bytes": 1665
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/interventional-pulmonology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "b213ea1a86ad4e9ed53b5fc690f97f2ef772800c",
+            "kind": "blob",
+            "sha256": "7c3a1ddf4a5411d7c686777eed01226197d3a9aec5a6d0f476574ed8a2b3e641",
+            "bytes": 1671
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/interventional-radiology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "ccfa3c7d4bee41aa659e634a2cb4f77c85844789",
+            "kind": "blob",
+            "sha256": "77526fff7ad50e262aac9e0e0154aa6ae819a70c6f1a97bbb24df8a3c08da205",
+            "bytes": 1658
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/medical-genetics-and-genomics/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "3f9e8106f3b1c40ac4d22506fb46002bb63fcb0b",
+            "kind": "blob",
+            "sha256": "7fba60b126f78cc556055f09fe9f0ed984ee6c489cd498028e28341f38e474d3",
+            "bytes": 1693
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/medical-oncology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "5804028715c2ab30b48bb65e8aba5232ff0e6eae",
+            "kind": "blob",
+            "sha256": "12213f634f6bff944944810b2a463e98f9a318c393e527bd66007d116b178f30",
+            "bytes": 1661
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/nephrology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "b5e9506f2792f27836da9f6d6790d8385c3ea903",
+            "kind": "blob",
+            "sha256": "6975b810593517d4a83db877a591050f51276db2f06a6cf194ab2260aa9d5792",
+            "bytes": 1605
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/neurovascular-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "702bdb857782735e317dd8350c007c8bf7b62eca",
+            "kind": "blob",
+            "sha256": "5ad17f256ff881d0edb90d7d042c8807d91ca206bde3cfad3a86becbd85c1450",
+            "bytes": 1649
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/non-oncologic-breast-medicine-and-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "abec4209eeabe57b6148f02658cfa897c34cd3a0",
+            "kind": "blob",
+            "sha256": "1e2fad431841fb872bd191ab20f765d7f961e0f3eef4749633902743bb54d240",
+            "bytes": 1703
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/occupational-and-environmental-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "d70e958ecdbe7c57cd8b345d63727b62c5a5630f",
+            "kind": "blob",
+            "sha256": "d94324d24d5fe216073c11f231e1f8b20d72561afa191a8829d711478ddb8d9f",
+            "bytes": 1718
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/optometry-ophthalmology-and-ophthalmic-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "e6dde27caebeee89259484b0250a9aecb9f9a273",
+            "kind": "blob",
+            "sha256": "b4db5e276d22bd24e867674dfef26edd55f0561208803cc83f60aea28d17b767",
+            "bytes": 1834
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/oral-and-maxillofacial-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "e215137a80d2c0df36ae9cb167e0c577812af000",
+            "kind": "blob",
+            "sha256": "cbce976be956952b9d2d324086d40febfc8cfd5017c578995d695bbf27369f44",
+            "bytes": 1666
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/orthopedic-trauma/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "b2aac7e105bf165db3c7085fa496ffc40932bce0",
+            "kind": "blob",
+            "sha256": "0b17ba2e9d26898e92eb563b108fad4d0f08fa2692fb4a255ef2f604fc3138ed",
+            "bytes": 1626
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/osteopathic-medicine-omt/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "c58ccce2daedda8a85435bdf72d9a5284c31c124",
+            "kind": "blob",
+            "sha256": "d3e027046420056e98232d04111b888e20afb7d7a7a24f0c8e07514a0d1fa09e",
+            "bytes": 1649
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/outpatient-neurology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "040efa79041c5b027fd17e534d9364c2fa51b191",
+            "kind": "blob",
+            "sha256": "88d4d364dce45af090fb5b31b75deeb4da7a030d868c65e006ed447ab1216b4a",
+            "bytes": 1613
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/pain-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "cbee3b97578c53d4bdc235b26b51bb6b2a35fc23",
+            "kind": "blob",
+            "sha256": "6ee9c07a66086056ee3f971bf81716b772719b0de5458567db54f3ecc4611ad5",
+            "bytes": 1626
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/pediatric-emergency-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "da49608c615ba4d378813061184c7d168f63473e",
+            "kind": "blob",
+            "sha256": "873d447de8cabbce39da456f339a121612c711de2c62f7a502b6750c126c40e7",
+            "bytes": 1695
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/pediatric-hospital-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "e9d267d82f7c38569a9b33f1ebce28d0b605362e",
+            "kind": "blob",
+            "sha256": "4c8b5dcd72cfacadd2053f4840ab047de1d48e12a419fd3ba736873ae91feb19",
+            "bytes": 1691
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/pediatric-intensive-care/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "466529fc691c8d2e3d78087cc1ddac398a4f06c5",
+            "kind": "blob",
+            "sha256": "329e0d869de5341939fd76eaee871971eed34e1235516ed3b6dd23e2768697cb",
+            "bytes": 1679
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/periodontics/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "e106d4703f15a158a136860e809de19d196beabf",
+            "kind": "blob",
+            "sha256": "63833a3941dae750252826d0998198511e3f98e543f727ae18fada42d8a8791e",
+            "bytes": 1715
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/perioperative-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "815ec5608834ab8e8a2af34d6a120b79a8554826",
+            "kind": "blob",
+            "sha256": "74a94cadbe22565d1899c5bc13f93e62942234ad689e840fde085bb52f9af39f",
+            "bytes": 1658
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/plastic-and-reconstructive-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "52631cb233bfc5fe638e82a8dd29f623722d9158",
+            "kind": "blob",
+            "sha256": "f4db20d4015afc6ac0bae66530860df6fb8d0b6f39ff377752be9d841b551516",
+            "bytes": 1721
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/pm-and-r-rehabilitation-physical-and-occupational-therapy/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "e79f9faa8d08cfa3b3ce54925d22efd9b43434a1",
+            "kind": "blob",
+            "sha256": "ecd4dd386bee4ebe6df515923a3306e9ea699d0ffb8758aab07ecf0417eb13b3",
+            "bytes": 1786
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/podiatric-medicine-and-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "f0e149c76858f1d5d7605fd3974fbd4e95936286",
+            "kind": "blob",
+            "sha256": "f8c764c45c66e7dab7bcb729d426ef8a8277f1cb14e75a67029eb7d260836042",
+            "bytes": 1625
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/primary-care/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "d789dfbac5ca734db9efa281966b1f2e7479c44f",
+            "kind": "blob",
+            "sha256": "24b982871a08ad1f875cd948e1b5d89028f6e240ccaeb16fc5452eee9caab1c1",
+            "bytes": 1654
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/psychiatry-and-behavioral-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "3e09dbe3fd00774f4465ecd4c2551049787fb9b8",
+            "kind": "blob",
+            "sha256": "283a1413d75427eaa2170b09202c99fd5022c00ffaedb84ab50e8f1b6d190b36",
+            "bytes": 1769
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/pulmonary-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "e8be1fd2f88a89f091c72a3c09a1f8dcd99f9463",
+            "kind": "blob",
+            "sha256": "151d0f10d7df8489293fa66969e43c4e3088c51344641d3a2957196696e85587",
+            "bytes": 1617
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/rheumatology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "f7f44252fd7b195c97769324201cba6e5431d24e",
+            "kind": "blob",
+            "sha256": "0a5806e0f29451093c9e836b67c63e793ef5e431dec6088784978a7ff3a16677",
+            "bytes": 1630
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/sleep-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "6360b73b558908f67ff869ec33c7fcd12aa36743",
+            "kind": "blob",
+            "sha256": "11969813bb2baa3d8c4cd701b33fcb632b978341075f101abdcb7c866b31cda2",
+            "bytes": 1617
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/spinal-neurosurgery-and-orthopedic-spine-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "024d97e152314c87c69fa63cb973a49216b65bb0",
+            "kind": "blob",
+            "sha256": "b7023cff9beeca319c8c99189420afd347850b700b0fe48d8da83e4a3c809794",
+            "bytes": 1798
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/surgical-critical-care/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0fe7b856e8eda781fd64de2f3a0af1421346d19b",
+            "kind": "blob",
+            "sha256": "07ce4ffae0fe6904d8cc8167c8bc6ba64de2f00cc7ecf0e881dcb062ef92535f",
+            "bytes": 1622
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/surgical-oncology/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "1cbf8e2d7a763386279d50225a3b72bb5019100f",
+            "kind": "blob",
+            "sha256": "efe031de1b6318551dacba0565b02276679cea6adc403f432b98be664cdf04c6",
+            "bytes": 1611
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/thoracic-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "9a78753ece61485e60695120c88f151a9d4e26ff",
+            "kind": "blob",
+            "sha256": "b84d615b215073fa676f6b750fee17b7293606a9a525f44db57881aeb202bedf",
+            "bytes": 1631
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/transplant-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "ff154bc5659df599e39b3e00260540cefe55f30c",
+            "kind": "blob",
+            "sha256": "a7ab65de7cec538621a424870432c2ad8549b24a9c6f54f245cfae4f3bb79598",
+            "bytes": 1654
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/trauma-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "9c4fdb698d727b92abc4e9a3e942c858bc6b4007",
+            "kind": "blob",
+            "sha256": "98430edb0d2d3300e62400c36f5240e7858c0c9501d60fc90196564d3a8bc73e",
+            "bytes": 1620
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/urology-and-urologic-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "00d591dd4ac02fe938dffcf6edf213a4d94b5949",
+            "kind": "blob",
+            "sha256": "0f846f0c5d23a97651ec36ba4917f4e81d663df3adde094b413d64f8a9b22bda",
+            "bytes": 1692
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/vascular-surgery/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0d1c358bd095fd26c297c1fe834e03459ecd7311",
+            "kind": "blob",
+            "sha256": "a3a5a4940c2d775d13222de2b88d70318a07072e9582a7ef10f141a24fd73fa4",
+            "bytes": 1629
+          }
+        },
+        {
+          "path": "departmentals/agents/january-designated/women-s-health-and-gynecological-medicine/AGENTS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "cdb650d2d6c46b511b5b1cb6cda51d91958412a0",
+            "kind": "blob",
+            "sha256": "dc2edcd42e0efb680dbdbc044b4f1d08efcd96c51bf7583e04878df507917aed",
+            "bytes": 1764
+          }
+        },
+        {
+          "path": "departmentals/agents/registry.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "15b5c2ce307abcad5dbb5ab603e56e897c74a808",
+            "kind": "blob",
+            "sha256": "5a3c06375d739ef0b7b34301357aa669ff16071cbd3e7afdde063cf252db5553",
+            "bytes": 31495
+          }
+        }
+      ]
+    },
+    {
+      "commit": "97ed526169fdcac51497901ffc3986576bfd00dc",
+      "tree": "a1aef35c36709935b70cf9076c5762eda76448df",
+      "parents": [
+        "92d071b92347b0900f1c727d99fc2e45323ea15b"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798699779,
+      "files": [
+        {
+          "path": "departmentals/agents/LAYOUT_READINESS.md",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "879c8020ea91d55586429ce71ffde207827fb6eb",
+            "kind": "blob",
+            "sha256": "fbdcb3ab58114cbab4dab09de6d2e5e9b829d8ce626ffef2e54da16aba51f014",
+            "bytes": 12685
+          }
+        },
+        {
+          "path": "departmentals/agents/README.md",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "4da2034cda0b0f72571cae5d2440c80c718fa744",
+            "kind": "blob",
+            "sha256": "cf6ba01a7ae688c1a1bee1d21b19502cb86aa0edf2893fd0f7e797bc81554a45",
+            "bytes": 11821
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "641b08d01035e1c71ec8959f75197da06892626a",
+            "kind": "blob",
+            "sha256": "926373f53d9c28b60e80559bf59bfb6d80f166b8db5997f4bfef4477056dedd9",
+            "bytes": 11885
+          }
+        }
+      ]
+    },
+    {
+      "commit": "70408a60265275582debb32f73fe6b6e8ed07f1f",
+      "tree": "a1e6b1f9d81614aa5c0fa22f1d42acab899df848",
+      "parents": [
+        "97ed526169fdcac51497901ffc3986576bfd00dc"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798706309,
+      "files": [
+        {
+          "path": "dist/briefs.js",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "396dff169c158fdad17b2c838e8c61fc3360f1a1",
+            "kind": "blob",
+            "sha256": "02b3b9f13d0dcd9fc23fe9a944869cd12414a922afc393d4b4410f0e8a53cd02",
+            "bytes": 70881
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "333e221f3d7485b12265ad838eb9e4bf05892ea1",
+            "kind": "blob",
+            "sha256": "ee26c5c54f38ce3aa92b394b3c8d07b038f13182a59ed4d5d2a832f966d02205",
+            "bytes": 71517
+          }
+        },
+        {
+          "path": "dist/briefs/2026-12-31.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "99a94d4f3ecb2a6c86868920660558b689d11fb0",
+            "kind": "blob",
+            "sha256": "e57fbfb18dd24a6a41d44779bcbbefdfa78c8ac87035592bece0115c30539ef9",
+            "bytes": 57184
+          }
+        }
+      ]
+    },
+    {
+      "commit": "7f34b0a02b900a96ef91df7be8aca45d1b3302e6",
+      "tree": "4e005be6c206be3afed413bcd1ee8d42c2c116a2",
+      "parents": [
+        "70408a60265275582debb32f73fe6b6e8ed07f1f"
+      ],
+      "author": "all-medicine-audio[bot]",
+      "committer": "all-medicine-audio[bot]",
+      "committed_unix": 1798706554,
+      "files": [
+        {
+          "path": "dist/audio/2026-12-31-6094fea70e0876a6.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "8a7464d6c5ba59f6a60b49a8d62503105ecb9516",
+            "kind": "blob",
+            "sha256": "35c0c7f5c9f95ed35eded3c75e7378e7ac185240aee177d78e7b4163af152d2c",
+            "bytes": 15304871
+          }
+        },
+        {
+          "path": "dist/audio/2026-12-31-fallback-1c762d013cf6386a.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "a7c3239cc5e3075c5755c5ed097ce46b5eb7bf2e",
+            "kind": "blob",
+            "sha256": "5f916ae50fa703b016af1dbefc521f52d18d5c7e66e571a5a3bd221bb71ad415",
+            "bytes": 4750227
+          }
+        },
+        {
+          "path": "dist/audio/backup-index.json",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "e39057d6f25747d9989e569af5433c2d1540eb22",
+            "kind": "blob",
+            "sha256": "acdc4f112cbe886aa72343136277eef40e36279f109144711e35e17bfdc9548a",
+            "bytes": 19143
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "a3a4c893446457a9bd299f8ff11a0176b802fb98",
+            "kind": "blob",
+            "sha256": "75f9efc34ed27c079c7896ab79d72834f0630c684a894d8dc53d27031dc77134",
+            "bytes": 19661
+          }
+        },
+        {
+          "path": "dist/audio/index.json",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "d8c8363d9fb752c45195dbc115fe463cc71110dc",
+            "kind": "blob",
+            "sha256": "7becf71ccfd77fb3aee74838d9f619282bece93ec81c9d31b371d5977430fb75",
+            "bytes": 50946
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "ad9381c51140c3c4b2bab0d695de322d4af78026",
+            "kind": "blob",
+            "sha256": "a188e629a0d0de360c18ebf3b451e0f0815f9560244ca4c1e4daad2ef47515a6",
+            "bytes": 51308
+          }
+        }
+      ]
+    },
+    {
+      "commit": "56b13dd2c41477b276e1194a1acdffd33ac4f871",
+      "tree": "910b69608ce6632eda97b07ce073406d6471cab6",
+      "parents": [
+        "7f34b0a02b900a96ef91df7be8aca45d1b3302e6"
+      ],
+      "author": "rafireadisten",
+      "committer": "rafireadisten",
+      "committed_unix": 1798714195,
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "22a12659033b4534f811c2cf4e896aaa59b9800c",
+            "kind": "blob",
+            "sha256": "6a5d51268738c887a34cd02d5e3d01fa8869a621d3e765aeb1518ea3818fcfa9",
+            "bytes": 12018
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "2bc7fb6ee6c53ac414893b956e03d86ca05b8a3a",
+            "kind": "blob",
+            "sha256": "e38bfa8b851ea2b60b8b1530820efde16ee507b7163a99ca7c19b2adb8679361",
+            "bytes": 12556
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-31-narration.txt",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0710d660009ddcf55d81627a4afda80f5ab30759",
+            "kind": "blob",
+            "sha256": "b3b508b0e483fcbd5cdf8bfacc90ee586a0c7f2185d3a40e66588f6971c487e5",
+            "bytes": 14486
+          }
+        },
+        {
+          "path": "dist/in-depth/2026-12-31.html",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "f696d20af5c8118485032adf795403ac5cb019a9",
+            "kind": "blob",
+            "sha256": "763964e36ef2c81940aa62f37cfa9c50b6a7aea17b396216cc1794e7c4ed8b2b",
+            "bytes": 22751
+          }
+        },
+        {
+          "path": "dist/in-depth/index.html",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "df8fca4e9c132263574f81eaa58d82e7a421c7c9",
+            "kind": "blob",
+            "sha256": "795f643f2950471f194ba9e09b4e39ad1d1834d808b28c8c0babf7bde9cf8261",
+            "bytes": 9688
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "effcff92ef1609bc4bccdbebf7f557525aecf763",
+            "kind": "blob",
+            "sha256": "b697802025cf888cbde985cf4f8fe2669c77955be24b2772313e719479564e3f",
+            "bytes": 9885
+          }
+        },
+        {
+          "path": "in-depth/editorial-audit/2026-12-31.json",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "0a21e9e88fae07d438e94bb8e53b05d4d0fe77a7",
+            "kind": "blob",
+            "sha256": "262aef028e22ddb94f9176ca81da699253f56ce2ad4c183a17718d5dfeaeeb46",
+            "bytes": 3481
+          }
+        }
+      ]
+    },
+    {
+      "commit": "24a9b03cc8374beb5468bdaaf5ce8fc69d048db2",
+      "tree": "122b33f87832ca15fd13926900fc8cda28116212",
+      "parents": [
+        "56b13dd2c41477b276e1194a1acdffd33ac4f871"
+      ],
+      "author": "all-medicine-audio[bot]",
+      "committer": "all-medicine-audio[bot]",
+      "committed_unix": 1798714701,
+      "files": [
+        {
+          "path": "dist/audio/in-depth-2026-12-31-e04ddf1ce0088f9d.mp3",
+          "status": "A",
+          "before": null,
+          "after": {
+            "mode": "100644",
+            "git_oid": "2e2bebb0d72cf1a6ec9c7afbc7441af1fb0fe3b6",
+            "kind": "blob",
+            "sha256": "e04ddf1ce0088f9db330e53fa4d1b4aa4d7bd2198881b74b567e0b7a43fb57e9",
+            "bytes": 10326572
+          }
+        },
+        {
+          "path": "dist/audio/in-depth-index.json",
+          "status": "M",
+          "before": {
+            "mode": "100644",
+            "git_oid": "9e958777f741a1e792fa6c9421406e9c0edb2d62",
+            "kind": "blob",
+            "sha256": "5a30b52e94ec560943f94308909335b895295d00fba39f73d9ecd5b64403c629",
+            "bytes": 13591
+          },
+          "after": {
+            "mode": "100644",
+            "git_oid": "7e74ba9f16860b35b8b2358988b5fe06e7b3aab3",
+            "kind": "blob",
+            "sha256": "8d87533ea832226b65b47614285da368d9b7f598e7abdc903cbed56c3ae01726",
+            "bytes": 14223
+          }
+        }
+      ]
     }
   ],
   "workflow_runs": [
@@ -63841,6 +67087,1298 @@
       "head_repository": "rafireadisten/all-med-research-summaries",
       "actor": "rafireadisten",
       "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52739736159,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "schedule",
+      "head_sha": "5a7160307e7a63d246933444be89667909e13221",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T11:23:20Z",
+      "run_started_at": "2026-12-30T11:23:20Z",
+      "updated_at": "2026-12-30T11:25:39Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52739736159",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52749235717,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "schedule",
+      "head_sha": "5a7160307e7a63d246933444be89667909e13221",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T12:23:38Z",
+      "run_started_at": "2026-12-30T12:23:38Z",
+      "updated_at": "2026-12-30T12:26:52Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52749235717",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52749752305,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "5a7160307e7a63d246933444be89667909e13221",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T12:26:54Z",
+      "run_started_at": "2026-12-30T12:26:54Z",
+      "updated_at": "2026-12-30T12:29:05Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52749752305",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52757496953,
+      "run_attempt": 1,
+      "name": "Specialty Kokoro narration",
+      "event": "schedule",
+      "head_sha": "5a7160307e7a63d246933444be89667909e13221",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T13:14:18Z",
+      "run_started_at": "2026-12-30T13:14:18Z",
+      "updated_at": "2026-12-30T13:15:05Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52757496953",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52790078405,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "schedule",
+      "head_sha": "5a7160307e7a63d246933444be89667909e13221",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T16:18:51Z",
+      "run_started_at": "2026-12-30T16:18:51Z",
+      "updated_at": "2026-12-30T16:22:10Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52790078405",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52790694961,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "5a7160307e7a63d246933444be89667909e13221",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T16:22:12Z",
+      "run_started_at": "2026-12-30T16:22:12Z",
+      "updated_at": "2026-12-30T16:24:56Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52790694961",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52799950230,
+      "run_attempt": 1,
+      "name": "Specialty Kokoro narration",
+      "event": "schedule",
+      "head_sha": "5a7160307e7a63d246933444be89667909e13221",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:13:30Z",
+      "run_started_at": "2026-12-30T17:13:30Z",
+      "updated_at": "2026-12-30T17:15:41Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52799950230",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52802804741,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "079f79c69a8fc9e4d5bde8bc8dccc03825fbb217",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:29:38Z",
+      "run_started_at": "2026-12-30T17:29:38Z",
+      "updated_at": "2026-12-30T17:33:25Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52802804741",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52802804764,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "079f79c69a8fc9e4d5bde8bc8dccc03825fbb217",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:29:38Z",
+      "run_started_at": "2026-12-30T17:29:38Z",
+      "updated_at": "2026-12-30T17:29:43Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52802804764",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52802804887,
+      "run_attempt": 1,
+      "name": "Prototype Web App - Dual Audio Engine",
+      "event": "push",
+      "head_sha": "079f79c69a8fc9e4d5bde8bc8dccc03825fbb217",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:29:38Z",
+      "run_started_at": "2026-12-30T17:29:38Z",
+      "updated_at": "2026-12-30T17:32:29Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52802804887",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52802819692,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "c1f64cc1df2804a4746c95151bf5fb1107558b2c",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:29:43Z",
+      "run_started_at": "2026-12-30T17:29:43Z",
+      "updated_at": "2026-12-30T17:29:50Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52802819692",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52802819944,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "c1f64cc1df2804a4746c95151bf5fb1107558b2c",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:29:43Z",
+      "run_started_at": "2026-12-30T17:29:43Z",
+      "updated_at": "2026-12-30T17:37:00Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52802819944",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52803965480,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "01a65cf1249b74234526e3d2962a3d0638ea434e",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:36:07Z",
+      "run_started_at": "2026-12-30T17:36:07Z",
+      "updated_at": "2026-12-30T17:36:13Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52803965480",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52803965531,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "01a65cf1249b74234526e3d2962a3d0638ea434e",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:36:07Z",
+      "run_started_at": "2026-12-30T17:36:07Z",
+      "updated_at": "2026-12-30T17:40:27Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52803965531",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52803965569,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "push",
+      "head_sha": "01a65cf1249b74234526e3d2962a3d0638ea434e",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:36:07Z",
+      "run_started_at": "2026-12-30T17:36:07Z",
+      "updated_at": "2026-12-30T17:39:39Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52803965569",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52803969371,
+      "run_attempt": 1,
+      "name": "Specialty Kokoro narration",
+      "event": "push",
+      "head_sha": "01a65cf1249b74234526e3d2962a3d0638ea434e",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:36:08Z",
+      "run_started_at": "2026-12-30T17:36:08Z",
+      "updated_at": "2026-12-30T17:42:50Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52803969371",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52804567748,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "99c151067daa17cac08cb5d68664e6eb8d79e2fa",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-30T17:39:34Z",
+      "run_started_at": "2026-12-30T17:39:34Z",
+      "updated_at": "2026-12-30T17:39:42Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52804567748",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52804567835,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "99c151067daa17cac08cb5d68664e6eb8d79e2fa",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:39:34Z",
+      "run_started_at": "2026-12-30T17:39:34Z",
+      "updated_at": "2026-12-30T17:39:40Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52804567835",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52804567928,
+      "run_attempt": 1,
+      "name": "Specialty Kokoro narration",
+      "event": "push",
+      "head_sha": "99c151067daa17cac08cb5d68664e6eb8d79e2fa",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:39:34Z",
+      "run_started_at": "2026-12-30T17:39:34Z",
+      "updated_at": "2026-12-30T17:49:45Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52804567928",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52804568024,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "push",
+      "head_sha": "99c151067daa17cac08cb5d68664e6eb8d79e2fa",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:39:34Z",
+      "run_started_at": "2026-12-30T17:39:34Z",
+      "updated_at": "2026-12-30T17:42:46Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52804568024",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52804585281,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "99c151067daa17cac08cb5d68664e6eb8d79e2fa",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:39:41Z",
+      "run_started_at": "2026-12-30T17:39:41Z",
+      "updated_at": "2026-12-30T17:43:25Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52804585281",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52805138505,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "5b56b57719c481245d80650686c545cc37848ff9",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-30T17:42:47Z",
+      "run_started_at": "2026-12-30T17:42:47Z",
+      "updated_at": "2026-12-30T17:42:53Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52805138505",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52805151028,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "repository_dispatch",
+      "head_sha": "5b56b57719c481245d80650686c545cc37848ff9",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:42:52Z",
+      "run_started_at": "2026-12-30T17:42:52Z",
+      "updated_at": "2026-12-30T17:46:44Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52805151028",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "github-actions[bot]",
+      "triggering_actor": "github-actions[bot]"
+    },
+    {
+      "id": 52805249625,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "push",
+      "head_sha": "602b124e668d013129ba165e6a781b84fd081d53",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:43:25Z",
+      "run_started_at": "2026-12-30T17:43:25Z",
+      "updated_at": "2026-12-30T17:46:26Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52805249625",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52805249695,
+      "run_attempt": 1,
+      "name": "Specialty Kokoro narration",
+      "event": "push",
+      "head_sha": "602b124e668d013129ba165e6a781b84fd081d53",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-30T17:43:25Z",
+      "run_started_at": "2026-12-30T17:43:25Z",
+      "updated_at": "2026-12-30T17:46:56Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52805249695",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52805249738,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "602b124e668d013129ba165e6a781b84fd081d53",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-30T17:43:25Z",
+      "run_started_at": "2026-12-30T17:43:25Z",
+      "updated_at": "2026-12-30T17:46:29Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52805249738",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52805249744,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "602b124e668d013129ba165e6a781b84fd081d53",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:43:25Z",
+      "run_started_at": "2026-12-30T17:43:25Z",
+      "updated_at": "2026-12-30T17:43:30Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52805249744",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52805799553,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "602b124e668d013129ba165e6a781b84fd081d53",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:46:28Z",
+      "run_started_at": "2026-12-30T17:46:28Z",
+      "updated_at": "2026-12-30T17:50:18Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52805799553",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52805876953,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "34851619f4308a0371dc99463de3429e094f8272",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:46:55Z",
+      "run_started_at": "2026-12-30T17:46:55Z",
+      "updated_at": "2026-12-30T17:47:02Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52805876953",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52805876957,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "push",
+      "head_sha": "34851619f4308a0371dc99463de3429e094f8272",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:46:55Z",
+      "run_started_at": "2026-12-30T17:46:55Z",
+      "updated_at": "2026-12-30T17:50:24Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52805876957",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52805876959,
+      "run_attempt": 1,
+      "name": "Specialty Kokoro narration",
+      "event": "push",
+      "head_sha": "34851619f4308a0371dc99463de3429e094f8272",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:46:55Z",
+      "run_started_at": "2026-12-30T17:46:55Z",
+      "updated_at": "2026-12-30T18:01:18Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52805876959",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52805877067,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "34851619f4308a0371dc99463de3429e094f8272",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-30T17:46:55Z",
+      "run_started_at": "2026-12-30T17:46:55Z",
+      "updated_at": "2026-12-30T17:49:47Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52805877067",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52806376465,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "repository_dispatch",
+      "head_sha": "9380f7efd7abb9bf441b705f0b6c0ac4deaba202",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:49:46Z",
+      "run_started_at": "2026-12-30T17:49:46Z",
+      "updated_at": "2026-12-30T17:53:35Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52806376465",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "github-actions[bot]",
+      "triggering_actor": "github-actions[bot]"
+    },
+    {
+      "id": 52806500082,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "9380f7efd7abb9bf441b705f0b6c0ac4deaba202",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T17:50:27Z",
+      "run_started_at": "2026-12-30T17:50:27Z",
+      "updated_at": "2026-12-30T17:55:58Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52806500082",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52808397008,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "repository_dispatch",
+      "head_sha": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T18:01:17Z",
+      "run_started_at": "2026-12-30T18:01:17Z",
+      "updated_at": "2026-12-30T18:04:33Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52808397008",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "github-actions[bot]",
+      "triggering_actor": "github-actions[bot]"
+    },
+    {
+      "id": 52832103372,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "schedule",
+      "head_sha": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T20:18:42Z",
+      "run_started_at": "2026-12-30T20:18:42Z",
+      "updated_at": "2026-12-30T20:21:32Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52832103372",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52832593050,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T20:21:34Z",
+      "run_started_at": "2026-12-30T20:21:34Z",
+      "updated_at": "2026-12-30T20:24:13Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52832593050",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52837331830,
+      "run_attempt": 1,
+      "name": "Specialty Kokoro narration",
+      "event": "push",
+      "head_sha": "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T20:50:07Z",
+      "run_started_at": "2026-12-30T20:50:07Z",
+      "updated_at": "2026-12-30T20:53:05Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52837331830",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52837331863,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T20:50:07Z",
+      "run_started_at": "2026-12-30T20:50:07Z",
+      "updated_at": "2026-12-30T20:55:21Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52837331863",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52837331945,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "push",
+      "head_sha": "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T20:50:07Z",
+      "run_started_at": "2026-12-30T20:50:07Z",
+      "updated_at": "2026-12-30T20:53:47Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52837331945",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52837332110,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T20:50:07Z",
+      "run_started_at": "2026-12-30T20:50:07Z",
+      "updated_at": "2026-12-30T20:50:14Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52837332110",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52837931786,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T20:53:50Z",
+      "run_started_at": "2026-12-30T20:53:50Z",
+      "updated_at": "2026-12-30T20:58:13Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52837931786",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52841126872,
+      "run_attempt": 1,
+      "name": "Specialty Kokoro narration",
+      "event": "schedule",
+      "head_sha": "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T21:13:18Z",
+      "run_started_at": "2026-12-30T21:13:18Z",
+      "updated_at": "2026-12-30T21:15:34Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52841126872",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52843913898,
+      "run_attempt": 1,
+      "name": "In-Depth Kokoro narration",
+      "event": "push",
+      "head_sha": "741297c54f3cff340cef089641851b6643c05c09",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T21:30:20Z",
+      "run_started_at": "2026-12-30T21:30:20Z",
+      "updated_at": "2026-12-30T21:38:53Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52843913898",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52843913967,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "741297c54f3cff340cef089641851b6643c05c09",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T21:30:20Z",
+      "run_started_at": "2026-12-30T21:30:20Z",
+      "updated_at": "2026-12-30T21:30:26Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52843913967",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52843914082,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "741297c54f3cff340cef089641851b6643c05c09",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T21:30:21Z",
+      "run_started_at": "2026-12-30T21:30:21Z",
+      "updated_at": "2026-12-30T21:33:56Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52843914082",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52845301511,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "repository_dispatch",
+      "head_sha": "718e811e16bdf9c8ecff7185a5fca3a7c623d50e",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-30T21:38:52Z",
+      "run_started_at": "2026-12-30T21:38:52Z",
+      "updated_at": "2026-12-30T21:42:22Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52845301511",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "github-actions[bot]",
+      "triggering_actor": "github-actions[bot]"
+    },
+    {
+      "id": 52871510644,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "schedule",
+      "head_sha": "718e811e16bdf9c8ecff7185a5fca3a7c623d50e",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T00:34:33Z",
+      "run_started_at": "2026-12-31T00:34:33Z",
+      "updated_at": "2026-12-31T00:38:14Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52871510644",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52872036740,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "718e811e16bdf9c8ecff7185a5fca3a7c623d50e",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T00:38:16Z",
+      "run_started_at": "2026-12-31T00:38:16Z",
+      "updated_at": "2026-12-31T00:41:05Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52872036740",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52895468146,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "d2ae55eb76f247dae6abcba58bd4998260547e08",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T03:39:41Z",
+      "run_started_at": "2026-12-31T03:39:41Z",
+      "updated_at": "2026-12-31T03:39:47Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52895468146",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52895468150,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "push",
+      "head_sha": "d2ae55eb76f247dae6abcba58bd4998260547e08",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T03:39:41Z",
+      "run_started_at": "2026-12-31T03:39:41Z",
+      "updated_at": "2026-12-31T03:43:43Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52895468150",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52895468179,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "d2ae55eb76f247dae6abcba58bd4998260547e08",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T03:39:41Z",
+      "run_started_at": "2026-12-31T03:39:41Z",
+      "updated_at": "2026-12-31T03:42:58Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52895468179",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52895468204,
+      "run_attempt": 1,
+      "name": "Specialty Kokoro narration",
+      "event": "push",
+      "head_sha": "d2ae55eb76f247dae6abcba58bd4998260547e08",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T03:39:41Z",
+      "run_started_at": "2026-12-31T03:39:41Z",
+      "updated_at": "2026-12-31T03:55:34Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52895468204",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52895957469,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "d2ae55eb76f247dae6abcba58bd4998260547e08",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T03:43:45Z",
+      "run_started_at": "2026-12-31T03:43:45Z",
+      "updated_at": "2026-12-31T03:46:19Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52895957469",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52897379555,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "repository_dispatch",
+      "head_sha": "6c588387bd41c86ca9e23d3e4655e38b954e639b",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T03:55:33Z",
+      "run_started_at": "2026-12-31T03:55:33Z",
+      "updated_at": "2026-12-31T03:59:16Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52897379555",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "github-actions[bot]",
+      "triggering_actor": "github-actions[bot]"
+    },
+    {
+      "id": 52900598988,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "schedule",
+      "head_sha": "6c588387bd41c86ca9e23d3e4655e38b954e639b",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T04:21:15Z",
+      "run_started_at": "2026-12-31T04:21:15Z",
+      "updated_at": "2026-12-31T04:24:27Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52900598988",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52901003084,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "6c588387bd41c86ca9e23d3e4655e38b954e639b",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T04:24:29Z",
+      "run_started_at": "2026-12-31T04:24:29Z",
+      "updated_at": "2026-12-31T04:27:11Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52901003084",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52907129326,
+      "run_attempt": 1,
+      "name": "Specialty Kokoro narration",
+      "event": "schedule",
+      "head_sha": "6c588387bd41c86ca9e23d3e4655e38b954e639b",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T05:15:07Z",
+      "run_started_at": "2026-12-31T05:15:07Z",
+      "updated_at": "2026-12-31T05:17:26Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52907129326",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52917524358,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "11ae8307242133848a7141a940edcdf76f0d99af",
+      "head_branch": "ortho-departmentals-dec31",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T06:40:28Z",
+      "run_started_at": "2026-12-31T06:40:28Z",
+      "updated_at": "2026-12-31T06:40:34Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52917524358",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52917541153,
+      "run_attempt": 1,
+      "name": "Quality Assurance Audit",
+      "event": "pull_request",
+      "head_sha": "11ae8307242133848a7141a940edcdf76f0d99af",
+      "head_branch": "ortho-departmentals-dec31",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T06:40:36Z",
+      "run_started_at": "2026-12-31T06:40:36Z",
+      "updated_at": "2026-12-31T06:43:11Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52917541153",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52918324181,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "92d071b92347b0900f1c727d99fc2e45323ea15b",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T06:46:49Z",
+      "run_started_at": "2026-12-31T06:46:49Z",
+      "updated_at": "2026-12-31T06:46:56Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52918324181",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52918324203,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "92d071b92347b0900f1c727d99fc2e45323ea15b",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T06:46:49Z",
+      "run_started_at": "2026-12-31T06:46:49Z",
+      "updated_at": "2026-12-31T06:50:26Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52918324203",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52918684870,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "97ed526169fdcac51497901ffc3986576bfd00dc",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T06:49:46Z",
+      "run_started_at": "2026-12-31T06:49:46Z",
+      "updated_at": "2026-12-31T06:49:52Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52918684870",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52918684925,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "97ed526169fdcac51497901ffc3986576bfd00dc",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T06:49:46Z",
+      "run_started_at": "2026-12-31T06:49:46Z",
+      "updated_at": "2026-12-31T06:54:03Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52918684925",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52930655798,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "schedule",
+      "head_sha": "97ed526169fdcac51497901ffc3986576bfd00dc",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T08:22:19Z",
+      "run_started_at": "2026-12-31T08:22:19Z",
+      "updated_at": "2026-12-31T08:25:31Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52930655798",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52931102272,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "97ed526169fdcac51497901ffc3986576bfd00dc",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T08:25:33Z",
+      "run_started_at": "2026-12-31T08:25:33Z",
+      "updated_at": "2026-12-31T08:28:06Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52931102272",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52932895312,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "70408a60265275582debb32f73fe6b6e8ed07f1f",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T08:38:41Z",
+      "run_started_at": "2026-12-31T08:38:41Z",
+      "updated_at": "2026-12-31T08:42:47Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52932895312",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52932895355,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "70408a60265275582debb32f73fe6b6e8ed07f1f",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T08:38:41Z",
+      "run_started_at": "2026-12-31T08:38:41Z",
+      "updated_at": "2026-12-31T08:38:46Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52932895355",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52932895417,
+      "run_attempt": 1,
+      "name": "All Medicine audio",
+      "event": "push",
+      "head_sha": "70408a60265275582debb32f73fe6b6e8ed07f1f",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T08:38:41Z",
+      "run_started_at": "2026-12-31T08:38:41Z",
+      "updated_at": "2026-12-31T08:42:39Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52932895417",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52932895461,
+      "run_attempt": 1,
+      "name": "Specialty Kokoro narration",
+      "event": "push",
+      "head_sha": "70408a60265275582debb32f73fe6b6e8ed07f1f",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T08:38:41Z",
+      "run_started_at": "2026-12-31T08:38:41Z",
+      "updated_at": "2026-12-31T08:40:44Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52932895461",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52933433113,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "workflow_run",
+      "head_sha": "7f34b0a02b900a96ef91df7be8aca45d1b3302e6",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T08:42:41Z",
+      "run_started_at": "2026-12-31T08:42:41Z",
+      "updated_at": "2026-12-31T08:46:18Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52933433113",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52951109486,
+      "run_attempt": 1,
+      "name": "QA Branch Push Signal",
+      "event": "push",
+      "head_sha": "56b13dd2c41477b276e1194a1acdffd33ac4f871",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T10:50:03Z",
+      "run_started_at": "2026-12-31T10:50:03Z",
+      "updated_at": "2026-12-31T10:50:09Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52951109486",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52951109521,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "push",
+      "head_sha": "56b13dd2c41477b276e1194a1acdffd33ac4f871",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T10:50:03Z",
+      "run_started_at": "2026-12-31T10:50:03Z",
+      "updated_at": "2026-12-31T10:53:47Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52951109521",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52951109737,
+      "run_attempt": 1,
+      "name": "In-Depth Kokoro narration",
+      "event": "push",
+      "head_sha": "56b13dd2c41477b276e1194a1acdffd33ac4f871",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T10:50:03Z",
+      "run_started_at": "2026-12-31T10:50:03Z",
+      "updated_at": "2026-12-31T10:58:27Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52951109737",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
+    },
+    {
+      "id": 52952236990,
+      "run_attempt": 1,
+      "name": "Deploy static content to Pages",
+      "event": "repository_dispatch",
+      "head_sha": "24a9b03cc8374beb5468bdaaf5ce8fc69d048db2",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T10:58:27Z",
+      "run_started_at": "2026-12-31T10:58:27Z",
+      "updated_at": "2026-12-31T11:02:17Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52952236990",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "github-actions[bot]",
+      "triggering_actor": "github-actions[bot]"
+    },
+    {
+      "id": 52954375289,
+      "run_attempt": 1,
+      "name": "In-Depth Kokoro narration",
+      "event": "schedule",
+      "head_sha": "24a9b03cc8374beb5468bdaaf5ce8fc69d048db2",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T11:13:30Z",
+      "run_started_at": "2026-12-31T11:13:30Z",
+      "updated_at": "2026-12-31T11:16:10Z",
+      "html_url": "https://github.com/rafireadisten/all-med-research-summaries/actions/runs/52954375289",
+      "head_repository": "rafireadisten/all-med-research-summaries",
+      "actor": "rafireadisten",
+      "triggering_actor": "rafireadisten"
     }
   ],
   "reachable_commits": [
@@ -64376,7 +68914,27 @@
     "d43c8bb207935abdf28a3495d03d2da8076226e9",
     "247ba1ad3680995fba79873c23b6e780f56db02b",
     "51e0f2edb9cc09d743fa0b6c3de92685ac479f6c",
-    "5a7160307e7a63d246933444be89667909e13221"
+    "5a7160307e7a63d246933444be89667909e13221",
+    "079f79c69a8fc9e4d5bde8bc8dccc03825fbb217",
+    "c1f64cc1df2804a4746c95151bf5fb1107558b2c",
+    "01a65cf1249b74234526e3d2962a3d0638ea434e",
+    "99c151067daa17cac08cb5d68664e6eb8d79e2fa",
+    "5b56b57719c481245d80650686c545cc37848ff9",
+    "602b124e668d013129ba165e6a781b84fd081d53",
+    "34851619f4308a0371dc99463de3429e094f8272",
+    "9380f7efd7abb9bf441b705f0b6c0ac4deaba202",
+    "4b94ebc09fbd541e7a485b080d55c3faddc196ce",
+    "8c6f33b01b9d00c2a66adf35ee97e47ea7c1c056",
+    "741297c54f3cff340cef089641851b6643c05c09",
+    "718e811e16bdf9c8ecff7185a5fca3a7c623d50e",
+    "d2ae55eb76f247dae6abcba58bd4998260547e08",
+    "6c588387bd41c86ca9e23d3e4655e38b954e639b",
+    "92d071b92347b0900f1c727d99fc2e45323ea15b",
+    "97ed526169fdcac51497901ffc3986576bfd00dc",
+    "70408a60265275582debb32f73fe6b6e8ed07f1f",
+    "7f34b0a02b900a96ef91df7be8aca45d1b3302e6",
+    "56b13dd2c41477b276e1194a1acdffd33ac4f871",
+    "24a9b03cc8374beb5468bdaaf5ce8fc69d048db2"
   ],
   "branch_heads": {
     "am-dev/minimal-console-v01": "790a592c709f13cce43f44280297e7981cf605e7",
@@ -64410,8 +68968,9 @@
     "improve-independent-volume-controls-20261218": "69e1c851c2783839310ea5b7c45c117ff5362181",
     "ios-lock-screen-track-controls": "dcecf8640398289164c8d5d92e00e99b894f7169",
     "ios-webkit-starter": "cc91cf2ba11bab50a402337ed569a69ee15796c6",
-    "main": "5a7160307e7a63d246933444be89667909e13221",
+    "main": "24a9b03cc8374beb5468bdaaf5ce8fc69d048db2",
     "native-voice-engine": "b431ae0643f2aeaa3179e0730e64c223c09bc8c1",
+    "ortho-departmentals-dec31": "11ae8307242133848a7141a940edcdf76f0d99af",
     "qa/commit-and-workflow-ledger": "e40da3099aa47be8e7cda3850278f599f30271c4",
     "theme-responsive-title-qa": "e5e9463cd98252f4abbfcf4900362738b94bf14b",
     "today-weekly-departmentals": "4507e6a0497b52475a9886ea8fcea822a0caf652",
