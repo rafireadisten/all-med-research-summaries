@@ -1,4 +1,4 @@
-"""Manually mirror approved, checksum-bound Pages narrations into private R2."""
+"""Mirror approved, checksum-bound Pages narrations into R2."""
 import hashlib
 import json
 import os
@@ -14,11 +14,14 @@ def digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def inventory(root):
+def inventory(root, kokoro_only=False):
     files = {}
     skipped = 0
     for name in ("index.json", "backup-index.json"):
         for row in json.loads((root / "audio" / name).read_text()).values():
+            if kokoro_only and row.get("provider") != "Kokoro":
+                skipped += 1
+                continue
             sha = row.get("audio_sha256")
             if row.get("publication_status") != "approved" or not sha:
                 skipped += 1
@@ -37,11 +40,14 @@ def inventory(root):
     return files
 
 
-def mirror(client, root, files):
+def mirror(client, root, files, incremental=False):
     for key, sha in sorted(files.items()):
         args = dict(Bucket=BUCKET, Key=key)
         try:
-            client.head_object(**args)
+            meta = client.head_object(**args)
+            if incremental and meta.get("ContentLength") == (root / key).stat().st_size:
+                print("Already present", key)
+                continue
         except client.exceptions.ClientError as exc:
             if exc.response["ResponseMetadata"]["HTTPStatusCode"] != 404:
                 raise
@@ -57,7 +63,8 @@ def mirror(client, root, files):
 
 if __name__ == "__main__":
     root = Path("pages-ready")
-    files = inventory(root)
+    automatic = os.environ.get("KOKORO_ONLY") == "true"
+    files = inventory(root, automatic)
     if os.environ.get("COPY_AUDIO") == "true":
         import boto3
         account = os.environ["R2_ACCOUNT_ID"]
@@ -66,4 +73,5 @@ if __name__ == "__main__":
         ):
             raise ValueError("Configure R2 credentials first")
         mirror(boto3.client("s3", region_name="auto",
-                            endpoint_url=f"https://{account}.r2.cloudflarestorage.com"), root, files)
+                            endpoint_url=f"https://{account}.r2.cloudflarestorage.com"), root, files,
+               automatic and os.environ.get("INCREMENTAL") == "true")
