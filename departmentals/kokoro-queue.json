@@ -1,10 +1,4 @@
 {
-  "queue": {
-    "departmental-2026-12-31-interventional-thoracic": {
-      "source": "942cd238477d3e861dd295f334078e929b6b987ebd6128fb270cd01e57a8fdd1",
-      "script": "8361a6221436dfd87ef1a1e804387f9fb63667cc66aae5738cbbbb0a836f6ce4",
-      "admitted": "2026-12-31",
-      "tries": 0
-    }
-  }
+  "queue": {},
+  "refresh": true
 }

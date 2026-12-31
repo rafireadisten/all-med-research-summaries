@@ -638,5 +638,25 @@
       "review_date": "2026-12-31",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2026-12-31-interventional-thoracic": {
+    "file": "audio/departmental-2026-12-31-interventional-thoracic-kokoro-2d73435d165cdd5f.mp3",
+    "date": "2026-12-31",
+    "type": "Departmental weekly",
+    "title": "Interventional Pulmonary and Thoracic Surgery • 2026-12-31",
+    "department": "Interventional Pulmonary and Thoracic Surgery",
+    "department_id": "pulmonary",
+    "source_sha256": "942cd238477d3e861dd295f334078e929b6b987ebd6128fb270cd01e57a8fdd1",
+    "script_sha256": "8361a6221436dfd87ef1a1e804387f9fb63667cc66aae5738cbbbb0a836f6ce4",
+    "audio_sha256": "2d73435d165cdd5f91a69078494cc244eff15bdac5a647a2b2e010fc9918543c",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 793.1,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-31",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    }
   }
 }
