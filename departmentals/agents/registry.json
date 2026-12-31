@@ -1,0 +1,818 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-31",
+  "authority": "EDITORIAL_POLICY.md",
+  "calendar_change": false,
+  "activation_authority": "Current canonical calendar + explicit owner-approved activation; designation alone is not authorization.",
+  "shared": "departmentals/agents/AGENTS.md",
+  "cmo": "departmentals/agents/cmo/AGENTS.md",
+  "counts": {
+    "current": 27,
+    "january_designated": 68
+  },
+  "roles": [
+    {
+      "role_id": "CHAIR-general-medicine",
+      "track_id": "general-medicine",
+      "label": "General Medicine — Family Medicine, outpatient Internal Medicine and Pediatrics",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/general-medicine/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-hematology",
+      "track_id": "hematology",
+      "label": "Hematology",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/hematology/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-oncology",
+      "track_id": "oncology",
+      "label": "Oncology",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/oncology/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-hospital-medicine",
+      "track_id": "hospital-medicine",
+      "label": "Hospital Medicine, inpatient Internal Medicine, Critical Care and Emergency Medicine",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/hospital-medicine/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-gynecology",
+      "track_id": "gynecology",
+      "label": "Gynecology",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/gynecology/AGENTS.md",
+      "onlyDates": null,
+      "from": "2026-12-28"
+    },
+    {
+      "role_id": "CHAIR-breast-medicine-surgery",
+      "track_id": "breast-medicine-surgery",
+      "label": "Breast Medicine and Surgery",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/breast-medicine-surgery/AGENTS.md",
+      "onlyDates": null,
+      "from": "2026-12-28"
+    },
+    {
+      "role_id": "CHAIR-cardiovascular",
+      "track_id": "cardiovascular",
+      "label": "Cardiology, Electrophysiology and Cardiovascular Surgery",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/cardiovascular/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-cerebrovascular",
+      "track_id": "cerebrovascular",
+      "label": "Stroke, Vascular Neurology and Cerebrovascular Surgery",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/cerebrovascular/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-outpatient-neurology",
+      "track_id": "outpatient-neurology",
+      "label": "Office Neurology, Movement Disorders, Parkinson’s Disease, Cognitive Disorders, Headache and Neuropathy",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/outpatient-neurology/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-general-gi",
+      "track_id": "general-gi",
+      "label": "General Gastroenterology and GI Surgery",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/general-gi/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-hepatopancreatobiliary",
+      "track_id": "hepatopancreatobiliary",
+      "label": "Hepato-Pancreato-Biliary Medicine and Surgery",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/hepatopancreatobiliary/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-colorectal-surgery",
+      "track_id": "colorectal-surgery",
+      "label": "Colorectal Surgery",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/colorectal-surgery/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-pulmonary-sleep",
+      "track_id": "pulmonary-sleep",
+      "label": "General Pulmonary and Sleep Medicine",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/pulmonary-sleep/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-interventional-thoracic",
+      "track_id": "interventional-thoracic",
+      "label": "Interventional Pulmonary and Thoracic Surgery",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/interventional-thoracic/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-vascular-surgery",
+      "track_id": "vascular-surgery",
+      "label": "Vascular Surgery",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/vascular-surgery/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-general-trauma-surgery",
+      "track_id": "general-trauma-surgery",
+      "label": "General Surgery, Trauma and Surgical Critical Care",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/general-trauma-surgery/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-podiatry",
+      "track_id": "podiatry",
+      "label": "Podiatric Medicine and Surgery",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/podiatry/AGENTS.md",
+      "onlyDates": null,
+      "from": "2027-01-08"
+    },
+    {
+      "role_id": "CHAIR-nephrology",
+      "track_id": "nephrology",
+      "label": "Nephrology",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/nephrology/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-urology",
+      "track_id": "urology",
+      "label": "Urology",
+      "status": "canonical-existing",
+      "path": "departmentals/agents/current/urology/AGENTS.md",
+      "onlyDates": null,
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-outpatient-pediatrics",
+      "track_id": "outpatient-pediatrics",
+      "label": "General Outpatient Pediatrics",
+      "status": "exact-date-only",
+      "path": "departmentals/agents/current/outpatient-pediatrics/AGENTS.md",
+      "onlyDates": [
+        "2026-12-27"
+      ],
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-pediatric-hospital-medicine",
+      "track_id": "pediatric-hospital-medicine",
+      "label": "Pediatric Hospital Medicine",
+      "status": "exact-date-only",
+      "path": "departmentals/agents/current/pediatric-hospital-medicine/AGENTS.md",
+      "onlyDates": [
+        "2026-12-28"
+      ],
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-pediatric-emergency-medicine",
+      "track_id": "pediatric-emergency-medicine",
+      "label": "Pediatric Emergency Medicine",
+      "status": "exact-date-only",
+      "path": "departmentals/agents/current/pediatric-emergency-medicine/AGENTS.md",
+      "onlyDates": [
+        "2026-12-28"
+      ],
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-pediatric-intensive-care",
+      "track_id": "pediatric-intensive-care",
+      "label": "Pediatric Intensive Care",
+      "status": "exact-date-only",
+      "path": "departmentals/agents/current/pediatric-intensive-care/AGENTS.md",
+      "onlyDates": [
+        "2026-12-28"
+      ],
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-general-restorative-dentistry",
+      "track_id": "general-restorative-dentistry",
+      "label": "General and Restorative Dentistry",
+      "status": "exact-date-only",
+      "path": "departmentals/agents/current/general-restorative-dentistry/AGENTS.md",
+      "onlyDates": [
+        "2026-12-30"
+      ],
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-endodontics",
+      "track_id": "endodontics",
+      "label": "Endodontics",
+      "status": "exact-date-only",
+      "path": "departmentals/agents/current/endodontics/AGENTS.md",
+      "onlyDates": [
+        "2026-12-30"
+      ],
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-periodontics",
+      "track_id": "periodontics",
+      "label": "Periodontics",
+      "status": "exact-date-only",
+      "path": "departmentals/agents/current/periodontics/AGENTS.md",
+      "onlyDates": [
+        "2026-12-30"
+      ],
+      "from": null
+    },
+    {
+      "role_id": "CHAIR-oral-maxillofacial-surgery",
+      "track_id": "oral-maxillofacial-surgery",
+      "label": "Oral and Maxillofacial Surgery",
+      "status": "exact-date-only",
+      "path": "departmentals/agents/current/oral-maxillofacial-surgery/AGENTS.md",
+      "onlyDates": [
+        "2026-12-30"
+      ],
+      "from": null
+    },
+    {
+      "role_id": "DESIGNATED-hospital-medicine",
+      "track_id": null,
+      "label": "Hospital Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Monday inpatient and Friday recovery/transitional recaps",
+      "path": "departmentals/agents/january-designated/hospital-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-emergency-medicine",
+      "track_id": null,
+      "label": "Emergency Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Monday",
+      "path": "departmentals/agents/january-designated/emergency-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-critical-care",
+      "track_id": null,
+      "label": "Critical Care",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Monday",
+      "path": "departmentals/agents/january-designated/critical-care/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-general-surgery",
+      "track_id": null,
+      "label": "General Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Monday",
+      "path": "departmentals/agents/january-designated/general-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-trauma-surgery",
+      "track_id": null,
+      "label": "Trauma Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Monday",
+      "path": "departmentals/agents/january-designated/trauma-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-surgical-critical-care",
+      "track_id": null,
+      "label": "Surgical Critical Care",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Monday",
+      "path": "departmentals/agents/january-designated/surgical-critical-care/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-surgical-oncology",
+      "track_id": null,
+      "label": "Surgical Oncology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Monday and Sunday",
+      "path": "departmentals/agents/january-designated/surgical-oncology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-cardiovascular-medicine",
+      "track_id": null,
+      "label": "Cardiovascular Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Tuesday",
+      "path": "departmentals/agents/january-designated/cardiovascular-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-cardiovascular-surgery",
+      "track_id": null,
+      "label": "Cardiovascular Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Tuesday",
+      "path": "departmentals/agents/january-designated/cardiovascular-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-interventional-cardiology",
+      "track_id": null,
+      "label": "Interventional Cardiology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Tuesday",
+      "path": "departmentals/agents/january-designated/interventional-cardiology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-vascular-surgery",
+      "track_id": null,
+      "label": "Vascular Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Tuesday",
+      "path": "departmentals/agents/january-designated/vascular-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-endocrinology-and-metabolism",
+      "track_id": null,
+      "label": "Endocrinology and Metabolism",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Tuesday",
+      "path": "departmentals/agents/january-designated/endocrinology-and-metabolism/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-pulmonary-medicine",
+      "track_id": null,
+      "label": "Pulmonary Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Wednesday",
+      "path": "departmentals/agents/january-designated/pulmonary-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-thoracic-surgery",
+      "track_id": null,
+      "label": "Thoracic Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Wednesday",
+      "path": "departmentals/agents/january-designated/thoracic-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-interventional-pulmonology",
+      "track_id": null,
+      "label": "Interventional Pulmonology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Wednesday",
+      "path": "departmentals/agents/january-designated/interventional-pulmonology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-primary-care",
+      "track_id": null,
+      "label": "Primary Care",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Thursday and Sunday recaps; preventive medicine embedded on first Sunday",
+      "path": "departmentals/agents/january-designated/primary-care/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-outpatient-neurology",
+      "track_id": null,
+      "label": "Outpatient Neurology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Thursday",
+      "path": "departmentals/agents/january-designated/outpatient-neurology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-neurovascular-medicine",
+      "track_id": null,
+      "label": "Neurovascular Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Thursday",
+      "path": "departmentals/agents/january-designated/neurovascular-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-cerebrovascular-surgery",
+      "track_id": null,
+      "label": "Cerebrovascular Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Thursday",
+      "path": "departmentals/agents/january-designated/cerebrovascular-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-cranial-neuroendovascular-surgery",
+      "track_id": null,
+      "label": "Cranial Neuroendovascular Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Thursday",
+      "path": "departmentals/agents/january-designated/cranial-neuroendovascular-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-spinal-neurosurgery-and-orthopedic-spine-surgery",
+      "track_id": null,
+      "label": "Spinal Neurosurgery and Orthopedic Spine Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Thursday combined review including spinal endovascular",
+      "path": "departmentals/agents/january-designated/spinal-neurosurgery-and-orthopedic-spine-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-pm-and-r-rehabilitation-physical-and-occupational-therapy",
+      "track_id": null,
+      "label": "PM&R / Rehabilitation / Physical and Occupational Therapy",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Friday combined review",
+      "path": "departmentals/agents/january-designated/pm-and-r-rehabilitation-physical-and-occupational-therapy/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-orthopedic-trauma",
+      "track_id": null,
+      "label": "Orthopedic Trauma",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Friday",
+      "path": "departmentals/agents/january-designated/orthopedic-trauma/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-podiatric-medicine-and-surgery",
+      "track_id": null,
+      "label": "Podiatric Medicine and Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Friday",
+      "path": "departmentals/agents/january-designated/podiatric-medicine-and-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-hematology-and-complex-vte",
+      "track_id": null,
+      "label": "Hematology and Complex VTE",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Saturday",
+      "path": "departmentals/agents/january-designated/hematology-and-complex-vte/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-nephrology",
+      "track_id": null,
+      "label": "Nephrology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Saturday except fourth",
+      "path": "departmentals/agents/january-designated/nephrology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-general-outpatient-pediatrics",
+      "track_id": null,
+      "label": "General Outpatient Pediatrics",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Sunday",
+      "path": "departmentals/agents/january-designated/general-outpatient-pediatrics/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-medical-oncology",
+      "track_id": null,
+      "label": "Medical Oncology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Sunday; radiation oncology and hospice/palliative embedded per calendar",
+      "path": "departmentals/agents/january-designated/medical-oncology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-breast-oncology",
+      "track_id": null,
+      "label": "Breast Oncology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Sunday",
+      "path": "departmentals/agents/january-designated/breast-oncology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-gynecologic-oncology",
+      "track_id": null,
+      "label": "Gynecologic Oncology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Sunday",
+      "path": "departmentals/agents/january-designated/gynecologic-oncology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-infectious-disease",
+      "track_id": null,
+      "label": "Infectious Disease",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First and third Monday",
+      "path": "departmentals/agents/january-designated/infectious-disease/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-anesthesiology",
+      "track_id": null,
+      "label": "Anesthesiology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First Monday",
+      "path": "departmentals/agents/january-designated/anesthesiology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-perioperative-medicine",
+      "track_id": null,
+      "label": "Perioperative Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Third Monday",
+      "path": "departmentals/agents/january-designated/perioperative-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-transplant-surgery",
+      "track_id": null,
+      "label": "Transplant Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Second and fourth Monday",
+      "path": "departmentals/agents/january-designated/transplant-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-interventional-radiology",
+      "track_id": null,
+      "label": "Interventional Radiology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Second and fourth Monday",
+      "path": "departmentals/agents/january-designated/interventional-radiology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-diagnostic-radiology-and-nuclear-medicine",
+      "track_id": null,
+      "label": "Diagnostic Radiology and Nuclear Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Every eight weeks from Jan 4",
+      "path": "departmentals/agents/january-designated/diagnostic-radiology-and-nuclear-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-pediatric-hospital-medicine",
+      "track_id": null,
+      "label": "Pediatric Hospital Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Every 14 days from Jan 4 Monday",
+      "path": "departmentals/agents/january-designated/pediatric-hospital-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-pediatric-emergency-medicine",
+      "track_id": null,
+      "label": "Pediatric Emergency Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Every 14 days from Jan 4 Monday",
+      "path": "departmentals/agents/january-designated/pediatric-emergency-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-pediatric-intensive-care",
+      "track_id": null,
+      "label": "Pediatric Intensive Care",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Every 14 days from Jan 4 Monday",
+      "path": "departmentals/agents/january-designated/pediatric-intensive-care/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-clinical-cardiac-electrophysiology",
+      "track_id": null,
+      "label": "Clinical Cardiac Electrophysiology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First, second and third Tuesday",
+      "path": "departmentals/agents/january-designated/clinical-cardiac-electrophysiology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-optometry-ophthalmology-and-ophthalmic-surgery",
+      "track_id": null,
+      "label": "Optometry, Ophthalmology and Ophthalmic Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Second Tuesday; distinct sections, one combined review",
+      "path": "departmentals/agents/january-designated/optometry-ophthalmology-and-ophthalmic-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-hepatobiliary-and-pancreatic-surgery",
+      "track_id": null,
+      "label": "Hepatobiliary and Pancreatic Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First and third Wednesday",
+      "path": "departmentals/agents/january-designated/hepatobiliary-and-pancreatic-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-colorectal-surgery",
+      "track_id": null,
+      "label": "Colorectal Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First and third Wednesday",
+      "path": "departmentals/agents/january-designated/colorectal-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-ent-head-and-neck-surgery",
+      "track_id": null,
+      "label": "ENT / Head and Neck Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First and third Wednesday",
+      "path": "departmentals/agents/january-designated/ent-head-and-neck-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-sleep-medicine",
+      "track_id": null,
+      "label": "Sleep Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First and third Wednesday",
+      "path": "departmentals/agents/january-designated/sleep-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-general-and-restorative-dentistry",
+      "track_id": null,
+      "label": "General and Restorative Dentistry",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First and third Wednesday",
+      "path": "departmentals/agents/january-designated/general-and-restorative-dentistry/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-endodontics",
+      "track_id": null,
+      "label": "Endodontics",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First and third Wednesday",
+      "path": "departmentals/agents/january-designated/endodontics/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-periodontics",
+      "track_id": null,
+      "label": "Periodontics",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First and third Wednesday",
+      "path": "departmentals/agents/january-designated/periodontics/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-gastroenterology-and-hpb-medicine",
+      "track_id": null,
+      "label": "Gastroenterology and HPB Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Second and fourth Wednesday",
+      "path": "departmentals/agents/january-designated/gastroenterology-and-hpb-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-allergy-medicine",
+      "track_id": null,
+      "label": "Allergy Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Second Wednesday",
+      "path": "departmentals/agents/january-designated/allergy-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-oral-and-maxillofacial-surgery",
+      "track_id": null,
+      "label": "Oral and Maxillofacial Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Third Wednesday",
+      "path": "departmentals/agents/january-designated/oral-and-maxillofacial-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-general-cranial-neurosurgery",
+      "track_id": null,
+      "label": "General Cranial Neurosurgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First, second and third Thursday rotating focus",
+      "path": "departmentals/agents/january-designated/general-cranial-neurosurgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-dermatology-and-dermatologic-surgery-mohs",
+      "track_id": null,
+      "label": "Dermatology and Dermatologic Surgery/Mohs",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Second Thursday; distinct sections",
+      "path": "departmentals/agents/january-designated/dermatology-and-dermatologic-surgery-mohs/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-psychiatry-and-behavioral-medicine",
+      "track_id": null,
+      "label": "Psychiatry and Behavioral Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Thursday ordinal rotation: addiction, general, neuropsychiatry/therapy/counseling, interventional",
+      "path": "departmentals/agents/january-designated/psychiatry-and-behavioral-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-general-orthopedic-surgery-and-sports-medicine",
+      "track_id": null,
+      "label": "General Orthopedic Surgery and Sports Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First, second and third Friday rotating focus",
+      "path": "departmentals/agents/january-designated/general-orthopedic-surgery-and-sports-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-pain-medicine",
+      "track_id": null,
+      "label": "Pain Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First and third Friday",
+      "path": "departmentals/agents/january-designated/pain-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-rheumatology",
+      "track_id": null,
+      "label": "Rheumatology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Second and fourth Friday",
+      "path": "departmentals/agents/january-designated/rheumatology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-osteopathic-medicine-omt",
+      "track_id": null,
+      "label": "Osteopathic Medicine / OMT",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Second Friday",
+      "path": "departmentals/agents/january-designated/osteopathic-medicine-omt/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-integrative-medicine",
+      "track_id": null,
+      "label": "Integrative Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Fourth Friday",
+      "path": "departmentals/agents/january-designated/integrative-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-plastic-and-reconstructive-surgery",
+      "track_id": null,
+      "label": "Plastic and Reconstructive Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Every four weeks from Jan 1",
+      "path": "departmentals/agents/january-designated/plastic-and-reconstructive-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-hand-surgery",
+      "track_id": null,
+      "label": "Hand Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Every four weeks from Jan 15",
+      "path": "departmentals/agents/january-designated/hand-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-occupational-and-environmental-medicine",
+      "track_id": null,
+      "label": "Occupational and Environmental Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Every eight weeks from Jan 8",
+      "path": "departmentals/agents/january-designated/occupational-and-environmental-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-clinical-immunology",
+      "track_id": null,
+      "label": "Clinical Immunology",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Second Saturday",
+      "path": "departmentals/agents/january-designated/clinical-immunology/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-medical-genetics-and-genomics",
+      "track_id": null,
+      "label": "Medical Genetics and Genomics",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Fourth Saturday, in place of nephrology",
+      "path": "departmentals/agents/january-designated/medical-genetics-and-genomics/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-urology-and-urologic-surgery",
+      "track_id": null,
+      "label": "Urology and Urologic Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "First and third Sunday",
+      "path": "departmentals/agents/january-designated/urology-and-urologic-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-women-s-health-and-gynecological-medicine",
+      "track_id": null,
+      "label": "Women's Health and Gynecological Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Second and fourth Sunday; non-oncologic surgery fourth",
+      "path": "departmentals/agents/january-designated/women-s-health-and-gynecological-medicine/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-non-oncologic-breast-medicine-and-surgery",
+      "track_id": null,
+      "label": "Non-oncologic Breast Medicine and Surgery",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Second Sunday",
+      "path": "departmentals/agents/january-designated/non-oncologic-breast-medicine-and-surgery/AGENTS.md"
+    },
+    {
+      "role_id": "DESIGNATED-geriatric-medicine",
+      "track_id": null,
+      "label": "Geriatric Medicine",
+      "status": "designated-pending-reconciliation",
+      "planning_scope": "Third Sunday",
+      "path": "departmentals/agents/january-designated/geriatric-medicine/AGENTS.md"
+    }
+  ]
+}
