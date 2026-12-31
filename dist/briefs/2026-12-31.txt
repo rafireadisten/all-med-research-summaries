@@ -1,0 +1,398 @@
+ALL MEDICINE DAILY BRIEF
+Thursday, December 31, 2026 • America/New_York
+Clinical first-publication window: September 2 through December 31, 2026.
+
+AI checked accessible original reports, author abstracts, bibliographic records, official CDC bulletins and prior archive records. The source scope appears with each item.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+Primary care
+Evidence gap: The community health worker diabetes-prevention trial and electronic preoperative testing nudge were already covered. The lung-screening patient nudge first appeared in August, outside the window. No distinct pivotal primary care item from the AFP, JOM or OFP scan qualified.
+
+Hospital Medicine Update
+One of up to two hospital medicine items qualified. The chapter had zero outpatient selections and one inpatient selection, below the outpatient emphasis target.
+
+Emergency Department Boarding and Inpatient Outcomes Across Boarding Time Intervals
+JAMA Network Open | First publication or bulletin: 2026-12-01 | INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Hospital Medicine | Subspecialty: Emergency department boarding and transitions
+Evidence identity: 10.1001/jamanetworkopen.2026.49823 | 43210542
+
+BLUF: Internal-medicine patients boarding in the ED for at least 24 hours had higher adjusted inpatient mortality than those boarding under four hours in a single-center retrospective study.
+PICO-T: Population: adult admissions from one Boston ED to internal medicine, 2018–2024 | Intervention: boarding for 4 to under 24 hours or at least 24 hours | Control: boarding under 4 hours | Outcomes: inpatient mortality, length of stay and 30-day readmission | Trial type: retrospective cohort.
+EQD: N=19,257. Boarding under 4 hours n=9,422, 4 to under 24 hours n=7,683, and at least 24 hours n=2,152. For inpatient death, adjusted ORs were 0.91 (95% CI 0.68–1.23), P=.55, and 1.58 (1.08–2.32), P=.02, respectively, versus under 4 hours. Additional length of stay was 0.88 days (95% CI 0.62–1.15) and 2.81 days (2.31–3.29), both P<.001. For at least 24 hours, adjusted 30-day readmission OR 1.14 (95% CI 1.00–1.31), P=.049. Mortality was not significantly associated when time was modeled per hour, adjusted OR 1.01 (95% CI 1.00–1.02), P=.16. No absolute effect or causal NNT could be estimated from the accessible abstract.
+AQD: About 2,200 people boarded at least a day. This group had about 60% higher adjusted odds of inpatient death and stayed nearly three days longer.
+QCR: Among about 19,000 medicine admissions, boarding at least 24 hours was associated with 1.6 times the adjusted odds of inpatient death compared with under four hours.
+Practice implication and limits: Give prolonged boarders an explicit inpatient owner, medication review and scheduled reassessment while arranging transfer. The study does not establish a universal 24-hour threshold, causal harm, or a safe period of boarding. Confounding and a single-center design limit interpretation.
+
+Clinical influence score: 7/10. A large internal-medicine cohort identifies a high-risk handoff and monitoring problem.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Indexed author abstract and publication metadata. Absolute endpoint risks unavailable | References: https://pubmed.ncbi.nlm.nih.gov/43210542/ | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+2. Emergency Medicine — Daily Emergency Medicine Case Review
+
+Delayed Revascularization in Rural Acute STEMI Patient on Direct Oral Anticoagulation: A Case Report
+Clinical Practice and Cases in Emergency Medicine | First publication or bulletin: 2026-10-20 | INPATIENT · EDUCATIONAL CASE REPORT
+General specialty: Emergency Medicine | Subspecialty: Cardiovascular emergencies
+Evidence identity: 10.5811/cpcem.64657 | 43014396 | PMC13754461
+
+BLUF: An inferior STEMI in a rural Alaska patient on rivaroxaban required transfer for PCI. The case illustrates why an anticoagulant history and the actual transfer time belong in the first call to the receiving STEMI team.
+PICO-T: Not applicable — case report.
+Presentation and turning point: A 55-year-old man developed severe exertional substernal pain, diaphoresis and nausea. Prehospital and ED ECGs showed inferior STEMI with elevation in leads II, III and aVF. He took rivaroxaban for prior venous thromboembolism. The local team and receiving cardiologist chose transfer for PCI and did not use fibrinolysis in this case.
+EQD: N=1. The report describes initial antiplatelet and supportive management, more than six hours from local ED arrival to cath lab entry, successful PCI, and four days of hospitalization. Over 18 months he had exertional ventricular tachycardia and near-syncope. Ejection fraction was 49.5%. Scar-related VT was ablated and an implantable defibrillator was planned at publication. Comparative risks are unavailable.
+AQD: More than a six-hour delay to cath lab entry, with ventricular arrhythmia during roughly a year and a half of follow-up.
+QCR: One rural STEMI patient on rivaroxaban reached the cath lab after more than six hours and later required ablation for scar-related ventricular tachycardia.
+Educational implication and limits: For a time-sensitive transfer, communicate symptom onset, ECG, anticoagulant and last dose when known, and the realistic transport estimate. The treatment course illustrates a case-specific decision. It does not estimate the effects of fibrinolysis, delay, or the reported drug regimen.
+
+Clinical influence score: 6/10. A distinctive emergency transfer problem with documented clinical follow-up.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Original journal full text and indexed bibliographic record | References: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754461/pdf/ | https://pubmed.ncbi.nlm.nih.gov/43014396/ | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+3. Cardiology Research
+
+Leadless Cardiac Resynchronization Results in Left Ventricular Reverse Remodeling: A Randomized Substudy of the SOLVE-CRT Study
+ACC · JACC: Heart Failure | First publication or bulletin: 2026-11-02 | CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Electrophysiology and cardiac resynchronization
+Evidence identity: 10.1016/j.jchf.2026.103482 | 42975395
+
+BLUF: In selected difficult-to-treat CRT candidates with successful leadless LV device implantation, activation produced more reverse remodeling than leaving the device off for six months. A patient-reported health-status benefit was not established.
+PICO-T: Population: patients in the randomized SOLVE-CRT substudy after successful leadless LV device implantation | Intervention: device on | Control: device off | Outcomes: LV end-systolic and end-diastolic volumes, ejection fraction, NYHA class and Kansas City Cardiomyopathy Questionnaire score | Trial type: blinded randomized activation substudy, six months.
+EQD: N=57, 25 on and 32 off. LV end-systolic volume fell 18.2% vs 3.1%, P=.002, and end-diastolic volume fell 11.6% vs 2.1%, P=.004. LVEF changed +5.7 points (95% CI 2.1–9.2) vs +1.1 (−1.3 to 3.4), P=.03. Any NYHA improvement was 68.2% vs 37.9%, P=.03. KCCQ score change was +6.3 (95% CI −0.6 to 13.3) vs +2.3 (−5.5 to 10.2), P=.94. This postimplant activation comparison cannot quantify incremental procedural risk relative to conventional implantation. No text here estimates a survival effect or procedural NNH.
+AQD: About 60 selected patients. End-systolic volume fell approximately 18% versus 3%.
+QCR: Six months of activation after leadless LV implantation produced about a 15-percentage-point greater reduction in end-systolic volume than device-off control, calculated from the reported arm changes.
+Practice implication and limits: For a patient with a CRT indication who cannot receive effective conventional LV pacing, discuss advanced electrophysiology referral, technical eligibility and procedural risks. End-systolic volume measures blood remaining after contraction. Its reduction indicates remodeling. The study selected successfully implanted patients and does not establish upfront superiority over conventional CRT or show a hospitalization or survival advantage.
+
+Clinical influence score: 7/10. Randomized activation addresses a narrow device-rescue decision, mainly with remodeling outcomes.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Publisher PDF methods and comparative results with bibliographic record | References: https://www.jacc.org/doi/pdf/10.1016/j.jchf.2026.103482#page=1 | https://pubmed.ncbi.nlm.nih.gov/42975395/ | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+4. Intensive Care Research — Critical Care Update
+
+Efficacy of Noninvasive Ventilatory Therapies Through Different Interfaces in the Postoperative Care of Cardiac Surgery Patients: A Randomized Controlled Trial
+Journal of Cardiothoracic and Vascular Anesthesia | First publication or bulletin: 2026-09-06 | INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Postoperative noninvasive respiratory support
+Evidence identity: 10.1053/j.jvca.2026.09.001 | 42805826
+
+BLUF: A small postoperative cardiac-surgery trial supports considering interface comfort when selecting noninvasive support for patients participating in early mobilization. Pulmonary outcome comparisons were exploratory.
+PICO-T: Population: patients after elective CABG or valve surgery | Intervention: assigned noninvasive ventilation interface or high-flow oxygen alongside usual physiotherapy | Control: trial control alongside usual physiotherapy | Outcomes: interface comfort, mobilization and pulmonary complications | Trial type: six-arm randomized trial, from ICU admission to discharge.
+EQD: N=172 across six groups. Assigned modalities were delivered in three 60-minute sessions daily. The highest reported comfort score, with the Wolf full-face interface, was 9.41 ± 0.68 on a 0–10 scale; mean pressure support 5.62 ± 2.08 cm H2O at the target tidal volume of 6 mL/kg ideal body weight. Mobilization level 3 at ICU discharge occurred in 73–74% of full-face groups versus 18% in controls (reported descriptive percentages). Comfort was associated with mobilization in a mixed-effects model, P=.004. No bibasal atelectasis was recorded with the Wolf interface. Per-arm denominators, between-group CIs for mobilization and longer-term harms were not available. No NNT/NNH derived.
+AQD: About 170 patients. About three in four in the full-face groups versus one in five controls reached the specified mobilization level.
+QCR: In a six-arm cardiac-surgery ICU trial, better-tolerated full-face interfaces were associated with more early mobilization, while pulmonary protection remained exploratory.
+Practice implication and limits: When noninvasive support is already indicated in this setting, reassess interface fit and comfort alongside physiotherapy participation. The trial does not justify using one brand routinely or infer fewer major pulmonary events, reintubations or deaths.
+
+Clinical influence score: 6/10. Randomized comparison informs a bedside interface choice in a narrowly defined ICU population.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Indexed author abstract and publication metadata. Per-arm denominators and most inferential estimates unavailable | References: https://pubmed.ncbi.nlm.nih.gov/42805826/ | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+5. Diabetes Research
+
+Contemporary Initial Glucose-Lowering Strategies for Type 2 Diabetes: A Systematic Review and Bayesian Network Meta-Analysis
+Diabetes, Obesity and Metabolism | First publication or bulletin: 2026-09-29 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Type 2 diabetes and initial drug therapy
+Evidence identity: 10.1111/dom.71397 | 42811398
+
+BLUF: Both SGLT2 inhibitor plus metformin and an incretin agonist lowered HbA1c substantially versus placebo in a network of initial-treatment studies. The active regimens were compared indirectly, and evidence certainty was low or very low.
+PICO-T: Population: adults with type 2 diabetes who were medication-naive or had completed washout | Intervention: SGLT2 inhibitor plus metformin, SGLT2 inhibitor alone, or GLP-1 or dual incretin agonist alone | Control: placebo and indirect active-treatment links | Outcomes: HbA1c, attainment below 7%, fasting glucose and weight | Trial type: Bayesian random-effects network meta-analysis of randomized trials, with variable follow-up.
+EQD: 20 trials, N=8,947. Versus placebo, HbA1c differences were −1.36 percentage points (95% credible interval −1.91 to −0.82) for SGLT2 inhibitor plus metformin, −1.25 (−1.68 to −0.83) for incretin therapy, and −0.76 (−1.10 to −0.41) for SGLT2 inhibitor alone. Weight change versus placebo was −4.74% (95% credible interval −6.71 to −2.90) for incretin monotherapy. The indexed abstract did not furnish arm-level safety rates, a single follow-up interval, or a valid NNT/NNH.
+AQD: Nearly 9,000 participants. The two stronger placebo comparisons each lowered HbA1c by roughly 1.3 percentage points. Incretin monotherapy lowered weight by roughly 5% relative to placebo.
+QCR: In 20 trials, both SGLT2 inhibitor plus metformin and incretin therapy produced about a 1.3-point HbA1c advantage over placebo, with uncertain indirect ranking.
+Practice implication and limits: Choose an initial regimen by cardiorenal indications, glycemic and weight goals, adverse effects, access and patient preferences. Higher baseline HbA1c in the combination node and indirect comparisons limit a head-to-head conclusion. No new patient cohort was enrolled.
+
+Clinical influence score: 7/10. A large synthesis informs a high-volume initial decision, with low certainty for key comparisons.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Indexed author abstract including network estimates, eligibility and certainty | References: https://pubmed.ncbi.nlm.nih.gov/42811398/ | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+6. Cardiovascular Surgery
+
+Efficacy of Stellate Ganglion Block for Preventing Postoperative Atrial Fibrillation After Cardiac Surgery: A Randomized, Double-Blind, Placebo-Controlled Trial
+AHA · Journal of the American Heart Association | First publication or bulletin: 2026-10-30 | INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiovascular Surgery | Subspecialty: Postoperative atrial fibrillation
+Evidence identity: 10.1161/JAHA.126.051373 | 42960736
+
+BLUF: The primary result does not support routine preoperative right stellate ganglion block to prevent atrial fibrillation after valve surgery.
+PICO-T: Population: adults undergoing valve surgery with cardiopulmonary bypass | Intervention: preoperative right stellate ganglion block with ropivacaine | Control: saline block | Outcomes: postoperative AF through day 7 or discharge, intraoperative defibrillation for VT/VF and postoperative AKI | Trial type: single-center double-blind randomized trial.
+EQD: N=140 randomized, 132 analyzed (65 active, 67 saline). Postoperative AF 43% vs 40%, adjusted OR 0.99 (95% CI 0.46–2.15), adjusted P=.989. The raw difference was 3 percentage points (calculated). Defibrillation for intraoperative VT/VF after unclamping was 6% vs 19%, OR 0.21 (0.06–0.80), adjusted P=.022. AKI was 5% vs 18%, OR 0.24 (0.06–0.98), adjusted P=.046. Median troponin I difference was −2,562 ng/L (95% CI −4,301 to −45), P=.045. The accessible abstract did not detail blocks' adverse effects or give evidence for a stable NNT or NNH.
+AQD: About four in ten had postoperative AF in either arm. The secondary defibrillation and AKI rates each differed by about 13 percentage points.
+QCR: In 132 analyzed valve-surgery patients, postoperative AF was about 43% with right-sided block and 40% with saline, with no statistically significant difference.
+Practice implication and limits: Perioperative teams should maintain standard AF prevention and surveillance. The secondary signals warrant confirmation before changing the protocol. This prevention trial concerns a different population, question and intervention timing from the December 30 rescue-block case for ventricular tachycardia.
+
+Clinical influence score: 7/10. Blinded randomized evidence directly informs adoption of a perioperative intervention.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Indexed author abstract and publisher study summary | References: https://pubmed.ncbi.nlm.nih.gov/42960736/ | https://www.ahajournals.org/doi/10.1161/JAHA.126.051373 | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+7. Thoracic Surgery
+
+Omitting compressive chest fixation after chest tube removal after uniportal thoracoscopic lobectomy
+International Journal of Nursing Studies Advances | First publication or bulletin: 2026-11-21 | INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Thoracic Surgery | Subspecialty: Postoperative chest-drain care
+Evidence identity: 10.1016/j.ijnsa.2026.100759 | 43140867 | ChiCTR2400082980
+
+BLUF: After uniportal VATS right lower lobectomy, omitting a compressive band after drain removal improved early device-based expiratory performance and walking measures. The trial was too small and short to settle safety for uncommon complications.
+PICO-T: Population: adults after uniportal video-assisted right lower lobectomy in three Shanghai hospitals | Intervention: omit compressive chest fixation after drain removal | Control: apply compressive fixation | Outcomes: normalized expiratory performance, six-minute walk, pain, pneumothorax and reinsertion | Trial type: patient-blinded parallel randomized trial, outcomes at 2 and 24 hours.
+EQD: N=124, 62 per arm. Expiratory performance favored omission at 2 and 24 hours, P=.034 and .010. Six-minute walk favored omission, P=.039 and .032. Pain did not differ significantly, P=.984 and .458. Pneumothorax and reinsertion each occurred in 0/62 versus 0/62. Exact performance differences, postoperative safety beyond the time horizon and CIs were unavailable in the abstract. No safety NNT or NNH was established.
+AQD: About 120 patients. No pneumothorax or reinsertion was recorded in either arm in the reported follow-up.
+QCR: In 124 selected lobectomy patients, skipping chest compression improved early performance measures, with zero reported pneumothoraces or tube reinsertions in either group.
+Practice implication and limits: Thoracic teams using routine bands can review whether compression adds benefit in the trial-like population. Continue ordinary drain-site care and monitoring. Zero events in a short small trial do not establish safety equivalence.
+
+Clinical influence score: 6/10. Randomized evidence informs a specific routine postoperative practice, with short follow-up.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Indexed author abstract and metadata, including timing and reported safety outcomes | References: https://pubmed.ncbi.nlm.nih.gov/43140867/ | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+8. Neurosurgery
+
+Frailty versus neurologic severity as predictors of perioperative outcomes among patients undergoing surgery for degenerative cervical myelopathy
+Journal of Clinical Neuroscience | First publication or bulletin: 2026-09-24 | CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Neurosurgery | Subspecialty: Degenerative cervical myelopathy and discharge
+Evidence identity: 10.1016/j.jocn.2026.112304 | 42784974
+
+BLUF: Among patients undergoing surgery for degenerative cervical myelopathy, neurologic severity was associated with discharge destination after adjustment. A five-item frailty index added no independent association in this cohort.
+PICO-T: Population: adults undergoing surgery for degenerative cervical myelopathy at one academic center, 2016–2020 | Intervention: greater neurologic impairment or frailty as exposures | Control: mild neurologic impairment or nonfrail category | Outcomes: home discharge, length of stay and inpatient cost | Trial type: retrospective adjusted and propensity-matched cohort.
+EQD: N=487. Modified Japanese Orthopaedic Association score categories: mild ≥15, moderate 12–14 and severe ≤11. Modified Frailty Index categories: 0 nonfrail, 1 prefrail and ≥2 frail. Correlation Spearman ρ=−0.33, P<.001. Moderate and severe neurologic impairment independently predicted lower odds of home discharge, reported ORs 0.10–0.12, both P<.001. In matched analyses neurologic severity retained the association. The abstract did not give group-specific discharge proportions, CIs, long-term functional outcomes or a basis for a causal NNT.
+AQD: Roughly 490 patients. Moderate or severe neurologic impairment was associated with approximately one tenth the odds of home discharge in the adjusted models.
+QCR: In about 490 cervical myelopathy operations, neurologic impairment was more informative than the five-item frailty score for predicting nonhome discharge.
+Practice implication and limits: Include measured myelopathy severity, walking and hand function and available home support when planning rehabilitation and discharge. Continue assessing frailty for its separate clinical implications. This retrospective study does not predict long-term neurologic recovery or compare operative techniques.
+
+Clinical influence score: 7/10. The neurologic assessment directly informs discharge planning after surgery.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Indexed author abstract and publication metadata. Absolute discharge rates and confidence intervals unavailable | References: https://pubmed.ncbi.nlm.nih.gov/42784974/ | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+9. General Surgery
+
+Comparative Analysis of Robotic and Laparoscopic Cholecystectomy
+JAMA Surgery | First publication or bulletin: 2026-09-16 | CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: General Surgery | Subspecialty: Cholecystectomy and operative risk
+Evidence identity: 10.1001/jamasurg.2026.4128 | 42747848 | PMC13583887
+
+BLUF: Across eight hospitals in one health system, robotic cholecystectomy was associated with fewer adverse composite outcomes than laparoscopic surgery and higher variable costs. Patient and operative risk influenced the association.
+PICO-T: Population: 1,828 adults undergoing cholecystectomy | Intervention: robotic approach | Control: laparoscopic approach | Outcomes: 90-day conversion and/or Clavien-Dindo grade 3 or higher complication, length of stay and variable cost | Trial type: observational comparative cohort.
+EQD: N=1,828, 806 robotic and 1,022 laparoscopic. Composite adverse outcomes were 3.3% (95% CI 2.2–4.8) vs 8.7% (7.0–10.5), P<.001, a calculated 5.4-point difference. In modeled high-risk cases at BMI 30, laparoscopic surgery was associated with greater odds of the composite, OR 3.69 (95% CI 2.04–6.69), P<.001. Estimated additional robotic variable cost was $2,211.60 (95% CI $1,521.49–$2,901.72) in low/intermediate-risk cases and $2,417.05 (95% CI $1,675.62–$3,158.48) in high-risk cases, both P<.001. The abstract did not establish a standalone bile duct injury risk difference or a causal NNT.
+AQD: In about 1,800 operations, the composite affected roughly 3 in 100 robotic cases versus 9 in 100 laparoscopic cases. Robotic care cost about $2,200–$2,400 more in variable costs.
+QCR: This observational comparison found about a five-point difference in composite adverse outcomes, with higher costs for robotic cholecystectomy.
+Practice implication and limits: When counseling about an anticipated difficult operation, ask how local expertise, operative risk and resources inform the approach. The study used a preoperative Nassar difficulty score of 7 or higher for high risk. The composite and subgroup models cannot isolate a single complication. Selection by surgeon, patient and case complexity may account for some of the association.
+
+Clinical influence score: 7/10. A large comparative cohort informs a surgical choice, with residual confounding and resource trade-offs.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Indexed author abstract and OpenAlex online-first metadata. Full operational data and long-term outcomes unavailable | References: https://pubmed.ncbi.nlm.nih.gov/42747848/ | https://openalex.org/W7213438981 | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+10. Urology
+
+Bipolar Enucleation of the Prostate Versus Transurethral Resection of the Prostate: A Prospective Randomized Controlled Noninferiority Trial
+European Urology Focus | First publication or bulletin: 2026-10-23 | CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Urology | Subspecialty: Benign prostatic enlargement
+Evidence identity: 10.1016/j.euf.2026.10.009 | 42919758 | NCT03503721
+
+BLUF: Bipolar enucleation was noninferior to transurethral resection for 12-month symptom relief in the prespecified per-protocol comparison. Operating time and early complications differed.
+PICO-T: Population: men with benign enlargement 40–150 mL, IPSS ≥15 and maximum flow ≤15 mL/s or retention | Intervention: bipolar enucleation | Control: transurethral resection of the prostate | Outcomes: 12-month IPSS, resection efficiency and graded complications | Trial type: two-center open-label randomized noninferiority trial, margin 3 IPSS points.
+EQD: N=84, 42 per arm, 66 (79%) in primary per-protocol analysis. Median IPSS was 5 in each group at 12 months. TURP minus enucleation was 0 points (90% CI −2 to 1), noninferiority P=.02. Enucleation removed 38.4 vs 25.0 g, took 86 vs 67 minutes, and removed 0.5 vs 0.4 g/min, P=.007 for efficiency. Within 30 days, grade 1–2 complications were 54% vs 28%. Grade ≥3 complications occurred only after TURP (10%), with P=.02 reported for that comparison. No late complication difference was detected from 1 to 12 months, P>.9. The small sample and available denominators do not support a stable NNT or NNH.
+AQD: About 80 men randomized. Typical symptom scores were about 5 in both arms after one year. Enucleation took about 20 minutes longer.
+QCR: In this 84-person trial, both approaches produced a median symptom score of 5 at one year, with formal noninferiority and different early harms.
+Practice implication and limits: For patients meeting the size and symptom criteria, discuss both options with urology and ask how surgical experience affects the complication trade-off. The noninferiority conclusion concerns symptoms and the stated margin. Follow-up was one year and the principal analysis excluded about one fifth of randomized patients.
+
+Clinical influence score: 8/10. Symptom noninferiority and different complication patterns inform a concrete procedural choice.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Original indexed abstract including eligibility, noninferiority estimate and classified complications | References: https://pubmed.ncbi.nlm.nih.gov/42919758/ | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+11. Oncology
+
+SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01)
+The Lancet | First publication or bulletin: 2026-12-04 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Oncology | Subspecialty: Thoracic oncology
+Evidence identity: 10.1016/S0140-6736(26)02337-8 | 43139048 | NCT06927986
+
+BLUF: In the China-based SYNSTAR01 phase 3 interim analysis, SYS6010 prolonged progression-free survival after EGFR-targeted treatment resistance. Severe treatment-related toxicity was more frequent.
+PICO-T: Population: patients in China with advanced EGFR-mutated NSCLC resistant to an EGFR tyrosine kinase inhibitor | Intervention: SYS6010 antibody-drug conjugate | Control: platinum and pemetrexed followed by pemetrexed maintenance | Outcomes: blinded independent review progression-free survival and treatment-related harms | Trial type: multicenter open-label randomized phase 3 trial, interim analysis.
+EQD: N=399, 199 vs 200 randomized. Median follow-up 8.3 months (95% CI 7.9–8.8). Median PFS 10.1 (95% CI 8.6–12.3) vs 5.7 months (5.3–6.7), HR 0.36 (0.27–0.48), P<.0001, exceeding the prespecified significance boundary. Safety N=197 vs 192. Grade ≥3 treatment-related adverse events 129/197 (65%) vs 66/192 (34%). Grade ≥3 neutropenia 76/197 (39%) vs 23/192 (12%), leukopenia 63/197 (32%) vs 18/192 (9%), thrombocytopenia 58/197 (29%) vs 19/192 (10%). One chemotherapy death and no SYS6010 deaths were attributed to treatment. Overall survival benefit is unconfirmed. Calculated median PFS difference 4.4 months. Calculated absolute severe toxicity increase 31.1 points from the event counts, approximately one additional affected patient per three treated, with a conventional rounded-up NNH of 4 over the observed treatment periods. Follow-up and exposure can differ across arms.
+AQD: About 400 patients. Median PFS was roughly 10 vs 6 months. Severe treatment-related events affected about two-thirds vs one-third.
+QCR: SYNSTAR01 showed about four additional months of median progression-free survival with SYS6010, alongside a roughly 31-point increase in severe treatment-related adverse events.
+Practice implication and limits: For an eligible patient progressing after EGFR-targeted therapy, discuss the disease-control and myelosuppression trade-off with oncology when considering a clinical trial or where the treatment is available. The interim open-label study used blinded progression review. Geographic eligibility, short follow-up and unestablished survival limit extrapolation.
+
+Clinical influence score: 8/10. Phase 3 progression benefit with a large competing toxicity burden and immature follow-up.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Indexed original author abstract including interim outcomes, randomized treatment and safety | References: https://pubmed.ncbi.nlm.nih.gov/43139048/ | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+12. Orthopedic Sports Medicine
+
+Does Concomitant Rotator Interval Release Improve Outcomes After Arthroscopic Rotator Cuff Repair? A Prospective Randomized Controlled Trial
+Journal of Shoulder and Elbow Surgery | First publication or bulletin: 2026-12-11 | CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Orthopedic Sports Medicine | Subspecialty: Rotator cuff repair
+Evidence identity: 10.1016/j.jse.2026.12.004 | 43172538
+
+BLUF: Routine concomitant rotator interval release did not improve one-year mobility or function when added to arthroscopic repair of isolated full-thickness supraspinatus tears.
+PICO-T: Population: adults with isolated full-thickness supraspinatus tears undergoing arthroscopic repair | Intervention: concomitant rotator interval release | Control: repair alone | Outcomes: external rotation at side at 12 months, range of motion, function, pain and complications | Trial type: randomized single-surgeon trial with blinded outcome assessment at 3, 6 and 12 months.
+EQD: N=90, 46 release and 44 control. Twelve-month external rotation at side was 78° ± 6° in both arms, estimated mean difference 1° (95% CI −2 to 3), P=.569. ASES improved 54 to 83 vs 50 to 86, P=.077 at 12 months. Constant-Murley score improved 71 to 85 vs 67 to 86, P=.544. Pain score fell 5.2 to 0.9 vs 5.5 to 0.7, P=.217. No between-group result remained significant after multiplicity adjustment. The authors reported that the intervals for ASES, Constant-Murley and pain excluded their clinical importance thresholds. No complications, reoperations or postoperative stiffness were reported in either group. A valid harm difference or NNH cannot be estimated with zero events.
+AQD: About 90 patients. One-year rotation was about 78 degrees and pain near one out of ten in both groups.
+QCR: In 90 repairs, adding release changed one-year external rotation by an estimated one degree, with no statistically significant difference.
+Practice implication and limits: For an isolated supraspinatus tear resembling the trial, discuss what specific indication would justify adding release. Findings apply to one surgeon and a consistent rehabilitation pathway. They do not resolve treatment of pre-existing stiffness or more complex tears.
+
+Clinical influence score: 7/10. A randomized trial tests a surgical add-on with a clear functional endpoint.
+Cited by: Unverified as of 2026-12-31. Usable Crossref counts were unavailable. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Indexed author abstract including trial design, outcome estimates and adverse-event reporting | References: https://pubmed.ncbi.nlm.nih.gov/43172538/ | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+13. Addiction Psychiatry
+
+Evidence gap: No new study cleared the practice threshold. The MORE opioid use disorder imaging analysis appeared in the existing catalogue. The phase 2b kudzu trial was too preliminary to support use of an over-the-counter formulation or a change in usual alcohol use disorder treatment.
+
+14. Public Health Surveillance — CDC and National Surveillance
+
+CDC national measles snapshot through December 28
+CDC · Measles Cases and Outbreaks | First publication or bulletin: 2026-12-29 | CROSS-SETTING · OFFICIAL SURVEILLANCE
+General specialty: Public Health | Subspecialty: Measles
+Evidence identity: CDC measles 2026-12-28 snapshot
+
+BLUF: The December 29 CDC release counted 9,934 confirmed US measles cases through December 28, up from the 9,210 in the December 17 snapshot covered December 21.
+PICO-T: Not applicable — official surveillance.
+EQD: 9,915 cases came from 47 US jurisdictions and 19 occurred among international visitors. CDC counted 9,586/9,934 (96%) as outbreak-associated. The calculated change was 724 additional cumulative reports. The tally was 44 new outbreaks, unchanged from the previous archived snapshot. CDC says regular weekly updates resume January 8, 2027.
+AQD: About 9,900 confirmed cases nationwide, roughly 700 more cumulative reports. About 96 in 100 were outbreak-associated.
+QCR: The CDC total rose from about 9,200 to about 9,900, with roughly 96% linked to outbreaks.
+Community and clinical implication: Review documented immunity where appropriate. For suspected measles, follow airborne precautions and involve the local health department immediately. The change is in cumulative notifications and does not estimate how many illnesses started between the two reporting cutoffs. The stable surveillance URL is the same bulletin series as December 21. The dated national snapshot is the new evidence identity.
+
+Clinical influence score: 9/10. The verified national update supports immediate infection-control and reporting readiness.
+Cited by: Not applicable to this editorial item. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Official surveillance snapshot and CDC health-care infection-control guidance, compared with December 21 edition | References: https://www.cdc.gov/measles/data-research/?wcmmode=disabled | https://www.cdc.gov/infection-control/hcp/measles/index.html | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+CDC FluView Week 50 — December 29 national update
+CDC · FluView | First publication or bulletin: 2026-12-29 | CROSS-SETTING · OFFICIAL SURVEILLANCE
+General specialty: Public Health | Subspecialty: Influenza
+Evidence identity: CDC FluView 2026 week 50
+
+BLUF: In the CDC update released December 29, national clinical-laboratory influenza positivity rose from the previously covered 15.0% to 19.4%. Influenza activity remained elevated and regional trends varied.
+PICO-T: Not applicable — official surveillance.
+EQD: The reporting week ended December 19. Clinical labs reported 18,700 positive specimens (19.4%). The rise from 15.0% in week 49 is 4.4 percentage points (calculated). CDC received two additional pediatric death reports for a total of 27 this season. Its preliminary season estimates were at least 12,000,000 illnesses, 170,000 hospitalizations and 9,700 deaths across the United States. Week 49 had estimated at least 140,000 hospitalizations. Delays in reporting apply and death reports can reflect earlier weeks.
+AQD: About one in five submitted clinical lab specimens tested positive. The cumulative hospitalization estimate rose by roughly 30,000 relative to the previous estimate.
+QCR: National flu positivity rose about four points to 19%, and CDC estimated at least 170,000 hospitalizations so far this season.
+Community and clinical implication: Use local trends to plan access for respiratory visits. Reinforce vaccination for eligible patients and prompt contact when higher-risk patients develop compatible symptoms so treatment decisions can be made early. Clinical laboratory specimen positivity is not the population infection rate.
+
+Clinical influence score: 8/10. A timely national rise changes readiness for respiratory visits and early treatment.
+Cited by: Not applicable to this editorial item. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Official national surveillance summary and virology tables, with December 19 edition used for comparison | References: https://www.cdc.gov/fluview/surveillance/2026-week-50.html | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+15. Medical Humanities
+
+Dying of Neglect
+JAMA · A Piece of My Mind, Christina Mangurian | First publication or bulletin: 2026-12-29 | CROSS-SETTING · NARRATIVE MEDICINE
+General specialty: Medical Humanities | Subspecialty: Caregiver communication and discharge
+Evidence identity: 10.1001/jama.2026.26949
+
+BLUF: The available opening describes a physician-daughter accompanying her 87-year-old father with dementia to the ED after an unwitnessed fall while anticoagulated. It raises a practical question about integrating caregiver observations into discharge readiness.
+PICO-T: Not applicable — personal narrative.
+EQD, AQD and QCR: Not applicable. The essay does not measure comparative clinical outcomes.
+Practitioner decision: After evaluating an older patient with dementia for injury, ask the caregiver whether current walking and supervision needs match the home baseline. Document what the family can actually support. This is a reflection prompted by the available opening, with no inference about the rest of the essay or a measured discharge outcome.
+
+Clinical influence score: Not applicable to a personal essay.
+Cited by: Not applicable to this editorial item. Citation score: Unassigned. Overall rank score: Unassigned.
+Verification: V1 | Source access: Publisher opening excerpt and bibliographic metadata. Subscriber full text unavailable | References: https://cdn.jamanetwork.com/article-minimal/2858484 | Review date: 2026-12-31 (Eastern) | Reviewer type: AI source check
+
+Key Takeaways Review
+
+Infection control. The national measles update added 724 cumulative reports to the last covered snapshot. Confirm the clinic's first-contact isolation and reporting steps. Flu positivity also rose nationally. Use local data and maintain timely access for higher-risk respiratory patients.
+
+Hospital medicine. Prolonged boarding identifies patients who need inpatient ownership and reassessment before bed transfer. The 24-hour study category identifies a higher-risk group. It does not establish a safe waiting period.
+
+Thoracic oncology. A progression-free survival benefit in SYNSTAR01 came with substantially more severe toxicity. Discuss the chance of disease control and cytopenia burden separately when considering referral or trial access.
+
+Urology. Bipolar enucleation met the trial's symptom noninferiority margin. Ask about early complications and the treating team's experience when choosing an approach.
+
+Closing action
+Before your next clinic session, confirm who will activate airborne precautions and notify public health if a patient arrives with suspected measles.
+
+Evidence identity audit • 2026-12-31 Eastern
+Scope: 262 readable GitHub Daily, Departmental, In-Depth, Monthly and catalogue files at 97ed526169fd, plus three accessible relevant Library records, one available in part. No same-date Daily draft was found in the title search. Unshared drafts and unread manifest sections are outside scope.
+Reviewer: AI source check. Compared identifiers, normalized titles, alternate labels, authors and reports of shared cohorts where documented, direct source URLs and dated surveillance versions. Per-item and whole-draft checks passed, including the spoken adaptation. Recap reprises are intentional.
+1. 10.1001/jamanetworkopen.2026.49823 | 43210542 — V1, PASS. No match for the specific report in the checked archive. 
+2. 10.5811/cpcem.64657 | 43014396 | PMC13754461 — V1, PASS. No match for the specific report in the checked archive. 
+3. 10.1016/j.jchf.2026.103482 | 42975395 — V1, PASS. No match for the specific report in the checked archive. 
+4. 10.1053/j.jvca.2026.09.001 | 42805826 — V1, PASS. No match for the specific report in the checked archive. 
+5. 10.1111/dom.71397 | 42811398 — V1, PASS. No match for the specific report in the checked archive. 
+6. 10.1161/JAHA.126.051373 | 42960736 — V1, PASS. No match for the specific report in the checked archive. 
+7. 10.1016/j.ijnsa.2026.100759 | 43140867 | ChiCTR2400082980 — V1, PASS. No match for the specific report in the checked archive. 
+8. 10.1016/j.jocn.2026.112304 | 42784974 — V1, PASS. No match for the specific report in the checked archive. 
+9. 10.1001/jamasurg.2026.4128 | 42747848 | PMC13583887 — V1, PASS. No match for the specific report in the checked archive. 
+10. 10.1016/j.euf.2026.10.009 | 42919758 | NCT03503721 — V1, PASS. No match for the specific report in the checked archive. 
+11. 10.1016/S0140-6736(26)02337-8 | 43139048 | NCT06927986 — V1, PASS. No match for the specific report in the checked archive. 
+12. 10.1016/j.jse.2026.12.004 | 43172538 — V1, PASS. No match for the specific report in the checked archive. 
+14. CDC measles 2026-12-28 snapshot — V1, PASS. New dated snapshot of a previously covered surveillance series. 
+14. CDC FluView 2026 week 50 — V1, PASS. New dated snapshot of a previously covered surveillance series. 
+15. 10.1001/jama.2026.26949 — V1, PASS. No match for the specific report in the checked archive. 
+Related review decisions: Week 49 FluView and the December 17 measles snapshot were already covered, so the new chapter reports the changes. SOLVE-CRT is a randomized activation substudy of the parent program, and the diabetes network review synthesizes earlier trials. The valve-surgery prevention trial is distinct from the December 30 rescue-block case. Exclusions: STOP (10.1186/s12879-026-15049-w, December 22), prior vagus preservation and pleurodesis trials, OTEMACS (43051187, December 22), early EMBOLISE report (publisher's December 2025 online posting), CELESTIMO (December 22 and December 27), MORE imaging (December 25 catalogue), and already-covered primary care and ICU candidates. No unresolved candidate was carried into the edition.
+Whole-edition disposition: PASS.
+
+BEGIN AUDIO NARRATION
+Welcome to All Medicine for Thursday, December thirty-first, twenty twenty-six. AI checked accessible original reports and author abstracts, reviewed official surveillance, and compared the evidence with prior editions.
+
+Family Medicine, General Internal Medicine and Hospital Medicine
+
+The primary care search did not identify a new pivotal outpatient item. The hospital medicine study concerns the time patients spend in the emergency department after an admission decision. In a study of about nineteen thousand medical admissions in Boston, just over two thousand boarded for at least a day. Compared with people boarding under four hours, the longer group had about sixty percent higher adjusted odds of dying in hospital. The association was statistically significant, and average length of stay was nearly three days longer after adjustment. The middle boarding group did not have a statistically significant mortality difference, and neither did the model that treated boarding time as a continuous measure. This is observational evidence. Assign an inpatient owner and a schedule for reassessment while the patient boards. The study does not establish a safe waiting time.
+
+Emergency Medicine
+
+A fifty-five-year-old man developed severe chest pain, sweating and nausea while exercising in rural Alaska. His ECG showed an inferior ST-elevation myocardial infarction. He was taking rivaroxaban for an earlier venous clot. The local and receiving teams chose transport for coronary intervention without fibrinolysis in this case. More than six hours passed from local emergency arrival to cath lab entry. Coronary intervention was successful and he remained hospitalized four days. During about a year and a half of follow-up he had ventricular tachycardia arising from scar, which was ablated. A defibrillator was planned. A case report cannot tell us what would have happened with another strategy. Its practical lesson is to share the ECG, symptom onset, anticoagulant history and realistic transfer time in the first call.
+
+Cardiology
+
+In the randomized SOLVE CRT substudy, about sixty selected patients who had a leadless left ventricular pacing device successfully implanted had its resynchronization turned on or left off. At six months, the amount of blood remaining in the left ventricle after contraction fell by about eighteen percent with activation and three percent without it. That difference was statistically significant. Ejection fraction and functional class also favored activation. The patient-reported heart failure questionnaire did not differ significantly. This is evidence about the effect of activation in already implanted patients. It cannot estimate the incremental risks of implantation or show a survival benefit. An advanced electrophysiology discussion is reasonable for an eligible patient who cannot receive effective conventional left ventricular pacing.
+
+Intensive Care
+
+About one hundred seventy patients recovering from elective bypass or valve surgery were randomized among six respiratory support strategies integrated into physiotherapy. The better-tolerated full-face mask groups reached the study’s specified mobilization level in about three quarters of patients, versus around one fifth of controls. Those are descriptive group percentages. The association between comfort and mobilization was statistically significant in an adjusted model. Pulmonary complications were exploratory. When noninvasive support is already indicated, evaluate interface fit and comfort during mobilization. The study cannot establish a reduction in reintubation or death.
+
+Diabetes
+
+A network review found twenty trials with nearly nine thousand participants starting treatment for type two diabetes. An S G L T two inhibitor with metformin and incretin agonist therapy each lowered hemoglobin A one C by roughly one point three percentage points compared with placebo. The estimated weight advantage with incretin therapy was around five percent of body weight relative to placebo. The estimate for active treatment versus active treatment is indirect. Different starting blood sugar levels and low evidence certainty make a firm ranking inappropriate. In clinic, account for cardiorenal indications, weight and glycemic goals, tolerability, cost and access.
+
+Cardiovascular Surgery
+
+About one hundred forty patients were randomized before valve surgery to a right stellate ganglion block or saline. Among those analyzed, about four in ten developed postoperative atrial fibrillation through day seven or discharge in both groups. The primary comparison was not statistically significant. Intraoperative defibrillation and acute kidney injury were less frequent in the active arm, but these were secondary findings. The trial does not support routine block use for atrial fibrillation prevention. The question differs from rescue blockade for refractory ventricular tachycardia.
+
+Thoracic Surgery
+
+About one hundred twenty patients having a specific type of minimally invasive right lower lobectomy were randomized to omit or use compressive chest fixation after their chest tubes came out. At two and twenty-four hours, early expiratory performance and walk measures favored omitting the band and reached statistical significance. Pain did not differ significantly. There were no pneumothoraces or tube reinsertions in either group during the reported follow-up. That small number of participants leaves rare harms uncertain. Teams using routine compression can review whether it adds value in this particular setting.
+
+Neurosurgery
+
+A study of about four hundred ninety patients undergoing surgery for degenerative cervical myelopathy compared neurologic impairment and a five-item frailty index as predictors of discharge. Moderate or severe myelopathy was associated with roughly one tenth the adjusted odds of going home relative to milder impairment. The association was statistically significant. The frailty score did not retain an independent association with destination in this cohort. Include measured myelopathy severity, walking and hand function, and available home support when planning rehabilitation. Continue to assess frailty for its other clinical implications.
+
+General Surgery
+
+An observational study compared about eighteen hundred robotic and laparoscopic cholecystectomies across eight hospitals. About three in a hundred robotic cases and nine in a hundred laparoscopic cases had conversion or a major graded complication over ninety days. The difference was statistically significant. Estimated variable costs were about twenty-two hundred to twenty-four hundred dollars higher with the robotic approach. Which approach a surgeon chose may reflect anatomy, difficulty and resources. Discuss those factors and local expertise with a patient facing a difficult operation. The study did not establish that robotic surgery reduces any individual complication.
+
+Urology
+
+About eighty men with moderately to markedly enlarged prostates were randomized to bipolar enucleation or transurethral resection. Sixty-six patients were included in the primary per-protocol analysis. At one year the median symptom score was five in each group. Enucleation met the prespecified three-point noninferiority margin. It took roughly twenty minutes longer and early minor complications were more frequent. The more serious early complications in this trial occurred in the resection group. Ask about both patterns and the surgeon’s experience. Noninferiority on symptoms leaves other outcomes open.
+
+Oncology
+
+In the SYNSTAR trial, about four hundred patients in China with advanced EGFR-mutated lung cancer resistant to an EGFR inhibitor were randomized to the antibody-drug conjugate SYS six zero one zero or platinum and pemetrexed. At about eight months of median follow-up, median progression-free survival was around ten months versus six months. The difference was statistically significant. Severe treatment-related adverse events occurred in about two thirds of patients on the new treatment versus one third on chemotherapy, including more neutropenia, leukopenia and thrombocytopenia. One death in the chemotherapy arm was considered treatment related. No deaths in the new-drug arm were attributed to treatment. Longer survival has not been established. Discuss a clinical trial or other available option with oncology, including the burden of blood count toxicity.
+
+Orthopedic Sports Medicine
+
+About ninety patients having repair of an isolated supraspinatus tear were randomized to receive an additional rotator interval release or repair alone. At one year external rotation was about seventy-eight degrees in both groups. The difference was not statistically significant. Function and pain also showed no significant differences. The report described no reoperations, stiffness or other complications in either group. Ask what separate indication would justify the extra step for a patient resembling the study. The trial cannot settle other tear patterns or pre-existing stiffness.
+
+Addiction Psychiatry
+
+No new study cleared the practice threshold. The recent early-phase kudzu result is insufficient to support changing routine alcohol use disorder treatment.
+
+CDC and National Surveillance
+
+The December twenty-ninth CDC release counted about nine thousand nine hundred confirmed measles cases nationally through December twenty-eighth. That is about seven hundred more cumulative reports than the prior snapshot we covered. About ninety-six in a hundred cases were linked to outbreaks. This change is a reporting difference and does not establish when symptoms started. Review the clinic’s airborne precautions and public health reporting steps for suspected cases.
+
+Influenza activity remained elevated. The clinical laboratory positivity rate rose from about fifteen to nineteen percent, with different directions across regions. CDC estimated at least one hundred seventy thousand hospitalizations so far this season. It received two more pediatric death reports, bringing the preliminary season count to twenty-seven. Use local trends for staffing and access, and help high-risk patients reach the practice early when symptoms develop.
+
+Medical Humanities
+
+The available opening of a new JAMA essay describes a physician accompanying her father with dementia to the emergency department after a fall. The practical question is whether apparent mobility in hospital matches what the person can do safely at home. Ask what walking looked like before the fall and who can provide supervision today.
+
+Key Takeaways Review
+
+Start with infection control. When a person with possible measles enters a clinic, minutes matter for protecting other patients. The latest national update adds about seven hundred cumulative reports. Know who will meet the patient, arrange airborne precautions and make the call to public health. In parallel, rising national flu positivity supports preserving timely respiratory access while following local data.
+
+During prolonged boarding, determine who is responsible for reassessment and inpatient medication management. The study found higher adjusted mortality odds in people who boarded at least a day. It does not tell us the moment risk begins, or whether an intervention at that specific hour changes outcomes.
+
+For a patient with EGFR-mutated lung cancer after resistance, distinguish delay of progression from survival. The interim trial showed a sizable progression benefit and more severe blood count toxicity. Both findings belong in the discussion about treatment or trial referral.
+
+Finally, when evaluating surgery for urinary obstruction, compare symptom benefit and harms separately. The prostate trial showed comparable typical symptom scores at one year within a formal noninferiority design. Operating time and early complications differed. Ask the urologist how these findings apply to the patient’s prostate size and overall risk.
+
+Before your next clinic session, confirm who will activate airborne precautions and notify public health if a patient arrives with suspected measles.
+END AUDIO NARRATION
+
+Verification coverage: V0 0 | V1 15 | V2 0 | V3 0 | V4 0. Some items were available only as indexed abstracts or a publisher excerpt. Those limits and missing quantitative details are stated per item. Crossref counts and citation-weighted ranks were unavailable.
+Correction history: Initial edition.
+Publication approval: AUTO-APPROVED

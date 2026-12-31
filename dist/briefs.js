@@ -1017,5 +1017,30 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-30.txt",
   "audio": null
+},
+{
+  "id": "2026-12-31",
+  "date": "2026-12-31",
+  "type": "Daily brief",
+  "title": "Daily brief — December 31, 2026",
+  "summary": "CDC measles and influenza updates, ED boarding, cardiac resynchronization, and new findings in surgery, diabetes and oncology.",
+  "topics": [
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Cardiovascular surgery",
+    "Thoracic surgery",
+    "Neurosurgery",
+    "General surgery",
+    "Urology",
+    "Oncology",
+    "Orthopedics",
+    "Public health",
+    "Medical humanities"
+  ],
+  "file": "briefs/2026-12-31.txt",
+  "audio": null
 }
 ];
