@@ -5,6 +5,7 @@ This source-controlled folder holds operational role instructions, not independe
 - [Shared AGENTS.md](AGENTS.md)
 - [AI CMO AGENTS.md](cmo/AGENTS.md)
 - [Role registry (JSON)](registry.json)
+- [CMO site layout and workflow readiness](LAYOUT_READINESS.md)
 - 27 current canonical roles, including eight historical exact-date inaugural exceptions; 68 January-designated roles awaiting approved calendar reconciliation. These are two role sets with overlapping specialties, not 95 concurrent jobs.
 
 ## Current canonical roles
