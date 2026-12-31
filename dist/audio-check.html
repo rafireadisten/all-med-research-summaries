@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Audio playback check | All Medicine</title>
+<style>main{font:1.1rem/1.5 system-ui;color:#153346;max-width:38rem;margin:7vh auto;padding:1rem}audio{width:100%}section button{font:inherit;padding:.6rem 1rem;border-radius:.6rem;background:#075961;color:white;border:none}main section{border-top:1px solid #ccc;margin:2rem 0}section h2{font-size:1.2rem}output{display:block;margin:1rem 0;font-variant-numeric:tabular-nums}</style></head><body>
+<main><strong>All Medicine · Audio QA</strong><h1>Check R2 playback</h1>
+<p>Play each sample, skip ahead and pause. On iPhone, lock the screen during playback and resume from the lock screen. Confirm that you hear the narration.</p>
+<p id="report" role="status">Loading published recordings…</p></main>
+<script>
+(async()=>{
+const index=await (await fetch('./audio/index.json',{cache:'no-store'})).json();
+const rows=Object.values(index).filter(x=>x.provider==='Kokoro'&&x.publication_status==='approved'&&x.audio_sha256&&/^audio\/[\w-]+-[a-f0-9]{16}\.mp3$/.test(x.file));
+const report=document.querySelector('#report');
+report.textContent='Source · audio.allmedopenmed.io';
+for(const category of ['departmental-','in-depth-']){
+const row=rows.find(x=>x.file.startsWith('audio/'+category));
+if(!row)throw Error('Missing published sample');
+const section=document.createElement('section');
+section.innerHTML='<h2></h2><audio controls preload="metadata"></audio><output>Loading…</output><button>Skip ahead 30 seconds</button>';
+section.querySelector('h2').textContent=row.title||row.file;
+const a=section.querySelector('audio'),out=section.querySelector('output');
+let seeked=false;
+for(const e of ['loadedmetadata','timeupdate','playing','pause','seeked','error','waiting'])a.addEventListener(e,()=>{
+if(e==='seeked')seeked=true;
+out.textContent=a.error?'Playback error '+a.error.code:(a.paused?'Paused':'Playing')+' · '+a.currentTime.toFixed(1)+' / '+Math.round(a.duration)+' seconds'+(seeked?' · Seek completed':'');
+});
+section.querySelector('button').onclick=()=>{if(a.readyState)a.currentTime+=30};
+a.src='https://audio.allmedopenmed.io/'+row.file;
+document.querySelector('main').append(section);
+}
+})().catch(e=>document.querySelector('#report').textContent=e.message);
+</script></body></html>

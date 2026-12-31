@@ -1,9 +1,15 @@
 name: Verify or mirror released narrations
 on:
+  workflow_run:
+    workflows: ["Deploy static content to Pages"]
+    branches: [main]
+    types: [completed]
+  schedule:
+    - cron: "43 8 * * *"
   workflow_dispatch:
     inputs:
       copy_audio:
-        description: Copy missing files into private R2 and verify all eligible objects
+        description: Copy missing files into R2 and verify all eligible objects
         type: boolean
         default: false
 
@@ -12,7 +18,14 @@ permissions:
 concurrency: r2-narration-mirror
 jobs:
   mirror:
-    if: github.ref == 'refs/heads/main'
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
+    env:
+      INCREMENTAL: ${{ github.event_name == 'workflow_run' }}
+      KOKORO_ONLY: ${{ github.event_name != 'workflow_dispatch' }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -26,9 +39,9 @@ jobs:
       - run: node scripts/stage-pages.mjs
       - name: Check staged audio locally
         run: python scripts/r2_mirror.py
-      - if: inputs.copy_audio
+      - if: github.event_name != 'workflow_dispatch' || inputs.copy_audio
         run: python -m pip install boto3==1.40.50
-      - if: inputs.copy_audio
+      - if: github.event_name != 'workflow_dispatch' || inputs.copy_audio
         env:
           COPY_AUDIO: 'true'
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
