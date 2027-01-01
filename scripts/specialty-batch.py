@@ -13,6 +13,10 @@ from zoneinfo import ZoneInfo
 spec = importlib.util.spec_from_file_location("specialty", Path(__file__).with_name("specialty-kokoro.py"))
 cpu = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(cpu)
+bite_spec = importlib.util.spec_from_file_location("research_bites", Path(__file__).with_name("research-bites-kokoro.py"))
+bites = importlib.util.module_from_spec(bite_spec)
+bite_spec.loader.exec_module(bites)
+BITE_INDEX = Path("dist/audio/index.json")
 STATE = Path("departmentals/kokoro-queue.json")
 INDEX = Path("dist/audio/specialty-kokoro-index.json")
 LIMIT = 3
@@ -108,7 +112,8 @@ def select(state, day, recorded, late=False):
     q = state["queue"]
     active = [k for k, v in q.items() if k not in recorded and v["tries"] < MAX_TRIES
               and v["admitted"] <= str(day)]
-    ordinary = [k for k in active if "busy_day" not in q[k]]
+    ordinary = [k for k in active if "busy_day" not in q[k] and not bites.is_bite(k)]
+    retrospective = sorted(k for k in active if bites.is_bite(k))
     fresh = [k for k in active if q[k].get("busy_day") == str(day)]
     carry = [k for k in active if q[k].get("busy_day", "9999") < str(day)]
     order = state.get("priority", {}).get(str(day), [])
@@ -119,7 +124,9 @@ def select(state, day, recorded, late=False):
     carry.sort(key=lambda k: (q[k]["busy_day"], q[k]["tries"], q[k]["rank"], k))
     ordinary.sort(key=lambda k: (q[k]["tries"], q[k]["admitted"], k))
     left = max(0, CARRY - len(state.get("carried", {}).get(str(day), [])))
-    return (carry[:left] + fresh[:available] + ordinary)[:LIMIT]
+    prospective = (carry[:left] + fresh[:available] + ordinary)[:LIMIT]
+    # Retrospective work never consumes a slot while Departmentals are pending.
+    return prospective or (retrospective[:LIMIT] if not any(not bites.is_bite(k) for k in active) else [])
 
 
 def completed(state, ident, day):
@@ -153,7 +160,7 @@ def enroll(state, today):
     queue = state.setdefault("queue", {})
     for ident in indexed():
         queue.pop(ident, None)
-    for row, source, script, _ in cpu.plan(Path("."), today):
+    for row, source, script, _ in cpu.plan(Path("."), today) + bites.plan(Path("."), today, cpu):
         ident = row["id"]
         old = queue.get(ident, {})
         if (old.get("source"), old.get("script")) != (source, script):
@@ -173,7 +180,7 @@ def validate(ident, item):
     admitted = date.fromisoformat(item["admitted"])
     if admitted > eastern_date():
         raise ValueError("Future admission")
-    for job in cpu.plan(Path("."), admitted):
+    for job in (bites.plan(Path("."), admitted, cpu) if bites.is_bite(ident) else cpu.plan(Path("."), admitted)):
         if job[0]["id"] == ident and job[1:3] == (item["source"], item["script"]):
             return job
     raise ValueError("Approval, schedule, registry or input hashes changed")
@@ -183,7 +190,7 @@ def render(ident, directory):
     item = cpu.read_json(STATE)["queue"][ident]
     job = validate(ident, item)
     engine = cpu.renderer.model_from_cache(Path(os.environ["RUNNER_TEMP"]) / "allmed-kokoro")
-    record, _ = cpu.render_one(engine, directory, job)
+    record, _ = (bites.render_one(engine, directory, job, cpu) if bites.is_bite(ident) else cpu.render_one(engine, directory, job))
     save(directory / "record.json", record)
 
 
@@ -204,7 +211,7 @@ def process(ident):
             audio = (directory / (ident + ".mp3")).read_bytes()
             digest = cpu.digest(audio)
             if (record["audio_sha256"] != digest or
-                    record["file"] != f"audio/{ident}-kokoro-{digest[:16]}.mp3" or
+                    record["file"] != (f"audio/{ident}-{digest[:16]}.mp3" if bites.is_bite(ident) else f"audio/{ident}-kokoro-{digest[:16]}.mp3") or
                     (record["source_sha256"], record["script_sha256"]) !=
                     (item["source"], item["script"])):
                 raise ValueError("Recording integrity check failed")
@@ -236,12 +243,13 @@ def process(ident):
             raise RuntimeError("Existing unindexed MP3 requires reconciliation")
         with target.open("xb") as output:
             output.write(audio)
-        index = cpu.read_json(INDEX)
+        index_path = BITE_INDEX if bites.is_bite(ident) else INDEX
+        index = cpu.read_json(index_path)
         index[ident] = record
-        save(INDEX, index)
+        save(index_path, index)
         completed(state, ident, day)
         state["refresh"] = True
-        checkpoint(state, "Publish approved Kokoro " + ident, target, INDEX)
+        checkpoint(state, "Publish approved Kokoro " + ident, target, index_path)
         return True
 
 

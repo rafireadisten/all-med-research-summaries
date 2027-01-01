@@ -16,3 +16,5 @@ The staging gate excludes drafts, unresolved sources, missing/mismatched assets,
 the legacy composite NEJM draft, or non-Kokoro recordings. No fabrication or
 automatic approval occurs here. No separate paid service, R2 dependency or
 separate production writer is required.
+
+The existing specialty-kokoro workflow now also admits individually approved Research Bites through its shared CPU renderer, after pending Departmentals. Use publication_status `approved` on the brief row and a final verification footer after the matching narration block. The renderer writes the canonical general audio index, not the specialty index; the premium engine excludes Research Bites. Held scripts must not be uploaded to this public repository. This route does not provide private draft transport.
