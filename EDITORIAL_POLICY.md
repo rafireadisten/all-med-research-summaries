@@ -90,7 +90,9 @@ Do not overwrite historical recording-linked source files or relabel their verif
 
 ## Editorial coverage calendar — effective December 23, 2026
 
-The following machine-readable schedule is the canonical publication coverage calendar. Update this JSON block when the owner changes calendar coverage; the public How page and Specialty Weekly calendar are generated from it at deployment. Production tasks must consult this block before selecting due topics and tracks. Earlier conflicting calendar prose is superseded for prospective editions only. Existing archive dates and audio authorizations remain unchanged. Wednesday tracks follow the owner's previously approved first/third and second/fourth ordinal rotation; a selected audio track may add a written edition on its weekday. Daily coverage uses the controlling 120-day daily brief rotation, not the older all-specialties-every-day instructions.
+The following machine-readable schedule is the canonical publication coverage calendar. Update this JSON block when the owner changes calendar coverage; the public How page and Specialty Weekly calendar are generated from it at deployment. Production tasks must consult this block before selecting due topics and tracks. Earlier conflicting calendar prose is superseded for prospective editions only. Existing archive dates and audio authorizations remain unchanged. Use departmentals.tracks and its notes only through December 31, 2026 Eastern. From January 1, 2027 at midnight Eastern, replace that list with departmentals.revision.tracks. Never combine the lists or create a written slot from an audio selection. Daily coverage uses the controlling 120-day daily brief rotation, not the older all-specialties-every-day instructions.
+
+For dated assignments use `node scripts/departmentals-due.mjs YYYY-MM-DD`. The review date is the local civil date in America/New_York. Count weekday occurrences within each month. Weekly rules include fifth weekdays. Fixed intervals count calendar days from the stated anchor across month and daylight saving boundaries. Match the exact edition ID before writing, recovery or audio processing. Each date and track has one owner. Combined and embedded topics share the parent review. Retain the historical schedule, identifiers, verification, files and recordings unchanged.
 
 <!-- BEGIN EDITORIAL SCHEDULE -->
 ```json
@@ -332,7 +334,10 @@ The following machine-readable schedule is the canonical publication coverage ca
         "label": "Podiatric Medicine and Surgery",
         "group": "podiatry",
         "day": 5,
-        "ordinals": [2, 4],
+        "ordinals": [
+          2,
+          4
+        ],
         "from": "2027-01-08"
       },
       {
@@ -420,7 +425,682 @@ The following machine-readable schedule is the canonical publication coverage ca
         ]
       }
     ],
-    "notes": "First/third Wednesday cerebrovascular; second/fourth Wednesday office neurology. GI rotation uses ordinal Wednesdays. Fifth Sunday and fifth Wednesday have no mandatory base specialty editions. Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics). Separate inaugural pediatric and dental/OMFS editions are authorized only on the exact dates shown (December 27, 28 and 30, 2026). They do not activate the January 1 revised calendar early."
+    "notes": "First/third Wednesday cerebrovascular; second/fourth Wednesday office neurology. GI rotation uses ordinal Wednesdays. Fifth Sunday and fifth Wednesday have no mandatory base specialty editions. Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics). Separate inaugural pediatric and dental/OMFS editions are authorized only on the exact dates shown (December 27, 28 and 30, 2026). They do not activate the January 1 revised calendar early.",
+    "revision": {
+      "effective": "2027-01-01",
+      "tracks": [
+        {
+          "id": "hospital-medicine",
+          "label": "Hospital Medicine",
+          "group": "hospital",
+          "days": [
+            1,
+            5
+          ],
+          "focus": {
+            "1": "Inpatient recap",
+            "5": "Recovery and transitional recap"
+          }
+        },
+        {
+          "id": "emergency-medicine",
+          "label": "Emergency Medicine",
+          "group": "hospital",
+          "day": 1
+        },
+        {
+          "id": "critical-care",
+          "label": "Critical Care",
+          "group": "hospital",
+          "day": 1
+        },
+        {
+          "id": "general-surgery",
+          "label": "General Surgery",
+          "group": "surgery",
+          "day": 1,
+          "focus": {
+            "1": "Benign GI/foregut, small bowel, appendiceal, hernia/abdominal wall, bariatric/metabolic surgery"
+          }
+        },
+        {
+          "id": "trauma-surgery",
+          "label": "Trauma Surgery",
+          "group": "surgery",
+          "day": 1
+        },
+        {
+          "id": "surgical-critical-care",
+          "label": "Surgical Critical Care",
+          "group": "surgery",
+          "day": 1
+        },
+        {
+          "id": "surgical-oncology",
+          "label": "Surgical Oncology",
+          "group": "oncology",
+          "days": [
+            1,
+            0
+          ]
+        },
+        {
+          "id": "cardiovascular-medicine",
+          "label": "Cardiovascular Medicine",
+          "group": "cardiac",
+          "day": 2
+        },
+        {
+          "id": "cardiovascular-surgery",
+          "label": "Cardiovascular Surgery",
+          "group": "cardiac",
+          "day": 2
+        },
+        {
+          "id": "interventional-cardiology",
+          "label": "Interventional Cardiology",
+          "group": "cardiac",
+          "day": 2
+        },
+        {
+          "id": "vascular-surgery",
+          "label": "Vascular Surgery",
+          "group": "surgery",
+          "day": 2
+        },
+        {
+          "id": "endocrinology-metabolism",
+          "label": "Endocrinology and Metabolism",
+          "group": "endocrinology",
+          "day": 2
+        },
+        {
+          "id": "pulmonary-medicine",
+          "label": "Pulmonary Medicine",
+          "group": "pulmonary",
+          "day": 3
+        },
+        {
+          "id": "thoracic-surgery",
+          "label": "Thoracic Surgery",
+          "group": "pulmonary",
+          "day": 3
+        },
+        {
+          "id": "interventional-pulmonology",
+          "label": "Interventional Pulmonology",
+          "group": "pulmonary",
+          "day": 3
+        },
+        {
+          "id": "primary-care",
+          "label": "Primary Care",
+          "group": "general",
+          "days": [
+            4,
+            0
+          ],
+          "focus": {
+            "4": "Primary care recap",
+            "0": "Primary care recap"
+          },
+          "ordinalFocus": {
+            "0": {
+              "1": "Preventive Medicine embedded"
+            }
+          }
+        },
+        {
+          "id": "outpatient-neurology",
+          "label": "Outpatient Neurology",
+          "group": "office-neurology",
+          "day": 4
+        },
+        {
+          "id": "neurovascular-medicine",
+          "label": "Neurovascular Medicine",
+          "group": "neurovascular",
+          "day": 4
+        },
+        {
+          "id": "cerebrovascular-surgery",
+          "label": "Cerebrovascular Surgery",
+          "group": "neurovascular",
+          "day": 4
+        },
+        {
+          "id": "cranial-neuroendovascular-surgery",
+          "label": "Cranial Neuroendovascular Surgery",
+          "group": "neurovascular",
+          "day": 4
+        },
+        {
+          "id": "spine-neurosurgery-orthopedics",
+          "label": "Spinal Neurosurgery and Orthopedic Spine Surgery",
+          "group": "spine",
+          "day": 4,
+          "focus": {
+            "4": "Combined review; spinal endovascular embedded"
+          }
+        },
+        {
+          "id": "pmr-rehabilitation-pt-ot",
+          "label": "PM&R / Rehabilitation / Physical and Occupational Therapy",
+          "group": "rehabilitation",
+          "day": 5
+        },
+        {
+          "id": "orthopedic-trauma",
+          "label": "Orthopedic Trauma",
+          "group": "orthopedics",
+          "day": 5
+        },
+        {
+          "id": "podiatry",
+          "label": "Podiatric Medicine and Surgery",
+          "group": "podiatry",
+          "day": 5,
+          "ordinalFocus": {
+            "5": {
+              "2": "Diabetic foot disease and limb preservation",
+              "4": "Foot and ankle surgery and biomechanics"
+            }
+          }
+        },
+        {
+          "id": "hematology",
+          "label": "Hematology and Complex VTE",
+          "group": "oncology",
+          "day": 6
+        },
+        {
+          "id": "nephrology",
+          "label": "Nephrology",
+          "group": "renal",
+          "day": 6,
+          "ordinals": [
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "id": "outpatient-pediatrics",
+          "label": "General Outpatient Pediatrics",
+          "group": "pediatrics",
+          "day": 0
+        },
+        {
+          "id": "medical-oncology",
+          "label": "Medical Oncology",
+          "group": "oncology",
+          "day": 0,
+          "ordinalFocus": {
+            "0": {
+              "1": "Radiation Oncology embedded",
+              "2": "Hospice and Palliative Medicine including nonmalignant disease embedded",
+              "3": "Radiation Oncology embedded",
+              "4": "Hospice and Palliative Medicine including nonmalignant disease embedded"
+            }
+          }
+        },
+        {
+          "id": "breast-oncology",
+          "label": "Breast Oncology",
+          "group": "oncology",
+          "day": 0
+        },
+        {
+          "id": "gynecologic-oncology",
+          "label": "Gynecologic Oncology",
+          "group": "oncology",
+          "day": 0
+        },
+        {
+          "id": "infectious-disease",
+          "label": "Infectious Disease",
+          "group": "infectious-disease",
+          "day": 1,
+          "ordinals": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "anesthesiology",
+          "label": "Anesthesiology",
+          "group": "perioperative",
+          "day": 1,
+          "ordinals": [
+            1
+          ],
+          "focus": {
+            "1": "Regional, airway, monitoring, pharmacology"
+          }
+        },
+        {
+          "id": "perioperative-medicine",
+          "label": "Perioperative Medicine",
+          "group": "perioperative",
+          "day": 1,
+          "ordinals": [
+            3
+          ],
+          "focus": {
+            "1": "Risk assessment, postoperative care and ERAS"
+          }
+        },
+        {
+          "id": "transplant-surgery",
+          "label": "Transplant Surgery",
+          "group": "surgery",
+          "day": 1,
+          "ordinals": [
+            2,
+            4
+          ]
+        },
+        {
+          "id": "interventional-radiology",
+          "label": "Interventional Radiology",
+          "group": "radiology",
+          "day": 1,
+          "ordinals": [
+            2,
+            4
+          ],
+          "ordinalFocus": {
+            "1": {
+              "2": "Vascular and acute care",
+              "4": "Oncology, HPB and transplant"
+            }
+          }
+        },
+        {
+          "id": "diagnostic-radiology-nuclear-medicine",
+          "label": "Diagnostic Radiology and Nuclear Medicine",
+          "group": "radiology",
+          "day": 1,
+          "interval": {
+            "anchor": "2027-01-04",
+            "everyDays": 56
+          }
+        },
+        {
+          "id": "pediatric-hospital-medicine",
+          "label": "Pediatric Hospital Medicine",
+          "group": "pediatrics",
+          "day": 1,
+          "interval": {
+            "anchor": "2027-01-04",
+            "everyDays": 14
+          }
+        },
+        {
+          "id": "pediatric-emergency-medicine",
+          "label": "Pediatric Emergency Medicine",
+          "group": "pediatrics",
+          "day": 1,
+          "interval": {
+            "anchor": "2027-01-04",
+            "everyDays": 14
+          }
+        },
+        {
+          "id": "pediatric-intensive-care",
+          "label": "Pediatric Intensive Care",
+          "group": "pediatrics",
+          "day": 1,
+          "interval": {
+            "anchor": "2027-01-04",
+            "everyDays": 14
+          }
+        },
+        {
+          "id": "clinical-cardiac-electrophysiology",
+          "label": "Clinical Cardiac Electrophysiology",
+          "group": "cardiac",
+          "day": 2,
+          "ordinals": [
+            1,
+            2,
+            3
+          ],
+          "focus": {
+            "2": "AF eligible in all editions"
+          },
+          "ordinalFocus": {
+            "2": {
+              "1": "AF, flutter and anticoagulation",
+              "2": "Ablation",
+              "3": "Devices and ventricular arrhythmia"
+            }
+          }
+        },
+        {
+          "id": "optometry-ophthalmology-surgery",
+          "label": "Optometry, Ophthalmology and Ophthalmic Surgery",
+          "group": "ophthalmology",
+          "day": 2,
+          "ordinals": [
+            2
+          ],
+          "focus": {
+            "2": "Distinct sections, one combined review"
+          }
+        },
+        {
+          "id": "hepatobiliary-pancreatic-surgery",
+          "label": "Hepatobiliary and Pancreatic Surgery",
+          "group": "hpb",
+          "day": 3,
+          "ordinals": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "colorectal-surgery",
+          "label": "Colorectal Surgery",
+          "group": "colorectal",
+          "day": 3,
+          "ordinals": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "ent-head-neck-surgery",
+          "label": "ENT / Head and Neck Surgery",
+          "group": "ent",
+          "day": 3,
+          "ordinals": [
+            1,
+            3
+          ],
+          "ordinalFocus": {
+            "3": {
+              "1": "General ENT",
+              "3": "Head and neck oncology and reconstruction"
+            }
+          }
+        },
+        {
+          "id": "sleep-medicine",
+          "label": "Sleep Medicine",
+          "group": "pulmonary",
+          "day": 3,
+          "ordinals": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "general-restorative-dentistry",
+          "label": "General and Restorative Dentistry",
+          "group": "dentistry",
+          "day": 3,
+          "ordinals": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "endodontics",
+          "label": "Endodontics",
+          "group": "dentistry",
+          "day": 3,
+          "ordinals": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "periodontics",
+          "label": "Periodontics",
+          "group": "dentistry",
+          "day": 3,
+          "ordinals": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "gastroenterology-hpb-medicine",
+          "label": "Gastroenterology and HPB Medicine",
+          "group": "gi",
+          "day": 3,
+          "ordinals": [
+            2,
+            4
+          ]
+        },
+        {
+          "id": "allergy-medicine",
+          "label": "Allergy Medicine",
+          "group": "allergy",
+          "day": 3,
+          "ordinals": [
+            2
+          ]
+        },
+        {
+          "id": "oral-maxillofacial-surgery",
+          "label": "Oral and Maxillofacial Surgery",
+          "group": "oral-maxillofacial",
+          "day": 3,
+          "ordinals": [
+            3
+          ]
+        },
+        {
+          "id": "general-cranial-neurosurgery",
+          "label": "General Cranial Neurosurgery",
+          "group": "neurosurgery",
+          "day": 4,
+          "ordinals": [
+            1,
+            2,
+            3
+          ],
+          "ordinalFocus": {
+            "4": {
+              "1": "Neurotrauma and emergencies",
+              "2": "Tumors, skull base and pituitary",
+              "3": "Functional neurosurgery and hydrocephalus"
+            }
+          }
+        },
+        {
+          "id": "dermatology",
+          "label": "Dermatology and Dermatologic Surgery/Mohs",
+          "group": "dermatology",
+          "day": 4,
+          "ordinals": [
+            2
+          ],
+          "focus": {
+            "4": "Distinct sections in one review"
+          }
+        },
+        {
+          "id": "psychiatry-behavioral-medicine",
+          "label": "Psychiatry and Behavioral Medicine",
+          "group": "psychiatry",
+          "day": 4,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "ordinalFocus": {
+            "4": {
+              "1": "Addiction Psychiatry and Addiction Medicine",
+              "2": "General Psychiatry",
+              "3": "Neuropsychiatry, psychotherapy, psychodynamic therapy and mental health counseling",
+              "4": "Interventional Psychiatry, Addiction Medicine and Psychiatry, Psychological Medicine and psychotherapy"
+            }
+          }
+        },
+        {
+          "id": "orthopedics-sports-medicine",
+          "label": "General Orthopedic Surgery and Sports Medicine",
+          "group": "orthopedics",
+          "day": 5,
+          "ordinals": [
+            1,
+            2,
+            3
+          ],
+          "ordinalFocus": {
+            "5": {
+              "1": "Hip, knee and arthroplasty",
+              "2": "Sports medicine and nonoperative care",
+              "3": "Shoulder and elbow"
+            }
+          }
+        },
+        {
+          "id": "pain-medicine",
+          "label": "Pain Medicine",
+          "group": "pain",
+          "day": 5,
+          "ordinals": [
+            1,
+            3
+          ],
+          "ordinalFocus": {
+            "5": {
+              "1": "Interventional pain",
+              "3": "Chronic and neuropathic pain"
+            }
+          }
+        },
+        {
+          "id": "rheumatology",
+          "label": "Rheumatology",
+          "group": "rheumatology",
+          "day": 5,
+          "ordinals": [
+            2,
+            4
+          ]
+        },
+        {
+          "id": "osteopathic-medicine-omt",
+          "label": "Osteopathic Medicine / OMT",
+          "group": "osteopathic",
+          "day": 5,
+          "ordinals": [
+            2
+          ]
+        },
+        {
+          "id": "integrative-medicine",
+          "label": "Integrative Medicine",
+          "group": "integrative",
+          "day": 5,
+          "ordinals": [
+            4
+          ]
+        },
+        {
+          "id": "plastic-reconstructive-surgery",
+          "label": "Plastic and Reconstructive Surgery",
+          "group": "surgery",
+          "day": 5,
+          "interval": {
+            "anchor": "2027-01-01",
+            "everyDays": 28
+          }
+        },
+        {
+          "id": "hand-surgery",
+          "label": "Hand Surgery",
+          "group": "orthopedics",
+          "day": 5,
+          "interval": {
+            "anchor": "2027-01-15",
+            "everyDays": 28
+          }
+        },
+        {
+          "id": "occupational-environmental-medicine",
+          "label": "Occupational and Environmental Medicine",
+          "group": "occupational",
+          "day": 5,
+          "interval": {
+            "anchor": "2027-01-08",
+            "everyDays": 56
+          }
+        },
+        {
+          "id": "clinical-immunology",
+          "label": "Clinical Immunology",
+          "group": "immunology",
+          "day": 6,
+          "ordinals": [
+            2
+          ]
+        },
+        {
+          "id": "medical-genetics-genomics",
+          "label": "Medical Genetics and Genomics",
+          "group": "genetics",
+          "day": 6,
+          "ordinals": [
+            4
+          ]
+        },
+        {
+          "id": "urology",
+          "label": "Urology and Urologic Surgery",
+          "group": "renal",
+          "day": 0,
+          "ordinals": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "gynecology",
+          "label": "Women's Health and Gynecological Medicine",
+          "group": "gynecology",
+          "day": 0,
+          "ordinals": [
+            2,
+            4
+          ],
+          "ordinalFocus": {
+            "0": {
+              "2": "General gynecology, reproductive endocrinology and infertility, contraception, menopause and prevention",
+              "4": "Non-oncologic gynecologic surgery, urogynecology and pelvic floor care"
+            }
+          }
+        },
+        {
+          "id": "breast-medicine-surgery",
+          "label": "Non-oncologic Breast Medicine and Surgery",
+          "group": "breast",
+          "day": 0,
+          "ordinals": [
+            2
+          ]
+        },
+        {
+          "id": "geriatric-medicine",
+          "label": "Geriatric Medicine",
+          "group": "geriatric",
+          "day": 0,
+          "ordinals": [
+            3
+          ]
+        }
+      ],
+      "notes": "Weekly coverage includes fifth weekdays. Intervals count exact calendar days from each anchor. Nephrology skips the fourth Saturday. Embedded sections share their parent edition. The eight inaugural editions on December 27, 28 and 30 remain exact historical exceptions."
+    }
   },
   "inDepth": {
     "time": "05:00",
@@ -456,7 +1136,7 @@ The following machine-readable schedule is the canonical publication coverage ca
 
 ## Podiatry Departmental
 
-Starting January 8, 2027, issue Podiatric Medicine and Surgery on the second Friday (diabetic foot disease and limb preservation) and fourth Friday (foot and ankle surgery and biomechanics). Use track_id and department_id podiatry, ID departmental-YYYY-MM-DD-podiatry. Select 3–5 qualifying studies from 90 days using the All Med Influence Score. Cross-check Friday vascular and surgical reviews for overlap. Report evidence gaps without padding. Target 15 minutes of Kokoro narration per approved edition.
+Starting January 1, 2027, issue Podiatric Medicine and Surgery every Friday, including fifth Fridays. Retain a diabetic foot and limb preservation focus on second Fridays and foot and ankle surgery and biomechanics on fourth Fridays. Use track_id and department_id podiatry, ID departmental-YYYY-MM-DD-podiatry. Select 3–5 qualifying studies from 90 days using the All Med Influence Score. Cross-check Tuesday Vascular Surgery and Monday surgical reviews for overlap. Report evidence gaps without padding. Target 15 minutes of Kokoro narration per approved edition.
 
 ## Controlling specialty audio update — December 25, 2026
 Kokoro CPU only: automatically narrate every current-day scheduled approved specialty when its matching validated text is available. No weekly cap or rotation-only extra editions. No retrospective synthesis, ElevenLabs or GPT fallback. Preserve existing audio, source matching and validation. This supersedes conflicting specialty audio instructions only.
@@ -470,3 +1150,6 @@ Owner authorization: execute this gate automatically for every research-writing 
 4. Release only when the applicable gate and all existing source verification and clinical-fidelity requirements pass. If archives are unavailable or a material duplicate remains unresolved, preserve drafts and exact scripts, mark HOLD on affected material, continue independent eligible work and retry automatically in the existing production run or its next eligible execution. No invented clearance, no destructive historical edits, no routine approval interruption, no new paid service or audio rule. A HOLD is not approval for retrospective synthesis. No changes to the old/new calendar transition or other program schedules.
 
 This policy adds sequential verification stages to existing writers; it does not by itself install a separate event-triggered executable or prove an independent reviewer ran.
+
+## Prospective Departmental narration scheduling
+Effective with the approved calendar and queue rollout, days with ten or more scheduled Departmental editions retain all written and matching script deadlines. Prioritize five eligible narrations that day across different specialty groups with little recent text and audio coverage. Allow up to two additional queued narrations per later Eastern day across all such cohorts, oldest eligible first. Other dates keep their normal work. Only validated editions admitted on their original due date qualify for this deferral. Revalidate approvals, exact source and script hashes, registration and duplicate checks before release. Preserve original edition dates. This limited queue continuation supersedes same-day synthesis timing only for these admitted editions and does not authorize new historical admissions. Existing separately authorized exceptions and retry safeguards stay in force.

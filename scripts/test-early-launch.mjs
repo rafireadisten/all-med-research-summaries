@@ -23,9 +23,10 @@ for(const date of dates)assert.deepEqual(sorted(model.audioIds(config,date)),sor
 const early=config.departmentals.tracks.filter(t=>t.onlyDates);
 assert.equal(early.length,8);
 const ids=new Set(early.map(t=>t.id));
+const legacy=structuredClone(config);delete legacy.departmentals.revision;
 for(let d=new Date("2026-12-23T12:00:00Z");d<=new Date("2027-02-28T12:00:00Z");d.setUTCDate(d.getUTCDate()+1)){
  const date=d.toISOString().slice(0,10);
- assert.deepEqual(sorted(model.audioIds(config,date).filter(i=>ids.has(i))),sorted((expected[date]||[]).filter(i=>ids.has(i))),date+" temporary tracks");
+ assert.deepEqual(sorted(model.audioIds(legacy,date).filter(i=>ids.has(i))),sorted((expected[date]||[]).filter(i=>ids.has(i))),date+" temporary tracks");
 }
 const python=execFileSync("python",["-c",`import importlib.util,json,sys
 from pathlib import Path

@@ -46,7 +46,110 @@ def indexed():
                          ("index.json", "backup-index.json", INDEX.name)))
 
 
+# Quotas are per Eastern date across all hourly runs and push events.
+BUSY, FIRST, CARRY = 10, 5, 2
+
+
+def assignments(config, day):
+    dept = config["departmentals"]
+    rev = dept.get("revision")
+    tracks = rev["tracks"] if rev and day.isoformat() >= rev["effective"] else dept["tracks"]
+    due = cpu.planned_ids(config, day)
+    return {f"departmental-{day}-{t['id']}": t for t in tracks
+            if f"departmental-{day}-{t['id']}" in due}
+
+
+def evidence_history():
+    # One observation per edition per medium. Never count backup audio twice.
+    history = []
+    audio = {}
+    for name in ("backup-index.json", "index.json", INDEX.name):
+        audio.update(cpu.read_json(INDEX.parent / name))
+    seen = set()
+    for row in cpu.get_rows(Path(".")):
+        ident = row["id"]
+        match = cpu.PATTERN.fullmatch(ident)
+        if not match or ident in seen or row.get("publication_status", "approved") != "approved":
+            continue
+        seen.add(ident)
+        track = match[2]
+        group = row.get("department_id") or track
+        history.append((row["date"], track, group, "text"))
+        if ident in audio and audio[ident].get("file") and audio[ident].get("publication_status", "approved") == "approved":
+            history.append((audio[ident].get("narrated_et", row["date"]), track, group, "audio"))
+    return history
+
+
+def priority(day, due, history):
+    # Round-robin across groups, then least exposure and longest absence.
+    from datetime import timedelta
+    history = [r for r in history if (day-timedelta(days=90)).isoformat() <= r[0] < str(day)]
+    def score(ident):
+        t = due[ident]
+        g = t.get("group", t["id"])
+        hits = [r for r in history if r[1] == t["id"]]
+        return (len(hits), sum(r[2] == g for r in history),
+                max((r[0] for r in hits), default=""), ident)
+    order, counts = [], {}
+    remaining = set(due)
+    def group(k):
+        return due[k].get("group", due[k]["id"])
+    scores = {k: score(k) for k in due}
+    while remaining:
+        k = min(remaining, key=lambda i: (counts.get(group(i), 0), scores[i]))
+        counts[group(k)] = counts.get(group(k), 0) + 1
+        remaining.remove(k)
+        order.append(k)
+    return order
+
+
+def select(state, day, recorded, late=False):
+    # Reserve high-priority slots until late evening. No new enrollment here.
+    q = state["queue"]
+    active = [k for k, v in q.items() if k not in recorded and v["tries"] < MAX_TRIES
+              and v["admitted"] <= str(day)]
+    ordinary = [k for k in active if "busy_day" not in q[k]]
+    fresh = [k for k in active if q[k].get("busy_day") == str(day)]
+    carry = [k for k in active if q[k].get("busy_day", "9999") < str(day)]
+    order = state.get("priority", {}).get(str(day), [])
+    available = max(0, FIRST - len(set(order) & recorded))
+    if not late:
+        fresh = [k for k in fresh if k in order[:FIRST]]
+    fresh.sort(key=lambda k: (q[k]["tries"], q[k]["rank"], k))
+    carry.sort(key=lambda k: (q[k]["busy_day"], q[k]["tries"], q[k]["rank"], k))
+    ordinary.sort(key=lambda k: (q[k]["tries"], q[k]["admitted"], k))
+    left = max(0, CARRY - len(state.get("carried", {}).get(str(day), [])))
+    return (carry[:left] + fresh[:available] + ordinary)[:LIMIT]
+
+
+def completed(state, ident, day):
+    item = state["queue"].pop(ident)
+    if item.get("busy_day", "9999") < str(day):
+        state.setdefault("carried", {}).setdefault(str(day), []).append(ident)
+
+
+def permitted(state, ident, day):
+    # A midnight crossing must requalify against the new day's remaining slots.
+    item = state["queue"][ident]
+    if "busy_day" not in item:
+        return True
+    if item["busy_day"] < str(day):
+        return len(state.get("carried", {}).get(str(day), [])) < CARRY
+    order = state["priority"][str(day)]
+    return item["busy_day"] == str(day) and len(set(order) & indexed()) < FIRST
+
+
 def enroll(state, today):
+    due = assignments(cpu.policy(Path(".")), today)
+    order = []
+    if len(due) >= BUSY:
+        plans = state.setdefault("priority", {})
+        if str(today) not in plans:
+            plans[str(today)] = priority(today, due, evidence_history())
+        order = plans[str(today)]
+        if set(order) != set(due):
+            raise ValueError("CMO review required: due list changed after ranking")
+
     queue = state.setdefault("queue", {})
     for ident in indexed():
         queue.pop(ident, None)
@@ -55,13 +158,13 @@ def enroll(state, today):
         old = queue.get(ident, {})
         if (old.get("source"), old.get("script")) != (source, script):
             queue[ident] = dict(source=source, script=script, admitted=today.isoformat(), tries=0)
-    active = []
+        if ident in order:
+            queue[ident].update(busy_day=str(today), rank=order.index(ident))
     for ident, item in queue.items():
         if item["tries"] >= MAX_TRIES:
             print(f"::warning::Manual review required for {ident}")
-        else:
-            active.append(ident)
-    return sorted(active, key=lambda key: (queue[key]["tries"], queue[key]["admitted"], key))[:LIMIT]
+    late = datetime.now(ZoneInfo("America/New_York")).hour >= 20
+    return select(state, today, indexed(), late)
 
 
 def validate(ident, item):
@@ -89,6 +192,8 @@ def process(ident):
     state = cpu.read_json(STATE)
     item = state["queue"].get(ident)
     if not item or item["tries"] >= MAX_TRIES or ident in indexed():
+        return True
+    if not permitted(state, ident, eastern_date()):
         return True
     with tempfile.TemporaryDirectory() as tmp:
         directory = Path(tmp)
@@ -122,6 +227,10 @@ def process(ident):
             print(f"::error::{ident} attempt {item['tries']}: {failure}")
             checkpoint(state, "Record specialty retry " + ident)
             return False
+        day = eastern_date()
+        if not permitted(state, ident, day):
+            return True
+        record["narrated_et"] = str(day)
         target = Path("dist") / record["file"]
         if subprocess.check_output(["git", "ls-files", "--", str(target)]):
             raise RuntimeError("Existing unindexed MP3 requires reconciliation")
@@ -130,7 +239,7 @@ def process(ident):
         index = cpu.read_json(INDEX)
         index[ident] = record
         save(INDEX, index)
-        del state["queue"][ident]
+        completed(state, ident, day)
         state["refresh"] = True
         checkpoint(state, "Publish approved Kokoro " + ident, target, INDEX)
         return True

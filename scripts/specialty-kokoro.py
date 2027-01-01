@@ -18,12 +18,19 @@ def policy(root):
     chunk=text.split("<!-- BEGIN EDITORIAL SCHEDULE -->")[1].split("<!-- END EDITORIAL SCHEDULE -->")[0]
     return json.loads(re.search(r"```json\s*([\s\S]+?)```",chunk)[1])
 def planned_ids(config, today):
-    # Owner authorized all current-day approved specialties, Kokoro only.
-    return {f"departmental-{today.isoformat()}-{t['id']}" for t in config["departmentals"]["tracks"]
-            if t["day"] == (today.weekday()+1)%7
-            and today.isoformat() >= t.get("from", "0001-01-01")
-            and ("onlyDates" not in t or today.isoformat() in t["onlyDates"])
-            and (not t.get("ordinals") or (today.day+6)//7 in t["ordinals"])}
+    # Versioned canonical registry; exact dated bridge remains unchanged.
+    dept=config["departmentals"]; revision=dept.get("revision")
+    day_str=today.isoformat()
+    tracks=revision["tracks"] if revision and day_str>=revision["effective"] else dept["tracks"]
+    def eligible(t):
+        interval=t.get("interval")
+        return ((today.weekday()+1)%7 in t.get("days",[t.get("day")])
+                and day_str>=t.get("from","0001-01-01")
+                and ("onlyDates" not in t or day_str in t["onlyDates"])
+                and (not t.get("ordinals") or (today.day+6)//7 in t["ordinals"])
+                and (not interval or (day_str>=interval["anchor"] and
+                     (today-date.fromisoformat(interval["anchor"])).days%interval["everyDays"]==0)))
+    return {f"departmental-{day_str}-{t['id']}" for t in tracks if eligible(t)}
 def get_rows(root):
     js="const fs=require('fs'),vm=require('vm');const c={window:{}};vm.runInNewContext(fs.readFileSync('dist/briefs.js','utf8'),c,{timeout:1000});console.log(JSON.stringify(c.window.BRIEFS));"
     return json.loads(subprocess.check_output(["node","-e",js], cwd=root))

@@ -42,6 +42,16 @@ const TRACKS = {
  hematology:"Hematology",
  oncology:"Oncology"
 };
+// January revision is data-driven; old archive identifiers and group labels remain intact.
+function missingRevision(date){
+ const c=window.ALLMED_EDITORIAL_SCHEDULE;
+ return date>="2027-01-01"&&(!c||!window.ALLMED_SCHEDULE_MODEL?.revision?.(c,date));
+}
+const revisedTracks=window.ALLMED_EDITORIAL_SCHEDULE?.departmentals?.revision?.tracks||[];
+for(const t of revisedTracks){
+ if(!Object.hasOwn(DEPTS,t.group))DEPTS[t.group]=[t.label,t.label];
+ if(!Object.hasOwn(TRACKS,t.id))TRACKS[t.id]=t.label;
+}
 function writtenSpecialtyGroups(entries,resolveWritten){
  const groups=new Map();
  for(const entry of entries){
@@ -49,9 +59,11 @@ function writtenSpecialtyGroups(entries,resolveWritten){
   const url=resolveWritten(entry.w);if(!url)continue;
   const slug=entry.id.match(/^(?:departmental|department|specialty|am-ser)-\d{4}-\d{2}-\d{2}-(.+)$/i)?.[1];
   const named=Object.keys(TRACKS).find(k=>TRACKS[k].toLowerCase()===String(entry.w.department||"").toLowerCase());
-  const exact=[entry.w.track_id,slug,named].find(k=>Object.hasOwn(TRACKS,k));
+  const exact=(entry.date>="2027-01-01"?[slug,entry.w.track_id,named]:[entry.w.track_id,slug,named]).find(k=>Object.hasOwn(TRACKS,k));
   const key=exact||(Object.hasOwn(DEPTS,entry.dept)?"group-"+entry.dept:"other");
-  if(!groups.has(key))groups.set(key,{key,label:TRACKS[exact]||DEPTS[entry.dept]?.[1]||"Other specialty reviews",reviews:[]});
+  const revision=window.ALLMED_EDITORIAL_SCHEDULE?.departmentals?.revision;
+  const revised=revision&&entry.date>=revision.effective&&revision.tracks.find(t=>t.id===exact);
+  if(!groups.has(key))groups.set(key,{key,label:revised?.label||TRACKS[exact]||DEPTS[entry.dept]?.[1]||"Other specialty reviews",reviews:[]});
   groups.get(key).reviews.push({...entry,url});
  }
  // Keep every scheduled department discoverable, even before its first release.
@@ -73,13 +85,14 @@ function easternToday(now=new Date()){
 }
 function schedule(date){
  const c=window.ALLMED_EDITORIAL_SCHEDULE,m=window.ALLMED_SCHEDULE_MODEL;
+ if(missingRevision(date))return [];
  if(c&&m&&date>=c.effective)return [...new Set(m.due(c,date).map(t=>t.group))];
  const d=dateOf(date),w=Math.ceil(d.getUTCDate()/7);
  switch(d.getUTCDay()){
  case 0:return w===5?[]:[w%2?"general":"oncology"];
  case 1:return ["hospital"];case 2:return ["cardiac"];
  case 3:return w===5?[]:[w%2?"neurovascular":"office-neurology",["gi","hpb","hpb","colorectal"][w-1]];
- case 4:return ["pulmonary"];case 5:return date>="2027-01-08" && [2,4].includes(w)?["surgery","podiatry"]:["surgery"];case 6:return ["renal"];
+ case 4:return ["pulmonary"];case 5:return ["surgery"];case 6:return ["renal"];
  default:return [];
  }
 }
@@ -119,6 +132,12 @@ function indexedRows(briefs,primary,backup){
 }
 function slotsFor(date,rows){
  const actual=rows.filter(r=>r.date===date);
+ const c=window.ALLMED_EDITORIAL_SCHEDULE,m=window.ALLMED_SCHEDULE_MODEL;
+ if(c&&m?.revision?.(c,date)){
+  const due=m.due(c,date),seen=new Set();
+  const slots=due.map(t=>{const items=actual.filter(r=>r.id==="departmental-"+date+"-"+t.id);items.forEach(r=>seen.add(r.id));return {key:date+"-"+t.id,date,dept:t.group,label:t.label,items}});
+  return [...slots,...actual.filter(r=>!seen.has(r.id)).map(r=>({key:date+"-indexed-"+r.id,date,dept:r.dept,items:[r]}))];
+ }
  return [...schedule(date).map(dept=>({key:date+"-"+dept,date,dept,items:actual.filter(r=>r.dept===dept)})),
  ...actual.filter(r=>!schedule(date).includes(r.dept)).map(r=>({key:date+"-indexed-"+r.id,date,dept:r.dept,items:[r]}))];
 }
@@ -184,7 +203,7 @@ function showWrittenDirectory(){
  for(const group of groups){
   const box=make("details","",sections);box.id="specialty-section-"+group.key;
   make("summary",group.label+" ("+group.reviews.length+")",box);
-  if(!group.reviews.length){make("p","No published review yet. "+(group.key==="podiatry"?"Scheduled second and fourth Fridays, starting January 8, 2027.":"Scheduled editions will appear here when released."),box);continue;}
+  if(!group.reviews.length){make("p","No published review yet. "+(group.key==="podiatry"&&!window.ALLMED_EDITORIAL_SCHEDULE?.departmentals?.revision?"Scheduled second and fourth Fridays, starting January 8, 2027.":"Scheduled editions will appear here when released."),box);continue;}
   const list=make("ul","",box);
   for(const review of group.reviews){
    const date=fmt(review.date,{month:"long",day:"numeric",year:"numeric"});
@@ -203,7 +222,7 @@ function detail(s,focus=false){
  selected=s.key;document.querySelectorAll(".ser-slot").forEach(a=>{if(a.dataset.key===selected)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")});
  const panel=$("ser-detail");panel.replaceChildren();
  make("p",fmt(s.date,{weekday:"long",month:"long",day:"numeric",year:"numeric"}),panel).className="ser-muted";
- const heading=make("h3",DEPTS[s.dept]?.[1]||s.items[0]?.title||"Specialty review",panel);heading.tabIndex=-1;
+ const heading=make("h3",s.label||DEPTS[s.dept]?.[1]||s.items[0]?.title||"Specialty review",panel);heading.tabIndex=-1;
  if(!s.items.length){make("p",state(s),panel);make("p",localDrafts.has(s.key)?"Short local audio drafts exist but are not indexed for public playback. Full departmental edition pending.":"No matching released edition is indexed for this slot.",panel)}
  for(const r of s.items){
  const a=make("article","",panel);make("h4",r.title,a);
@@ -236,10 +255,10 @@ function draw(){
  const cell=make("div","",table);cell.className="ser-day";
  make("p",fmt(d,{month:"short",day:"numeric"}),cell).className="ser-date";
  const ss=slots.filter(s=>s.date===d);
- if(!ss.length)make("p","Unassigned",cell).className="ser-muted";
+ if(!ss.length)make("p",missingRevision(d)?"Schedule unavailable":"Unassigned",cell).className="ser-muted";
  for(const s of ss){
  const a=anchor(cell,"","#"+encodeURIComponent(s.key));a.className="ser-slot";a.dataset.key=s.key;
- make("span",DEPTS[s.dept]?.[0]||s.items[0]?.title||"Specialty",a);
+ make("span",s.label||DEPTS[s.dept]?.[0]||s.items[0]?.title||"Specialty",a);
  make("small",s.items.length ? s.items.length+" edition"+(s.items.length===1?"":"s")+" · "+(s.items.filter(r=>safePath(r.w)).length)+" text · "+s.items.filter(r=>safePath(r.p)||safePath(r.b)).length+" audio" : state(s),a);if(usable(s))a.classList.add("ser-ready");
  a.addEventListener("click",e=>{e.preventDefault();history.replaceState(null,"",a.hash);detail(s,true)});
  }
