@@ -742,5 +742,26 @@
       "reviewer": "AI source review; see written edition for actual verification and sources"
     },
     "narrated_et": "2027-01-01"
+  },
+  "departmental-2027-01-01-plastic-reconstructive-surgery": {
+    "file": "audio/departmental-2027-01-01-plastic-reconstructive-surgery-kokoro-cda478d88fbf5b4c.mp3",
+    "date": "2027-01-01",
+    "type": "Departmental weekly",
+    "title": "Plastic and Reconstructive Surgery • 2027-01-01",
+    "department": "Plastic and Reconstructive Surgery",
+    "department_id": "surgery",
+    "source_sha256": "fb0e327b84e0a4dfe5c31f12840df4bcacdb62b60e6a6d23349c121f04d30981",
+    "script_sha256": "35d0a687f75fbd988f7be57234139c9d8f3a15e6115d3aeca8e40e577b27fc27",
+    "audio_sha256": "cda478d88fbf5b4cc8a695630ac73f14c1d55dad4e934b37b42abd57acde0434",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 763.5,
+    "verification": {
+      "level": "V1",
+      "review_date": "2027-01-01",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "narrated_et": "2027-01-01"
   }
 }

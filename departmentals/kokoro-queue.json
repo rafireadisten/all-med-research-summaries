@@ -11,12 +11,6 @@
       "script": "4c458fc54efd35b048fdd0866110ea93ea9dbe3e441fba3759f51c67cfb57f50",
       "admitted": "2027-01-01",
       "tries": 0
-    },
-    "departmental-2027-01-01-plastic-reconstructive-surgery": {
-      "source": "fb0e327b84e0a4dfe5c31f12840df4bcacdb62b60e6a6d23349c121f04d30981",
-      "script": "35d0a687f75fbd988f7be57234139c9d8f3a15e6115d3aeca8e40e577b27fc27",
-      "admitted": "2027-01-01",
-      "tries": 0
     }
   },
   "refresh": true
