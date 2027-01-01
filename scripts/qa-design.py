@@ -99,7 +99,7 @@ def check_department_ui(browser):
             for route in ("/index.html", "/today.html", "/listen.html", "/read.html", "/view.html",
                           "/navigation-test/developer.html", "/prototype/index.html", "/prototype/contribute/index.html"):
                 page.goto(origin + route, wait_until="domcontentloaded")
-                view = page.locator('#site-menu nav a', has_text="VIEW")
+                view = page.locator('#site-menu nav').get_by_text('VIEW', exact=True)
                 assert view.count() == 1, route
                 assert view.evaluate("(el) => new URL(el.href).pathname") == "/view.html", route
                 assert (view.get_attribute("aria-current") == "page") == (route == "/view.html"), route
