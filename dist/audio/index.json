@@ -1133,5 +1133,14 @@
     "provider": "ElevenLabs",
     "publication_status": "approved",
     "narration_mode": "humanized-summary"
+  },
+  "2026-10-monthly": {
+    "file": "audio/2026-10-monthly-45766a5c1bf1a6ac.mp3",
+    "fingerprint": "45766a5c1bf1a6acda383f47f18236dfede49606b1cc7413dc4cc6459ccf8713",
+    "source_sha256": "39040161e137c38737537090cc46cb1606a3aa56851eddd9a55e3b94e98c2c14",
+    "provider": "ElevenLabs",
+    "publication_status": "reviewed",
+    "duration_seconds": 2527.21,
+    "narration_mode": "monthly-composite"
   }
 }
