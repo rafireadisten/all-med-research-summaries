@@ -81,6 +81,10 @@ def run(root=ROOT, synth=None):
         full_items.append((day, digest(blob), narration_for_day(day, blob.decode('utf-8'))))
     pending_items = []
     for item in queue:
+        if any(re.search(r"research[-_ ]bite", str(item.get(key, "")), re.I)
+               for key in ("id", "type", "source", "narration_file")):
+            print("Skipped Research Bite: Kokoro only")
+            continue
         # In-Depth scripts are reserved for the Kokoro runner, including inline queue entries.
         if any(re.search(r"in[-_ ]?depth", str(item.get(key, "")), re.I)
                for key in ("id", "type", "source", "narration_file")):
