@@ -12,17 +12,12 @@
       "admitted": "2027-01-01",
       "tries": 0
     },
-    "departmental-2027-01-01-pain-medicine": {
-      "source": "5c86c0e0fb874ff9b51fb4e9a47fbae0a6fb31c3cac2beba82de71906ca08a3f",
-      "script": "453e136ed2b3f979024ef634397a57f0f02a78a061773c0c22206e41a51749e0",
-      "admitted": "2027-01-01",
-      "tries": 0
-    },
     "departmental-2027-01-01-plastic-reconstructive-surgery": {
       "source": "fb0e327b84e0a4dfe5c31f12840df4bcacdb62b60e6a6d23349c121f04d30981",
       "script": "35d0a687f75fbd988f7be57234139c9d8f3a15e6115d3aeca8e40e577b27fc27",
       "admitted": "2027-01-01",
       "tries": 0
     }
-  }
+  },
+  "refresh": true
 }

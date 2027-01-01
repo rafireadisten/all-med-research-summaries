@@ -721,5 +721,26 @@
       "reviewer": "AI source review; see written edition for actual verification and sources"
     },
     "narrated_et": "2027-01-01"
+  },
+  "departmental-2027-01-01-pain-medicine": {
+    "file": "audio/departmental-2027-01-01-pain-medicine-kokoro-6c3b2b77fbf4d4cd.mp3",
+    "date": "2027-01-01",
+    "type": "Departmental weekly",
+    "title": "Pain Medicine • 2027-01-01",
+    "department": "Pain Medicine",
+    "department_id": "pain",
+    "source_sha256": "5c86c0e0fb874ff9b51fb4e9a47fbae0a6fb31c3cac2beba82de71906ca08a3f",
+    "script_sha256": "453e136ed2b3f979024ef634397a57f0f02a78a061773c0c22206e41a51749e0",
+    "audio_sha256": "6c3b2b77fbf4d4cd964e3009732c2956e9158f6a23f576b925b6aeefb264473f",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 686.56,
+    "verification": {
+      "level": "V1",
+      "review_date": "2027-01-01",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "narrated_et": "2027-01-01"
   }
 }
