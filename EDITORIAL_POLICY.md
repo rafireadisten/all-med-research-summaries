@@ -198,7 +198,7 @@ For dated assignments use `node scripts/departmentals-due.mjs YYYY-MM-DD`. The r
     "closing": "Key Takeaways Review and one actionable closing takeaway."
   },
   "departmentals": {
-    "time": "08:00",
+    "time": "06:00",
     "windowDays": 90,
     "tracks": [
       {

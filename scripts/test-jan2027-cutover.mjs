@@ -12,6 +12,8 @@ const c=JSON.parse(text.match(pattern)[1]),m=globalThis.ALLMED_SCHEDULE_MODEL;
 // Canonical legacy policy digest from verified GitHub main 665a00565a36bdf955718637dd0f54ab5568a85d.
 // No dependency on the private staging directory or a deep git history.
 const old=structuredClone(c);delete old.departmentals.revision;
+// Normalize the separately owner-approved January 1 production-time change only for the historical digest.
+old.departmentals.time="08:00";
 const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==="object"?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
 assert.equal(createHash("sha256").update(JSON.stringify(canonical(old))).digest("hex"),"d431b49df63379ecec02eda9a77ccd327f801a669fea004f0b432b2cbe854e81","Legacy registry and other streams changed; reconcile against baseline.");
 const sorted=x=>[...x].sort();
@@ -91,7 +93,7 @@ for(const week of [0,7,14,21]){
 assert.equal(c.departmentals.revision.tracks.length,68);
 assert.equal(c.departmentals.revision.effective,"2027-01-01");
 assert.equal(c.timezone,"America/New_York");
-assert.equal(c.departmentals.time,"08:00");
+assert.equal(c.departmentals.time,"06:00");
 assert.equal(c.departmentals.windowDays,90);
 assert.equal(c.audio.targetMinutes,15);
 assert.equal(Object.keys(cases).filter(d=>d.startsWith("2027-01")).length,31);
@@ -178,7 +180,7 @@ try{
  for(const f of ["how.html","specialty-weekly.html","editorial-schedule-model.js"])copyFileSync(path.join(root,"dist",f),path.join(tmp,f));
  installEditorialSchedule(tmp);
  const how=readFileSync(path.join(tmp,"how.html"),"utf8"),payload=JSON.parse(readFileSync(path.join(tmp,"editorial-schedule.json"),"utf8"));
- assert.ok(how.includes("Revised calendar effective 2027-01-01"));assert.ok(how.includes("December bridge through December 31, 2026"));assert.ok(how.includes("every 8 weeks from 2027-01-04"));assert.ok(how.includes("every 2 weeks from 2027-01-04"));assert.deepEqual(payload,c);
+ assert.ok(how.includes("Specialty Weekly / Departmentals — 06:00 Eastern"));assert.ok(how.includes("Revised calendar effective 2027-01-01"));assert.ok(how.includes("December bridge through December 31, 2026"));assert.ok(how.includes("every 8 weeks from 2027-01-04"));assert.ok(how.includes("every 2 weeks from 2027-01-04"));assert.deepEqual(payload,c);
  assert(!how.includes("Starting January 8, 2027"));
  assert(!how.includes("Podiatric Medicine and Surgery (second / fourth)"));
  assert(how.includes("Podiatric Medicine and Surgery — Second"));

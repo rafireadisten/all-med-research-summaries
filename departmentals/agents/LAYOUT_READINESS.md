@@ -4,7 +4,7 @@
 
 ## Runtime integration
 
-Existing authorized operations are responsible for execution: morning CMO executive report by 04:00 Eastern (read-only), master scheduled specialty production at 08:00 Eastern, and CMO recovery at 12:30 Eastern. The former date-only inaugural task remains inactive after its approved dates. No new recurring task, paid provider, or simultaneous writer is required.
+Existing authorized operations are responsible for execution: morning CMO executive report by 04:00 Eastern (read-only), master scheduled specialty production at 06:00 Eastern, and CMO recovery at 12:30 Eastern. The former date-only inaugural task remains inactive after its approved dates. No new recurring task, paid provider, or simultaneous writer is required.
 
 At the beginning of each run: pin current main, read root EDITORIAL_POLICY.md, agent registry, shared AGENTS.md and CMO AGENTS.md. Resolve the exact published-policy due track and date before opening the specific current chair's AGENTS.md. Record role ID, file path and pinned Git SHA in the editorial audit/handoff. For exact-date exceptions, verify the date; verify effective dates and day/ordinal/interval constraints using canonical planner. Do not activate January-designated role files based on role names or planning dates. Reconcile their mappings against the approved live registry first.
 
