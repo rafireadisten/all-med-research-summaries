@@ -1,3 +1,46 @@
 {
-  "queue": {}
+  "queue": {
+    "departmental-2027-01-01-hospital-medicine": {
+      "source": "6421867a5d05362e6ad553b28caa33789e62fe315822215a738041bd96b99a50",
+      "script": "0748ff542ab0e704335947f0c31a7c85e4f42b312c4d88dee3b0709889e54c79",
+      "admitted": "2027-01-01",
+      "tries": 0
+    },
+    "departmental-2027-01-01-pmr-rehabilitation-pt-ot": {
+      "source": "3b8e934dceda35f76b0631f8c1f0422e5d2a398694ab80fccc3b4e5a2c605e77",
+      "script": "13be44a2b078cd068690d6acc1cda65d1ef91c51fdc7caf9df47a763c4524e6c",
+      "admitted": "2027-01-01",
+      "tries": 0
+    },
+    "departmental-2027-01-01-orthopedic-trauma": {
+      "source": "5de4ebb95f43589cd7b8a0a5b313fcb8233b7c9abe8635e12a8ead6f36827109",
+      "script": "4ff5fe9404227c14909d196a6ff36d394c8eb00711b59efe847f4252a6eb3d93",
+      "admitted": "2027-01-01",
+      "tries": 0
+    },
+    "departmental-2027-01-01-podiatry": {
+      "source": "12343e4d19af5665be15c77ec40a439ed82b4a48be848ee63545a94cb237e61c",
+      "script": "4c458fc54efd35b048fdd0866110ea93ea9dbe3e441fba3759f51c67cfb57f50",
+      "admitted": "2027-01-01",
+      "tries": 0
+    },
+    "departmental-2027-01-01-orthopedics-sports-medicine": {
+      "source": "14bbd7914715594351712da237b790059d7f42e15f342fce8fde8dbdd92c48d4",
+      "script": "20ed6c0cae9193c9d237f1cda220f2f3555376f5c7ba6df9cf020b507947af44",
+      "admitted": "2027-01-01",
+      "tries": 0
+    },
+    "departmental-2027-01-01-pain-medicine": {
+      "source": "5c86c0e0fb874ff9b51fb4e9a47fbae0a6fb31c3cac2beba82de71906ca08a3f",
+      "script": "453e136ed2b3f979024ef634397a57f0f02a78a061773c0c22206e41a51749e0",
+      "admitted": "2027-01-01",
+      "tries": 0
+    },
+    "departmental-2027-01-01-plastic-reconstructive-surgery": {
+      "source": "fb0e327b84e0a4dfe5c31f12840df4bcacdb62b60e6a6d23349c121f04d30981",
+      "script": "35d0a687f75fbd988f7be57234139c9d8f3a15e6115d3aeca8e40e577b27fc27",
+      "admitted": "2027-01-01",
+      "tries": 0
+    }
+  }
 }
