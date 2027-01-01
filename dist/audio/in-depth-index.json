@@ -366,5 +366,21 @@
       "review_date": "2026-12-31",
       "reviewer": "See narration script"
     }
+  },
+  "in-depth-2027-01-01": {
+    "file": "audio/in-depth-2027-01-01-a09a005d830c5175.mp3",
+    "date": "2027-01-01",
+    "type": "In-Depth",
+    "title": "Weight loss is not the same as moving more: GLP-1 therapies and physical activity",
+    "source_sha256": "4031356b86c78863d044dae22e53b9729f8600971b931e0551138ecbe0ceb69c",
+    "audio_sha256": "a09a005d830c5175328167b71bec49ec1427749b24ce4d933b54724d14f7493c",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2027-01-01",
+      "reviewer": "See narration script"
+    }
   }
 }
