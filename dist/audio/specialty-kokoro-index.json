@@ -784,5 +784,26 @@
       "reviewer": "AI source review; see written edition for actual verification and sources"
     },
     "narrated_et": "2027-01-01"
+  },
+  "departmental-2027-01-01-podiatry": {
+    "file": "audio/departmental-2027-01-01-podiatry-kokoro-3b1ca1d14fafdcbe.mp3",
+    "date": "2027-01-01",
+    "type": "Departmental weekly",
+    "title": "Podiatric Medicine and Surgery • 2027-01-01",
+    "department": "Podiatric Medicine and Surgery",
+    "department_id": "podiatry",
+    "source_sha256": "12343e4d19af5665be15c77ec40a439ed82b4a48be848ee63545a94cb237e61c",
+    "script_sha256": "4c458fc54efd35b048fdd0866110ea93ea9dbe3e441fba3759f51c67cfb57f50",
+    "audio_sha256": "3b1ca1d14fafdcbee36032ee23f0795a350b823da9a93bb0cca6e4711e3ac2c3",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 712.96,
+    "verification": {
+      "level": "V1",
+      "review_date": "2027-01-01",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "narrated_et": "2027-01-01"
   }
 }

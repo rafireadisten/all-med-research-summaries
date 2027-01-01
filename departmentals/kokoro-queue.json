@@ -1,10 +1,4 @@
 {
-  "queue": {
-    "departmental-2027-01-01-podiatry": {
-      "source": "12343e4d19af5665be15c77ec40a439ed82b4a48be848ee63545a94cb237e61c",
-      "script": "4c458fc54efd35b048fdd0866110ea93ea9dbe3e441fba3759f51c67cfb57f50",
-      "admitted": "2027-01-01",
-      "tries": 0
-    }
-  }
+  "queue": {},
+  "refresh": true
 }
