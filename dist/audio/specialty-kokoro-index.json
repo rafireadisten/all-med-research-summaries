@@ -763,5 +763,26 @@
       "reviewer": "AI source review; see written edition for actual verification and sources"
     },
     "narrated_et": "2027-01-01"
+  },
+  "departmental-2027-01-01-pmr-rehabilitation-pt-ot": {
+    "file": "audio/departmental-2027-01-01-pmr-rehabilitation-pt-ot-kokoro-851b89bcbe568634.mp3",
+    "date": "2027-01-01",
+    "type": "Departmental weekly",
+    "title": "PM&R / Rehabilitation / Physical and Occupational Therapy • 2027-01-01",
+    "department": "PM&R / Rehabilitation / Physical and Occupational Therapy",
+    "department_id": "rehabilitation",
+    "source_sha256": "3b8e934dceda35f76b0631f8c1f0422e5d2a398694ab80fccc3b4e5a2c605e77",
+    "script_sha256": "13be44a2b078cd068690d6acc1cda65d1ef91c51fdc7caf9df47a763c4524e6c",
+    "audio_sha256": "851b89bcbe568634835dc3b6f0bfdb12481fa1aa07601181d4d7c3d0e1f0320f",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 706.43,
+    "verification": {
+      "level": "V1",
+      "review_date": "2027-01-01",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "narrated_et": "2027-01-01"
   }
 }
