@@ -1,0 +1,26 @@
+{
+  "track": "orthopedic-trauma",
+  "name": "Orthopedic Trauma",
+  "chair": "DESIGNATED-orthopedic-trauma",
+  "role_path": "departmentals/agents/january-designated/orthopedic-trauma/AGENTS.md",
+  "studies": [
+    "Jensen PMID42928573 DOI10.2340/17453674.2026.46936",
+    "Benedikt PMID42963389 DOI10.1007/s00402-026-06537-4 NCT07697976",
+    "Gupta PMID43049163 DOI10.4103/aam.aam_1187_26"
+  ],
+  "history": "Related Danish registry reports glaf074 and DOI10.2340/17453674.2026.45552 not counted independently; central scan no matches. Jensen CI discrepancy retained, Benedikt retrospective registration, Gupta abstract-level adverse-event limits. Chair delivered source-checked text; CMO consolidated.",
+  "edition": "departmental-2027-01-01-orthopedic-trauma",
+  "date": "2027-01-01",
+  "pinned_main": "4887d1a1c7916ecb066ca7ab4fec93c7977aed76",
+  "central_dedup": {
+    "paths": 505,
+    "unique_blobs": 413,
+    "errors": 0
+  },
+  "reviewer_type": "AI specialty chair and CMO synthesis; no independent clinical review",
+  "source_sha256": "5de4ebb95f43589cd7b8a0a5b313fcb8233b7c9abe8635e12a8ead6f36827109",
+  "script_sha256": "4ff5fe9404227c14909d196a6ff36d394c8eb00711b59efe847f4252a6eb3d93",
+  "spoken_words": 1587,
+  "publication_status": "AUTO-APPROVED after concurrent check",
+  "narration_expansion": "CMO expanded substantive methodological and practical appraisal within source and comparative limitations; exact embedded/standalone match."
+}

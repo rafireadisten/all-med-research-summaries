@@ -1,0 +1,26 @@
+{
+  "track": "pain-medicine",
+  "name": "Pain Medicine",
+  "chair": "DESIGNATED-pain-medicine",
+  "role_path": "departmentals/agents/january-designated/pain-medicine/AGENTS.md",
+  "studies": [
+    "Kim PMID43108439 DOI10.4097/kja.251120",
+    "Sancar PMID43078505 DOI10.1097/PHM.0000000000003216",
+    "Huang PMID43156096 DOI10.1155/prm/8461137 ChiCTR2300075470"
+  ],
+  "history": "First-online dates outside window excluded: Hurley Sep 9, Başarı Aug 18, Pahari Aug 3. No exact matches among retained identities. Sancar candidate registry IDs NCT07426497 and NCT07642167 not conclusively linked. AI chair supplied complete clinical appraisal; CMO consolidated and verified final spoken block.",
+  "edition": "departmental-2027-01-01-pain-medicine",
+  "date": "2027-01-01",
+  "pinned_main": "4887d1a1c7916ecb066ca7ab4fec93c7977aed76",
+  "central_dedup": {
+    "paths": 505,
+    "unique_blobs": 413,
+    "errors": 0
+  },
+  "reviewer_type": "AI specialty chair and CMO synthesis; no independent clinical review",
+  "source_sha256": "5c86c0e0fb874ff9b51fb4e9a47fbae0a6fb31c3cac2beba82de71906ca08a3f",
+  "script_sha256": "453e136ed2b3f979024ef634397a57f0f02a78a061773c0c22206e41a51749e0",
+  "spoken_words": 1572,
+  "publication_status": "AUTO-APPROVED after concurrent check",
+  "narration_expansion": "CMO expanded substantive methodological and practical appraisal within source and comparative limitations; exact embedded/standalone match."
+}

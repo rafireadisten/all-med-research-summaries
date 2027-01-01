@@ -1,0 +1,23 @@
+{
+  "edition": "departmental-2027-01-01-hospital-medicine",
+  "date": "2027-01-01",
+  "pinned_main": "4887d1a1c7916ecb066ca7ab4fec93c7977aed76",
+  "chair": "DESIGNATED-hospital-medicine",
+  "role_path": "departmentals/agents/january-designated/hospital-medicine/AGENTS.md",
+  "verification": "V1 two studies AI source review no independent clinician review",
+  "dedup": {
+    "paths": 505,
+    "unique_blobs": 413,
+    "errors": 0,
+    "scope": "public indexed archive and underlying text; targeted private Library lookup; no comprehensive private claim",
+    "dispositions": [
+      "Bravata DOI10.1002/jhm.70528 PMID42974664 unique; related JGS DOI10.1111/jgs.70807 PMID42946540 same cohort context only",
+      "Rogers DOI10.1177/15305627261510511 PMID43115087 unique; unrelated coauthor match Dec25 trauma"
+    ]
+  },
+  "source_access": "Rogers primary indexed abstract; Bravata primary abstracts and selected publisher Table 3 and ethics/funding excerpts; no full manuscript claim",
+  "words": 1662,
+  "source_sha256": "6421867a5d05362e6ad553b28caa33789e62fe315822215a738041bd96b99a50",
+  "script_sha256": "0748ff542ab0e704335947f0c31a7c85e4f42b312c4d88dee3b0709889e54c79",
+  "publication_status": "AUTO-APPROVED pending concurrent main confirmation"
+}

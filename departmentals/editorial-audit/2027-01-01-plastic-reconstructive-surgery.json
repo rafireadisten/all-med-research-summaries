@@ -1,0 +1,79 @@
+{
+  "edition": "departmental-2027-01-01-plastic-reconstructive-surgery",
+  "date": "2027-01-01",
+  "track": "plastic-reconstructive-surgery",
+  "group": "plastic-reconstructive-surgery",
+  "chair": "DESIGNATED-plastic-and-reconstructive-surgery",
+  "role_path": "departmentals/agents/january-designated/plastic-and-reconstructive-surgery/AGENTS.md",
+  "role_blob": "52631cb233bfc5fe638e82a8dd29f623722d9158",
+  "archive_head": "4887d1a1c7916ecb066ca7ab4fec93c7977aed76",
+  "review_date_eastern": "2027-01-01",
+  "writer": "independent AI assigned chair; CMO sole release writer; no human clinical review",
+  "archive_scope": [
+    "CMO central pinned 505 paths/413 blobs; zero retrieval errors"
+  ],
+  "dedup_method": "DOI/PMID/title/author cache search and distinct clinical populations; NCT03360214 requested for central search. No claim private exhaustive.",
+  "studies": [
+    {
+      "author": "Fayek",
+      "year": 2026,
+      "title": "Endoscopic-assisted Versus Open Latissimus Dorsi Flap Harvest for Breast Reconstruction: A Randomized Comparative Study",
+      "doi": "10.1097/GOX.0000000000008210",
+      "pmid": "42921360",
+      "registry": [],
+      "verification": "V1",
+      "source_access": "PMC13694076 author abstract and manuscript methods/result excerpts (PDF pp1–2, 8–9); not comprehensive full-text appraisal",
+      "decision": "No central match; predictable alternate allocation not concealed randomization; no complication equivalence claim",
+      "clinical_influence_provisional": 6.3
+    },
+    {
+      "author": "Knoedler",
+      "year": 2026,
+      "title": "Unipedicled Versus Bipedicled DIEP Flaps for Unilateral Breast Reconstruction: Surgical and Patient-Reported Outcomes",
+      "doi": "10.1002/micr.70360",
+      "pmid": "43104616",
+      "registry": [],
+      "verification": "V1",
+      "source_access": "Primary publisher-authored PubMed abstract; full text unavailable, earlier online date not established; Dec issue verified",
+      "decision": "No central match; observational sparse events, no causal benefit",
+      "clinical_influence_provisional": 6.1
+    },
+    {
+      "author": "Kim",
+      "year": 2026,
+      "title": "Pulsed Electromagnetic Field Therapy Versus Pectoral Interfascial Block for Pain After Breast Reconstruction: A Randomized Controlled Trial",
+      "doi": "10.1097/PRS.0000000000013639",
+      "pmid": "43111393",
+      "registry": [
+        "NCT03360214"
+      ],
+      "verification": "V1",
+      "source_access": "PubMed indexed abstract; official NCI trial record and same-cohort 2026 AAPS abstract; full text/registry history not extracted",
+      "decision": "No central DOI/PMID/title match; registry search requested; earlier conference isolated pain result not confirmed by publication; count once only",
+      "clinical_influence_provisional": 6.0
+    }
+  ],
+  "excluded": [
+    {
+      "pmid": "43198585",
+      "decision": "BREAST-AB already Dec28"
+    },
+    {
+      "pmid": "42913252",
+      "decision": "outside 90-day first online Sept30"
+    },
+    {
+      "pmid": "41811168",
+      "decision": "outside 90-day first online March11"
+    }
+  ],
+  "clinical_fidelity": "Source-matched, original prose, explicit alternate assignment, observational confounding, and null result no equivalence; script matches written exactly, URLs/statistical raw values written only; no direct patient advice",
+  "gate": "HOLD pending CMO final identity/readback",
+  "publication_approval": "HOLD",
+  "narration_words": 1684,
+  "narration_exact_match": true,
+  "source_sha256": "fb0e327b84e0a4dfe5c31f12840df4bcacdb62b60e6a6d23349c121f04d30981",
+  "script_sha256": "35d0a687f75fbd988f7be57234139c9d8f3a15e6115d3aeca8e40e577b27fc27",
+  "publication_status": "AUTO-APPROVED conditional on current main confirmation",
+  "additional_dedup": "NCT03360214 no match; Knoedler November 27 confirmed University affiliation listing"
+}

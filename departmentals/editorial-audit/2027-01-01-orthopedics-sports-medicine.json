@@ -1,0 +1,25 @@
+{
+  "track": "orthopedics-sports-medicine",
+  "name": "General Orthopedic Surgery and Sports Medicine",
+  "chair": "DESIGNATED-general-orthopedic-surgery-and-sports-medicine",
+  "role_path": "departmentals/agents/january-designated/general-orthopedic-surgery-and-sports-medicine/AGENTS.md",
+  "studies": [
+    "Howard PMID43025520 DOI10.1016/j.arth.2026.11.008 NCT04503512",
+    "Turgeon PMID43112910 DOI10.1302/0301-620X.108B12.BJJ-2026-0136.R2 candidate NCT04079751"
+  ],
+  "history": "Rykov PMID43008005 excluded as Dec23 Daily Brief duplicate; no hip outcome inserted to pad rotation. No claims of independent conference cohort. AI chair delivered two-study revision; CMO consolidated.",
+  "edition": "departmental-2027-01-01-orthopedics-sports-medicine",
+  "date": "2027-01-01",
+  "pinned_main": "4887d1a1c7916ecb066ca7ab4fec93c7977aed76",
+  "central_dedup": {
+    "paths": 505,
+    "unique_blobs": 413,
+    "errors": 0
+  },
+  "reviewer_type": "AI specialty chair and CMO synthesis; no independent clinical review",
+  "source_sha256": "14bbd7914715594351712da237b790059d7f42e15f342fce8fde8dbdd92c48d4",
+  "script_sha256": "20ed6c0cae9193c9d237f1cda220f2f3555376f5c7ba6df9cf020b507947af44",
+  "spoken_words": 1564,
+  "publication_status": "AUTO-APPROVED after concurrent check",
+  "narration_expansion": "CMO expanded substantive methodological and practical appraisal within source and comparative limitations; exact embedded/standalone match."
+}

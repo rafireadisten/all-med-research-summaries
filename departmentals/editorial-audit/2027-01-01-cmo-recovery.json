@@ -1,0 +1,146 @@
+{
+  "date": "2027-01-01",
+  "pinned_main": "4887d1a1c7916ecb066ca7ab4fec93c7977aed76",
+  "due": [
+    {
+      "chairRoleId": "DESIGNATED-hospital-medicine",
+      "chairFile": "departmentals/agents/january-designated/hospital-medicine/AGENTS.md",
+      "id": "hospital-medicine",
+      "group": "hospital",
+      "label": "Hospital Medicine",
+      "editionFocus": "Recovery and transitional recap",
+      "editionId": "departmental-2027-01-01-hospital-medicine",
+      "written": "briefs/departmental-2027-01-01-hospital-medicine.txt",
+      "narration": "briefs/departmental-2027-01-01-hospital-medicine-narration.txt"
+    },
+    {
+      "chairRoleId": "DESIGNATED-pm-and-r-rehabilitation-physical-and-occupational-therapy",
+      "chairFile": "departmentals/agents/january-designated/pm-and-r-rehabilitation-physical-and-occupational-therapy/AGENTS.md",
+      "id": "pmr-rehabilitation-pt-ot",
+      "group": "rehabilitation",
+      "label": "PM&R / Rehabilitation / Physical and Occupational Therapy",
+      "editionFocus": null,
+      "editionId": "departmental-2027-01-01-pmr-rehabilitation-pt-ot",
+      "written": "briefs/departmental-2027-01-01-pmr-rehabilitation-pt-ot.txt",
+      "narration": "briefs/departmental-2027-01-01-pmr-rehabilitation-pt-ot-narration.txt"
+    },
+    {
+      "chairRoleId": "DESIGNATED-orthopedic-trauma",
+      "chairFile": "departmentals/agents/january-designated/orthopedic-trauma/AGENTS.md",
+      "id": "orthopedic-trauma",
+      "group": "orthopedics",
+      "label": "Orthopedic Trauma",
+      "editionFocus": null,
+      "editionId": "departmental-2027-01-01-orthopedic-trauma",
+      "written": "briefs/departmental-2027-01-01-orthopedic-trauma.txt",
+      "narration": "briefs/departmental-2027-01-01-orthopedic-trauma-narration.txt"
+    },
+    {
+      "chairRoleId": "DESIGNATED-podiatric-medicine-and-surgery",
+      "chairFile": "departmentals/agents/january-designated/podiatric-medicine-and-surgery/AGENTS.md",
+      "id": "podiatry",
+      "group": "podiatry",
+      "label": "Podiatric Medicine and Surgery",
+      "editionFocus": null,
+      "editionId": "departmental-2027-01-01-podiatry",
+      "written": "briefs/departmental-2027-01-01-podiatry.txt",
+      "narration": "briefs/departmental-2027-01-01-podiatry-narration.txt"
+    },
+    {
+      "chairRoleId": "DESIGNATED-general-orthopedic-surgery-and-sports-medicine",
+      "chairFile": "departmentals/agents/january-designated/general-orthopedic-surgery-and-sports-medicine/AGENTS.md",
+      "id": "orthopedics-sports-medicine",
+      "group": "orthopedics",
+      "label": "General Orthopedic Surgery and Sports Medicine",
+      "editionFocus": "Hip, knee and arthroplasty",
+      "editionId": "departmental-2027-01-01-orthopedics-sports-medicine",
+      "written": "briefs/departmental-2027-01-01-orthopedics-sports-medicine.txt",
+      "narration": "briefs/departmental-2027-01-01-orthopedics-sports-medicine-narration.txt"
+    },
+    {
+      "chairRoleId": "DESIGNATED-pain-medicine",
+      "chairFile": "departmentals/agents/january-designated/pain-medicine/AGENTS.md",
+      "id": "pain-medicine",
+      "group": "pain",
+      "label": "Pain Medicine",
+      "editionFocus": "Interventional pain",
+      "editionId": "departmental-2027-01-01-pain-medicine",
+      "written": "briefs/departmental-2027-01-01-pain-medicine.txt",
+      "narration": "briefs/departmental-2027-01-01-pain-medicine-narration.txt"
+    },
+    {
+      "chairRoleId": "DESIGNATED-plastic-and-reconstructive-surgery",
+      "chairFile": "departmentals/agents/january-designated/plastic-and-reconstructive-surgery/AGENTS.md",
+      "id": "plastic-reconstructive-surgery",
+      "group": "surgery",
+      "label": "Plastic and Reconstructive Surgery",
+      "editionFocus": null,
+      "editionId": "departmental-2027-01-01-plastic-reconstructive-surgery",
+      "written": "briefs/departmental-2027-01-01-plastic-reconstructive-surgery.txt",
+      "narration": "briefs/departmental-2027-01-01-plastic-reconstructive-surgery-narration.txt"
+    }
+  ],
+  "role_coordination": "Seven separately scoped AI chair subagents completed source review; CMO sole release writer. No clinician review.",
+  "archive_check": {
+    "paths": 505,
+    "unique_blobs": 413,
+    "errors": 0,
+    "additional_ids_checked": [
+      "NCT06511596",
+      "NCT03360214",
+      "ChiCTR2300075470",
+      "glaf074",
+      "10.2340/17453674.2026.45552",
+      "10.5604/01.3001.0014.3980"
+    ],
+    "study_match_disposition": "Gathy, S\u00e1ndor, Moeini, Rykov excluded; related Bravata VA cohort, BREAST-AB, and conference records not counted as new; no exact substantive paragraph matches >35 words or cross-draft exact DOI/PMID/trial overlaps after exclusion. Limited private Library search for hospital originals; no comprehensive private claims.",
+    "final_concurrent_main": "confirmed unchanged before release at 12:45 ET"
+  },
+  "count": 7,
+  "V1": 18,
+  "written_files": [
+    {
+      "id": "departmental-2027-01-01-hospital-medicine",
+      "written_sha256": "6421867a5d05362e6ad553b28caa33789e62fe315822215a738041bd96b99a50",
+      "narration_sha256": "0748ff542ab0e704335947f0c31a7c85e4f42b312c4d88dee3b0709889e54c79",
+      "spoken_words": 1662
+    },
+    {
+      "id": "departmental-2027-01-01-pmr-rehabilitation-pt-ot",
+      "written_sha256": "3b8e934dceda35f76b0631f8c1f0422e5d2a398694ab80fccc3b4e5a2c605e77",
+      "narration_sha256": "13be44a2b078cd068690d6acc1cda65d1ef91c51fdc7caf9df47a763c4524e6c",
+      "spoken_words": 1567
+    },
+    {
+      "id": "departmental-2027-01-01-orthopedic-trauma",
+      "written_sha256": "5de4ebb95f43589cd7b8a0a5b313fcb8233b7c9abe8635e12a8ead6f36827109",
+      "narration_sha256": "4ff5fe9404227c14909d196a6ff36d394c8eb00711b59efe847f4252a6eb3d93",
+      "spoken_words": 1587
+    },
+    {
+      "id": "departmental-2027-01-01-podiatry",
+      "written_sha256": "12343e4d19af5665be15c77ec40a439ed82b4a48be848ee63545a94cb237e61c",
+      "narration_sha256": "4c458fc54efd35b048fdd0866110ea93ea9dbe3e441fba3759f51c67cfb57f50",
+      "spoken_words": 1608
+    },
+    {
+      "id": "departmental-2027-01-01-orthopedics-sports-medicine",
+      "written_sha256": "14bbd7914715594351712da237b790059d7f42e15f342fce8fde8dbdd92c48d4",
+      "narration_sha256": "20ed6c0cae9193c9d237f1cda220f2f3555376f5c7ba6df9cf020b507947af44",
+      "spoken_words": 1564
+    },
+    {
+      "id": "departmental-2027-01-01-pain-medicine",
+      "written_sha256": "5c86c0e0fb874ff9b51fb4e9a47fbae0a6fb31c3cac2beba82de71906ca08a3f",
+      "narration_sha256": "453e136ed2b3f979024ef634397a57f0f02a78a061773c0c22206e41a51749e0",
+      "spoken_words": 1572
+    },
+    {
+      "id": "departmental-2027-01-01-plastic-reconstructive-surgery",
+      "written_sha256": "fb0e327b84e0a4dfe5c31f12840df4bcacdb62b60e6a6d23349c121f04d30981",
+      "narration_sha256": "35d0a687f75fbd988f7be57234139c9d8f3a15e6115d3aeca8e40e577b27fc27",
+      "spoken_words": 1684
+    }
+  ],
+  "audio": "pending existing CPU Kokoro after commit; no paid fallback"
+}

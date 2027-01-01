@@ -1,0 +1,26 @@
+{
+  "track": "podiatry",
+  "name": "Podiatric Medicine and Surgery",
+  "chair": "DESIGNATED-podiatric-medicine-and-surgery",
+  "role_path": "departmentals/agents/january-designated/podiatric-medicine-and-surgery/AGENTS.md",
+  "studies": [
+    "Vayser PMID43205988 DOI10.1177/21621918261516426 NCT06511596",
+    "Møller PMID43018849 DOI10.1186/s40798-026-01129-3 NCT03854682",
+    "Lalevée PMID43112893 DOI10.1302/0301-620X.108B12.BJJ-2026-0220.R2"
+  ],
+  "history": "Moeini PMID43002399 excluded Dec24 Daily Brief duplicate. Møller registry enrollment discrepancy disclosed; no equivalence claim. Lalevée preliminary conference same-cohort suspected, not independent. Active January calendar every Friday. AI chair source review and CMO synthesis.",
+  "edition": "departmental-2027-01-01-podiatry",
+  "date": "2027-01-01",
+  "pinned_main": "4887d1a1c7916ecb066ca7ab4fec93c7977aed76",
+  "central_dedup": {
+    "paths": 505,
+    "unique_blobs": 413,
+    "errors": 0
+  },
+  "reviewer_type": "AI specialty chair and CMO synthesis; no independent clinical review",
+  "source_sha256": "12343e4d19af5665be15c77ec40a439ed82b4a48be848ee63545a94cb237e61c",
+  "script_sha256": "4c458fc54efd35b048fdd0866110ea93ea9dbe3e441fba3759f51c67cfb57f50",
+  "spoken_words": 1608,
+  "publication_status": "AUTO-APPROVED after concurrent check",
+  "narration_expansion": "CMO expanded substantive methodological and practical appraisal within source and comparative limitations; exact embedded/standalone match."
+}

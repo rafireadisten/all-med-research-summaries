@@ -1,3 +1,7 @@
+## 2027-01-01 — Seven Specialty Weekly Departmentals recovery
+
+Published seven V1 AI-reviewed written editions and source-matched narration scripts: Hospital Medicine, PM&R, Orthopedic Trauma, Podiatry, General Orthopedic Surgery and Sports Medicine, Pain Medicine, and Plastic and Reconstructive Surgery. 18 retained primary research reports; four previously featured reports excluded as new evidence, uncertainty and source limitations retained with no independent human clinical review. All seven actual audio scripts passed the existing Kokoro source and duration-envelope preflight; recordings are not claimed until the existing CPU workflow verifies them. January schedule unchanged.
+
 ## 2027-01-01 — In-Depth: weight loss and physical activity during GLP-1-based treatment
 
 Published V1 source-checked expansion of the January 1 Daily Brief (Bhandari cohort) with two distinct randomized-study comparisons, a four-domain conceptual illustration, original confidence-interval chart, accessible quantitative comparison, and exact narration TXT. Preserves evidence limitations and no independent clinician review; no causal or comparative safety claims. Kokoro CPU follows the existing approved workflow.

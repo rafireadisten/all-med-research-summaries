@@ -1,0 +1,25 @@
+{
+  "track": "pmr-rehabilitation-pt-ot",
+  "name": "PM&R / Rehabilitation / Physical and Occupational Therapy",
+  "chair": "DESIGNATED-pm-and-r-rehabilitation-physical-and-occupational-therapy",
+  "role_path": "departmentals/agents/january-designated/pm-and-r-rehabilitation-physical-and-occupational-therapy/AGENTS.md",
+  "studies": [
+    "Habib PMID42873553 DOI10.1177/10538135261496135",
+    "Moskiewicz PMID43122406 DOI10.5603/pjnns.114335"
+  ],
+  "history": "Original HOLD Gathy PMID42966330 and Sándor PMID43168202 excluded: AM Dec18 and Dec25 Daily Briefs respectively. Earlier pediatric HABIT-ILE cohort Nov13 distinct. Original written SHA fb3ec5116744a094daa0791a1b19bd250b23c6a02201ab3016b64b2cb5c81cf9 and narration SHA 429457a89467805dac550033e144868ca9941e49e70c60bb20b2cda771b85923 preserved. Related 2020 Habib paper DOI10.5604/01.3001.0014.3980 no match; not counted as new. Chair prepared replacement; CMO consolidated and revalidated.",
+  "edition": "departmental-2027-01-01-pmr-rehabilitation-pt-ot",
+  "date": "2027-01-01",
+  "pinned_main": "4887d1a1c7916ecb066ca7ab4fec93c7977aed76",
+  "central_dedup": {
+    "paths": 505,
+    "unique_blobs": 413,
+    "errors": 0
+  },
+  "reviewer_type": "AI specialty chair and CMO synthesis; no independent clinical review",
+  "source_sha256": "3b8e934dceda35f76b0631f8c1f0422e5d2a398694ab80fccc3b4e5a2c605e77",
+  "script_sha256": "13be44a2b078cd068690d6acc1cda65d1ef91c51fdc7caf9df47a763c4524e6c",
+  "spoken_words": 1567,
+  "publication_status": "AUTO-APPROVED after concurrent check",
+  "narration_expansion": "CMO expanded substantive methodological and practical appraisal within source and comparative limitations; exact embedded/standalone match."
+}
