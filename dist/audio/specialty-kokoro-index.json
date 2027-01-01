@@ -658,5 +658,26 @@
       "review_date": "2026-12-31",
       "reviewer": "AI source review; see written edition for actual verification and sources"
     }
+  },
+  "departmental-2027-01-01-hospital-medicine": {
+    "file": "audio/departmental-2027-01-01-hospital-medicine-kokoro-96bc142c746b5591.mp3",
+    "date": "2027-01-01",
+    "type": "Departmental weekly",
+    "title": "Hospital Medicine • 2027-01-01",
+    "department": "Hospital Medicine",
+    "department_id": "hospital",
+    "source_sha256": "6421867a5d05362e6ad553b28caa33789e62fe315822215a738041bd96b99a50",
+    "script_sha256": "0748ff542ab0e704335947f0c31a7c85e4f42b312c4d88dee3b0709889e54c79",
+    "audio_sha256": "96bc142c746b55912df161e06fbb8da47f9deb192c71592fedce987d323b57b1",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 707.63,
+    "verification": {
+      "level": "V1",
+      "review_date": "2027-01-01",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "narrated_et": "2027-01-01"
   }
 }

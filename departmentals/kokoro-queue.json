@@ -1,11 +1,5 @@
 {
   "queue": {
-    "departmental-2027-01-01-hospital-medicine": {
-      "source": "6421867a5d05362e6ad553b28caa33789e62fe315822215a738041bd96b99a50",
-      "script": "0748ff542ab0e704335947f0c31a7c85e4f42b312c4d88dee3b0709889e54c79",
-      "admitted": "2027-01-01",
-      "tries": 0
-    },
     "departmental-2027-01-01-pmr-rehabilitation-pt-ot": {
       "source": "3b8e934dceda35f76b0631f8c1f0422e5d2a398694ab80fccc3b4e5a2c605e77",
       "script": "13be44a2b078cd068690d6acc1cda65d1ef91c51fdc7caf9df47a763c4524e6c",
@@ -42,5 +36,6 @@
       "admitted": "2027-01-01",
       "tries": 0
     }
-  }
+  },
+  "refresh": true
 }
