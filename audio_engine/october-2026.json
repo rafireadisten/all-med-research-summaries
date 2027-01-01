@@ -1,0 +1,10 @@
+{
+  "id": "2026-10-monthly",
+  "source": "2026-10-monthly-review.md",
+  "source_sha256": "39040161e137c38737537090cc46cb1606a3aa56851eddd9a55e3b94e98c2c14",
+  "narration_file": "monthly/2026-10/narration.txt",
+  "approved": true,
+  "long_form": true,
+  "max_duration_seconds": 3000,
+  "script_sha256": "dc7de64712cc987152f453fbcc43d328d3ab09923c4ba74a305ca49461047f29"
+}

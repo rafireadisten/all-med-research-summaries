@@ -110,6 +110,7 @@ def run(root=ROOT, synth=None):
         return (synth or generate)(script, voice, model)
 
     generated = 0
+    pending_primary = False
     for ident, source_hash, script in full_items:
         fingerprint = digest(json.dumps(
             [('humanized-v1' if ident >= HUMANIZED_START else 'full-text-v1'), source_hash, script, voice, model, chunk_limit],
@@ -128,6 +129,7 @@ def run(root=ROOT, synth=None):
             split_speech(script, chunk_limit), target, progress, budget, synthesize,
         )
         if not complete:
+            pending_primary = True
             print('Full text pending:', ident)
             break
         records[ident] = record
@@ -135,7 +137,33 @@ def run(root=ROOT, synth=None):
         shutil.rmtree(progress)
         generated += 1
         print('Generated full text:', ident)
-    for item,status in pending_items:
+    # Admit the archived October review last, once only. Leave current releases
+    # and their character budget untouched if the archive is missing or stale.
+    def with_october_review():
+        yield from pending_items
+        manifest = root/'audio_engine/october-2026.json'
+        key = '2026-10-monthly'
+        if (pending_primary or budget <= 0 or key in records or not manifest.is_file()
+                or any(item.get('id') == key for item in queue)):
+            return
+        try:
+            item = json.loads(manifest.read_text())
+            if (not isinstance(item, dict) or item.get('id') != key
+                    or item.get('source') != '2026-10-monthly-review.md'
+                    or item.get('narration_file') != 'monthly/2026-10/narration.txt'
+                    or item.get('approved') is not True or item.get('long_form') is not True
+                    or item.get('max_duration_seconds') != 3000
+                    or 'narration' in item
+                    or digest((root/'dist/briefs'/item['source']).read_bytes()) != item.get('source_sha256')
+                    or digest((root/'dist'/item['narration_file']).read_bytes()) != item.get('script_sha256')):
+                raise ValueError('October review manifest mismatch')
+            narration_script(item, root)
+        except (OSError, ValueError) as exc:
+            print('October review held:', exc)
+            return
+        yield item, publication_status(item)
+
+    for item,status in with_october_review():
         ident = item['id']
         if not re.fullmatch(r'[a-zA-Z0-9_-]{1,80}', ident):
             raise ValueError('Invalid brief ID')
@@ -182,6 +210,7 @@ def run(root=ROOT, synth=None):
             record['narration_mode'] = 'monthly-composite'
             shutil.rmtree(progress)
         elif len(script) > chunk_limit or len(script) > budget:
+            pending_primary = True
             print('Deferred:', ident)
             continue
         else:
