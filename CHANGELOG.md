@@ -1,3 +1,7 @@
+## 2027-01-01 — In-Depth: weight loss and physical activity during GLP-1-based treatment
+
+Published V1 source-checked expansion of the January 1 Daily Brief (Bhandari cohort) with two distinct randomized-study comparisons, a four-domain conceptual illustration, original confidence-interval chart, accessible quantitative comparison, and exact narration TXT. Preserves evidence limitations and no independent clinician review; no causal or comparative safety claims. Kokoro CPU follows the existing approved workflow.
+
 ## 2026-12-31 — Interventional Pulmonary and Thoracic Surgery Specialty Weekly
 
 Published two V1 source-checked reports on perioperative respiratory rehabilitation and prospective ULSAN-ION robotic bronchoscopy, preserving adjusted endpoint uncertainty, single-arm limitations and a prior archive comparison only as context. Exact narration TXT and editorial identity audit; no independent clinician review. Kokoro CPU follows current approved policy.

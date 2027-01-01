@@ -1,0 +1,103 @@
+{
+  "edition": "in-depth-2027-01-01",
+  "checked_at_eastern": "2027-01-01T05:36:27.654467-05:00",
+  "archive_head": "0fa2843388c635422396bada909c45db78aa1a9a",
+  "archive_scope": [
+    "dist/briefs",
+    "dist/in-depth",
+    "dist/nejm-retrospective",
+    "dist/monthly",
+    "account-research",
+    "audio_engine/recovered_sources",
+    "departmentals/editorial-audit",
+    "research/archive, evidence/PICOT named texts and indexes where present"
+  ],
+  "textual_paths_count": 503,
+  "unique_blobs": 411,
+  "initial_identity_scan": {
+    "base": "0fa2843388c635422396bada909c45db78aa1a9a",
+    "paths": 503,
+    "unique_blobs": 411,
+    "matches": [
+      {
+        "paths": [
+          "dist/briefs/2027-01-01.txt"
+        ],
+        "hits": [
+          "10.1001/jamanetworkopen.2026.50838",
+          "Bhandari",
+          "Physical Activity After Semaglutide or Tirzepatide Initiation"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "final_identity_scan": {
+    "base": "0fa2843388c635422396bada909c45db78aa1a9a",
+    "paths": 503,
+    "unique_blobs": 411,
+    "matches": [
+      {
+        "paths": [
+          "dist/briefs/2027-01-01.txt"
+        ],
+        "hits": [
+          "10.1001/jamanetworkopen.2026.50838",
+          "Bhandari",
+          "Physical Activity After Semaglutide or Tirzepatide Initiation"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "method": "Repeat DOI, PMID, registry, title, author scans over pinned public archive before and after writing, including prior source and separate studies; no errors. Checked accessible Library search snippets for identifiers, no exact additional matches surfaced; private/unindexed material not exhaustively examined. Within-draft paragraph uniqueness and comparison against today Daily text checked; shared source intentional, no duplicate research credit.",
+  "study_dispositions": [
+    {
+      "author": "Bhandari",
+      "year": 2026,
+      "doi": "10.1001/jamanetworkopen.2026.50838",
+      "disposition": "Intentional same-day Daily expansion; not a new independent study",
+      "matched": [
+        "dist/briefs/2027-01-01.txt"
+      ],
+      "access": "Publisher full article methods, Table 1 and Table 2, persistence and sensitivity/limitations; supplement not independently extracted."
+    },
+    {
+      "author": "Bartholdy",
+      "year": 2022,
+      "doi": "10.1016/j.ocarto.2022.100255",
+      "pmid": "36475294",
+      "registry": "NCT02905864",
+      "matched": [],
+      "disposition": "Distinct randomized parent trial secondary analysis, not new trial; older contextual evidence, no pooling",
+      "access": "Indexed abstract and publisher excerpt including randomization and reported effects; direct registry challenge, full adverse event tables unavailable."
+    },
+    {
+      "author": "Lundgren",
+      "year": 2021,
+      "doi": "10.1056/NEJMoa2028198",
+      "pmid": "33951361",
+      "registry": [
+        "NCT04122716",
+        "2015-005585-32"
+      ],
+      "matched": [],
+      "disposition": "Distinct four-arm study in post-diet adults; older contextual trial, no pooling",
+      "access": "Publisher full methods/results and adverse-event table; direct registry challenge, supplement/protocol not independently extracted."
+    }
+  ],
+  "limitations": "Observational initiation comparison not continued use, no causal claim. Step CI overlaps zero, weight missing disproportionately, dose/exposure heterogeneity, wear and sample selection. Comparator secondary analysis and selected run-in trials with different drugs/populations. No NNT/NNH or comparative safety claim.",
+  "guideline_context": [
+    "WHO Dec 2025 obesity GLP-1 conditional guidance, low-certainty adjunctive behavioral recommendation",
+    "CDC Dec 2023 general adult activity recommendation",
+    "US Wegovy and Zepbound prescribing information on DailyMed, read Jan 1 2027"
+  ],
+  "chart_provenance": "All Medicine original schematic and two independently scaled effect/CI panels from reported Bhandari Table 2 aggregate statistics; no copied figure or pooled data.",
+  "verification": "V1 AI source check; no independent clinician review",
+  "gate": "PASS qualified release; all three retained identities, original content, documented limits, matching spoken adaptation and renderer input validation",
+  "publication_approval": "AUTO-APPROVED",
+  "sha256": {
+    "2027-01-01.html": "d3a56343f7be52a22b8612a2f4bf5a60eb2dbd08c9576c8c3bd9c82e67a5845f",
+    "2027-01-01-narration.txt": "4031356b86c78863d044dae22e53b9729f8600971b931e0551138ecbe0ceb69c"
+  }
+}
