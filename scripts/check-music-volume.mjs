@@ -177,7 +177,7 @@ for(const ios of [false,true]){
   const ctx={state:'running',destination:{},createGain(){const node={gain:{value:1},connect(){}};nodes.push(node);return node},createMediaElementSource(source){assert.equal(source,a);return{connect:node=>assert.equal(node,nodes[0])}}};
   const primary={'specialty-2026-12-20-a':{file:'audio/a.mp3',date:'2026-12-20',title:'A'},'specialty-2026-12-19-b':{file:'audio/b.mp3',date:'2026-12-19',title:'B'}};
   const win={__allmedMixerContext:ctx,AudioContext:function(){throw Error('Reuse existing mixer context')}};
-  await vm.runInNewContext(specialtyScript,{window:win,document:doc,navigator:{userAgent:ios?'iPhone':'Desktop'},localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},fetch:async path=>({ok:true,json:async()=>path.includes('backup')?{}:primary})});
+  await vm.runInNewContext(specialtyScript,{window:win,document:doc,location:{search:'',hash:''},URLSearchParams,navigator:{userAgent:ios?'iPhone':'Desktop'},localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},fetch:async path=>({ok:true,json:async()=>path.includes('backup')?{}:primary})});
   const output=els.get('specialty-volume-level'),input=els.get('specialty-volume');
   assert.equal(output.textContent,'70%');
   els.get('specialty-play').onclick();await Promise.resolve();

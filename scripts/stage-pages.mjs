@@ -297,10 +297,16 @@ if(fixture.daily.map(x=>x.id).join(",")!=="2026-12-20,2026-12-19"||fixture.speci
 for(const id of ["recent-daily","recent-specialty","recent-feed","recent-monthly"])if(!recentHtml.includes('id="'+id+'"'))throw new Error("Missing RECENTLY section "+id);
 console.log("RECENTLY date windows, backup inclusion, draft labeling and section targets verified.");
 
-// Main navigation is intentionally limited to six categories; experimental features live under How > Developer > Prototype.
+// VIEW is an approved top-level drawer destination; keep six footer entries and DISCOVER in development.
 for(const p of ["index.html","listen.html","read.html","recently.html","today.html","about.html","how.html","site-map.html","view.html","discover.html"]){
  const html=readFileSync(path.join(releaseDir,p),"utf8");
- for(const label of ["All Medicine menu","Site navigation"]){const nav=html.match(new RegExp('<nav\\b[^>]*aria-label="'+label+'"[^>]*>([\\s\\S]*?)<\\/nav>','i'))?.[1];if(!nav||new RegExp('<(?:a|summary)\\b[^>]*>\\s*(VIEW|DISCOVER)\\s*</','i').test(nav))throw new Error("Primary navigation regression: "+p+" "+label);}
+ for(const label of ["All Medicine menu","Site navigation"]){
+  const nav=html.match(new RegExp('<nav\\b[^>]*aria-label="'+label+'"[^>]*>([\\s\\S]*?)<\\/nav>','i'))?.[1];
+  if(!nav||/<(?:a|summary)\b[^>]*>\s*DISCOVER\s*</i.test(nav))throw new Error("Primary navigation regression: "+p+" "+label);
+  const views=[...nav.matchAll(/<a\b[^>]*href="\.\/view\.html"[^>]*>VIEW<\/a>/gi)];
+  if(views.length!==(label==="All Medicine menu"?1:0))throw new Error("VIEW navigation regression: "+p+" "+label);
+  if(label==="All Medicine menu"&&(views[0][0].includes('aria-current="page"')!==(p==="view.html")))throw new Error("VIEW current-page regression: "+p);
+ }
 }
 
 installEditorialSchedule(releaseDir);
