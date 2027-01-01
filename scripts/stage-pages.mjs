@@ -232,8 +232,8 @@ for(const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true})){
 }
 
 // Shared navigation for standard legacy pages, leaving their content and player scripts intact.
-const amCategories = ["HOME","TODAY","RECENTLY","LISTEN","READ","ABOUT"];
-const amPaths = ["index.html","today.html","recently.html","listen.html","read.html","about.html"];
+const amCategories = ["HOME","TODAY","RECENTLY","LISTEN","READ","VIEW","ABOUT"];
+const amPaths = ["index.html","today.html","recently.html","listen.html","read.html","view.html","about.html"];
 const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["In-Depth Playlist","in-depth/playlist.html"],["ALL Specialties Playlist","all-specialties-playlist.html"],["Weekly Playlist","weekly-playlist.html"],["Entire Playlist","playlists.html"],["Specialty Weekly","specialty-weekly.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["In-Depth Reviews","in-depth/index.html"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Join","join.html"]]};
 function installNavigation(dir) {
  for (const entry of readdirSync(dir,{withFileTypes:true})) {
@@ -243,11 +243,13 @@ function installNavigation(dir) {
   let html=readFileSync(file,"utf8");
   if(shellExclusions.has(path.relative(releaseDir,file).split(path.sep).join("/")))continue;
   if(!html.includes('aria-label="All Medicine menu"')&&!html.includes('aria-label="Site navigation"'))continue;
-  const prefix=path.relative(path.dirname(file),releaseDir).split(path.sep).join("/")||".";
+  const baseHref=html.match(/<base\b[^>]*href=["']([^"']+)["']/i)?.[1];
+  const baseDir=baseHref ? path.resolve(path.dirname(file),baseHref) : path.dirname(file);
+  const prefix=path.relative(baseDir,releaseDir).split(path.sep).join("/")||".";
   const relative=path.relative(releaseDir,file).split(path.sep).join("/");
   const active=relative==="specialty-weekly.html"?amCategories.indexOf("LISTEN"):amPaths.indexOf(relative);
   const link=(label,p,i)=>'<a href="'+prefix+'/'+p+'"'+(i===active&&i>=0?' aria-current="page"':'')+'>'+label+'</a>';
-  const footer=amCategories.map((c,i)=>link(c,amPaths[i],i)).join("");
+  const footer=amCategories.map((c,i)=>c==="VIEW"?"":link(c,amPaths[i],i)).join("");
   const drawer=amCategories.map((c,i)=>amSubs[c]?'<details class="am-nav-group" name="am-drawer"><summary>'+c+'</summary><div class="am-nav-sub">'+link(c==="LISTEN"?"ALL Listen":c==="READ"?"ALL Readable":c==="ABOUT"?"Overview":"All "+c.toLowerCase(),amPaths[i],i)+amSubs[c].filter(([t,p])=>p!==amPaths[i]).map(([t,p])=>link(t,p,-1)).join("")+(c==="ABOUT"?'<details class="am-nav-group"><summary>Developer</summary><div class="am-nav-sub">'+link("Developer Overview","navigation-test/developer.html",-1)+link("Prototype / In Progress","prototype/#prototype-features",-1)+link("Change Log","navigation-test/changelog.html",-1)+'</div></details>':"")+'</div></details>':'<div class="am-nav-group">'+link(c,amPaths[i],i)+'</div>').join("");
   html=html.replace(/(<nav\b[^>]*aria-label="All Medicine menu"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+drawer+b).replace(/(<nav\b[^>]*aria-label="Site navigation"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+footer+b).replace(/site\.js(?:\?[^"']*)?/g,"site.js?v=nav08").replace(/styles\.css(?:\?[^"']*)?/g,"styles.css?v="+themeVersion);
   writeFileSync(file,html);
@@ -263,6 +265,10 @@ for(const page of ["listen.html","read.html","recently.html","today.html","view.
 
 // Version specialty calendar assets and verify shared public navigation targets.
 const specialtyPage = path.join(releaseDir,"specialty-weekly.html");
+const departmentPlaylistVersion=createHash("sha256").update(readFileSync(path.join(releaseDir,"department-playlists.js"))).digest("hex").slice(0,12);
+for(const file of [specialtyPage,path.join(releaseDir,"all-specialties-playlist.html")]){
+ writeFileSync(file,readFileSync(file,"utf8").replace(/src="department-playlists\.js(?:\?[^"]*)?"/g,'src="department-playlists.js?v='+departmentPlaylistVersion+'"'));
+}
 const specialtyVersion = createHash("sha256").update(readFileSync(path.join(releaseDir,"specialty-weekly.js"))).update(readFileSync(path.join(releaseDir,"specialty-weekly.css"))).digest("hex").slice(0,12);
 writeFileSync(specialtyPage,readFileSync(specialtyPage,"utf8").replace(/(specialty-weekly\.(?:js|css))(?:\?[^"]*)?"/g, "$1?v="+specialtyVersion+'"'));
 for(const p of ["index.html","listen.html","read.html","recently.html","site-map.html","specialty-weekly.html"]) {
@@ -291,10 +297,16 @@ if(fixture.daily.map(x=>x.id).join(",")!=="2026-12-20,2026-12-19"||fixture.speci
 for(const id of ["recent-daily","recent-specialty","recent-feed","recent-monthly"])if(!recentHtml.includes('id="'+id+'"'))throw new Error("Missing RECENTLY section "+id);
 console.log("RECENTLY date windows, backup inclusion, draft labeling and section targets verified.");
 
-// Main navigation is intentionally limited to six categories; experimental features live under How > Developer > Prototype.
+// VIEW is an approved top-level drawer destination; keep six footer entries and DISCOVER in development.
 for(const p of ["index.html","listen.html","read.html","recently.html","today.html","about.html","how.html","site-map.html","view.html","discover.html"]){
  const html=readFileSync(path.join(releaseDir,p),"utf8");
- for(const label of ["All Medicine menu","Site navigation"]){const nav=html.match(new RegExp('<nav\\b[^>]*aria-label="'+label+'"[^>]*>([\\s\\S]*?)<\\/nav>','i'))?.[1];if(!nav||new RegExp('<(?:a|summary)\\b[^>]*>\\s*(VIEW|DISCOVER)\\s*</','i').test(nav))throw new Error("Primary navigation regression: "+p+" "+label);}
+ for(const label of ["All Medicine menu","Site navigation"]){
+  const nav=html.match(new RegExp('<nav\\b[^>]*aria-label="'+label+'"[^>]*>([\\s\\S]*?)<\\/nav>','i'))?.[1];
+  if(!nav||/<(?:a|summary)\b[^>]*>\s*DISCOVER\s*</i.test(nav))throw new Error("Primary navigation regression: "+p+" "+label);
+  const views=[...nav.matchAll(/<a\b[^>]*href="\.\/view\.html"[^>]*>VIEW<\/a>/gi)];
+  if(views.length!==(label==="All Medicine menu"?1:0))throw new Error("VIEW navigation regression: "+p+" "+label);
+  if(label==="All Medicine menu"&&(views[0][0].includes('aria-current="page"')!==(p==="view.html")))throw new Error("VIEW current-page regression: "+p);
+ }
 }
 
 installEditorialSchedule(releaseDir);

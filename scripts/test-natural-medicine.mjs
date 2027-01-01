@@ -35,7 +35,12 @@ export function validateNaturalMedicine(root, staged = false) {
       assert.equal((html.match(/<figure class="artwork-banner">/g)||[]).length,1,route);
       assert.match(html,/data-am-accessibility="true"/);
       const menu=html.match(/<nav[^>]*aria-label="All Medicine menu"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
-      assert.doesNotMatch(menu,/<(?:a|summary)\b[^>]*>\s*(VIEW|DISCOVER)\s*</i);
+      assert.doesNotMatch(menu,/<(?:a|summary)\b[^>]*>\s*(DISCOVER|Natural Medicine)\s*</i);
+      const viewLinks=[...menu.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>VIEW<\/a>/gi)];
+      assert.equal(viewLinks.length,1,route+" VIEW main-menu entry");
+      assert.equal(new URL(viewLinks[0][1],new URL(route,project)).href,new URL("view.html",project).href);
+      const footer=html.match(/<nav[^>]*aria-label="Site navigation"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+      assert.doesNotMatch(footer,/<(?:a|summary)\b[^>]*>\s*(VIEW|DISCOVER|Natural Medicine)\s*</i);
    }
  }
  const index=read(collection+"index.html");
