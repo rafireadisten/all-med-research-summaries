@@ -12,12 +12,6 @@
       "admitted": "2027-01-01",
       "tries": 0
     },
-    "departmental-2027-01-01-orthopedics-sports-medicine": {
-      "source": "14bbd7914715594351712da237b790059d7f42e15f342fce8fde8dbdd92c48d4",
-      "script": "20ed6c0cae9193c9d237f1cda220f2f3555376f5c7ba6df9cf020b507947af44",
-      "admitted": "2027-01-01",
-      "tries": 0
-    },
     "departmental-2027-01-01-pain-medicine": {
       "source": "5c86c0e0fb874ff9b51fb4e9a47fbae0a6fb31c3cac2beba82de71906ca08a3f",
       "script": "453e136ed2b3f979024ef634397a57f0f02a78a061773c0c22206e41a51749e0",
