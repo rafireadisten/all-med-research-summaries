@@ -679,5 +679,26 @@
       "reviewer": "AI source review; see written edition for actual verification and sources"
     },
     "narrated_et": "2027-01-01"
+  },
+  "departmental-2027-01-01-orthopedic-trauma": {
+    "file": "audio/departmental-2027-01-01-orthopedic-trauma-kokoro-ed86845477a0ff0a.mp3",
+    "date": "2027-01-01",
+    "type": "Departmental weekly",
+    "title": "Orthopedic Trauma • 2027-01-01",
+    "department": "Orthopedic Trauma",
+    "department_id": "orthopedics",
+    "source_sha256": "5de4ebb95f43589cd7b8a0a5b313fcb8233b7c9abe8635e12a8ead6f36827109",
+    "script_sha256": "4ff5fe9404227c14909d196a6ff36d394c8eb00711b59efe847f4252a6eb3d93",
+    "audio_sha256": "ed86845477a0ff0ab425092fd413f43a65b434f3a9ee310bf601b562ac873460",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 732.73,
+    "verification": {
+      "level": "V1",
+      "review_date": "2027-01-01",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "narrated_et": "2027-01-01"
   }
 }

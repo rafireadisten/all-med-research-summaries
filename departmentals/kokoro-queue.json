@@ -6,12 +6,6 @@
       "admitted": "2027-01-01",
       "tries": 0
     },
-    "departmental-2027-01-01-orthopedic-trauma": {
-      "source": "5de4ebb95f43589cd7b8a0a5b313fcb8233b7c9abe8635e12a8ead6f36827109",
-      "script": "4ff5fe9404227c14909d196a6ff36d394c8eb00711b59efe847f4252a6eb3d93",
-      "admitted": "2027-01-01",
-      "tries": 0
-    },
     "departmental-2027-01-01-podiatry": {
       "source": "12343e4d19af5665be15c77ec40a439ed82b4a48be848ee63545a94cb237e61c",
       "script": "4c458fc54efd35b048fdd0866110ea93ea9dbe3e441fba3759f51c67cfb57f50",
