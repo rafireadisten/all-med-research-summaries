@@ -53,24 +53,20 @@ for(const t of revisedTracks){
  if(!Object.hasOwn(TRACKS,t.id))TRACKS[t.id]=t.label;
 }
 function writtenSpecialtyGroups(entries,resolveWritten){
- const groups=new Map();
+ const groups=new Map(), selector=window.ALLMED_DEPARTMENT_PLAYLIST;
+ const policy=window.ALLMED_EDITORIAL_SCHEDULE;
+ const roster=selector&&policy?selector.policyTracks(policy,easternToday()):null;
  for(const entry of entries){
   if(!entry.w)continue;
   const url=resolveWritten(entry.w);if(!url)continue;
-  const slug=entry.id.match(/^(?:departmental|department|specialty|am-ser)-\d{4}-\d{2}-\d{2}-(.+)$/i)?.[1];
-  const named=Object.keys(TRACKS).find(k=>TRACKS[k].toLowerCase()===String(entry.w.department||"").toLowerCase());
-  const exact=(entry.date>="2027-01-01"?[slug,entry.w.track_id,named]:[entry.w.track_id,slug,named]).find(k=>Object.hasOwn(TRACKS,k));
-  const key=exact||(Object.hasOwn(DEPTS,entry.dept)?"group-"+entry.dept:"other");
-  const revision=window.ALLMED_EDITORIAL_SCHEDULE?.departmentals?.revision;
-  const revised=revision&&entry.date>=revision.effective&&revision.tracks.find(t=>t.id===exact);
-  if(!groups.has(key))groups.set(key,{key,label:revised?.label||TRACKS[exact]||DEPTS[entry.dept]?.[1]||"Other specialty reviews",reviews:[]});
+  const route=roster?selector.routeFor(roster,{id:entry.id,date:entry.date,primary:entry.p,backup:entry.b},entry.w):null;
+  const key=route||"unassigned";
+  const label=route?roster.byId.get(route).label:"Other / unassigned historical reviews";
+  if(!groups.has(key))groups.set(key,{key,label,reviews:[],playlist:route});
   groups.get(key).reviews.push({...entry,url});
  }
- // Keep every scheduled department discoverable, even before its first release.
- for(const key of Object.keys(TRACKS))if(!groups.has(key))groups.set(key,{key,label:TRACKS[key],reviews:[]});
- const order=[...Object.keys(TRACKS),...Object.keys(DEPTS).map(k=>"group-"+k),"other"];
- return order.filter(k=>groups.has(k)).map(k=>{
-  const group=groups.get(k);
+ if(roster)for(const [key,t] of roster.byId)if(!groups.has(key))groups.set(key,{key,label:t.label,reviews:[],playlist:key});
+ return [...groups.values()].sort((a,b)=>Number(!a.playlist)-Number(!b.playlist)||Number(a.key.startsWith("legacy-"))-Number(b.key.startsWith("legacy-"))||a.label.localeCompare(b.label)).map(group=>{
   group.reviews.sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title)||a.id.localeCompare(b.id));
   return group;
  });
@@ -203,6 +199,7 @@ function showWrittenDirectory(){
  for(const group of groups){
   const box=make("details","",sections);box.id="specialty-section-"+group.key;
   make("summary",group.label+" ("+group.reviews.length+")",box);
+  if(group.playlist){const p=make("p","",box);anchor(p,"Open department playlist","all-specialties-playlist.html?department="+encodeURIComponent(group.playlist));}
   if(!group.reviews.length){make("p","No published review yet. "+(group.key==="podiatry"&&!window.ALLMED_EDITORIAL_SCHEDULE?.departmentals?.revision?"Scheduled second and fourth Fridays, starting January 8, 2027.":"Scheduled editions will appear here when released."),box);continue;}
   const list=make("ul","",box);
   for(const review of group.reviews){
@@ -226,6 +223,9 @@ function detail(s,focus=false){
  if(!s.items.length){make("p",state(s),panel);make("p",localDrafts.has(s.key)?"Short local audio drafts exist but are not indexed for public playback. Full departmental edition pending.":"No matching released edition is indexed for this slot.",panel)}
  for(const r of s.items){
  const a=make("article","",panel);make("h4",r.title,a);
+ const selector=window.ALLMED_DEPARTMENT_PLAYLIST,policy=window.ALLMED_EDITORIAL_SCHEDULE;
+ const route=selector&&policy?selector.routeFor(selector.policyTracks(policy,latest),{id:r.id,date:r.date,primary:r.p,backup:r.b},r.w):null;
+ if(route){const p=make("p","",a);anchor(p,"Open department playlist","all-specialties-playlist.html?department="+encodeURIComponent(route));}
  if(mode==="listen"){
  for(const [label,record] of [["Primary narration",r.p],["Backup narration",r.b]]){
  const src=safePath(record);

@@ -21,7 +21,7 @@ const depth=Object.fromEntries([dates[0],dates[2]].map(d=>['in-depth-'+d,{file:'
 function fixture(registry,ids){
   const nodes=Object.fromEntries(ids.map(id=>[id,new Element()]));
   const doc={querySelector:s=>nodes[s.slice(1)],getElementById:s=>nodes[s],createElement:()=>new Element()};
-  const context={document:doc,window:{},navigator:{userAgent:'test',platform:'Linux'},addEventListener(){},fetch:async p=>({ok:true,json:async()=>p.includes('backup')?{}:registry,text:async()=>''}),console};
+  const context={location:{search:'',hash:''},URLSearchParams,document:doc,window:{},navigator:{userAgent:'test',platform:'Linux'},addEventListener(){},fetch:async p=>({ok:true,json:async()=>p.includes('backup')?{}:registry,text:async()=>''}),console};
   return {nodes,context};
 }
 const flush=()=>new Promise(r=>setTimeout(r,0));
@@ -53,7 +53,7 @@ for(const name of ['playlists.html','weekly-playlist.html','all-specialties-play
 // The Weekly queue's real read-along regression exercises week boundaries, single-track
 // loops, matching text and fallback errors separately.
 {
-  const {nodes,context}=fixture(specialties,['specialty-audio','specialty-tracks','specialty-status','specialty-count','specialty-now','specialty-prev','specialty-next','specialty-play','specialty-volume','specialty-volume-down','specialty-volume-up','specialty-volume-level','specialty-volume-note','playlist-loop','specialty-reader-title','specialty-reader-status','specialty-reader-area','specialty-reader-download','specialty-reader-written']);
+  const {nodes,context}=fixture(specialties,['department-playlists','department-directory-status','department-directory','department-playlist-title','department-playlist-description','specialty-audio','specialty-tracks','specialty-status','specialty-count','specialty-now','specialty-prev','specialty-next','specialty-play','specialty-volume','specialty-volume-down','specialty-volume-up','specialty-volume-level','specialty-volume-note','playlist-loop','specialty-reader-title','specialty-reader-status','specialty-reader-area','specialty-reader-download','specialty-reader-written']);
   const code=read('all-specialties-playlist.html').match(/<script>\(function playerApp[\s\S]*?<\/script>/)[0].slice(8,-9);
   await runInNewContext(code,context);
   const p=nodes['specialty-audio'];
