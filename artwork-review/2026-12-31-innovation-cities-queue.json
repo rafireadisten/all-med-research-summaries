@@ -1,0 +1,223 @@
+{
+  "collection": "Innovation Cities",
+  "approved": "2026-12-31",
+  "publication_status": "queued_not_live",
+  "requirements": [
+    "Verify exact source, creator, license, image availability and duplicates against current rotation before activation",
+    "Check depicted sculpture rights for VC-21",
+    "Find higher resolution for VC-26",
+    "Resolve differences between in-chat previews and exact gallery sources; do not silently substitute"
+  ],
+  "entries": [
+    {
+      "id": "VC-01",
+      "city": "San Francisco / Silicon Valley",
+      "title": "San Francisco Bay",
+      "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Bay_by_Albert_Bierstadt.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-02",
+      "city": "San Francisco / Silicon Valley",
+      "title": "Port Richmond, Bay of San Francisco",
+      "source": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Port_Richmond%2C_Bay_of_San_Francisco.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-03",
+      "city": "San Francisco / Silicon Valley",
+      "title": "Painted Ladies",
+      "source": "https://commons.wikimedia.org/wiki/File:ThePaintedLadiesSanFranciscoCalifornia.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-04",
+      "city": "New York City",
+      "title": "Spring Morning in the Heart of the City",
+      "source": "https://commons.wikimedia.org/wiki/File:Spring_Morning_in_the_Heart_of_the_City_MET_DT5572.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-05",
+      "city": "New York City",
+      "title": "Rainy Day, New York",
+      "source": "https://commons.wikimedia.org/wiki/File:Hassam%2C_Rainy_Day%2C_New_York.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-06",
+      "city": "New York City",
+      "title": "Rainy Day on Fifth Avenue",
+      "source": "https://commons.wikimedia.org/wiki/File:Rainy_Day_on_Fifth_Avenue_1893_Childe_Hassam.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-07",
+      "city": "London",
+      "title": "Houses of Parliament",
+      "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Houses_of_Parliament%2C_London.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-08",
+      "city": "London",
+      "title": "Old Battersea Bridge",
+      "source": "https://commons.wikimedia.org/wiki/File:James_McNeill_Whistler_-_Nocturne_en_bleu_et_or.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-09",
+      "city": "London",
+      "title": "Piccadilly Circus in the rain",
+      "source": "https://commons.wikimedia.org/wiki/File:Piccadilly_Circus_2014.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-10",
+      "city": "Los Angeles",
+      "title": "Los Angeles skyline",
+      "source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Skyline.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-11",
+      "city": "Los Angeles",
+      "title": "Downtown Los Angeles skyline",
+      "source": "https://commons.wikimedia.org/wiki/File:Downtown_Los_Angeles_Skyline.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-12",
+      "city": "Los Angeles",
+      "title": "Venice Beach at sunset",
+      "source": "https://commons.wikimedia.org/wiki/File:Venice_Beach%2C_Los_Angeles%2C_CA_11.JPG",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-13",
+      "city": "Boston / Cambridge",
+      "title": "Boston Common at Twilight",
+      "source": "https://commons.wikimedia.org/wiki/File:Childe_Hassam%2C_'Boston_Common_at_Twilight'%2C_1885%E2%80%9386.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-14",
+      "city": "Boston / Cambridge",
+      "title": "Rainy Day, Boston",
+      "source": "https://commons.wikimedia.org/wiki/File:Childe_Hassam%2C_Rainy_Day%2C_Boston%2C_1886%2C_NGA_180939.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-15",
+      "city": "Boston / Cambridge",
+      "title": "Harvard Yard",
+      "source": "https://commons.wikimedia.org/wiki/File:Harvard_Yard%2C_Harvard_University%2C_Cambridge_MA.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-16",
+      "city": "Beijing",
+      "title": "Beijing skyline at night",
+      "source": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-17",
+      "city": "Beijing",
+      "title": "Western Beijing",
+      "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_western_Beijing.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-18",
+      "city": "Beijing",
+      "title": "Temple of Heaven",
+      "source": "https://commons.wikimedia.org/wiki/File:Beijing_Temple_of_Heaven_-_Flickr.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-19",
+      "city": "Tel Aviv",
+      "title": "Waterfront",
+      "source": "https://commons.wikimedia.org/wiki/File:Telaviv.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-20",
+      "city": "Tel Aviv",
+      "title": "Allenby Street in rain",
+      "source": "https://commons.wikimedia.org/wiki/File:141838_tel_aviv_-_allenby_street_on_a_rainy_day_PikiWiki_Israel.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-21",
+      "city": "Tel Aviv",
+      "title": "Habima Square in rain",
+      "source": "https://commons.wikimedia.org/wiki/File:145027_tel_aviv_-_habima_square_on_a_rainy_day_PikiWiki_Israel.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-22",
+      "city": "Shanghai",
+      "title": "Pudong from the Bund",
+      "source": "https://commons.wikimedia.org/wiki/File:Pudong_Skyline_from_The_Bund_20260417.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-23",
+      "city": "Shanghai",
+      "title": "Pudong at dusk",
+      "source": "https://commons.wikimedia.org/wiki/File:Pudong_skyline_at_dusk.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-24",
+      "city": "Shanghai",
+      "title": "Shanghai skyline",
+      "source": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-25",
+      "city": "Paris",
+      "title": "Paris Street; Rainy Day",
+      "source": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street%3B_Rainy_Day_-_Google_Art_Project.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-26",
+      "city": "Paris",
+      "title": "Boulevard Montmartre, Afternoon in the Rain",
+      "source": "https://commons.wikimedia.org/wiki/File:Pissarro_-_boulevard-montmartre-afternoon-in-the-rain-1897.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-27",
+      "city": "Paris",
+      "title": "Boulevard Montmartre on a Winter Morning",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Boulevard_Montmartre_on_a_Winter_Morning_MET_DT1906.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-28",
+      "city": "Singapore",
+      "title": "Central Business District",
+      "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Singapore_Central_Business_District_20250903.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-29",
+      "city": "Singapore",
+      "title": "Marina Bay Sands at night",
+      "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_at_night%2C_Singapore%2C_20240121_2024_2860.jpg",
+      "status": "approved_pending_verification"
+    },
+    {
+      "id": "VC-30",
+      "city": "Singapore",
+      "title": "Gardens by the Bay at night",
+      "source": "https://commons.wikimedia.org/wiki/File:Gardens_by_the_Bay_at_night%2C_Singapore%2C_20240121_2050_2882.jpg",
+      "status": "approved_pending_verification"
+    }
+  ]
+}
