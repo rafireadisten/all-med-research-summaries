@@ -1,0 +1,419 @@
+ALL MEDICINE DAILY BRIEF
+Friday, January 1, 2027 • America/New_York
+Clinical first-publication window: September 3, 2026 through January 1, 2027.
+
+AI checked accessible original publications, structured abstracts, bibliographic records, the official New York State bulletin and prior All Medicine coverage. Scope is given for each review. Clinical influence is the ordering criterion. Crossref, OpenAlex and Semantic Scholar counts could not be verified as of January 1, 2027, so citation scores and 75/25 overall scores are unavailable.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+
+Primary care
+
+RSV-Season Lower Respiratory Tract Infection Among Young Children With Down Syndrome
+Ammar et al. | JAMA Network Open | First published 2026-12-28 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Pediatrics | Subspecialty: Pediatric infectious diseases
+Evidence identity: 10.1001/jamanetworkopen.2026.50708
+
+BLUF: RSV-coded lower respiratory infection remained common in the second RSV season among young children with Down syndrome. Check second-season immunization eligibility when planning preventive care, including for children without the usual cardiorespiratory risk factors.
+PICO-T: Population: children with Down syndrome in Tennessee Medicaid and the Department of Defense Military Health System | Intervention: exposure to the second RSV season, with prespecified clinical risk strata | Control: descriptive first-season comparison within each health system | Outcomes: RSV-coded and season-defined lower respiratory infection encounters and hospitalization | Trial type: retrospective claims cohort. Follow-up: first and second RSV seasons through December 31, 2019.
+EQD: N=3,214 (1,496 TennCare and 1,718 military health system). First- and second-season RSV-coded infection rates per 1,000 person-years were 354 (95% CI 295–414) and 242 (200–284) in TennCare, and 153 (119–193) and 130 (103–163) in the military system. Overall, 6.8% experienced an RSV-coded event, and 83.8% of those events were hospitalizations. These are unadjusted incidence rates with no immunization comparison, P values or treatment NNT.
+AQD: About 3,200 children. Second-season rates were about 240 and 130 per 1,000 person-years across the two systems. About 8 in 10 captured RSV-coded events involved hospitalization.
+QCR: In roughly 3,200 children with Down syndrome, RSV-coded lower respiratory infection persisted into the second season at about 130 to 240 per 1,000 person-years.
+Practice implications and limitations: Add second-season eligibility review to fall outreach for children with Down syndrome. The AAP’s 2026–27 recommendation includes high-risk children aged 8 through 19 months entering their second RSV season, including children with Down syndrome. Verify the indicated product and eligibility before ordering. Historical claims and absent patient-level laboratory confirmation limit the estimates. This study measured disease burden and did not test immunization effectiveness.
+
+Clinical influence score: 8/10 — estimates clinically important second-season burden in a newly recognized high-risk group.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1001/jamanetworkopen.2026.50708 | https://cdn.jamanetwork.com/article-minimal/2858408 | https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2026-079047
+Verification: V1 | Source access: Publisher full research letter, figure and population table; AAP policy statement checked for eligibility | References: https://doi.org/10.1001/jamanetworkopen.2026.50708 | https://cdn.jamanetwork.com/article-minimal/2858408 | https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2026-079047 | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+Physical Activity After Semaglutide or Tirzepatide Initiation in Routine Care
+Bhandari et al. | JAMA Network Open | First published 2026-12-29 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Primary Care | Subspecialty: Obesity medicine
+Evidence identity: 10.1001/jamanetworkopen.2026.50838
+
+BLUF: Starting semaglutide or tirzepatide was associated with weight loss, while step counts and moderate-to-vigorous activity did not improve relative to matched controls. Plan activity support explicitly at initiation.
+PICO-T: Population: adults with BMI ≥30 in All of Us with linked electronic health records and wearable data | Intervention: first recorded semaglutide or tirzepatide fill | Control: matched adults with obesity and no recorded GLP-1 receptor agonist treatment | Outcomes: daily steps, moderate-to-vigorous activity, and weight | Trial type: retrospective matched difference-in-differences cohort. Follow-up: 12 months, primary contrast months 7–12 versus the preindex year.
+EQD: N=1,489, with 539 initiators and 950 controls. Difference-in-differences was −48.1 steps/day (95% CI −208.7 to 112.6) and −1.53 minutes/day of moderate-to-vigorous activity (95% CI −3.13 to 0.08), neither significant. Steps declined in both groups. Weight change favored medication initiation by 5.19 kg (95% CI 4.14–6.24 kg greater loss). The analysis did not establish comparative drug safety.
+AQD: About 1,500 adults, roughly 5 kg greater weight reduction and no detectable activity gain over the year.
+QCR: Over one year, about 1,500 adults provided wearable data showing 5 kg more weight loss after starting therapy and no statistically clear improvement in activity.
+Practice implications and limitations: Set a baseline activity measure, agree on a feasible goal and revisit it alongside weight and symptoms. The study does not test an exercise intervention. Patients with wearable data may differ from others, and nonrandom medication initiation, differential wear and unmeasured changes in health can bias the comparison.
+
+Clinical influence score: 7/10 — objectively measured activity informs a concrete counseling and follow-up decision.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1001/jamanetworkopen.2026.50838 | https://cdn.jamanetwork.com/article-minimal/2858417
+Verification: V1 | Source access: Publisher full article, methods and wearable outcomes | References: https://doi.org/10.1001/jamanetworkopen.2026.50838 | https://cdn.jamanetwork.com/article-minimal/2858417 | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+Hospital Medicine Update
+One hospital medicine article qualified. General medicine mix: 2 outpatient and 1 inpatient. The 3:1 target was not reached.
+
+Adjunctive Clindamycin With Ceftriaxone in Older Adults With Community-Acquired Pneumonia and Sepsis: A Nationwide Cohort Study
+Oami et al. | CHEST | First published 2026-12-24 | INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Hospital Medicine | Subspecialty: Inpatient antimicrobial stewardship
+Evidence identity: 10.1016/j.chest.2026.12.021 | PMID 43240825
+
+BLUF: In older adults admitted with community-acquired pneumonia and sepsis, adding empiric clindamycin to ceftriaxone was associated with worse outcomes. Require a documented indication for additional anaerobic coverage.
+PICO-T: Population: adults aged at least 65 years with community-acquired pneumonia and sepsis in a Japanese inpatient database (2010–2020) | Intervention: initial ceftriaxone plus clindamycin | Control: ceftriaxone alone | Outcomes: in-hospital mortality, 28-day antibiotic-free days, length of stay, costs and hospital-onset C. difficile infection | Trial type: nationwide retrospective cohort with propensity-score overlap weighting. Follow-up: hospitalization and the specified 28-day antibiotic outcome.
+EQD: N=156,945, with 5,149 combination recipients and 151,796 ceftriaxone-only recipients. Weighted mortality was 22.5% versus 18.7% (OR 1.26, 95% CI 1.18–1.35; competing-risk subdistribution HR 1.24, 95% CI 1.17–1.32). The association was weaker in coded aspiration pneumonia (OR 1.08) than without it (OR 1.60; interaction P<.001). Antibiotic-free days were fewer and stays longer with adjunctive treatment. The source reported no statistically significant difference in hospital-onset C. difficile infection.
+AQD: About 157,000 admissions and a calculated weighted difference of about 4 additional deaths per 100 admissions with clindamycin. Residual confounding precludes a causal NNH.
+QCR: Weighted in-hospital mortality was about 23% with the combination and 19% with ceftriaxone alone in this cohort.
+Practice implications and limitations: Verify the indication before adding or continuing clindamycin. An abscess, empyema or another proven indication calls for its own treatment decision. Illness severity, aspiration classification and prescribing selection may confound these results, and the comparator does not establish an optimal empiric regimen in other settings.
+
+Clinical influence score: 7/10 — direct, large comparison of a consequential empiric prescribing decision.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1016/j.chest.2026.12.021 | https://pubmed.ncbi.nlm.nih.gov/43240825/
+Verification: V1 | Source access: CHEST article-in-press abstract, take-home points and publication history | References: https://doi.org/10.1016/j.chest.2026.12.021 | https://pubmed.ncbi.nlm.nih.gov/43240825/ | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+2. Emergency Medicine
+Daily Emergency Medicine Case Review
+
+Metformin-Associated Lactic Acidosis due to Postoperative Ileus: A Case Report
+Knapen et al. | Clinical Case Reports | First published 2026-12-14 | CROSS-SETTING · EDUCATIONAL CASE
+General specialty: Emergency Medicine | Subspecialty: Toxicology
+Evidence identity: 10.1002/ccr3.74124 | PMID 43195180
+
+BLUF: Severe metformin-associated lactic acidosis was part of the differential in a patient in postoperative shock whose initial kidney function appeared preserved.
+PICO-T: Not applicable — case report.
+EQD and presentation (N=1): A 74-year-old with type 2 diabetes, taking metformin 850 mg three times daily, collapsed ten days after knee replacement. He reported no bowel movements since surgery, with new severe abdominal pain and vomiting. Blood pressure was 59/46 mm Hg. Initial pH was 7.26, lactate 11.5 mmol/L, bicarbonate 13.0 mmol/L, anion gap 28 mmol/L, and estimated GFR 74 mL/min/1.73 m².
+Turning point and disposition: Initial CT angiography supported ileus without clear ischemia. Ongoing shock and worsening acidosis prompted repeat imaging, surgical exploration and ICU care. Clinicians considered sepsis and nonocclusive mesenteric ischemia, and surgery found limited ischemia. The degree of ischemia did not account for the severity of the acidosis in the treating team's judgment. After decompression, fluids, vasopressors and surgery, pH fell below 7.0 and lactate was estimated at 30 mmol/L after dilution. The team began continuous venovenous hemofiltration. Later testing showed metformin 51.7 mg/L before treatment and 21.4 mg/L after 19.5 hours. Hemofiltration stopped after 4 days. He left intensive care after 12 days and went home after 2.5 weeks.
+AQD: Lactate climbed from about 12 to about 30 mmol/L, and measured metformin fell to roughly two-fifths of its initial level during hemofiltration.
+QCR: One patient in postoperative shock presented with estimated GFR about 74 but later had pH below 7 and a metformin level near 52 mg/L.
+Educational implication and limits: Reconcile current medications early when investigating otherwise unexplained severe acidosis, alongside evaluation for immediately dangerous surgical and infectious causes. Ileus as a contributor is a hypothesis. This single case cannot establish a treatment threshold or the relative contributions of metformin, ischemia and shock.
+
+Clinical influence score: 5/10 — educational recognition of mixed causes of profound postoperative acidemia.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1002/ccr3.74124 | https://pubmed.ncbi.nlm.nih.gov/43195180/
+Verification: V1 | Source access: Publisher full case narrative and laboratory table; PubMed bibliographic record | References: https://doi.org/10.1002/ccr3.74124 | https://pubmed.ncbi.nlm.nih.gov/43195180/ | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+3. Cardiology Research
+
+Outcomes After Angiography-Derived Fractional Flow Reserve– and Intravascular Ultrasound–Guided PCI: Secondary Analysis of the FLAVOUR II Randomized Clinical Trial
+Zhang et al. | JAMA Cardiology | First published 2026-12-30 | CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Interventional cardiology
+Evidence identity: 10.1001/jamacardio.2026.6091 | NCT04397211
+
+BLUF: At two years, angiography-derived fractional flow reserve guidance reduced use of revascularization compared with intravascular ultrasound, with no statistically significant difference in the composite clinical outcome. This is the prespecified follow-up analysis of FLAVOUR II.
+PICO-T: Population: adults with suspected ischemic heart disease and at least 50% visual epicardial stenosis at 22 Chinese sites | Intervention: angiography-derived FFR to guide the PCI decision and optimization | Control: IVUS-guided decision and optimization | Outcomes: death, myocardial infarction or any revascularization; proportion revascularized | Trial type: prespecified follow-up analysis of an open-label randomized noninferiority trial. Follow-up: 2 years.
+EQD: N=1,839. Death, MI or any revascularization occurred in 116 FFR-guided patients (12.7%) versus 109 IVUS-guided patients (12.0%), HR 1.06 (95% CI 0.82–1.38), P=.64. Revascularization through two years was 74.8% versus 83.4%, difference −8.6 percentage points (95% CI −12.3 to −5.0), P<.001. In patients with PCI deferred, composite rates were 5.0% versus 4.5% (HR 1.10, 95% CI 0.43–2.80). In patients with PCI performed, rates were 15.5% versus 13.6% (HR 1.16, 95% CI 0.88–1.52). These post-randomization comparisons are exploratory. The accessible report did not enumerate separately adjudicated procedural harms.
+AQD: About 1,840 patients. Approximately 9 fewer revascularizations per 100 patients over two years, or one fewer per roughly 12 strategy assignments, calculated from the reported process outcome.
+QCR: Among roughly 1,840 patients, about 75 versus 83 in 100 underwent revascularization, while the two-year composite was about 13 versus 12 in 100.
+Practice implications and limitations: In eligible patients with intermediate stenoses and suitable images, discuss physiology-based deferral with interventional cardiology. A nonsignificant composite does not establish equivalence, and the CI allows clinically important differences. The open-label design can influence revascularization decisions, and this result does not establish how to manage populations or lesions outside the trial.
+
+Clinical influence score: 8/10 — randomized strategy comparison with two-year follow-up relevant to PCI selection.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1001/jamacardio.2026.6091 | https://cdn.jamanetwork.com/article-minimal/2858515
+Verification: V1 | Source access: Publisher abstract with methods, prespecified outcomes and registry identifier | References: https://doi.org/10.1001/jamacardio.2026.6091 | https://cdn.jamanetwork.com/article-minimal/2858515 | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+4. Intensive Care Research
+
+Sivelestat Sodium in the Treatment of Patients With Mild to Moderate Pulmonary Acute Respiratory Distress Syndrome: A Double-Blind, Multicenter, Randomized Controlled Trial
+Huang and Tian et al. | Clinical and Experimental Pharmacology and Physiology | First published 2026-12-28 | INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Mechanical ventilation
+Evidence identity: 10.1111/1440-1681.70179 | ChiCTR2300068314
+
+BLUF: Early sivelestat improved oxygenation by day eight in a small placebo-controlled pulmonary ARDS trial that stopped early. The evidence is insufficient for routine adoption or an expectation of improved survival.
+PICO-T: Population: adults with mild-to-moderate direct pulmonary ARDS enrolled within 72 hours at 19 Chinese centers | Intervention: continuous IV sivelestat sodium 0.2 mg/kg/hour for up to 7 days | Control: placebo | Outcomes: day-8 relative change in PaO₂/FiO₂; new invasive ventilation, free days and mortality | Trial type: multicenter double-blind randomized controlled trial. Follow-up: 8 days for oxygenation and 28 days for free-day outcomes and mortality.
+EQD: N=146 randomized, 69 versus 77. Mean relative improvement in PaO₂/FiO₂ by day eight was 53% versus 30%, between-group difference 0.23 (95% CI 0.01–0.45, P=.037); adjusted difference 0.24 (95% CI 0.04–0.44, P=.019). Among patients not initially invasively ventilated, new invasive ventilation was 5/50 (10.0%) versus 15/59 (25.4%), difference −15.4 percentage points (95% CI −29.3 to −1.5, P=.038) in an exploratory secondary analysis. Ventilator-free days were 20.5 versus 19.8 (difference 0.7 days, 95% CI −3.1 to 4.5, P=.710). The authors reported no statistically significant difference in 28-day mortality, ICU-free days or hospital-free days. One rash was reported with sivelestat and one case each of acute liver injury and fever with placebo. A confirmatory NNT is not justified from the exploratory endpoint.
+AQD: About 150 randomized. Oxygenation improved by roughly one-half versus one-third relative to baseline. The exploratory ventilation difference was about 15 fewer starts per 100 evaluated.
+QCR: In roughly 150 pulmonary ARDS patients, oxygenation was better by day eight with sivelestat, while a reduction in ventilation starts was exploratory and survival benefit remains unestablished.
+Practice implications and limitations: Use this study to identify a question for protocol review or clinical trials. Early stopping for efficacy can exaggerate effect estimates, especially in a small trial. The trial did not establish clinical benefit for severe or extrapulmonary ARDS.
+
+Clinical influence score: 7/10 — randomized evidence in early pulmonary ARDS with a surrogate primary outcome and an exploratory ventilation signal.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1111/1440-1681.70179 | https://onlinelibrary.wiley.com/doi/10.1111/1440-1681.70179
+Verification: V1 | Source access: Publisher full trial report, methods, endpoints and stopping rule | References: https://doi.org/10.1111/1440-1681.70179 | https://onlinelibrary.wiley.com/doi/10.1111/1440-1681.70179 | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+5. Diabetes Research
+
+A Diabetes Navigator and Use of Advanced Diabetes Technologies in Type 1 Diabetes: The IMPACT Randomized Clinical Trial
+Wolf et al. | JAMA Network Open | First published 2026-12-14 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Diabetes management
+Evidence identity: 10.1001/jamanetworkopen.2026.48988 | PMID 43185229 | NCT06229236
+
+BLUF: A lay navigator did not significantly increase technology progression compared with usual care at three months. Keep a route to clinically trained support for device onboarding and troubleshooting.
+PICO-T: Population: people aged 5–75 years with type 1 diabetes, utilization score ≤3 on a 0–4 scale and a plan to optimize device use | Intervention: six months of lay navigator support | Control: usual care | Outcomes: progression on the technology utilization score at 3 months, six-month device and glycemic outcomes, and safety | Trial type: parallel randomized clinical trial. Follow-up: 6 months.
+EQD: N=148, including 74 children and 74 adults. The utilization score improved in 47/73 (64.4%) versus 40/75 (53.3%), P=.14 in the primary adjusted analysis. A separate multivariable model (N=147) gave a navigator OR of 1.51 (95% CI 0.73–3.13, P=.26). At six months, scores improved in 51/73 (69.9%) versus 42/75 (56.0%), adjusted OR 1.91 (95% CI 0.96–3.82, P=.07), and the adjusted HbA1c-change difference was 0.26 percentage points (95% CI −0.28 to 0.81, P=.34). Technology-naive status was associated with greater progression (OR 2.23, 95% CI 1.01–4.92), and higher baseline HbA1c with less (OR 0.77, 95% CI 0.61–0.96). Adults reported 19 adverse events, including 7 DKA episodes. Youth reported 27 events, including 4 DKA and 5 hyperglycemia episodes requiring emergency care. No significant between-group safety differences were detected.
+AQD: Just under 150 patients. The observed difference in technology progression was about 11 percentage points, with uncertainty that does not support a treatment NNT.
+QCR: About 6 in 10 patients progressed on technology use, and the two groups did not differ significantly at three months.
+Practice implications and limitations: Use the result when deciding how to staff CGM and pump onboarding. Give families a named clinical contact for settings and glycemic safety. The study tested one model at one center with separate adult and pediatric clinics. It did not test trained educator support against the navigator or determine which model is optimal.
+
+Clinical influence score: 7/10 — randomized evidence for diabetes technology support design in children and adults.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1001/jamanetworkopen.2026.48988 | https://pubmed.ncbi.nlm.nih.gov/43185229/
+Verification: V1 | Source access: Publisher full article, primary results, multivariable model and adverse-event section; PubMed abstract | References: https://doi.org/10.1001/jamanetworkopen.2026.48988 | https://pubmed.ncbi.nlm.nih.gov/43185229/ | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+6. Vascular Surgery Research
+
+Femoropopliteal Open Bypass With Suboptimal Great Saphenous Vein Yields Favorable Amputation-free Survival Compared to Endovascular Intervention
+Cleary et al. | Vascular and Endovascular Surgery | First published 2026-12-14 | CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Vascular Surgery | Subspecialty: Chronic limb-threatening ischemia
+Evidence identity: 10.1177/15385744261518165 | PMID 43185879
+
+BLUF: A small institutional cohort suggests that a borderline single-segment great saphenous vein can be considered in femoropopliteal bypass planning. The possible patency and limb benefits came with more wound infections.
+PICO-T: Population: chronic limb-threatening ischemia requiring femoropopliteal intervention, with at least three continuous measured vein segments >2.0 and <3.0 mm on mapping | Intervention: open bypass using that vein | Control: endovascular intervention | Outcomes: primary patency, amputation-free survival, combined reintervention- and amputation-free survival, and surgical site infection | Trial type: institutional retrospective registry cohort. Follow-up: up to 3 years.
+EQD: N=102, 41 bypass versus 61 endovascular. Primary patency at one year was 85.0% versus 59.6% (P=.007). Surgical site infection was 22.0% versus 4.9% (P=.012). At three years, amputation-free survival was 82% versus 68% (P=.042) and reintervention- and amputation-free survival 79% versus 51% (P=.026). No detectable group differences were reported in 30-day major cardiac or limb events. CIs for these rate comparisons were not available in the abstract.
+AQD: About 100 patients. Calculated absolute differences were about 25 points better one-year patency and 17 points more wound infection with bypass. The cohort design precludes a causal NNT or NNH.
+QCR: In roughly 100 selected patients, one-year patency was approximately 85% versus 60%, while surgical site infection was about 22% versus 5%.
+Practice implications and limitations: Review the actual vein map, lesion anatomy, prior interventions and wound risk in limb-preservation conference. Bypass patients had higher anatomic complexity and endovascular patients more often had prior interventions. This separate cohort did not randomize borderline vein choice and should not be taken as an extension of the BEST-CLI randomized effect.
+
+Clinical influence score: 7/10 — fills a conduit-size question left by larger randomized comparisons, with small-cohort limitations.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1177/15385744261518165 | https://pubmed.ncbi.nlm.nih.gov/43185879/
+Verification: V1 | Source access: PubMed structured abstract, exact conduit measurement criteria and follow-up results | References: https://doi.org/10.1177/15385744261518165 | https://pubmed.ncbi.nlm.nih.gov/43185879/ | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+7. Pulmonary Research
+
+Evidence gap: The fibrotic ILD exercise trial had already been covered on December 18, and pivotal COPD and sarcoidosis studies were already in the archive. MUCACT first appeared August 13, outside the window. No other distinct source-verified report cleared this chapter’s practice threshold.
+
+8. Physical Medicine and Rehabilitation
+
+Telerehabilitation versus face-to-face therapy in musculoskeletal disorders: a systematic review and meta-analysis
+Khan et al. | BMC Digital Health | First published 2026-11-27 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Rehabilitation Medicine | Subspecialty: Musculoskeletal rehabilitation
+Evidence identity: 10.1186/s44247-026-00319-z | CRD420261353326
+
+BLUF: Matched-dose remote and in-person physiotherapy had no statistically detectable average difference in pain or function. Remote delivery had lower attrition and is a practical option when the clinical assessment and exercises can be delivered safely.
+PICO-T: Population: adults with musculoskeletal or postoperative orthopedic conditions | Intervention: interactive telerehabilitation | Control: matched in-person physiotherapy | Outcomes: pain, function, strength, quality of life, adverse events and attrition | Trial type: systematic review and random-effects meta-analysis of randomized trials. Follow-up: variable by trial, with no single common time point.
+EQD: 17 trials, 10 judged low overall risk of bias. Pain: 12 trials, N=898, standardized mean difference (SMD) 0.09 (95% CI −0.20 to 0.38; I²=76%). Function: 8 trials, N=697, SMD 0.00 (95% CI −0.21 to 0.21; I²=39%). Strength: 4 trials, N=244, SMD −0.72 (95% CI −1.68 to 0.25; I²=92%). Quality of life: 3 trials, N=173, SMD −0.01 (95% CI −0.30 to 0.29). Adverse events: 6 trials, N=662, RR 1.19 (95% CI 0.61–2.35). Attrition: 11 trials, N=1,004, RR 0.60 (95% CI 0.37–0.97; I²=26%). Outcome denominators overlap.
+AQD: About 900 people in the pain analysis and 700 in the function analysis. Remote care had about 40% lower relative dropout in the attrition analysis. A pooled absolute reduction or NNT was not established.
+QCR: Across 17 randomized trials, remote physiotherapy had no statistically clear average pain or function difference and about 40% lower relative dropout in the trials reporting it.
+Practice implications and limitations: Use remote care as an access option for appropriately assessed patients and specify how to escalate to an in-person assessment. Heterogeneity, small safety samples and superiority rather than equivalence designs limit inference, particularly for individual postoperative protocols.
+
+Clinical influence score: 7/10 — evidence comparing visit formats when travel limits access, with heterogeneity.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1186/s44247-026-00319-z | https://link.springer.com/article/10.1186/s44247-026-00319-z
+Verification: V1 | Source access: Publisher full text including methods, primary pooled estimates and risk-of-bias assessment | References: https://doi.org/10.1186/s44247-026-00319-z | https://link.springer.com/article/10.1186/s44247-026-00319-z | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+9. Gastroenterology Research
+
+Modified Quadruple Therapy (Pylera) for Helicobacter pylori eradication: A randomized controlled trial comparing three-times-daily vs. four-times-daily dosing
+Alsohaibani et al. | Saudi Journal of Gastroenterology | First published 2026-12-09 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Gastroenterology | Subspecialty: Helicobacter pylori
+Evidence identity: 10.4103/sjg.sjg_409_26 | PMID 43165159
+
+BLUF: Consolidating the same daily capsule total into three Pylera doses did not improve adherence. Observed eradication favored the standard four-dose schedule, with uncertainty.
+PICO-T: Population: adults with confirmed H. pylori infection | Intervention: four Pylera capsules three times daily for 10 days plus esomeprazole 40 mg twice daily | Control: three Pylera capsules four times daily for 10 days plus the same esomeprazole | Outcomes: urea breath test eradication, adherence and adverse events | Trial type: randomized controlled trial. Follow-up: test six weeks after therapy.
+EQD: N=132 randomized (67 standard, 65 modified). In the reported intention-to-treat analysis, eradication was 58/66 (87.9%) versus 50/64 (78.1%), difference 9.8 percentage points (95% CI −3.1 to 22.6, P=.164). Per protocol, 58/63 (92.1%) versus 50/62 (80.6%), difference 11.4 points (95% CI −0.5 to 23.3, P=.073). Adherence >70% was 90.2% versus 93.3% (P=.54). Modified versus standard abdominal pain was 40.0% versus 19.7%, diarrhea 36.7% versus 16.4%, and nausea 51.7% versus 32.8%. The adverse-event comparisons did not remain significant after adjustment for multiple tests (adjusted P≥.054).
+AQD: About 130 adults. Roughly 88 versus 78 eradications per 100 with standard versus modified dosing. No reliable NNT or NNH from this imprecise comparison.
+QCR: Among about 130 adults, three daily doses did not improve adherence and produced about 10 fewer eradications per 100 in the reported primary analysis, with a nonsignificant difference.
+Practice implications and limitations: When selecting this fixed-dose product, adhere to its recommended schedule and arrange a test of cure. These study protocol doses describe the comparison and do not define dosing for other bismuth regimens. The study was underpowered for the observed eradication difference, and the published analysis excludes two randomized patients.
+
+Clinical influence score: 7/10 — a direct randomized comparison of a commonly proposed dosing shortcut.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.4103/sjg.sjg_409_26 | https://pubmed.ncbi.nlm.nih.gov/43165159/
+Verification: V1 | Source access: PubMed structured abstract, dosing, outcome definitions and safety analysis | References: https://doi.org/10.4103/sjg.sjg_409_26 | https://pubmed.ncbi.nlm.nih.gov/43165159/ | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+10. Nephrology
+Daily Nephrology Update
+
+Normoalbuminuria and Adverse Outcomes in Patients With Chronic Kidney Disease
+Chrysostomou et al. | JAMA Network Open | First published 2026-12-10 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Nephrology | Subspecialty: CKD and hypertension
+Evidence identity: 10.1001/jamanetworkopen.2026.48479 | PMID 43165173
+
+BLUF: In adults already receiving nephrology care for CKD, risk rose across albumin-to-creatinine ratios below the albuminuria threshold. Review the trajectory as well as the category.
+PICO-T: Population: Swedish Renal Registry adults with CKD and initial urine ACR <3 mg/mmol | Intervention: higher ACR within this range and increasing longitudinal ACR | Control: ACR 0 to <0.5 mg/mmol for categorical models | Outcomes: death, major cardiovascular events, kidney replacement therapy and eGFR slope | Trial type: nationwide retrospective cohort. Follow-up: median 5.0 years (IQR 2.4–8.6).
+EQD: N=11,222; median eGFR 30 mL/min/1.73 m². There were 3,815 deaths, 2,816 major cardiovascular events and 777 kidney replacement events. Comparing ACR 2.5 to <3.0 with 0 to <0.5 mg/mmol, adjusted HRs were 1.49 (95% CI 1.31–1.69) for death, 1.47 (1.27–1.70) for major cardiovascular events, and 1.40 (1.06–1.86) for kidney replacement. Five-year absolute risks in the higher band were 36.2% for death, 27.7% for major cardiovascular events and 8.5% for kidney replacement. The adjusted annual eGFR slope difference was −0.71 mL/min/1.73 m² (95% CI −0.93 to −0.48). This was prognostic research with no intervention harms or treatment NNT.
+AQD: About 11,200 adults. At the upper end of A1, relative hazards for death and major cardiovascular events were about one-half higher than in the reference band. About 9 in 100 in the upper band initiated kidney replacement in five years.
+QCR: Among about 11,200 nephrology patients with CKD and ACR below 3 mg/mmol, those at 2.5 to under 3.0 had about a 40% higher adjusted kidney replacement hazard than those below 0.5.
+Practice implications and limitations: Confirm a rising ACR and interpret it with eGFR, clinical context and standard risk assessment. These referred, mostly older patients had substantially impaired kidney function. The associations do not validate new treatment cutoffs or show that targeting a lower ACR improves outcomes.
+
+Clinical influence score: 8/10 — nationwide CKD cohort with hard outcomes and repeated ACR measurements.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1001/jamanetworkopen.2026.48479 | https://pubmed.ncbi.nlm.nih.gov/43165173/
+Verification: V1 | Source access: Publisher full article and Table 2, PubMed abstract and publication metadata | References: https://doi.org/10.1001/jamanetworkopen.2026.48479 | https://pubmed.ncbi.nlm.nih.gov/43165173/ | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+11. Hematology
+
+Four-Factor Prothrombin Complex Concentrates in Factor Xa Inhibitor–Associated Coagulopathy
+Liu et al. | JAMA Network Open | First published 2026-12-16 | INPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Hematology | Subspecialty: Anticoagulant reversal
+Evidence identity: 10.1001/jamanetworkopen.2026.49518
+
+BLUF: Two four-factor PCC formulations showed similar observed hemostasis in a multicenter cohort, with uncertainty about both hemostasis and thrombotic risk. Use the finding to inform protocol review pending stronger comparative evidence.
+PICO-T: Population: adults receiving factor Xa inhibitor reversal at three US academic hospitals, including bleeding and urgent procedures | Intervention: four-factor PCC-lans (Balfaxar) | Control: four-factor PCC (Kcentra) | Outcomes: good or excellent hemostasis and thromboembolism | Trial type: multicenter retrospective cohort. Follow-up: hemostasis within 24 hours, thrombosis through 7 days or discharge if earlier.
+EQD: N=398 for safety (194 Kcentra, 204 Balfaxar) and 377 evaluable for hemostasis. With Kcentra first, hemostasis was 120/175 versus 140/202 (both reported as 69%; OR 0.97, 95% CI 0.62–1.50; site-adjusted OR 0.79, 95% CI 0.30–2.07). Thromboembolism occurred in 9/194 (reported 5%) versus 4/204 (2%), OR 2.43 (95% CI 0.74–8.03). The adjusted hemostasis models and thrombosis analyses did not detect significant differences.
+AQD: About 400 patients. Hemostasis was approximately 7 in 10 with either agent. Thromboembolism was numerically about 3 per 100 higher with Kcentra, with substantial uncertainty.
+QCR: Among about 400 reversal patients, effective hemostasis was observed in roughly 69% with either PCC formulation, with nine versus four thrombotic events.
+Practice implications and limitations: Confirm the intended formulation, indication and monitoring pathway with pharmacy and hematology. Hospitals largely determined which formulation patients received. Wide intervals, limited follow-up and selective outcome availability prevent conclusions about equivalence or a causal NNH.
+
+Clinical influence score: 8/10 — clinically consequential head-to-head evidence for a hospital formulary choice, limited by site confounding.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1001/jamanetworkopen.2026.49518 | https://cdn.jamanetwork.com/article-minimal/2858140
+Verification: V1 | Source access: Publisher full study, cohort flow, effectiveness and safety analyses | References: https://doi.org/10.1001/jamanetworkopen.2026.49518 | https://cdn.jamanetwork.com/article-minimal/2858140 | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+12. Orthopedic Trauma Surgery
+
+Clinically recognized osteoporosis and orthopaedic outcomes after operative fixation of distal femur fractures in adults aged 65 years and older: a propensity score-matched analysis
+Girgues et al. | European Journal of Orthopaedic Surgery & Traumatology | First published 2026-12-08 | CROSS-SETTING · POTENTIALLY PRACTICE-CHANGING
+General specialty: Orthopedics | Subspecialty: Orthopedic trauma surgery
+Evidence identity: 10.1007/s00590-026-05066-5 | PMID 43153026
+
+BLUF: A prior osteoporosis diagnosis did not independently identify a higher three-year complication group after distal femur fixation in a matched analysis. Evaluate bone health after fragility fracture regardless of whether osteoporosis was already coded.
+PICO-T: Population: US adults aged ≥65 years undergoing operative distal femur fracture fixation | Intervention: clinically recognized osteoporosis | Control: no recorded diagnosis or osteoporosis pharmacotherapy | Outcomes: fixation complications, nonunion, revision and five other prespecified postoperative outcomes | Trial type: retrospective propensity-matched EHR cohort. Follow-up: days 1–1,095, with median follow-up 1,095 versus 1,053 days.
+EQD: 3,123 patients per arm after matching. Mechanical fixation complications were 3.3% versus 2.8% (RR 1.18, 95% CI 0.89–1.56), nonunion 5.8% versus 5.5% (RR 1.04, 95% CI 0.85–1.28), revision 8.7% versus 8.9% (RR 0.99, 95% CI 0.84–1.16). The five other outcomes, including postoperative infection and all-cause mortality, also showed no statistically significant differences. There is no treatment NNT or NNH.
+AQD: About 6,250 patients. Roughly 3 in 100 had mechanical complications, 6 in 100 nonunion, and 9 in 100 revision.
+QCR: In about 6,250 older patients after distal femur fixation, revision occurred in about 9% in either matched group.
+Practice implications and limitations: Base fixation and surveillance decisions on the fracture, construct and patient characteristics. Arrange secondary fracture prevention when indicated even for patients without a prior diagnosis. Claims-based classification can miss undiagnosed osteoporosis, technical variables were limited and events outside the network may be undercounted.
+
+Clinical influence score: 7/10 — relevant to postoperative counseling and bone health referral after distal femur fixation.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1007/s00590-026-05066-5 | https://link.springer.com/article/10.1007/s00590-026-05066-5
+Verification: V1 | Source access: Publisher full article, matching criteria and outcomes, confirmed first-online date | References: https://doi.org/10.1007/s00590-026-05066-5 | https://link.springer.com/article/10.1007/s00590-026-05066-5 | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+13. General Psychiatry
+
+Integrated Acupuncture for Moderate Depression: A Randomized Clinical Trial
+Ning et al. | JAMA Network Open | First published 2026-12-28 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Psychiatry | Subspecialty: Mood disorders
+Evidence identity: 10.1001/jamanetworkopen.2026.50331 | ChiCTR2100042841
+
+BLUF: A structured acupuncture program produced a modest reduction in clinician-rated depression compared with sham. There was no statistically significant interaction with sertraline or established additive combination benefit.
+PICO-T: Population: adults aged 18–65 years with moderate depression and HAMD-17 scores 18–24 at nine Chinese hospitals | Intervention: integrated acupuncture three times weekly, with sertraline 50 mg/day or placebo | Control: sham acupuncture with sertraline or placebo | Outcomes: 12-week HAMD-17 improvement, anxiety, patient-reported depression, sleep and harms | Trial type: 2×2 factorial sham- and placebo-controlled randomized trial. Follow-up: 12 weeks for the primary outcome.
+EQD: 613 randomized, 539 in modified intention-to-treat analysis. HAMD-17 reductions were 11.0 with active plus sertraline (N=152), 10.7 with active plus placebo (N=156), 10.0 with sham plus sertraline (N=153), and 9.2 with sham plus placebo (N=78). Active versus sham pooled difference 1.24 points (95% CI 0.50–1.99, P=.001). Adverse events or reactions occurred in 63/587 (10.73%) without a statistically detectable group difference. One death in sham plus sertraline was assessed by the study monitoring committee as unrelated. Severity grading was incomplete. A response NNT cannot be derived from the continuous primary endpoint.
+AQD: About 610 randomized, with about 540 analyzed. Added improvement from acupuncture averaged about one point. Around one in ten safety participants reported an event or reaction.
+QCR: At 12 weeks, integrated acupuncture improved clinician-rated depression by about one point more than sham in approximately 540 analyzed adults.
+Practice implications and limitations: Discuss the expected size of benefit and the burden of three visits weekly when patients ask about complementary care. Continue usual assessment of symptoms, function and suicide risk. Attrition, unequal arms, short follow-up and the specific combination of acupuncture techniques limit transferability. The results do not justify replacing established depression treatment.
+
+Clinical influence score: 7/10 — sham-controlled evidence can inform patient counseling on a burdensome adjunct.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1001/jamanetworkopen.2026.50331 | https://cdn.jamanetwork.com/article-minimal/2858405
+Verification: V1 | Source access: Publisher full article with factorial design, symptom outcomes and safety table | References: https://doi.org/10.1001/jamanetworkopen.2026.50331 | https://cdn.jamanetwork.com/article-minimal/2858405 | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+14. Public Health Surveillance — New York State Department of Health
+
+New York State Department of Health Respiratory Surveillance Report for week ending December 19, 2026
+NYSDOH | New York State Department of Health | Week ending 2026-12-19 | CROSS-SETTING · OFFICIAL SURVEILLANCE
+General specialty: Public Health | Subspecialty: Respiratory virus surveillance
+Evidence identity: 2026-12-19_respiratory_report.pdf
+
+BLUF: New York State reported rising respiratory admissions in the week ending December 19, with the steepest relative increase for RSV. Influenza accounted for the most hospitalizations, and two pediatric influenza-associated deaths were newly reported.
+PICO-T: Not applicable — official statewide surveillance.
+EQD: Influenza: 22,345 cases versus a revised 21,029 the prior week (+6%), with 1,861 versus 1,715 hospitalizations (+9%). COVID-19: 6,864 cases versus 6,509 (+5%) and 789 versus 772 hospitalizations (+2%). RSV: 2,822 versus 2,064 cases (+37%) and 296 versus 207 hospitalizations (+43%). Four influenza-associated pediatric deaths had been reported season to date, including the two newly reported that week. Influenza A accounted for 94% of positive flu results. Of influenza A specimens subtyped season to date, 99% were A/H1. These are provisional surveillance counts with no inferential comparison.
+AQD: About 1,860 flu admissions and 300 RSV admissions. RSV increased by 89 hospitalizations, calculated from the source counts. The report revised the prior week’s case figures.
+QCR: New York reported nearly 300 RSV hospitalizations, up from about 210 a week earlier, while flu admissions reached about 1,860.
+Community and clinician implications: Plan staffing and respiratory triage for concurrent influenza, RSV and COVID-19. Check age- and risk-appropriate prevention and diagnostic pathways, and use local infection-control instructions for symptomatic patients and facility outbreaks. This adds the December 19 reporting week to the December 23 edition’s coverage of December 12 (https://rafireadisten.github.io/all-med-research-summaries/briefs/2026-12-23.txt). The state index checked during this run did not show December 26 data.
+
+Direct references: https://healthweb-back.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2026-2027/docs/2026-12-19_respiratory_report.pdf | https://healthweb-back.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2026-2027/
+Verification: V1 | Source access: Official NYSDOH week-ending PDF summary tables and weekly index | References: https://healthweb-back.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2026-2027/docs/2026-12-19_respiratory_report.pdf | https://healthweb-back.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2026-2027/ | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+15. Health Systems and Health Policy Research
+
+Formulary Coverage and Access to Guideline-Recommended Supportive Oncology Medications in Medicare Part D
+Jiang et al. | JAMA Network Open | First published 2026-12-28 | OUTPATIENT · POTENTIALLY PRACTICE-CHANGING
+General specialty: Health Systems and Health Policy | Subspecialty: Medication access
+Evidence identity: 10.1001/jamanetworkopen.2026.51391
+
+BLUF: Medicare Part D formulary access to at least one guideline-listed oral antiemetic without prior authorization varied substantially from access to analgesics. Check actual coverage before the patient needs the drug.
+PICO-T: Population: 2025 fourth-quarter Medicare Part D plans and 23 guideline-listed supportive oncology drugs | Intervention: availability under existing formulary and prior authorization policies | Control: descriptive comparison across analgesic and oral antiemetic classes | Outcomes: formulary inclusion, prior authorization and retail prices | Trial type: cross-sectional analysis of CMS public plan files. Follow-up: one quarter.
+EQD: N=2,862 plans. Counts and enrollment-weighted percentages of coverage for at least one drug without prior authorization were 2,862 (100%) nonopioid analgesics, 2,832 (99.3%) short-acting opioids, 2,272 (71.8%) long-acting opioids, and 412 (28.0%) oral 5-HT₃ antagonist antiemetics. Median numbers of covered options per plan were 2, 3, 6 and 3, respectively. The percentages are enrollment-weighted and should not be recalculated using the raw plan count. No patient outcomes, safety events or treatment NNT were measured.
+AQD: About 2,860 plans. Roughly three in ten by enrollment had at least one reviewed oral antiemetic available without prior authorization versus seven in ten for a long-acting opioid.
+QCR: In about 2,860 Medicare Part D plans, only 28% by enrollment offered at least one reviewed oral antiemetic without prior authorization.
+Practice implications and limitations: Identify the applicable plan and route any needed authorization before chemotherapy. Consider a formulary option with the treating team when clinically appropriate. The study captures a quarter’s policy and retail prices, not actual patient out-of-pocket costs, dispensing or delays.
+
+Clinical influence score: 7/10 — national formulary evidence for preventing delays before a treatment cycle.
+Cited by: unavailable | Citation score: unavailable | Overall rank score: unavailable.
+Direct references: https://doi.org/10.1001/jamanetworkopen.2026.51391 | https://cdn.jamanetwork.com/article-minimal/2858406
+Verification: V1 | Source access: Publisher full research letter, methods, results and enrollment-weighted figure | References: https://doi.org/10.1001/jamanetworkopen.2026.51391 | https://cdn.jamanetwork.com/article-minimal/2858406 | Review date: 2027-01-01 (Eastern) | Reviewer type: AI source reviewer
+
+KEY TAKEAWAYS REVIEW
+
+1. Review second-season RSV immunization eligibility for children with Down syndrome aged 8 through 19 months. The cohort supplies season-specific disease burden. The AAP policy supplies the eligibility criterion. New York State’s December 19 report documents a separate increase in recent hospitalizations.
+2. In an older inpatient with community-acquired pneumonia and sepsis, document the reason for adjunctive clindamycin and reassess as diagnostic information arrives. The association with mortality supports scrutiny of routine addition. Abscess, empyema and other specific indications need their own management.
+3. Plan activity support alongside obesity pharmacotherapy, and interpret serial urine ACR with eGFR in CKD. A weight response does not guarantee an activity gain. A rise within the lowest albuminuria category can still be prognostically informative.
+4. When using fixed-dose Pylera, help the patient follow the standard schedule and arrange a test of cure. Before chemotherapy, verify the patient’s antiemetic coverage and assign responsibility for prior authorization.
+
+Closing action: For children with Down syndrome entering their second RSV season, verify immunization eligibility at the next visit and arrange access for those who qualify.
+
+BEGIN AUDIO NARRATION
+Welcome to All Medicine for Friday, January first, twenty twenty-seven. This edition covers evidence first published since September third, along with the latest New York State respiratory report I could verify. AI checked accessible original articles, abstracts, bibliographic records, the state bulletin, and prior All Medicine coverage. Each review’s source scope is recorded in the written edition.
+
+Primary care
+
+Start with children with Down syndrome entering their second respiratory syncytial virus season. A study of roughly thirty-two hundred children in Tennessee Medicaid and the military health system found that lower respiratory tract infection coded as RSV remained a problem in that second season. The rates were about two hundred forty per thousand person-years in Tennessee Medicaid and one hundred thirty in the military system. Across the study, about eight in ten captured RSV-coded events involved hospitalization. That last fraction applies to the events captured by the study, not every child with RSV in the community. These were historical claims, and the investigators did not have individual laboratory results. The study also gives us no estimate of an antibody’s effectiveness in these children. What it offers is direct evidence of the burden to weigh when planning fall outreach. The American Academy of Pediatrics includes children with Down syndrome in its high-risk second-season recommendation for ages eight through nineteen months. Make eligibility a deliberate check at the preventive visit, even when congenital heart disease and chronic lung disease are absent.
+
+The second primary-care study is about what happens to activity after someone starts semaglutide or tirzepatide. Researchers linked health records and wearable data for nearly fifteen hundred adults with obesity. About five hundred forty started one of the two medications. The comparison group had no recorded use of a medication in the same class. Over a year, the medication group lost about five kilograms more. The groups did not differ significantly in daily steps or moderate to vigorous activity. In fact, step counts declined in both groups. This comparison did not randomize prescribing or test a physical activity program. It does give a practical reason to put movement on the follow-up agenda alongside weight, tolerance and function. Start with what the patient can do now. If walking is limited by pain, fatigue or disability, agree on an alternative measure that reflects the patient’s goals. Make the next visit a chance to revisit it.
+
+Hospital medicine
+
+A Japanese hospital study compared initial ceftriaxone with or without added clindamycin in about one hundred fifty-seven thousand adults aged sixty-five and older admitted with community-acquired pneumonia and sepsis. After weighting, about twenty-three in a hundred combination recipients died in hospital, versus about nineteen in a hundred treated with ceftriaxone alone. The association was statistically significant. The study also found fewer days free of antibiotics and longer stays with the combination. A difference in hospital-onset C. difficile infection was not statistically significant. Prescribing was observational, so treatment selection and unmeasured illness severity could influence the results. The study cannot tell a team which standard pneumonia regimen is best for a given patient. It does support asking why clindamycin has been added and whether that reason is still present when the antibiotics are reviewed. A lung abscess, empyema or another documented indication calls for its own plan.
+
+Emergency medicine case
+
+One published case followed a seventy-four-year-old who collapsed ten days after knee replacement. He had not moved his bowels since surgery and developed severe abdominal pain and vomiting. His blood pressure was about sixty over forty-six. The first blood gas showed a pH near seven point two six and lactate about twelve millimoles per liter, despite an estimated filtration rate around seventy-four. Initial imaging supported ileus. The team decompressed his stomach, gave fluids and continued investigating dangerous causes of shock, including intestinal ischemia and infection.
+
+The patient got worse. The surgical team found some ischemia but judged it insufficient to explain the depth of the acidosis. Lactate eventually reached about thirty millimoles per liter, with pH below seven. He received continuous hemofiltration. A metformin level measured before it was started, available later, approached fifty-two milligrams per liter. He spent twelve days in intensive care and went home after about two and a half weeks. Ileus may have contributed to drug accumulation. A single case cannot establish that mechanism or a treatment threshold. The teaching point is diagnostic: when acidemia appears out of proportion to the leading explanation, check the medication list and reassess competing causes in parallel.
+
+Cardiology
+
+The FLAVOUR Two follow-up addresses a choice made in the catheterization laboratory. In about eighteen hundred forty patients with at least fifty percent visually estimated stenosis, one strategy used angiography-derived fractional flow reserve to guide whether and how to intervene. The other used intravascular ultrasound for both decisions. By two years, about seventy-five of every hundred patients assigned to physiology guidance had undergone revascularization, versus about eighty-three assigned to ultrasound. That difference was statistically significant. Death, heart attack or any revascularization occurred in about thirteen versus twelve in a hundred, a difference that was not statistically significant. That still leaves uncertainty about important benefits or harms. The operators knew which strategy they were using. The question for an eligible patient with an intermediate lesion is whether a physiology-guided strategy can support deferral where the anatomy and images are suitable. The trial did not settle how these tools should be used in every lesion type.
+
+Intensive care
+
+A placebo-controlled trial in China enrolled nearly a hundred fifty people with mild to moderate acute respiratory distress syndrome due to direct lung injury. They entered within seventy-two hours of onset. Sivelestat increased the oxygenation ratio by about half relative to baseline by day eight, versus about a third on placebo. The between-group difference was statistically significant. Among those eligible for the new-ventilation outcome, about ten versus twenty-five in a hundred started invasive ventilation. That secondary finding was exploratory. The trial did not establish a statistically significant benefit in twenty-eight-day mortality or days alive and free of ventilation. One treated patient had a rash, and the placebo arm reported one liver injury and one fever. The trial stopped at an interim analysis for the oxygenation finding. The combination of a surrogate primary outcome, early stopping and relatively few clinical events makes this a result for further evaluation before any routine protocol change.
+
+Diabetes
+
+The IMPACT trial enrolled roughly a hundred fifty children and adults with type one diabetes who had a plan to improve their device use. A trained lay navigator added personalized guidance and troubleshooting to usual care. At three months, about sixty-four in a hundred advanced their use of technology with the navigator, compared with about fifty-three under usual care. The primary difference was not statistically significant. Six-month technology progression and average glucose measures also did not show statistically clear differences. The study reported eleven episodes of diabetic ketoacidosis across the adult and pediatric participants, with no statistically detected difference between groups. This was one center’s model. When assigning responsibilities for pump or sensor onboarding, make sure patients have a route to someone who can help with settings and glycemic safety. Lay help with access and logistics can serve a different need than clinical guidance.
+
+Vascular surgery
+
+A registry compared open bypass with endovascular intervention in about a hundred people with chronic limb-threatening ischemia and a borderline single-segment great saphenous vein. The mapped vein was larger than two and smaller than three millimeters along the required measurements. At a year, patency was roughly eighty-five versus sixty percent in favor of bypass. Wound infection was about twenty-two versus five percent, more common after bypass. Both differences were statistically significant in the observed cohort. Three-year amputation-free survival also favored bypass. Patients differed in anatomic complexity and prior treatments, so these are associations. The decision in limb-preservation conference is whether the patient’s own conduit, anatomy, alternatives and risk of wound complications make bypass a reasonable choice.
+
+Pulmonary research
+
+The archive already contained the strongest in-window pulmonary rehabilitation trial and recent pivotal drug studies screened for this track. Other candidates did not meet the release threshold for a distinct review.
+
+Physical medicine and rehabilitation
+
+A review of seventeen randomized trials compared telerehabilitation with face-to-face physiotherapy for adults with musculoskeletal or postoperative conditions. The programs used comparable exercise frequency. There were about nine hundred people in the pain analysis and about seven hundred in the function analysis. Neither outcome differed significantly. In the trials that tracked dropout, remote care had about forty percent lower relative attrition. Adverse events were uncommon and the difference was not statistically significant. Different conditions and different delivery methods limit how confidently this average can be applied to a single patient. Offer remote care when access is the barrier and the condition can be assessed and followed safely. Agree on signs that should prompt a hands-on assessment.
+
+Gastroenterology
+
+A randomized trial in about a hundred thirty adults compared taking a fixed-dose Helicobacter pylori product four times daily with consolidating the same daily capsule total into three doses. Both groups received the same proton pump inhibitor. The test of cure was six weeks after treatment. About eighty-eight in a hundred on the standard schedule had eradication, versus seventy-eight in a hundred on the consolidated schedule. The difference was not statistically significant. Adherence did not improve significantly. Nausea, diarrhea and abdominal pain were reported more often on three doses, but those signals did not remain statistically significant after adjustment for multiple comparisons. When choosing this product, help the patient plan the standard daily schedule and arrange the test of cure.
+
+Nephrology
+
+Swedish registry investigators followed about eleven thousand two hundred adults with chronic kidney disease for a median of five years. All had an albumin-to-creatinine ratio below three milligrams per millimole at baseline. Compared with values below half a milligram per millimole, values from two and a half to just under three were associated with about a forty percent higher adjusted hazard of kidney replacement therapy and about a fifty percent higher hazard of death. These were statistically significant associations. About nine in a hundred in the upper band reached kidney replacement therapy within five years. The cohort consisted of people already referred to nephrology. Review serial albumin measurements with filtration, comorbidities and the broader trajectory. This study does not establish a new medication threshold.
+
+Hematology
+
+A U.S. cohort compared Kcentra and Balfaxar in about four hundred adults treated for factor ten A inhibitor-associated coagulopathy. Effective hemostasis by twenty-four hours was about seven in ten with either product. Nine Kcentra patients and four Balfaxar patients had a thromboembolic event within a week or before discharge. Neither comparison showed a statistically significant difference. The hospitals largely determined which product was used, and the safety estimate was imprecise. For protocol teams, the practical task is to specify the product and post-reversal monitoring so the decision is unambiguous at the bedside.
+
+Orthopedic trauma
+
+About sixty-two hundred fifty older adults in matched electronic health record cohorts underwent distal femur fracture fixation. At up to three years, about three in a hundred had a mechanical complication and about nine in a hundred underwent revision. These outcomes did not differ statistically by whether osteoporosis had already been recognized. The comparison depends on what was recorded, and events outside the network can be missed. Use fracture and fixation characteristics for surgical decisions and follow-up, and arrange bone health assessment after a fragility fracture even if the chart has never carried that diagnosis.
+
+General psychiatry
+
+A factorial trial in China randomized about six hundred ten adults with moderate depression. About five hundred forty contributed to the modified primary analysis. Integrated acupuncture or sham was given three times a week for twelve weeks. Participants also received either sertraline or its placebo. The active acupuncture groups improved by about one additional point on a clinician-rated depression scale compared with sham. The difference was statistically significant and modest. A statistically significant interaction with sertraline was not found. About one in ten people in the safety set reported an event, with no statistically significant difference across groups. When a patient asks about this option, explain the size of the average benefit and the time commitment. Keep monitoring functioning, symptoms and suicide risk, and continue the established treatment plan.
+
+New York State surveillance
+
+The state report for the week ending December nineteenth puts influenza hospitalizations at about eighteen hundred sixty, up from seventeen hundred fifteen. RSV admissions rose from about two hundred ten to almost three hundred. COVID hospitalizations changed less, from about seven hundred seventy to seven hundred ninety. These are reported surveillance counts, and statistical significance was not assessed. Two pediatric deaths associated with flu were newly reported. The prior New York edition covered the week ending December twelfth. The updated data support planning for several viruses circulating at once. Check respiratory triage and outbreak reporting in your setting, and make prevention part of routine communication with high-risk patients and families.
+
+Health systems and policy
+
+A national study of about twenty-eight hundred sixty Medicare Part D plans looked at access to supportive drugs for people with cancer. By enrollment weight, only about twenty-eight percent of plans covered a reviewed oral antiemetic without prior authorization. About seventy-two percent covered at least one reviewed long-acting opioid without that restriction. This was a snapshot of plan policy, with no patient-level analysis of whether prescriptions were filled. It suggests a simple operational step. Confirm coverage and resolve any authorization before the treatment cycle, particularly for the antiemetic the patient needs to have at home.
+
+Key Takeaways Review
+
+Start with prevention and access this week. If a child with Down syndrome is entering a second RSV season, take a moment to confirm eligibility. Historical data on about thirty-two hundred children show that the disease burden persists past the first season. New York’s newer report also shows a sizable rise in RSV hospitalizations during the week ending December nineteenth. Those two sources answer different questions. One describes a high-risk group over two seasons. The other shows what hospitals reported in one week. Use both to prompt an eligibility check.
+
+Second, review the indication when an older inpatient on ceftriaxone also receives clindamycin for community-acquired pneumonia and sepsis. The weighted risk in the cohort was about twenty-three in a hundred with the combination and nineteen without it. This was a statistically significant association. The result supports making the indication explicit, including when therapy is renewed after the initial evaluation. The best moment to revisit the decision may be when imaging, microbiology and the clinical course have clarified whether a complication such as abscess or empyema is present.
+
+Two outpatient decisions are easy to put into a follow-up visit. If a patient starts an incretin-based obesity medication, agree on an activity goal and revisit it. The wearable cohort recorded about five additional kilograms of weight loss with treatment and no statistically significant gain in steps or moderate to vigorous activity. If a patient with chronic kidney disease has a urine albumin result still inside the lowest category but tracking upward, put the values next to filtration and follow them together. In the Swedish cohort, the upper end of that category carried a higher risk of major outcomes. The study does not establish a different medication threshold.
+
+Finally, reduce predictable barriers between prescribing and taking medication. The Pylera trial compared two schedules that delivered the same daily number of capsules. The simplification did not improve adherence. Walk the patient through how the standard schedule will fit the day, and make the test of cure part of the plan. Before a chemotherapy cycle, a plan-level check can reveal whether the prescribed antiemetic needs authorization. Confirming that before the first dose is a concrete change a clinic can make.
+
+For children with Down syndrome entering their second RSV season, verify immunization eligibility at the next visit and arrange access for those who qualify.
+END AUDIO NARRATION
+
+Editorial and deduplication audit
+Checkpoint time: 2027-01-01 03:47:58 Eastern.
+Scope: current public main 48044a044eaae7fe186f9087ed21b901a57338f1; 270 readable GitHub archive and index files plus 5 distinct readable saved records from recent production. Checked Daily, Departmental audit and editions, In-Depth, Monthly, and archive indexes. Library search and recent drafts were checked where accessible. Private work outside these records could not be inventoried.
+Article checks: the 16 included entries identify the DOI, indexed PMID and registry or bulletin record when verified. Sequential checks found no unresolved identity match in the included material. FLAVOUR II is a distinct prespecified two-year report from its parent trial. The vascular study is a separate single-center cohort from BEST-CLI. The December 19 New York report is a material weekly update with a cross-reference to the prior edition.
+Replaced as duplicates: Lin et al. 10.1001/jamanetworkopen.2026.43512 (November 12); pediatric BP quality collaborative 10.1001/jamanetworkopen.2026.49784 (December 19 and December 27 Departmental); PET ARDS 10.1093/ajrccm/aamag668 (December 16); fibrotic ILD exercise 10.1093/ajrccm/aamag446 (December 18).
+Written and spoken checks: repeated cross-archive identity and paragraph matching, checked within-edition duplicates and reviewed the narration against the written clinical comparisons, uncertainty and safety findings. Recap reuse is intentional. Re-read current main, the canonical policy, both dated file paths and the index immediately before release. Reviewer: AI. Gate: PASS within the stated scope.
+
+Verification coverage: V0 0 | V1 16 (14 research articles, 1 educational case, 1 official surveillance report) | V2 0 | V3 0 | V4 0. No verified citation counts. Several articles were abstract-only as disclosed individually. Archive coverage and gaps appear above.
+Correction history: Initial edition.
+Publication approval: AUTO-APPROVED

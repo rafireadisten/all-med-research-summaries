@@ -1044,5 +1044,31 @@ window.BRIEFS = [
   ],
   "file": "briefs/2026-12-31.txt",
   "audio": null
+},
+{
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "type": "Daily brief",
+  "title": "Daily brief — January 1, 2027",
+  "summary": "Second-season RSV risk in Down syndrome, inpatient pneumonia stewardship, coronary physiology guidance, and New York’s December 19 respiratory update.",
+  "topics": [
+    "Primary care",
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Vascular surgery",
+    "Rehabilitation",
+    "Gastroenterology",
+    "Nephrology",
+    "Hematology",
+    "Orthopedics",
+    "Psychiatry",
+    "Public health",
+    "Health policy"
+  ],
+  "file": "briefs/2027-01-01.txt",
+  "audio": null
 }
 ];
