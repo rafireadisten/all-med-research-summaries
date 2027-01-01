@@ -48,6 +48,7 @@ jobs:
         run: |
           node scripts/test-specialty-read-along.mjs
           node scripts/test-playlist-loop.mjs
+          node scripts/test-research-bites-playlist.mjs
           node scripts/test-weekly-read-along.mjs
           node scripts/test-today-publications.mjs
       - name: Stage approved public content

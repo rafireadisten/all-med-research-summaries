@@ -5,6 +5,7 @@ import { installEditorialSchedule } from "./editorial-schedule.mjs";
 import { isReleased, readBriefIndex } from "./brief-release.mjs";
 import { installArtworkBanners } from "./install-artwork-banners.mjs";
 import { validateNaturalMedicine } from "./test-natural-medicine.mjs";
+import { releasedBite } from "./research-bites-release.mjs";
 import { validateView } from "./validate-view.mjs";
 
 const sourceDir = path.resolve("dist");
@@ -56,6 +57,7 @@ const recorded = {
 };
 if (existsSync(chapterAudioPath)) unlinkSync(chapterAudioPath);
 const writtenIds = new Set(published.map(brief => brief.id));
+const biteQueue = [];
 const releaseAudio = Object.fromEntries(Object.entries(recorded).flatMap(([id, item]) => {
   const chapterDate = id.match(/^in-depth-(\d{4}-\d{2}-\d{2})$/)?.[1];
   if (chapterDate) {
@@ -76,6 +78,11 @@ const releaseAudio = Object.fromEntries(Object.entries(recorded).flatMap(([id, i
   const source = sourceBriefs.get(id);
   if (!source || item.source_sha256 !== source.hash || !generatedPath.test(item.file)
       || !existsSync(path.join(releaseDir, item.file))) return [];
+  if (source.brief.type === "Research Bite" || /^research-bite-/.test(id)) {
+    const bite = releasedBite(releaseDir,id,source.brief,item,writtenIds.has(id));
+    if (!bite) return [];
+    biteQueue.push(bite);
+  }
   if (item.provider === "Kokoro" && /^departmental-/.test(id)) {
     const checksum = bytes => createHash("sha256").update(bytes).digest("hex");
     const script = source.brief.narration_file;
@@ -112,6 +119,7 @@ for (const name of readdirSync(path.join(releaseDir, "audio"))) {
   if (generatedPath.test(file) && !releasedPaths.has(file)) unlinkSync(path.join(releaseDir, file));
 }
 writeFileSync(audioIndexPath, JSON.stringify(releaseAudio, null, 2) + "\n");
+writeFileSync(path.join(releaseDir,"audio","research-bites-queue.json"),JSON.stringify(biteQueue.sort((a,b)=>b.date.localeCompare(a.date)||a.id.localeCompare(b.id)),null,2)+"\n");
 
 const chapterIndexPath = path.join(releaseDir, "in-depth", "index.html");
 for (const item of Object.values(releaseAudio).filter(item => item.type === "In-Depth")) {
@@ -137,7 +145,7 @@ for (const page of ["index.html", "archive.html", "texts.html", "prototype/index
   const htmlFile = path.join(releaseDir, page);
   writeFileSync(htmlFile, readFileSync(htmlFile, "utf8").replace(/src="briefs\.js(?:\?v=[\w-]+)?"/, `src="briefs.js?v=${fingerprint}"`));
 }
-for (const name of ["weekly-playlist", "playlists"]) {
+for (const name of ["weekly-playlist", "playlists", "research-bites-playlist"]) {
   const version = createHash("sha256").update(readFileSync(path.join(releaseDir, name + ".js"))).digest("hex").slice(0, 12);
   const page = path.join(releaseDir, name + ".html");
   writeFileSync(page, readFileSync(page, "utf8").replace(new RegExp('src="' + name + '\\.js(?:\\?v=[\\w-]+)?"'), `src="${name}.js?v=${version}"`));
@@ -234,7 +242,7 @@ for(const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true})){
 // Shared navigation for standard legacy pages, leaving their content and player scripts intact.
 const amCategories = ["HOME","TODAY","RECENTLY","LISTEN","READ","VIEW","ABOUT"];
 const amPaths = ["index.html","today.html","recently.html","listen.html","read.html","view.html","about.html"];
-const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["In-Depth Playlist","in-depth/playlist.html"],["ALL Specialties Playlist","all-specialties-playlist.html"],["Weekly Playlist","weekly-playlist.html"],["Entire Playlist","playlists.html"],["Specialty Weekly","specialty-weekly.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["In-Depth Reviews","in-depth/index.html"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Join","join.html"]]};
+const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["In-Depth Playlist","in-depth/playlist.html"],["Research Bites Playlist","research-bites-playlist.html"],["ALL Specialties Playlist","all-specialties-playlist.html"],["Weekly Playlist","weekly-playlist.html"],["Entire Playlist","playlists.html"],["Specialty Weekly","specialty-weekly.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["In-Depth Reviews","in-depth/index.html"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Join","join.html"]]};
 function installNavigation(dir) {
  for (const entry of readdirSync(dir,{withFileTypes:true})) {
   const file=path.join(dir,entry.name);
@@ -273,7 +281,7 @@ const specialtyVersion = createHash("sha256").update(readFileSync(path.join(rele
 writeFileSync(specialtyPage,readFileSync(specialtyPage,"utf8").replace(/(specialty-weekly\.(?:js|css))(?:\?[^"]*)?"/g, "$1?v="+specialtyVersion+'"'));
 for(const p of ["index.html","listen.html","read.html","recently.html","site-map.html","specialty-weekly.html"]) {
  const html=readFileSync(path.join(releaseDir,p),"utf8");
- for(const target of ["specialty-weekly.html","specialty-weekly.html?mode=read"]) if(!html.includes('href="./'+target+'"')) throw new Error("Missing shared specialty navigation on "+p+": "+target);
+ for(const target of ["specialty-weekly.html","specialty-weekly.html?mode=read","research-bites-playlist.html"]) if(!html.includes('href="./'+target+'"')) throw new Error("Missing shared specialty navigation on "+p+": "+target);
 }
 
 
