@@ -826,5 +826,159 @@
       "reviewer": "AI source review; see written edition for actual verification and sources"
     },
     "narrated_et": "2027-01-02"
+  },
+  "departmental-2026-12-18-hand-upper-extremity": {
+    "file": "audio/departmental-2026-12-18-hand-upper-extremity-kokoro-bc20502cbb535471.mp3",
+    "date": "2026-12-18",
+    "type": "Departmental weekly",
+    "title": "Hand & Upper Extremity Surgery • How much splint does a repaired finger need?",
+    "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+    "department_id": "orthopedics",
+    "source_sha256": "279ba180dc78e259368c4476d60f212e590c2141b1bd2e35e7b6189a367dd580",
+    "script_sha256": "9800ca627d6f41ff6ad52fadc9b0aaa2c39c7f3da6f22b2c55e27ecb782016dc",
+    "audio_sha256": "bc20502cbb5354717ac66f5b1501d5c3378b8771e84fd5748e3f9d4a61a8c30e",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 668.71,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-31",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "speed": 0.86,
+    "narrated_et": "2027-01-02"
+  },
+  "departmental-2026-12-18-rehabilitation-medicine": {
+    "file": "audio/departmental-2026-12-18-rehabilitation-medicine-kokoro-74df7b22fa4740bd.mp3",
+    "date": "2026-12-18",
+    "type": "Departmental weekly",
+    "title": "Rehabilitation Medicine (PM&R) • Does accurate stepping in a headset carry over to walking?",
+    "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+    "department_id": "orthopedics",
+    "source_sha256": "e8de2a53c250e834ad0a1ff9c26b53e3feda87c0fecec85b63a807784edcf634",
+    "script_sha256": "668d3f204482b44590a8bc7cbb8da7577a7aaddb9e179122bf9b949f657ecbe2",
+    "audio_sha256": "74df7b22fa4740bda6679e45c08bbc003b42f5231eada0e4780b8f9ee472042c",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 670.68,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-31",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "speed": 0.86,
+    "narrated_et": "2027-01-02"
+  },
+  "departmental-2026-12-24-spine-surgery": {
+    "title": "Spinal Neurosurgery & Orthopedic Spine Surgery • Medication history before lumbar fusion",
+    "date": "2026-12-24",
+    "type": "Departmental weekly",
+    "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+    "department_id": "orthopedics",
+    "file": "audio/departmental-2026-12-24-spine-surgery-kokoro-2a8c9b08b1a5b9fa.mp3",
+    "audio_sha256": "2a8c9b08b1a5b9fa45febad2d7efd1bf1fdc861114c555ffb73313886d596c7f",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "source_sha256": "1a865fe4e997372b9857d55e643424fea6583a1f78e0f01650be24f4eaba3a8c",
+    "script_sha256": "1948b10c5bf54776c4e1cf9c2fc71aa18ea97b603657ec27b2bb048c57a0e058",
+    "duration_seconds": 699.31,
+    "publication_status": "approved",
+    "speed": 0.86,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-31",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "narrated_et": "2027-01-02"
+  },
+  "departmental-2026-12-25-orthopedic-foot-ankle": {
+    "title": "Foot & Ankle Surgery • Do functional insoles outperform cushioning for heel pain?",
+    "date": "2026-12-25",
+    "type": "Departmental weekly",
+    "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+    "department_id": "orthopedics",
+    "file": "audio/departmental-2026-12-25-orthopedic-foot-ankle-kokoro-79fdad8f813d43f4.mp3",
+    "audio_sha256": "79fdad8f813d43f425bf975bafc292666149dac879c0dd0b5a9beebf92e3762a",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "source_sha256": "92cddb22ef661f047b78a8516c5b338a1aeb31ba4a34253fd0a29ad5c6b31a28",
+    "script_sha256": "92bfe182708e711211354f8e2914895e7bd8980ad0958b415458820819966c2c",
+    "duration_seconds": 693.74,
+    "publication_status": "approved",
+    "speed": 0.86,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-31",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "narrated_et": "2027-01-02"
+  },
+  "departmental-2026-12-25-orthopedic-trauma": {
+    "file": "audio/departmental-2026-12-25-orthopedic-trauma-kokoro-79542be3f3aad73f.mp3",
+    "date": "2026-12-25",
+    "type": "Departmental weekly",
+    "title": "Orthopedic Trauma Surgery • A valve procedure before hip fracture repair?",
+    "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+    "department_id": "orthopedics",
+    "source_sha256": "76f0bf4535208c78beb36ed702651c380f855a6e2f52b17825ba76698a290721",
+    "script_sha256": "a13d8780d149675462a0257a434ffe5e903ba5d814e31ba39bd68a6754c31ec3",
+    "audio_sha256": "79542be3f3aad73fb609a5060f10b72d40bf3f31b1ac7dddebf390e915a9634a",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 700.94,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-31",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "speed": 0.86,
+    "narrated_et": "2027-01-02"
+  },
+  "departmental-2026-12-25-rehabilitation-medicine": {
+    "title": "Rehabilitation Medicine (PM&R) • Knee arthritis and the difference between torque and function",
+    "date": "2026-12-25",
+    "type": "Departmental weekly",
+    "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+    "department_id": "orthopedics",
+    "file": "audio/departmental-2026-12-25-rehabilitation-medicine-kokoro-ffd00c65bb1a2190.mp3",
+    "audio_sha256": "ffd00c65bb1a2190349e23b9f0b5092209711ce1b07fe10c2b7f65aa2b2dde87",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "source_sha256": "d5ee64b73ce721983f8eac75e74b7463f5348e1043d6d0c672b9f08947e51f3d",
+    "script_sha256": "30118f9db75d1667529863b5308aaf9658a7dbf3d99b5f68ded31d3c0b57b0ef",
+    "duration_seconds": 681.77,
+    "publication_status": "approved",
+    "speed": 0.86,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-31",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "narrated_et": "2027-01-02"
+  },
+  "departmental-2026-12-31-spine-surgery": {
+    "file": "audio/departmental-2026-12-31-spine-surgery-kokoro-3df1716c5c34d1c6.mp3",
+    "date": "2026-12-31",
+    "type": "Departmental weekly",
+    "title": "Spinal Neurosurgery & Orthopedic Spine Surgery • Returning to work after lumbar discectomy",
+    "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+    "department_id": "orthopedics",
+    "source_sha256": "2dd16ce89131a752c546366345f17bdab94fd5bf6abce25b41bce25a59e0092e",
+    "script_sha256": "f05dd9dae024d4c9c25cadfc92991a64b2a1280f7b513753442784af926f2c33",
+    "audio_sha256": "3df1716c5c34d1c659db9e5a4a6599afd06d7eb40420a34b681786870d10d329",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 680.04,
+    "verification": {
+      "level": "V1",
+      "review_date": "2026-12-31",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "speed": 0.86,
+    "narrated_et": "2027-01-02"
   }
 }
