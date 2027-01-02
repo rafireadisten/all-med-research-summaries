@@ -1,0 +1,78 @@
+{
+  "time": "2027-01-02 10:18:13.101752+00:00",
+  "head": "9e76da40102fe1f0a7a7cde62e482a1fd221ed90",
+  "paths": 530,
+  "blobs": 438,
+  "errors": [],
+  "matches": {
+    "Ngo": [
+      {
+        "sha": "458452e9da93b33ef5f6f7b4f9365a07155fad5e",
+        "paths": [
+          "dist/briefs/2027-01-02.txt"
+        ],
+        "hits": [
+          "10.1111/nep.70336",
+          "43152588",
+          "A Prospective Analysis of Ward-Based AKI",
+          "ward-based acute kidney injury"
+        ]
+      }
+    ],
+    "Hsu": [],
+    "Silver": [
+      {
+        "sha": "be9f23221697ddfe4a1304f03f1b347fba605080",
+        "paths": [
+          "dist/briefs/2026-12-29.txt"
+        ],
+        "hits": [
+          "FUSION trial"
+        ]
+      }
+    ]
+  },
+  "edition": "2027-01-02",
+  "review_date": "2027-01-02 Eastern",
+  "reviewer_type": "AI source reviewer",
+  "verification": "V1",
+  "checks": [
+    "Article-level identity scan before drafting; repeated after chapter and narration prepared",
+    "Each research summary retained once; abstract-based quantitative data reconciled with linked originals; graphics original and descriptive",
+    "Silver lexical hit is incidental phrase within \"iron infusion trial\", not FUSION study",
+    "Anchor Ngo is intentional expansion of Jan2 Daily Brief; no new independent anchor",
+    "Hsu and Silver complementary historical studies, not contemporaneous new evidence; no exact archival match in scope",
+    "No independent clinician review, full trial tables and registry not independently extracted",
+    "No pooling or inference of benefit; exact data retained in chapter, humanized narration"
+  ],
+  "disposition": "PASS",
+  "identifiers": [
+    {
+      "title": "A Prospective Analysis of Ward-Based AKI in 5 Australian Hospitals",
+      "author_year": "Ngo 2026",
+      "doi": "10.1111/nep.70336",
+      "pmid": "43152588",
+      "disposition": "intentional synthesis",
+      "source_access": "original abstract"
+    },
+    {
+      "author_year": "Hsu 2020",
+      "title": "Post-Acute Kidney Injury Proteinuria and Subsequent Kidney Disease Progression",
+      "doi": "10.1001/jamainternmed.2019.6390",
+      "pmid": "31985750",
+      "disposition": "context, no exact match",
+      "source_access": "original abstract"
+    },
+    {
+      "author_year": "Silver 2021",
+      "title": "Nephrologist Follow-Up versus Usual Care after an Acute Kidney Injury Hospitalization (FUSION)",
+      "doi": "10.2215/CJN.17331120",
+      "pmid": "34021031",
+      "trial_id": "NCT02483039",
+      "disposition": "context, no exact match",
+      "source_access": "original abstract, registry ID reported not separately confirmed"
+    }
+  ],
+  "chapter_sha256": "682b030fa04f8f2a45f88e9e8fe5299af3d1c2249b16880715914cd73e356008",
+  "script_sha256": "3f78dba8c7478b4a30d3a76cfa5f8a2cee7d3fb0170ea81d928be26493f7a93c"
+}
