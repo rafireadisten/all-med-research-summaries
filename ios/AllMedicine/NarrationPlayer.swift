@@ -8,6 +8,12 @@ final class NarrationPlayer: ObservableObject {
     @Published private(set) var episode: NarrationEpisode?
     @Published private(set) var wantsPlayback = false
     @Published private(set) var error: String?
+    @Published var lockScreenSkipsReviews = UserDefaults.standard.bool(forKey: "lockScreenSkipsReviews") {
+        didSet {
+            UserDefaults.standard.set(lockScreenSkipsReviews, forKey: "lockScreenSkipsReviews")
+            updateNowPlaying()
+        }
+    }
 
     private let player = AVPlayer()
     private let commandCenter = MPRemoteCommandCenter.shared()
@@ -32,17 +38,36 @@ final class NarrationPlayer: ObservableObject {
             }
     }
 
-    private var remaining: ArraySlice<NarrationEpisode> = []
-    var hasNext: Bool { !remaining.isEmpty }
+    private var queue: [NarrationEpisode] = []
+    private var queueIndex = 0
+
+    var hasNext: Bool { queue.indices.contains(queueIndex + 1) }
+    var hasPrevious: Bool { queue.indices.contains(queueIndex - 1) }
 
     func select(_ episode: NarrationEpisode, queue: [NarrationEpisode]) {
-        remaining = queue.drop(while: { $0.id != episode.id }).dropFirst()
+        if let index = queue.firstIndex(where: { $0.id == episode.id }) {
+            self.queue = queue
+            queueIndex = index
+        } else {
+            self.queue = [episode]
+            queueIndex = 0
+        }
         start(episode)
     }
 
     func next() {
-        guard let episode = remaining.popFirst() else { return }
-        start(episode)
+        moveInQueue(by: 1)
+    }
+
+    func previous() {
+        moveInQueue(by: -1)
+    }
+
+    private func moveInQueue(by offset: Int) {
+        let index = queueIndex + offset
+        guard queue.indices.contains(index) else { return }
+        queueIndex = index
+        start(queue[index])
     }
 
     private func start(_ episode: NarrationEpisode) {
@@ -69,7 +94,8 @@ final class NarrationPlayer: ObservableObject {
         endObserver = nil
         failureObserver = nil
         player.replaceCurrentItem(with: nil)
-        remaining = []
+        queue = []
+        queueIndex = 0
         episode = nil
         error = nil
         updateNowPlaying()
@@ -189,6 +215,10 @@ final class NarrationPlayer: ObservableObject {
             Task { @MainActor in self?.next() }
             return .success
         }
+        commandCenter.previousTrackCommand.addTarget { [weak self] _ in
+            Task { @MainActor in self?.previous() }
+            return .success
+        }
         commandCenter.playCommand.addTarget { [weak self] _ in
             Task { @MainActor in self?.play() }
             return .success
@@ -226,13 +256,15 @@ final class NarrationPlayer: ObservableObject {
         let hasRecording = episode != nil && player.currentItem != nil
         let duration = player.currentItem?.duration.seconds ?? .nan
         let canSeek = hasRecording && duration.isFinite && duration > 0
-        commandCenter.nextTrackCommand.isEnabled = hasNext
+        let usesTrackCommands = lockScreenSkipsReviews && queue.count > 1
+        commandCenter.nextTrackCommand.isEnabled = hasRecording && usesTrackCommands && hasNext
+        commandCenter.previousTrackCommand.isEnabled = hasRecording && usesTrackCommands && hasPrevious
         commandCenter.playCommand.isEnabled = hasRecording
         commandCenter.pauseCommand.isEnabled = hasRecording
         commandCenter.togglePlayPauseCommand.isEnabled = hasRecording
         commandCenter.changePlaybackPositionCommand.isEnabled = canSeek
-        commandCenter.skipForwardCommand.isEnabled = canSeek
-        commandCenter.skipBackwardCommand.isEnabled = canSeek
+        commandCenter.skipForwardCommand.isEnabled = canSeek && !usesTrackCommands
+        commandCenter.skipBackwardCommand.isEnabled = canSeek && !usesTrackCommands
 
         let center = MPNowPlayingInfoCenter.default()
         guard let episode, hasRecording else {

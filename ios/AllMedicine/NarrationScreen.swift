@@ -26,6 +26,9 @@ struct NarrationScreen: View {
                             Text(error).foregroundStyle(.secondary)
                         }
                         HStack {
+                            if player.hasPrevious {
+                                Button("Previous review", systemImage: "backward.end.fill") { player.previous() }
+                            }
                             Button("Back 15 seconds", systemImage: "gobackward.15") { player.skip(-15) }
                             Button(player.wantsPlayback ? "Pause" : "Play",
                                    systemImage: player.wantsPlayback ? "pause.fill" : "play.fill") {
@@ -41,6 +44,14 @@ struct NarrationScreen: View {
                         .labelStyle(.iconOnly)
                         .buttonStyle(.borderless)
                     }
+                }
+
+                Section {
+                    Toggle("Skip between reviews", isOn: $player.lockScreenSkipsReviews)
+                } header: {
+                    Text("Lock Screen Controls")
+                } footer: {
+                    Text("Turn this off to rewind 15 seconds or go forward 30 seconds.")
                 }
 
                 Picker("Series", selection: $series) {
