@@ -1,0 +1,236 @@
+ALL MEDICINE SPECIALTY WEEKLY
+Department of Urology | December 5, 2026
+When exercise helps but leakage persists
+What yoga, Pilates and relaxation trials actually measured
+
+Edition ID   departmental-2026-12-05-urology
+Evidence window   September 7 through December 5, 2026 inclusive
+Retrospective draft prepared January 1, 2027 Eastern | Written publication approved January 2, 2027
+Clinical education for urology, primary care and pelvic rehabilitation
+
+EXECUTIVE BLUF
+
+Ask what got better. A patient may feel less distressed by urgency yet still leak on her way to the bathroom. Another may generate a stronger contraction on examination yet still need a pad to run. Three recent reports separate those outcomes. None establishes that a general exercise class can replace the conservative treatment matched to the type of leakage.
+
+For urgency leakage, the largest analysis found no clear advantage of pelvic yoga over equally intensive conditioning for the number of leaks. Distress scores favored yoga. For stress leakage, a small trial found a strength advantage with targeted training, while its estimate for symptom severity remained imprecise. A third study found changes in comfort with relaxation or exercise, but the way women entered each group makes the size of that benefit uncertain.
+
+At the next visit, record the activity the patient wants to resume and measure leakage under comparable circumstances. Keep a separate measure of bother. That pairing can show why someone who has improved on a questionnaire still wants treatment, or why someone with a nearly unchanged diary wants to continue a program.
+
+READING THE EVIDENCE
+
+This focused review ranks three primary reports by how directly they inform an outpatient choice. The clinical influence scores are editorial judgments on a five-point scale. They weight design and certainty at 35%, relevance to the decision at 30%, applicability at 20% and precision and importance of benefits and harms at 15%. Component ratings appear in that order. Citation percentiles were unavailable. The scores rank these reports only. Guideline and anatomical references provide background outside the research window. Unless marked calculated, numerical findings are reported by the authors.
+
+1 | Does pelvic yoga prevent more urgency leaks than general conditioning?
+Clinical influence 3.65/5 (3, 5, 4, 2)
+
+Enemchukwu E et al. Pelvic Floor Yoga for Women with Overactive Bladder-Wet: A Subgroup Analysis of a Multisite Randomized Trial. International Urogynecology Journal, October 21, 2026. PMID 42905160. DOI 10.1007/s00192-026-06929-5. NCT03672461.
+
+BLUF
+Women in both groups recorded fewer urgency leaks. Yoga had a more favorable distress score, though its incremental effect on leakage remained uncertain. Those two findings can coexist because symptom burden encompasses more than the number of accidents.
+
+PICOTT
+The population comprised 140 women with overactive bladder accompanied by urgency urinary incontinence. The intervention combined group instruction in pelvic floor yoga with independent practice for 12 weeks. The comparator was an active skeletal muscle conditioning program with equivalent time for teaching and practice. Investigators used diaries and the six-item Urogenital Distress Inventory (UDI-6) at six and twelve weeks. This was a prespecified subgroup of a multisite randomized trial, analyzed with mixed models. The estimates summarize change across assessments. They should not be relabeled as a single week-twelve measurement.
+
+EQD | Exact findings
+Of the 140 women, 71 received yoga and 69 conditioning. Baseline urgency leakage averaged 2.8 episodes/day (SD 1.9) overall. Mean reductions were 1.9 and 1.6 episodes/day, respectively. The yoga-minus-conditioning difference in change was −0.3 episodes/day (95% CI −0.7 to 0.2), statistically nonsignificant. At the favorable end of that interval, yoga could prevent seven additional leaks over ten days. At the other end, it could result in two more. This ten-day translation is calculated from the reported daily limits, assuming a constant average rate.
+
+UDI-6 scores fell by 10.3 points with yoga and 3.3 with conditioning. The reported between-group contrast was −7.1 points (95% CI −12.2 to −1.8). Use that estimate instead of subtracting rounded arm means. The abstract describes the within-arm changes as nonsignificant. Within-arm tests ask a different question from the direct comparison. Daytime voiding also favored yoga by −0.7 voids/day (95% CI −1.4 to −0.01). The upper limit barely excludes zero. Multiple outcomes and limited information about adjustment warrant caution.
+
+AQD | What the numbers mean
+The observed advantage was approximately two fewer urgency leaks a week, calculated as 0.3 × 7. The interval includes no advantage. For scale, the point difference equals about 11% of the pooled baseline frequency (calculated, 0.3/2.8). That descriptive comparison is neither a relative risk nor a patient’s probability of becoming dry. Arm-specific denominators for achieving continence were unavailable.
+
+Applicability and safety
+A woman choosing between two organized programs may value reduced distress even if the diary difference is small. Ask whether she can now sit through a meeting or travel with less anxiety. If her priority is staying dry during a commute, follow urgency leaks separately. A decrease in daytime trips to the bathroom cannot establish that more trips ended without leakage.
+
+Equal exercise time helps address whether the specific yoga program added value. Without an inactive group, the large declines within both arms cannot isolate the effect of exercise from monitoring, expectation or variation in symptoms. The subgroup abstract gives no comparative adverse-event counts. No safety advantage, longer-term durability or superiority over bladder training can be inferred.
+
+Cohort check
+Huang and colleagues previously reported the parent trial in 240 women with several types of leakage (2024, PMID 39186785). The 140 women here come from that trial. The narrower urgency question warrants review, and the parent group contributes no additional participants to this synthesis.
+
+**Verification: V1** | **Source access:** AI check of subgroup and parent abstracts | **Review date:** 2027-01-01 | **Reviewer type:** AI | **References:**
+https://pubmed.ncbi.nlm.nih.gov/42905160/
+https://pubmed.ncbi.nlm.nih.gov/39186785/
+
+2 | Does a stronger pelvic floor mean fewer stress leaks?
+Clinical influence 3.10/5 (3, 5, 2, 1)
+
+de Oliveira LC et al. Pelvic floor muscle training versus mat pilates with pelvic floor muscle contraction cueing in postmenopausal women with stress urinary incontinence: A randomized controlled trial. Journal of Bodywork and Movement Therapies 48, 2124–2133. PubMed lists an October 2026 issue and electronic publication November 10, 2026. Both dates fall within the window. No trial registration number was verified from the accessible record. PMID 43200391. DOI 10.1016/j.jbmt.2026.11.005.
+
+BLUF
+Targeted training improved measured strength more than mat Pilates with contraction cues. The trial was too small to establish whether the approaches differed meaningfully in how much incontinence women experienced. A patient who enjoys Pilates still deserves a specific assessment of leakage and instruction in a targeted program.
+
+PICOTT
+Investigators randomized 24 postmenopausal women with stress urinary incontinence to pelvic floor muscle training or mat Pilates with explicit prompts to contract the pelvic floor. Both groups had two supervised group sessions weekly for 12 weeks. The primary outcome was severity on the International Consultation on Incontinence Questionnaire Short Form (ICIQ-SF). Exploratory outcomes included strength on the modified Oxford scale, contraction endurance, a seven-day diary of voiding and leakage, and sexual function. Assessors were blinded. Baseline-adjusted analyses used multiple imputation to include all randomized participants.
+
+EQD | Exact findings
+The adjusted difference in ICIQ-SF severity was 0.20 points (95% CI −4.12 to 4.53, p = 0.921). The interval extends more than four points in either direction. A p value close to one describes how well these data fit a zero difference under the model. It supplies no equivalence margin and cannot exclude appreciable differences. Four participants were lost to follow-up, two per group. That is 16.7% of the randomized sample (calculated, 4/24). Balanced losses do not guarantee that missing outcomes resemble those observed.
+
+Training favored strength by 0.98 grade (95% CI 0.34 to 1.62), endurance by 2.35 seconds (95% CI 0.32 to 4.38) and nighttime voiding by −0.99 voids/night (95% CI −1.73 to −0.25). Only strength retained statistical significance after Holm adjustment for multiple comparisons. The abstract reports no between-group difference in daytime voiding, leakage episodes or sexual function. It gives no numerical differences for those outcomes. A one-grade average separation on an ordinal scale cannot be converted into a percentage increase in muscle force.
+
+AQD | Interpreting a discordant result
+Think of roughly one additional strength grade with targeted work, alongside a symptom estimate close to zero with wide uncertainty. Neither a relative reduction in leakage nor a number needed to treat can be recovered from these mean scores. The roughly one fewer nighttime void is exploratory. It is too fragile to use as a promise about sleep.
+
+Why the comparator matters
+The comparison group also received pelvic floor cues. The study therefore asks what formal targeted sessions add to another supervised approach that already directs attention to contraction. A general Pilates video without those cues was never tested. Similarly, training in a supervised group does not establish what a patient can achieve with a sheet of home instructions alone.
+
+Clinical application and safety
+For a runner, ask about distance, pace and how often she ran during each diary period. Leakage may fall because she stopped running. Conversely, the same weekly number of leaks after a return to regular mileage can conceal improvement. Ask about changes in exposure before deciding that exercise failed. This is a suggested clinical interpretation, outside the trial endpoints.
+
+The small, selected population limits extrapolation to younger women, postpartum patients and those whose primary symptom is urgency. Imputation depends on assumptions about missing observations. The abstract supplies no arm-level harms or longer-term follow-up. Comparative tolerability remains uncertain.
+
+**Verification: V1** | **Source access:** PubMed abstract | **Review date:** 2027-01-01 | **Reviewer type:** AI | **References:**
+https://pubmed.ncbi.nlm.nih.gov/43200391/
+
+3 | Can relaxation improve comfort even if dryness remains uncertain?
+Clinical influence 2.10/5 (1, 4, 2, 1)
+
+Şanlı A et al. The effect of pelvic floor muscle exercise, progressive muscle relaxation exercise, and their combined application on comfort in women with stress urinary incontinence: a four-arm randomized controlled trial. Frontiers in Medicine 13, 1967374, October 20, 2026. PMID 42978560. DOI 10.3389/fmed.2026.1967374. Author-reported registration NCT07762391.
+
+BLUF
+Comfort changed differently across four groups over six weeks. The largest descriptive gain occurred with relaxation alone. The study cannot establish the best approach to achieving dryness, and it provides little basis for requiring two exercise programs together.
+
+PICOTT
+A single outpatient clinic in Karaman, Türkiye, enrolled women aged 40–60 with stress incontinence. Investigators assigned weekdays by drawing lots. Each woman entered the group attached to her clinic day. The arms received pelvic floor exercise, progressive muscle relaxation, both, or routine outpatient care. Telephone assessments at baseline and weeks two, four and six measured comfort with a 28-item questionnaire. Higher mean item ratings on its one-to-six scale indicate greater comfort.
+
+The abstract describes 80 women. Methods section 2.3 and the participant flow diagram instead show 96 allocated, including 25 to pelvic exercise, 23 to relaxation, 24 to both and 24 to usual care. The per-protocol analysis retained 20 in each arm. Sixteen of 96, or 16.7% calculated, were therefore outside the final analysis. The distinction matters when considering a daily program that requires substantial time.
+
+EQD | Exact findings
+Table 2 reports mean item scores at baseline and six weeks. Pelvic exercise moved from 4.54 (SD 0.41) to 4.61 (0.40). Relaxation moved from 4.46 (0.35) to 4.66 (0.38). Combined exercise moved from 4.61 (0.43) to 4.68 (0.41). Routine care moved from 4.82 (0.39) to 4.76 (0.37).
+
+Calculated changes from the displayed means were +0.07, +0.20, +0.07 and −0.06 points respectively. Subtracting the routine-care change gives descriptive contrasts of +0.13, +0.26 and +0.13. No confidence intervals for those calculated contrasts were available. Baseline and final standard deviations alone cannot reconstruct the precision of paired changes without their correlation.
+
+The group-by-time interaction was significant (F = 32.068, p < 0.001, partial η² = 0.559). The group main effect across assessments was nonsignificant (F = 0.891, p = 0.450, partial η² = 0.034). The interaction tests whether trajectories differ. It cannot identify a superior treatment pair by itself. Partial eta squared is a model statistic. Reading it as the percentage of patients who improved would be incorrect.
+
+AQD | What to tell a patient
+Relaxation improved by about a fifth of one point per item. Routine care started higher and still had the highest mean at six weeks. These facts explain how a greater gain can coexist with a lower final score. The clinical importance of the change remains unclear. A relative risk of dryness has no meaning for this outcome.
+
+Limitations and safety
+One weekday represented each treatment. Differences between women able to attend on those days could mimic a treatment effect. The analysis excluded noncompleters and relied on reported adherence. Weekly contact and reminders in the active arms could also affect perceived support. Participants needed internet and smartphone access. Home relaxation alone took approximately 20–30 minutes daily. Discuss that burden before adding it to another routine. The report provides no usable comparative harm rates. Avoid equating a short-term comfort signal with evidence of durable benefit or safety.
+
+**Verification: V1** | **Source access:** PubMed abstract and publisher full text including allocation, flow and Table 2 | **Review date:** 2027-01-01 | **Reviewer type:** AI | **References:**
+https://pubmed.ncbi.nlm.nih.gov/42978560/
+https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1967374/full
+
+FROM THE EVIDENCE TO THE CONSULTATION
+
+Foundational science | What a strength test can tell us
+The pelvic diaphragm includes the levator ani group and coccygeus with supporting fascia. A voluntary squeeze on examination samples one aspect of muscle function under controlled conditions. A cough during exercise poses a different question. Does the patient remain continent when abdominal pressure rises during that activity? A strength grade alone cannot answer it. Urgency leakage presents a different practical problem again. The patient may describe a compelling need to void followed by loss of urine before reaching a toilet. Document which sequence occurs and whether both are present.
+
+Anatomy reference, V1 background only, Wikipedia, Pelvic floor
+https://en.wikipedia.org/wiki/Pelvic_floor
+
+Guideline context | An initial plan
+NICE quality standard QS77, statements 2, 4 and 5, supports a bladder diary covering at least three days. For stress or mixed leakage it recommends offering supervised pelvic floor training for at least three months. For urgency or mixed leakage it recommends offering bladder training for at least six weeks. These are first-line UK care standards. They carry no numerical evidence grade in the cited statements. The six-week comfort experiment therefore cannot settle how a full supervised course for stress leakage would perform. None of the three reports compared yoga with formal bladder training.
+
+If symptoms are mixed, identify which component is most troublesome and set goals for each. A patient who leaks with both sneezing and urgency may improve on one measure and still need help with the other. Visible blood in the urine warrants prompt evaluation. Persistent bladder pain or difficulty emptying should trigger assessment for other causes and consideration of referral. Avoid routing such symptoms directly into an exercise-only plan.
+
+V1 guideline sources, selected recommendations and referral sections, NICE
+https://www.nice.org.uk/guidance/qs77/resources/urinary-incontinence-in-women-pdf-2098853147077
+https://www.nice.org.uk/guidance/ng123/evidence/full-guideline-pdf-6725284814
+
+How to review progress
+Consider a hypothetical patient who previously avoided the train because of urgency. At follow-up she rides twice a week again, still leaks on some trips and finds the problem less distressing. Write down all three observations. Ask whether the diary includes comparable travel days, how much time she can devote to training and which remaining symptom limits her most. Recording only the number of leaks would miss the gain in participation. Recording only satisfaction would miss the persistent leakage.
+
+A practical handoff to the pelvic therapist includes the main trigger, usual level of activity, baseline leak frequency, patient-defined goal and intervention already tried. At reassessment, repeat the same measure under similar conditions. If the patient is stronger but leakage remains limiting, revisit the symptom classification and technique before prescribing a more intensive schedule. Consider further evaluation when symptoms persist despite an adequate course. These are clinical applications, not tested study protocols.
+
+QCR | One quantitative clinical recall
+How much additional reduction in urgency leakage did yoga demonstrate over conditioning? The estimate was 0.3 fewer episodes per day, with the 95% interval ranging from 0.7 fewer to 0.2 more. The 1.9 fewer per day observed within the yoga arm is the wrong figure to quote as its added benefit.
+
+DEPARTMENTAL SYNTHESIS
+These reports address different decisions and should not be pooled. The first asks about urgency leaks under two active programs. The second separates strength from stress symptoms. The third explores comfort in a group selected for adherence. None supplies a reliable comparative probability of cure. The most useful question at follow-up is whether the patient can now do what leakage had prevented, and at what remaining cost in symptoms and daily effort.
+
+Department of Urology | End of written clinical review
+
+BEGIN AUDIO NARRATION
+Audio draft. Welcome to All Medicine Specialty Weekly, Department of Urology.
+
+This is the December fifth, twenty twenty-six edition, prepared retrospectively on January first, twenty twenty-seven. We reviewed research published over the ninety days ending December fifth. An AI reviewer checked two primary study abstracts and one full paper. There has been no independent clinical review, and the archive check remains limited.
+
+Imagine that a woman comes back after twelve weeks of exercise. She can make a stronger pelvic floor contraction on examination. She still leaks whenever she runs. She asks whether the treatment worked.
+
+Before answering, ask how often she runs now. She may have gone from a short walk around the block to running three mornings a week. Or she may have given up running altogether. The same number of leaks can tell very different stories.
+
+Today we’ll look at three questions. Does pelvic yoga prevent more urgency leaks than general exercise? Does a stronger pelvic floor translate into less trouble with stress leakage? And can relaxation make daily life more comfortable even when we don’t know whether it makes anyone drier?
+
+Start with the type of leakage. Some patients describe a sudden need to urinate, followed by leakage on the way to the bathroom. Others lose urine when they cough, sneeze or exercise. Many experience both. Ask which problem gets in the way most often.
+
+The muscles at the base of the pelvis include the levator ani group and the coccygeus. We can examine how effectively a patient contracts those muscles on request. That tells us something useful about muscle function. It leaves another question open. What happens when she coughs unexpectedly halfway through her run?
+
+Keep that distinction in mind as we turn to the first report, on urgency leakage.
+
+Investigators looked at a prespecified group of one hundred forty women with overactive bladder and urgency leakage. They came from a larger randomized trial involving two hundred forty women with different patterns of incontinence. The smaller group is part of the larger one. We count it once.
+
+Seventy-one women were assigned to pelvic floor yoga. Sixty-nine were assigned to a general physical conditioning program. Both programs lasted twelve weeks. They provided equal time for instruction and practice. The researchers assessed symptoms at six and twelve weeks.
+
+At the outset, women averaged nearly three urgency leaks a day. With yoga, the average reduction was just under two leaks a day. With conditioning, it was about one and a half.
+
+Which of those figures would you use when someone asks how much extra benefit yoga offered?
+
+You need the difference between the groups. That came to about three tenths of a leak per day in favor of yoga. At the average rate, that’s roughly two fewer leaks a week. The difference was statistically uncertain.
+
+Here’s another way to understand that uncertainty. Imagine ten days of ordinary activity. The confidence interval was compatible with yoga preventing as many as seven additional leaks over those ten days. It was also compatible with two more leaks. This is a way of translating the study’s daily averages. It doesn’t predict what will happen to one woman next week.
+
+The picture changed when the researchers asked how much the urinary symptoms bothered people. The distress score fell by about ten points with yoga and about three with conditioning. The direct comparison favored yoga by about seven points and was statistically significant. There was also a modest difference in daytime bathroom trips, less than one trip a day in favor of yoga. That estimate came close to including no difference.
+
+Think about a patient who has started taking the train to work again. She still has occasional accidents but spends less of the journey worrying about them. Her distress score and her diary could easily point to different degrees of improvement. Both deserve a place in the conversation.
+
+There are limits to this comparison. Everyone was assigned to an active program. We cannot tell how much of the improvement came from exercise itself, how much came from paying closer attention to symptoms, or how much would have happened anyway. The study also leaves open how yoga compares with formal bladder training. The subgroup abstract did not give comparative side effect counts.
+
+Our second report takes us back to the runner with stress leakage.
+
+A small randomized trial enrolled twenty-four postmenopausal women. One group received targeted pelvic floor muscle training. The other did mat Pilates with specific reminders to contract the pelvic floor. Both attended supervised group sessions twice a week for twelve weeks.
+
+Those reminders matter. The comparison tells us about two forms of guided exercise that both address the pelvic floor. It gives us little information about taking a general fitness class without that instruction.
+
+The main question was how severe the women found their incontinence. The researchers also measured muscle strength and endurance, collected a seven-day bladder diary and asked about sexual function. The people assessing outcomes did not know the treatment assignments.
+
+By the end, four women were lost to follow-up, two in each group. That’s about one in six participants. Researchers used a statistical method to estimate the missing values so that all twenty-four women could remain in the analysis. That approach depends on assumptions about the women whose follow-up results were missing.
+
+The difference on the main symptom questionnaire was only about a fifth of a point. It was statistically nonsignificant. But the confidence interval extended more than four points in either direction. With this few participants, the data leave room for important differences favoring either approach. It would be premature to tell patients that the two programs work equally well.
+
+Targeted training did better on the strength examination by about one grade. It also appeared to improve endurance by a little over two seconds and to reduce nighttime bathroom trips by about one a night compared with Pilates. The investigators accounted for the number of comparisons they made. After that adjustment, only the strength finding remained statistically significant among those exploratory outcomes.
+
+There was no demonstrated difference in leakage episodes, daytime voiding or sexual function. We also lack comparative counts of adverse effects from the abstract.
+
+So what do we say to our runner?
+
+We can acknowledge the strength gain and ask what still happens during a run. How far does she go before the first leak? Does it happen at an easy pace or only when she picks up speed? Did she run as often during the first diary week as she did during the second?
+
+Those questions help us understand how much opportunity there was for leakage. They also give the therapist a specific activity to work toward. If the patient’s main concern is still unresolved, review her technique and the pattern of symptoms with her.
+
+The third paper asks about comfort. This is where reading the full report changes how we describe the research.
+
+At a clinic in Türkiye, women aged forty to sixty with stress leakage entered one of four groups. One group practiced pelvic floor exercises. Another learned progressive relaxation, working through muscle groups in sequence. A third learned both routines. The comparison group received usual care.
+
+The abstract describes eighty women. The full methods and study diagram show that ninety-six women were allocated. Eighty completed the program and were included in the analysis, twenty in each group. That leaves about one in six outside the final comparison.
+
+There’s another important detail. Researchers drew lots to assign each weekday to one treatment. A woman’s appointment day then determined which treatment she received. If the women who could come on Monday differed from those who could come on Thursday, a difference between treatments could partly reflect who attended on each day.
+
+Researchers asked about comfort at the start and again at two, four and six weeks. The questionnaire covered physical and social experiences among other aspects of daily life. Higher ratings meant greater comfort.
+
+On a scale from one to six, average comfort rose by about a fifth of a point with relaxation alone. With pelvic floor exercises or the combination, the gain was less than a tenth of a point. The usual care group declined slightly. It had started with the highest comfort score and still had the highest average at six weeks.
+
+The pattern of change differed significantly across groups. That finding alone cannot establish that relaxation was the best treatment. We also don’t know how noticeable those small changes were to patients or how many became dry.
+
+Consider the time involved. Relaxation took about twenty to thirty minutes a day. Women in the exercise groups also received calls and reminders. A patient who likes the routine may value that support. Someone with limited time may find a second daily program difficult to sustain. Comparative harms were unclear, and follow-up ended after six weeks.
+
+How should these findings shape a first visit?
+
+The British National Institute for Health and Care Excellence recommends a bladder diary covering at least three days. Try to include days that capture what the patient usually does. A quiet weekend may tell us very little about a demanding shift at work.
+
+For stress or mixed leakage, offer supervised pelvic floor training for at least three months. For urgency or mixed leakage, offer bladder training for at least six weeks. If both patterns occur, find out which is most troublesome and follow each separately.
+
+Visible blood in the urine calls for prompt evaluation. Persistent bladder pain or trouble emptying also deserves assessment for other causes and consideration of referral. An exercise plan alone could leave an important problem unaddressed.
+
+At follow-up, ask three questions. What can you do again? How often do you still leak when you do it? How much does it bother you now?
+
+If you remember one number from today, remember the difference between the yoga and conditioning groups. It was about three tenths of a leak a day, with uncertainty that included no added benefit. The larger improvement within the yoga group tells us what changed over time. The comparison tells us how much additional improvement we can reasonably attribute to choosing one program over the other.
+
+Reference source links for all cited and reviewed articles are available in the AI-written brief text.
+
+This concludes the All Medicine Specialty Weekly Research Review from the Department of Urology.
+END AUDIO NARRATION
+
+Verification coverage | V1 AI source checks for three primary reports, two abstracts and one full text. Parent trial used as context only. No independent clinical review. The Pilates trial is identified by PMID and DOI. Registration number unverified.
+Correction history | First public edition, January 2, 2027. The comfort study uses the full report's allocation and analysis counts.
+Publication approval | Owner approved written review and narration text, January 2, 2027. No audio recording included.

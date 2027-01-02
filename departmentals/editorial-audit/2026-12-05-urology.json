@@ -1,0 +1,14 @@
+{
+  "id": "departmental-2026-12-05-urology",
+  "approved": "2027-01-02",
+  "scope": "Owner approved text and script only. V1. No recording or queue override.",
+  "baseline": "846da3399b02e4d5eba81d856e60eb65b7d4fa5c",
+  "checks": "2027-01-01 15:45–15:48 Eastern article and text checks, 8 draft texts and selected archive. 2027-01-02 release scan of all 133 dist/briefs.js references and 29 In-Depth chapters by normalized identity, cohort terms and 18-word overlap. No material matches. Primary and backup audio registries clear. PASS for written release. Unindexed drafts outside scope.",
+  "decisions": [
+    "42905160 10.1007/s00192-026-06929-5 NCT03672461 subgroup retained, parent 39186785 context only",
+    "43200391 10.1016/j.jbmt.2026.11.005 retained by publication identity, 24 women, two arms, 12 weeks. Registry ID unavailable, disclosed. Distinct from three-arm PMID 42878790.",
+    "42978560 10.3389/fmed.2026.1967374 NCT07762391 retained, weekday allocation, 96 assigned and 80 analyzed"
+  ],
+  "written_sha256": "0aa4b02ea9fd7cd9e8b5953ed658427f0d3804290fbd5ce3eb29998c785df6b6",
+  "narration_sha256": "3df460a09207c0b2f3987bb6ca793644a8052c6c76f56541ad210612d0fb5a60"
+}
