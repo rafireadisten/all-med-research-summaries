@@ -261,7 +261,7 @@ const listenTree = [
  ]],
  ["Playlists",[
   ["All Specialties Playlist","all-specialties-playlist.html"],["Research Bites Playlist","research-bites-playlist.html"],
-  ["Briefs in Week Playlist","weekly-playlist.html"],["Specialty Weekly Playlist","specialty-weekly.html"],
+  ["Briefs in Week Playlist","weekly-playlist.html"],["Specialty Weekly Playlist","all-specialties-playlist.html#department-playlists"],
   ["Monthly Reviews Playlist","listen-monthly-playlist.html"],["Music Library Playlist","prototype/music.html"]
  ]],
  ["Featured Issues","listen.html#featured"],["In-Depth Articles","in-depth/index.html"],
@@ -300,6 +300,18 @@ let listenHtml=readFileSync(listenLanding,"utf8");
 listenHtml=listenHtml.replace(/(<main\b[^>]*>\s*<header\b[^>]*>[\s\S]*?<\/header>)/i,(_,intro)=>intro+listenDirectory);
 if(!listenHtml.includes('id="listen-directory"'))throw Error("Missing Listen directory");
 writeFileSync(listenLanding,listenHtml);
+function checkListenTargets(entries) {
+ for(const [label,target] of entries) {
+  if(Array.isArray(target)) { checkListenTargets(target); continue; }
+  const [route,anchor]=target.split("#");
+  const file=path.join(releaseDir,route.split("?")[0]);
+  if(!existsSync(file))throw Error("Missing LISTEN destination: "+label+" "+target);
+  if(anchor&&!readFileSync(file,"utf8").includes('id="'+anchor+'"'))throw Error("Missing LISTEN anchor: "+target);
+ }
+}
+checkListenTargets(listenTree);
+for(const [label] of listenTree)if(!listenHtml.includes(">"+label+"<"))throw Error("Missing LISTEN directory item: "+label);
+
 
 // Invalidate landing script caches after specialty UI changes.
 const landingVersion = createHash("sha256").update(readFileSync(path.join(releaseDir,"am-landing.js"))).digest("hex").slice(0,12);
