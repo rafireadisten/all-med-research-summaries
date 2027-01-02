@@ -1,0 +1,87 @@
+{
+  "edition": "departmental-2027-01-02-hematology",
+  "date": "2027-01-02",
+  "chair": "DESIGNATED-hematology-and-complex-vte",
+  "role_path": "departmentals/agents/january-designated/hematology-and-complex-vte/AGENTS.md",
+  "pinned_main": "04554acef55f024b98bb6e5919a6f636d1d3a453",
+  "owner_authorization": "2027-01-02 09:54 ET, CMO permitted edition-specific operational override to authorize chair to process both studies text/audio independently of separate nephrology hold. No evidence/safety/dedup gates waived; CMO sole final release writer, no spend, retrospective override or duplicate synthesis.",
+  "decision": "Two current-day hematology studies passed source/identity and written/narration chair review; nephrology separate two exact duplicates (Jin Dec24, Li Dec25) remain held, replacements not authorized by this review. Treat FDA formal withdrawal as regulatory context not additional primary trial. Preserve observational descriptive results; do not make dosing recommendation or causal comparison. Pending CMO independent review and current-head exact path/queue/registry checks before release.",
+  "archive_scan": {
+    "time": "2027-01-02T14:56:25.492888+00:00",
+    "head": "04554acef55f024b98bb6e5919a6f636d1d3a453",
+    "paths": 546,
+    "blobs": 454,
+    "errors": [],
+    "matches": {
+      "RESOLVE": [],
+      "START-VTE": []
+    }
+  },
+  "prior_preflight": {
+    "sha256": "1443a4686c471ca34b4e2219950905c1f962b6f30b751b7609ffd66ffb4f1d91",
+    "main": "1f0066e833125fd660651f2e982be2de2adb05b2",
+    "paths": 532,
+    "unique": 440,
+    "errors": 0
+  },
+  "library_search": "Targeted private draft identity check completed; no global private-corpus novelty claim.",
+  "studies": [
+    {
+      "doi": "10.1111/bjh.70856",
+      "pmid": "42880978",
+      "registry": "NCT05561140",
+      "verification": "V1",
+      "source_access": "full journal selected methods, results, tables 1–4; official registry API TERMINATED, ACTUAL n=88; protocol primary endpoint; FDA 2024 safety notice and 2026 FR withdrawal",
+      "correction": "Trial did not establish ulcer healing; distinguish Hb change and secondary findings, baseline imbalances, randomized vs open-label serious harms and fatalities. One randomized death active vs none, 8 open-label while receiving voxelotor, 2 after pause. 2026-11-30 formal NDA withdrawal 213137 and 216157 verified separately; no use recommendation, no causal attribution of individual fatalities.",
+      "references": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.70856",
+        "https://pubmed.ncbi.nlm.nih.gov/42880978/",
+        "https://clinicaltrials.gov/api/v2/studies/NCT05561140",
+        "https://cdn.clinicaltrials.gov/large-docs/40/NCT05561140/Prot_000.pdf",
+        "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due",
+        "https://www.govinfo.gov/content/pkg/FR-2026-11-30/html/2026-24166.htm"
+      ]
+    },
+    {
+      "doi": "10.1016/j.rpth.2026.107101",
+      "pmid": null,
+      "parent_registry": "NCT02219984",
+      "verification": "V1",
+      "source_access": "publisher full journal pre-proof methods/results/Table 2/limitations. Registry API RECRUITING observational estimated parent n=15410, not study subset n=1284. Earlier parent registry report identified, possible overlapping patients, not counted as independent. PMID not established.",
+      "correction": "6-month strategy counts not fixed arms; split follow-up after day 180 according to actual person-time, event-triggered end; excluded early events. Distinguish major bleeding and CRNMB, 9/7/2 and 9/13/4 respectively, 1320/1102/1865 exposure years. No fatal VTE/bleeding in selected follow-up, no causal effect. Preproof online Dec7 2026, citation year 2027. ASH 2020 recs 20 and 22 conditional moderate certainty scope correctly represented.",
+      "references": [
+        "https://www.sciencedirect.com/science/article/pii/S2475037926037593",
+        "https://clinicaltrials.gov/api/v2/studies/NCT02219984",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8266420/",
+        "https://www.sciencedirect.com/science/article/pii/S2473952920312039"
+      ]
+    }
+  ],
+  "spoken_words": 2348,
+  "publication_status": "CMO cleared written and exact script for release after independent input_data preflight, role/date/path/registry checks and primary FDA and START-VTE source readback. Audio remains pending existing authorized Kokoro workflow.",
+  "audio_gate": "Exact written+script SHA and source correspondence, current prospective authorized Kokoro CPU only, existing queue dedup; validate actual MP3 bytes/playback before reporting.",
+  "source_authority": "canonical main EDITORIAL_POLICY.md and common/CMO/current designated role documents fetched and checked; role stale pending text superseded by activated registry",
+  "verification_level": "V1 AI, no independent clinical review",
+  "artifact_hashes": {
+    "FINAL-CHAIR-departmental-2027-01-02-hematology.txt": "9e5729d55706b6e610681c8ce166dadbee9d7b433f3d647333054d87134b497b",
+    "FINAL-CHAIR-departmental-2027-01-02-hematology-narration.txt": "b4fad4a1469de2a7cdde1c03ebf0ef871b033895ee24c7debb2672e30d1f8fb0"
+  },
+  "artifact_sizes": {
+    "FINAL-CHAIR-departmental-2027-01-02-hematology.txt": 34029,
+    "FINAL-CHAIR-departmental-2027-01-02-hematology-narration.txt": 16051
+  },
+  "validation": {
+    "exact_embedded_narration_match": true,
+    "single_markers": true,
+    "single_approval_footer": true,
+    "no_raw_url_identifier_scores_in_narration": true
+  },
+  "decision_record": {
+    "authorization_et": "2027-01-02 09:54",
+    "scope": "departmental-2027-01-02-hematology",
+    "operational_hold": "Independent hematology can proceed while nephrology duplicate study replacement remains pending",
+    "evidence": "RESOLVE and START-VTE identity checks passed on current main; 546 paths/454 blobs checked, two nephrology initial candidates already covered. FDA formal withdrawal and cohort time-varying exposure verified.",
+    "quality_gates": "No evidence/safety/dedup or audio verification waiver; no human clinical-review credit",
+    "outcome": "Written and matching script cleared; audio pending"
+  }
+}

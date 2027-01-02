@@ -1,3 +1,7 @@
+## 2027-01-02 — Hematology and Complex VTE Departmental
+
+Published a V1 AI-reviewed written edition and matching narration script independently of a separate Nephrology deduplication hold. Review covers RESOLVE and START-VTE, including FDA withdrawal of voxelotor approval and observational limitations of extended anticoagulation. CMO operational clearance does not waive evidence or release gates. Existing Kokoro queue will handle approved narration, with audio verification pending.
+
 ## 2027-01-02 — In-Depth: acute kidney injury and incomplete recovery
 
 V1 AI source-checked expansion of the January 2 Daily Brief (Ngo cohort), with complementary Hsu prognostic and Silver pilot randomized evidence, original illustrations, comparison table and narration TXT. No causal follow-up benefit or independent clinician review claimed. Kokoro CPU follows the existing approved workflow.
