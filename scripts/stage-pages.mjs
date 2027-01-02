@@ -7,6 +7,7 @@ import { installArtworkBanners } from "./install-artwork-banners.mjs";
 import { validateNaturalMedicine } from "./test-natural-medicine.mjs";
 import { releasedBite } from "./research-bites-release.mjs";
 import { validateView } from "./validate-view.mjs";
+import { installListenLibrary, testListenCatalog } from "./install-listen-library.mjs";
 
 const sourceDir = path.resolve("dist");
 const releaseDir = path.resolve("pages-ready");
@@ -190,6 +191,11 @@ if (existsSync(incomingMusic)) {
   console.log("Verified new music tracks: "+ready.length+"/"+tracks.length);
 }
 
+// Generate the audio library only from the released and verified registry assets.
+validateView(releaseDir);
+testListenCatalog();
+installListenLibrary(releaseDir,published,releaseAudio,releaseBackups);
+
 // Standard Background Music Player on every published HTML page except its own iframe.
 // Include the player and radio content in the version used by shared embeds.
 const backgroundVersion = createHash("sha256")
@@ -245,7 +251,28 @@ for(const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true})){
 // Shared navigation for standard legacy pages, leaving their content and player scripts intact.
 const amCategories = ["HOME","TODAY","RECENTLY","LISTEN","READ","VIEW","ABOUT"];
 const amPaths = ["index.html","today.html","recently.html","listen.html","read.html","view.html","about.html"];
-const amSubs = {"LISTEN":[["Daily Brief","listen.html#daily"],["Today's In Depth","listen.html#depth"],["In-Depth Playlist","in-depth/playlist.html"],["Research Bites Playlist","research-bites-playlist.html"],["ALL Specialties Playlist","all-specialties-playlist.html"],["Weekly Playlist","weekly-playlist.html"],["Entire Playlist","playlists.html"],["Specialty Weekly","specialty-weekly.html"],["Monthly Review","listen.html#monthly"],["Music Library","prototype/music.html"],["Archived Audio","archive.html#archive-audio"]],"READ":[["Daily Text","read.html#daily"],["In-Depth Reviews","in-depth/index.html"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Join","join.html"]]};
+const amSubs = {"LISTEN":[["All Articles Listed","listen-articles.html"]],"READ":[["Daily Text","read.html#daily"],["In-Depth Reviews","in-depth/index.html"],["Weekly Publication","read.html#weekly"],["Readable Library","texts.html"],["Specialty Weekly","specialty-weekly.html?mode=read"],["Monthly Reviews","navigation-test/monthly-text.html"],["Archived Text","archive.html#briefs"]],"ABOUT":[["About","about.html"],["Site Map","site-map.html"],["How","how.html"],["Join","join.html"]]};
+const listenTree = [
+ ["TODAY","today.html"],["RECENTLY","recently.html"],["All Articles Listed","listen-articles.html"],
+ ["Briefs and Reviews",[
+  ["Daily Articles",[["Daily Briefs","listen.html#daily"],["Daily In-Depth","listen.html#depth"]]],
+  ["Specialty Reviews","specialty-weekly.html"],
+  ["Weekly + Monthly Reviews",[["Weekly Specialty Reviews","specialty-weekly.html"],["Monthly Specialty Reviews","listen-monthly-specialty.html"]]]
+ ]],
+ ["Playlists",[
+  ["All Specialties Playlist","all-specialties-playlist.html"],["Research Bites Playlist","research-bites-playlist.html"],
+  ["Briefs in Week Playlist","weekly-playlist.html"],["Specialty Weekly Playlist","all-specialties-playlist.html#department-playlists"],
+  ["Monthly Reviews Playlist","listen-monthly-playlist.html"],["Music Library Playlist","prototype/music.html"]
+ ]],
+ ["Featured Issues","listen.html#featured"],["In-Depth Articles","in-depth/index.html"],
+ ["View and Graphic Articles","view.html"],["Archived Audio","archive.html#archive-audio"]
+];
+function renderListenTree(entries,link) {
+ return entries.map(([label,target])=>Array.isArray(target)
+  ? '<details class="am-nav-group"><summary>'+label+'</summary><div class="am-nav-sub">'+renderListenTree(target,link)+'</div></details>'
+  : link(label,target,-1)).join("");
+}
+
 function installNavigation(dir) {
  for (const entry of readdirSync(dir,{withFileTypes:true})) {
   const file=path.join(dir,entry.name);
@@ -258,15 +285,34 @@ function installNavigation(dir) {
   const baseDir=baseHref ? path.resolve(path.dirname(file),baseHref) : path.dirname(file);
   const prefix=path.relative(baseDir,releaseDir).split(path.sep).join("/")||".";
   const relative=path.relative(releaseDir,file).split(path.sep).join("/");
-  const active=relative==="specialty-weekly.html"?amCategories.indexOf("LISTEN"):amPaths.indexOf(relative);
+  const active=/^listen-(?:articles|monthly-specialty|monthly-playlist)(?:-\d+)?\.html$/.test(relative)||relative==="specialty-weekly.html"?amCategories.indexOf("LISTEN"):amPaths.indexOf(relative);
   const link=(label,p,i)=>'<a href="'+prefix+'/'+p+'"'+(i===active&&i>=0?' aria-current="page"':'')+'>'+label+'</a>';
   const footer=amCategories.map((c,i)=>c==="VIEW"?"":link(c,amPaths[i],i)).join("");
-  const drawer=amCategories.map((c,i)=>amSubs[c]?'<details class="am-nav-group" name="am-drawer"><summary>'+c+'</summary><div class="am-nav-sub">'+link(c==="LISTEN"?"ALL Listen":c==="READ"?"ALL Readable":c==="ABOUT"?"Overview":"All "+c.toLowerCase(),amPaths[i],i)+amSubs[c].filter(([t,p])=>p!==amPaths[i]).map(([t,p])=>link(t,p,-1)).join("")+(c==="ABOUT"?'<details class="am-nav-group"><summary>Developer</summary><div class="am-nav-sub">'+link("Developer Overview","navigation-test/developer.html",-1)+link("Prototype / In Progress","prototype/#prototype-features",-1)+link("Change Log","navigation-test/changelog.html",-1)+'</div></details>':"")+'</div></details>':'<div class="am-nav-group">'+link(c,amPaths[i],i)+'</div>').join("");
+  const drawer=amCategories.map((c,i)=>amSubs[c]?'<details class="am-nav-group" name="am-drawer"><summary>'+c+'</summary><div class="am-nav-sub">'+link(c==="LISTEN"?"ALL Listen":c==="READ"?"ALL Readable":c==="ABOUT"?"Overview":"All "+c.toLowerCase(),amPaths[i],i)+(c==="LISTEN"?renderListenTree(listenTree,link):amSubs[c].filter(([t,p])=>p!==amPaths[i]).map(([t,p])=>link(t,p,-1)).join(""))+(c==="ABOUT"?'<details class="am-nav-group"><summary>Developer</summary><div class="am-nav-sub">'+link("Developer Overview","navigation-test/developer.html",-1)+link("Prototype / In Progress","prototype/#prototype-features",-1)+link("Change Log","navigation-test/changelog.html",-1)+'</div></details>':"")+'</div></details>':'<div class="am-nav-group">'+link(c,amPaths[i],i)+'</div>').join("");
   html=html.replace(/(<nav\b[^>]*aria-label="All Medicine menu"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+drawer+b).replace(/(<nav\b[^>]*aria-label="Site navigation"[^>]*>)[\s\S]*?(<\/nav>)/i,(_,a,b)=>a+footer+b).replace(/site\.js(?:\?[^"']*)?/g,"site.js?v=nav08").replace(/styles\.css(?:\?[^"']*)?/g,"styles.css?v="+themeVersion);
   writeFileSync(file,html);
  }
 }
 installNavigation(releaseDir);
+const listenLanding=path.join(releaseDir,"listen.html");
+const listenDirectory='<section class="content-section" id="listen-directory" aria-labelledby="listen-directory-title"><h2 id="listen-directory-title">Browse listening</h2><nav aria-label="Listen directory" class="am-listen-directory">'+renderListenTree(listenTree,(label,target)=>'<a href="'+target+'">'+label+'</a>')+'</nav></section>';
+let listenHtml=readFileSync(listenLanding,"utf8");
+listenHtml=listenHtml.replace(/(<main\b[^>]*>\s*<header\b[^>]*>[\s\S]*?<\/header>)/i,(_,intro)=>intro+listenDirectory);
+if(!listenHtml.includes('id="listen-directory"'))throw Error("Missing Listen directory");
+writeFileSync(listenLanding,listenHtml);
+function checkListenTargets(entries) {
+ for(const [label,target] of entries) {
+  if(Array.isArray(target)) { checkListenTargets(target); continue; }
+  const [route,anchor]=target.split("#");
+  const file=path.join(releaseDir,route.split("?")[0]);
+  if(!existsSync(file))throw Error("Missing LISTEN destination: "+label+" "+target);
+  if(anchor&&!readFileSync(file,"utf8").includes('id="'+anchor+'"'))throw Error("Missing LISTEN anchor: "+target);
+ }
+}
+checkListenTargets(listenTree);
+for(const [label] of listenTree)if(!listenHtml.includes(">"+label+"<"))throw Error("Missing LISTEN directory item: "+label);
+
+
 // Invalidate landing script caches after specialty UI changes.
 const landingVersion = createHash("sha256").update(readFileSync(path.join(releaseDir,"am-landing.js"))).digest("hex").slice(0,12);
 for(const page of ["listen.html","read.html","recently.html","today.html","view.html","discover.html"]) {
@@ -284,7 +330,7 @@ const specialtyVersion = createHash("sha256").update(readFileSync(path.join(rele
 writeFileSync(specialtyPage,readFileSync(specialtyPage,"utf8").replace(/(specialty-weekly\.(?:js|css))(?:\?[^"]*)?"/g, "$1?v="+specialtyVersion+'"'));
 for(const p of ["index.html","listen.html","read.html","recently.html","site-map.html","specialty-weekly.html"]) {
  const html=readFileSync(path.join(releaseDir,p),"utf8");
- for(const target of ["specialty-weekly.html","specialty-weekly.html?mode=read","research-bites-playlist.html"]) if(!html.includes('href="./'+target+'"')) throw new Error("Missing shared specialty navigation on "+p+": "+target);
+ for(const target of ["specialty-weekly.html","specialty-weekly.html?mode=read","research-bites-playlist.html","listen-articles.html","listen-monthly-specialty.html","listen-monthly-playlist.html"]) if(!html.includes('href="./'+target+'"')) throw new Error("Missing shared specialty navigation on "+p+": "+target);
 }
 
 
@@ -343,7 +389,6 @@ for (const entry of readdirSync(releaseDir,{recursive:true,withFileTypes:true}))
 }
 
 validateNaturalMedicine(releaseDir,true);
-validateView(releaseDir);
 const viewPage=path.join(releaseDir,"view.html");
 let viewHtml=readFileSync(viewPage,"utf8");
 for(const asset of ["view/view.js","view/view.css"]){
