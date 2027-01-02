@@ -4,9 +4,10 @@ import { strict as assert } from "node:assert";
 
 const escape = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const media = /^(?:audio\/[\w-]+\.mp3|view\/audio\/[\w-]+\.mp3)$/;
-const text = /^(?:briefs\/[\w.-]+\.txt|in-depth\/\d{4}-\d{2}-\d{2}(?:-narration\.txt|\.html)|monthly\/\d{4}-\d{2}\/index\.html|view\/captions\/\d{4}-\d{2}-\d{2}\.txt)$/;
+const text = /^(?:briefs\/[\w.-]+\.(?:txt|md|html)|in-depth\/\d{4}-\d{2}-\d{2}(?:-narration\.txt|\.html)|monthly\/\d{4}-\d{2}\/(?:index\.html|narration\.txt)|view\/captions\/\d{4}-\d{2}-\d{2}\.txt)$/;
 const iso = /^\d{4}-\d{2}-\d{2}$/;
-const monthly = r => /^monthly-/i.test(r.id) || /monthly/i.test(r.type);
+const monthKey = id => id.match(/^monthly-(\d{4}-\d{2})$/)?.[1] || id.match(/^(\d{4}-\d{2})-monthly$/)?.[1];
+const monthly = r => !!monthKey(r.id) || /monthly/i.test(r.id+" "+r.type);
 const monthlySpecialty = r => monthly(r) && /specialty|department/i.test(r.id+" "+r.type);
 export const pageSize = 10;
 export const pageName = (stem,n) => stem+(n===1?"":"-"+n)+".html";
@@ -20,13 +21,13 @@ export function catalog(briefs,primary,backup,visuals,visualAudio,exists) {
   const w=byId.get(id),p=valid(primary[id]),b=valid(backup[id]);
   if(!p&&!b)continue;
   const meta=w||p||b;
-  const date=[w?.date,p?.date,b?.date,id.match(/\d{4}-\d{2}-\d{2}/)?.[0],id.match(/^monthly-(\d{4}-\d{2})$/)?.[1]+"-01"].find(x=>iso.test(x||""));
+  const date=[w?.date,p?.date,b?.date,id.match(/\d{4}-\d{2}-\d{2}/)?.[0],monthKey(id)+"-01"].find(x=>iso.test(x||""));
   if(!date)continue;
   const type=meta.type||p?.type||b?.type||"Research publication";
   const depth=/^in-depth-\d{4}-\d{2}-\d{2}$/.test(id);
-  const month=id.match(/^monthly-(\d{4}-\d{2})$/)?.[1];
-  const article=available(depth?"in-depth/"+date+".html":month?"monthly/"+month+"/index.html":w?.file);
-  const read=available(depth?"in-depth/"+date+"-narration.txt":w?.narration_file)||article;
+  const month=monthKey(id);
+  const article=available(depth?"in-depth/"+date+".html":month?"monthly/"+month+"/index.html":w?.file)||available(w?.file);
+  const read=available(depth?"in-depth/"+date+"-narration.txt":month?"monthly/"+month+"/narration.txt":w?.narration_file)||article;
   rows.push({id,date,type,title:meta.title||id,article,read,p,b:b?.file===p?.file?null:b});
  }
  for(const v of visuals){
@@ -115,7 +116,8 @@ export function installListenLibrary(root,briefs,primary,backup){
  }
  build("listen-articles","All Articles Listed",rows);
  build("listen-monthly-specialty","Monthly Specialty Reviews",rows.filter(monthlySpecialty));
- build("listen-monthly-playlist","Monthly Reviews Playlist",rows.filter(monthly),true);
+ const deprecated=r=>/deprecated/i.test(r.title)||(monthKey(r.id)&&r.article?.endsWith(".html")&&/<title>[^<]*deprecated/i.test(readFileSync(path.join(root,r.article),"utf8")));
+ build("listen-monthly-playlist","Monthly Reviews Playlist",rows.filter(r=>monthly(r)&&!deprecated(r)&&(r.p||r.b)?.publication_status!=="draft"),true);
  console.log("LISTEN library: "+rows.length+" audio publications, "+Math.max(1,Math.ceil(rows.length/pageSize))+" subpages.");
 }
 export function testListenCatalog(){
@@ -126,4 +128,6 @@ export function testListenCatalog(){
  assert.equal(r.length,21);assert.equal(r[0].id,f[20].id);assert.equal(r.at(-1).b.file,"audio/backup.mp3");
  assert.equal(r.at(-2).b,null);assert.equal(r.slice(20).length,1);assert.equal(pageName("listen-articles",3),"listen-articles-3.html");
  assert.equal(catalog(f,p,b,[],{},()=>false).length,0);
+ const month=catalog([],{"2026-10-monthly":{file:"audio/month.mp3",title:"October"}},{},[],{},()=>true)[0];
+ assert.equal(month.date,"2026-10-01");assert.equal(month.article,"monthly/2026-10/index.html");assert.equal(month.read,"monthly/2026-10/narration.txt");
 }
