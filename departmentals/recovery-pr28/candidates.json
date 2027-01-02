@@ -1,0 +1,184 @@
+{
+  "departmental-2026-12-18-hand-upper-extremity": {
+    "row": {
+      "id": "departmental-2026-12-18-hand-upper-extremity",
+      "date": "2026-12-18",
+      "type": "Departmental weekly",
+      "title": "Hand & Upper Extremity Surgery • How much splint does a repaired finger need?",
+      "summary": "Similar reported function does not establish identical rupture risk.",
+      "topics": [
+        "Orthopedic Surgery and Musculoskeletal Medicine",
+        "Hand & Upper Extremity Surgery"
+      ],
+      "department_id": "orthopedics",
+      "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+      "track_id": "hand-upper-extremity",
+      "retrospective": true,
+      "prepared_date": "2026-12-31",
+      "file": "briefs/departmental-2026-12-18-hand-upper-extremity.txt",
+      "narration_file": "briefs/departmental-2026-12-18-hand-upper-extremity-narration.txt",
+      "audio": null,
+      "publication_status": "hold"
+    },
+    "source": "279ba180dc78e259368c4476d60f212e590c2141b1bd2e35e7b6189a367dd580",
+    "script": "9800ca627d6f41ff6ad52fadc9b0aaa2c39c7f3da6f22b2c55e27ecb782016dc",
+    "pmid": 42946338,
+    "doi": "10.1136/bmj-2026-100953"
+  },
+  "departmental-2026-12-18-rehabilitation-medicine": {
+    "row": {
+      "id": "departmental-2026-12-18-rehabilitation-medicine",
+      "date": "2026-12-18",
+      "type": "Departmental weekly",
+      "title": "Rehabilitation Medicine (PM&R) • Does accurate stepping in a headset carry over to walking?",
+      "summary": "Ask for a direct group contrast and a transfer test before claiming a gait benefit.",
+      "topics": [
+        "Orthopedic Surgery and Musculoskeletal Medicine",
+        "Rehabilitation Medicine (PM&R)"
+      ],
+      "department_id": "orthopedics",
+      "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+      "track_id": "rehabilitation-medicine",
+      "retrospective": true,
+      "prepared_date": "2026-12-31",
+      "file": "briefs/departmental-2026-12-18-rehabilitation-medicine.txt",
+      "narration_file": "briefs/departmental-2026-12-18-rehabilitation-medicine-narration.txt",
+      "audio": null,
+      "publication_status": "hold"
+    },
+    "source": "e8de2a53c250e834ad0a1ff9c26b53e3feda87c0fecec85b63a807784edcf634",
+    "script": "668d3f204482b44590a8bc7cbb8da7577a7aaddb9e179122bf9b949f657ecbe2",
+    "pmid": 42978293,
+    "doi": "10.5535/arm.260003"
+  },
+  "departmental-2026-12-24-spine-surgery": {
+    "row": {
+      "id": "departmental-2026-12-24-spine-surgery",
+      "date": "2026-12-24",
+      "type": "Departmental weekly",
+      "title": "Spinal Neurosurgery & Orthopedic Spine Surgery • Medication history before lumbar fusion",
+      "summary": "Medication exposure may flag a need for support. The study did not test drug withdrawal.",
+      "topics": [
+        "Orthopedic Surgery and Musculoskeletal Medicine",
+        "Spinal Neurosurgery & Orthopedic Spine Surgery"
+      ],
+      "department_id": "orthopedics",
+      "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+      "track_id": "spine-surgery",
+      "retrospective": true,
+      "prepared_date": "2026-12-31",
+      "file": "briefs/departmental-2026-12-24-spine-surgery.txt",
+      "narration_file": "briefs/departmental-2026-12-24-spine-surgery-narration.txt",
+      "audio": null,
+      "publication_status": "hold"
+    },
+    "source": "1a865fe4e997372b9857d55e643424fea6583a1f78e0f01650be24f4eaba3a8c",
+    "script": "1948b10c5bf54776c4e1cf9c2fc71aa18ea97b603657ec27b2bb048c57a0e058",
+    "pmid": 42869666,
+    "doi": "10.14444/8964"
+  },
+  "departmental-2026-12-25-orthopedic-foot-ankle": {
+    "row": {
+      "id": "departmental-2026-12-25-orthopedic-foot-ankle",
+      "date": "2026-12-25",
+      "type": "Departmental weekly",
+      "title": "Foot & Ankle Surgery • Do functional insoles outperform cushioning for heel pain?",
+      "summary": "A pooled responder percentage cannot tell a patient the added value of upgrading an insert.",
+      "topics": [
+        "Orthopedic Surgery and Musculoskeletal Medicine",
+        "Foot & Ankle Surgery"
+      ],
+      "department_id": "orthopedics",
+      "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+      "track_id": "orthopedic-foot-ankle",
+      "retrospective": true,
+      "prepared_date": "2026-12-31",
+      "file": "briefs/departmental-2026-12-25-orthopedic-foot-ankle.txt",
+      "narration_file": "briefs/departmental-2026-12-25-orthopedic-foot-ankle-narration.txt",
+      "audio": null,
+      "publication_status": "hold"
+    },
+    "source": "92cddb22ef661f047b78a8516c5b338a1aeb31ba4a34253fd0a29ad5c6b31a28",
+    "script": "92bfe182708e711211354f8e2914895e7bd8980ad0958b415458820819966c2c",
+    "pmid": 42934053,
+    "doi": "10.1016/j.fas.2026.10.007"
+  },
+  "departmental-2026-12-25-orthopedic-trauma": {
+    "row": {
+      "id": "departmental-2026-12-25-orthopedic-trauma",
+      "date": "2026-12-25",
+      "type": "Departmental weekly",
+      "title": "Orthopedic Trauma Surgery • A valve procedure before hip fracture repair?",
+      "summary": "A later survival association and a longer wait for repair both matter. Neither identifies who benefits.",
+      "topics": [
+        "Orthopedic Surgery and Musculoskeletal Medicine",
+        "Orthopedic Trauma Surgery"
+      ],
+      "department_id": "orthopedics",
+      "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+      "track_id": "orthopedic-trauma",
+      "retrospective": true,
+      "prepared_date": "2026-12-31",
+      "file": "briefs/departmental-2026-12-25-orthopedic-trauma.txt",
+      "narration_file": "briefs/departmental-2026-12-25-orthopedic-trauma-narration.txt",
+      "audio": null,
+      "publication_status": "hold"
+    },
+    "source": "76f0bf4535208c78beb36ed702651c380f855a6e2f52b17825ba76698a290721",
+    "script": "a13d8780d149675462a0257a434ffe5e903ba5d814e31ba39bd68a6754c31ec3",
+    "pmid": 42941672,
+    "doi": "10.3390/jcm15208160"
+  },
+  "departmental-2026-12-25-rehabilitation-medicine": {
+    "row": {
+      "id": "departmental-2026-12-25-rehabilitation-medicine",
+      "date": "2026-12-25",
+      "type": "Departmental weekly",
+      "title": "Rehabilitation Medicine (PM&R) • Knee arthritis and the difference between torque and function",
+      "summary": "A stronger quadriceps and an easier daily task require separate measurements.",
+      "topics": [
+        "Orthopedic Surgery and Musculoskeletal Medicine",
+        "Rehabilitation Medicine (PM&R)"
+      ],
+      "department_id": "orthopedics",
+      "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+      "track_id": "rehabilitation-medicine",
+      "retrospective": true,
+      "prepared_date": "2026-12-31",
+      "file": "briefs/departmental-2026-12-25-rehabilitation-medicine.txt",
+      "narration_file": "briefs/departmental-2026-12-25-rehabilitation-medicine-narration.txt",
+      "audio": null,
+      "publication_status": "hold"
+    },
+    "source": "d5ee64b73ce721983f8eac75e74b7463f5348e1043d6d0c672b9f08947e51f3d",
+    "script": "30118f9db75d1667529863b5308aaf9658a7dbf3d99b5f68ded31d3c0b57b0ef",
+    "pmid": 42859165,
+    "doi": "10.1186/s13102-026-02068-y"
+  },
+  "departmental-2026-12-31-spine-surgery": {
+    "row": {
+      "id": "departmental-2026-12-31-spine-surgery",
+      "date": "2026-12-31",
+      "type": "Departmental weekly",
+      "title": "Spinal Neurosurgery & Orthopedic Spine Surgery • Returning to work after lumbar discectomy",
+      "summary": "Use the cohort to discuss milestones. It cannot isolate the effect of the implant or define unrestricted duty.",
+      "topics": [
+        "Orthopedic Surgery and Musculoskeletal Medicine",
+        "Spinal Neurosurgery & Orthopedic Spine Surgery"
+      ],
+      "department_id": "orthopedics",
+      "department": "Orthopedic Surgery & Musculoskeletal Medicine",
+      "track_id": "spine-surgery",
+      "retrospective": true,
+      "prepared_date": "2026-12-31",
+      "file": "briefs/departmental-2026-12-31-spine-surgery.txt",
+      "narration_file": "briefs/departmental-2026-12-31-spine-surgery-narration.txt",
+      "audio": null,
+      "publication_status": "hold"
+    },
+    "source": "2dd16ce89131a752c546366345f17bdab94fd5bf6abce25b41bce25a59e0092e",
+    "script": "f05dd9dae024d4c9c25cadfc92991a64b2a1280f7b513753442784af926f2c33",
+    "pmid": 42855425,
+    "doi": "10.14444/8972"
+  }
+}

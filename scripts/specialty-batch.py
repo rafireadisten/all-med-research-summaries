@@ -107,10 +107,71 @@ def priority(day, due, history):
     return order
 
 
+# Historical IDs only. No authorization is inherited from PR 28 or its footers.
+# A separate owner-reviewed change must allow exact IDs after editorial clearance,
+# written registration, synthesis and publication consent. No priority override.
+PR28_APPROVED = frozenset()
+PR28_DIR = Path("departmentals/recovery-pr28")
+PR28_SHA = "e83c0fce748242c367d77d229ba3a8c5911b027501d4bdc19a20b0e600a55a57"
+
+
+def recovery_job(ident, day, state):
+    if ident not in PR28_APPROVED or day < date(2027, 1, 2):
+        return None
+    try:
+        raw = (PR28_DIR / "candidates.json").read_bytes()
+        if cpu.digest(raw) != PR28_SHA:
+            return None
+        entry = json.loads(raw)[ident]
+        # Do not consume capacity reserved for delayed, missing or blocked work.
+        if set(state["queue"]) - {ident} or state.get("refresh"):
+            return None
+        if set(assignments(cpu.policy(Path(".")), day)) - indexed():
+            return None
+        if ident in indexed() or any(INDEX.parent.glob(ident + "*.mp3")):
+            return None
+        for name in ("index.json", "backup-index.json", INDEX.name, "in-depth-index.json"):
+            registry = json.loads((INDEX.parent / name).read_bytes())
+            if not isinstance(registry, dict) or any(
+                    v in json.dumps(registry) for v in (ident, entry["source"], entry["script"])):
+                return None
+        rows = cpu.get_rows(Path("."))
+        expected = dict(entry["row"], publication_status="approved")
+        if [r for r in rows if r["id"] == ident] != [expected]:
+            return None
+        for row in rows:
+            if row["id"] == ident:
+                continue
+            text = (Path("dist") / row["file"]).read_text().lower()
+            if entry["doi"].lower() in text or str(entry["pmid"]) in text:
+                return None
+        for key in ("file", "narration_file"):
+            if (Path("dist") / expected[key]).is_symlink():
+                return None
+        data = cpu.input_data(Path("."), expected)
+        if data[:2] == (entry["source"], entry["script"]):
+            return (expected, *data)
+    except (KeyError, ValueError, TypeError, OSError, subprocess.SubprocessError) as error:
+        print(f"Held PR28 {ident}: {error}")
+    return None
+
+
+def idle_recovery(state, today):
+    for ident in sorted(PR28_APPROVED):
+        job = recovery_job(ident, today, state)
+        if job:
+            item = state["queue"].setdefault(ident, dict(source=job[1], script=job[2],
+                admitted=str(today), tries=0, recovery="pr28"))
+            if (item.get("recovery") == "pr28" and item["tries"] < MAX_TRIES
+                    and (item["source"], item["script"]) == job[1:3]):
+                return [ident]
+    return []
+
+
 def select(state, day, recorded, late=False):
     # Reserve high-priority slots until late evening. No new enrollment here.
     q = state["queue"]
-    active = [k for k, v in q.items() if k not in recorded and v["tries"] < MAX_TRIES
+    active = [k for k, v in q.items() if not v.get("recovery") and k not in recorded and v["tries"] < MAX_TRIES
               and v["admitted"] <= str(day)]
     ordinary = [k for k in active if "busy_day" not in q[k] and not bites.is_bite(k)]
     retrospective = sorted(k for k in active if bites.is_bite(k))
@@ -138,6 +199,8 @@ def completed(state, ident, day):
 def permitted(state, ident, day):
     # A midnight crossing must requalify against the new day's remaining slots.
     item = state["queue"][ident]
+    if item.get("recovery"):
+        return item["recovery"] == "pr28" and recovery_job(ident, day, state) is not None
     if "busy_day" not in item:
         return True
     if item["busy_day"] < str(day):
@@ -171,7 +234,7 @@ def enroll(state, today):
         if item["tries"] >= MAX_TRIES:
             print(f"::warning::Manual review required for {ident}")
     late = datetime.now(ZoneInfo("America/New_York")).hour >= 20
-    return select(state, today, indexed(), late)
+    return select(state, today, indexed(), late) or idle_recovery(state, today)
 
 
 def validate(ident, item):
@@ -180,6 +243,11 @@ def validate(ident, item):
     admitted = date.fromisoformat(item["admitted"])
     if admitted > eastern_date():
         raise ValueError("Future admission")
+    if item.get("recovery") == "pr28":
+        job = recovery_job(ident, eastern_date(), cpu.read_json(STATE))
+        if job and job[1:3] == (item["source"], item["script"]):
+            return job
+        raise ValueError("PR28 recovery no longer eligible")
     for job in (bites.plan(Path("."), admitted, cpu) if bites.is_bite(ident) else cpu.plan(Path("."), admitted)):
         if job[0]["id"] == ident and job[1:3] == (item["source"], item["script"]):
             return job
