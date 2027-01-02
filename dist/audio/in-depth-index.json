@@ -382,5 +382,21 @@
       "review_date": "2027-01-01",
       "reviewer": "See narration script"
     }
+  },
+  "in-depth-2027-01-02": {
+    "file": "audio/in-depth-2027-01-02-3e6151825da8acd9.mp3",
+    "date": "2027-01-02",
+    "type": "In-Depth",
+    "title": "When acute kidney injury resolves but kidney recovery remains incomplete",
+    "source_sha256": "3f78dba8c7478b4a30d3a76cfa5f8a2cee7d3fb0170ea81d928be26493f7a93c",
+    "audio_sha256": "3e6151825da8acd96f3fd4ead9bafdf449958adb3b68f09080ffe015550249c5",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "verification": {
+      "level": "V1",
+      "review_date": "2027-01-02",
+      "reviewer": "See narration script"
+    }
   }
 }
