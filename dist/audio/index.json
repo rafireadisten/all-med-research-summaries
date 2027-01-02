@@ -1142,5 +1142,13 @@
     "publication_status": "reviewed",
     "duration_seconds": 2527.21,
     "narration_mode": "monthly-composite"
+  },
+  "2027-01-02": {
+    "file": "audio/2027-01-02-8b4379ec29aee65b.mp3",
+    "fingerprint": "8b4379ec29aee65bbf6633d72f2a763465f1e3d99f02226407dbc1aa3bc67450",
+    "source_sha256": "6235123ef495d1f259f922cf6877def195dd7b6bf4551a231052cb70946bdcdf",
+    "provider": "ElevenLabs",
+    "publication_status": "approved",
+    "narration_mode": "humanized-summary"
   }
 }
