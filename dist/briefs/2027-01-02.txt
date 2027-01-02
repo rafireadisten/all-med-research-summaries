@@ -1,0 +1,410 @@
+ALL MEDICINE DAILY BRIEF
+Saturday, January 2, 2027 | America/New_York
+Clinical evidence window: September 4, 2026 through January 2, 2027, based on first publication.
+
+AI reviewed the source material listed for each item, including publisher text where available and original abstracts or excerpts where access was limited. The general medicine selection contains two outpatient and one inpatient items. One hospital medicine study met the editorial criteria.
+
+1. Family Medicine, General Internal Medicine and Hospital Medicine
+Primary Care
+
+Hypertension Management Among People Living With HIV
+JAMA NETWORK OPEN | First published 2026-12-11
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Hypertension
+
+BLUF: Integrating nurse-led blood pressure treatment into HIV care achieved high protocol adoption in Nigerian primary care. Added coaching modestly lowered systolic pressure but did not significantly improve the primary adoption measure.
+PICO-T: Population: people with HIV and uncontrolled hypertension at 30 Nigerian primary care clinics | Intervention: WHO HEARTS-adapted task sharing plus coaching and feedback | Control: standard implementation of the same nurse-led protocol | Outcomes: 12-month protocol adoption, systolic pressure, BP control, and viral suppression | Trial type: stepped-wedge cluster randomized trial. Follow-up: the primary assessment was at 12 months of performance feedback.
+EQD: N=954, baseline systolic BP 152.6 mm Hg (SD 10.5). Adoption was 98.8% with standard implementation and 99.6% after 12 months of coaching, adjusted difference 0.81 percentage points (95% CI −1.57 to 3.13). Mean systolic pressures were 127.4 versus 124.7 mm Hg, adjusted difference −2.84 mm Hg (95% CI −4.68 to −1.00). BP control was 85.3% versus 90.6%, adjusted risk difference 0.06 (95% CI −0.002 to 0.12). Viral load remained undetectable. The accessible abstract did not enumerate drug harms.
+AQD: About 950 patients, near-universal protocol use in either phase and about 3 mm Hg lower systolic pressure with added coaching. No supported treatment NNT.
+QCR: In about 950 patients receiving HIV care, adding coaching lowered systolic BP by roughly 3 mm Hg without a clear increase in protocol adoption.
+Practice implications and limits: Build a clear measurement, titration and referral pathway into HIV care. Consider performance feedback when implementation needs it. Both groups used the nurse-led pathway, so baseline-to-follow-up changes are not randomized effects of introducing the pathway. Transferability depends on staffing and local scope of practice.
+
+Clinical influence score: 8/10 — randomized implementation comparison in routine HIV clinics
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: PubMed structured abstract and original journal publication metadata | References: https://doi.org/10.1001/jamanetworkopen.2026.48310 and https://pubmed.ncbi.nlm.nih.gov/43171095/ | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+UF-5000-guided Antibiotic Stewardship for Clinically Suspected Urinary Tract Infection
+EUROPEAN UROLOGY OPEN SCIENCE | First published 2026-12-08
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Infectious Diseases | Subspecialty: Urinary tract infections
+
+BLUF: Rapid urine flow cytometry changed antibiotic decisions in stable patients with suspected UTI at one center. It may help a practice build a targeted stewardship pathway where rapid testing and culture follow-up are available.
+PICO-T: Population: patients with clinically suspected UTI at one Hong Kong center, excluding people with signs of systemic infection or a condition requiring immediate antibiotics | Intervention: urine flow cytometry-guided treatment | Control: usual empirical treatment | Outcomes: antibiotic use without microbiologic indication, persistent symptoms, urinary sterility, and antibiotic harms | Trial type: single-blind randomized trial. Follow-up: short term, exact interval unavailable in the checked abstract.
+EQD: N=197, 99 guided and 98 usual care. Delayed prescribing was 50.5% versus 21.4%, P<.001. Among patients receiving immediate antibiotics, treatment without microbiologic indication occurred in 16/49 (32.7%) versus 43/77 (55.8%), P=.018. Urinary sterility and persistent symptoms showed no significant differences. The authors reported no grade ≥3 antibiotic-related adverse event attributable to delay. The checked abstract did not specify a device cutoff.
+AQD: About 200 patients. About half had delayed prescribing with guidance versus one in five in usual care. The immediate-treatment comparison uses post-randomization subgroups, so a causal NNT is inappropriate.
+QCR: In about 200 patients evaluated for suspected UTI, roughly 50% versus 21% deferred antibiotics initially under the guided versus usual pathway.
+Practice implications and limits: Before adopting a pathway, specify eligibility, the validated local assay thresholds, culture callbacks and urgent return criteria. The trial was too small and short to exclude rare harms. Findings do not extend to systemic illness or patients who need immediate treatment.
+
+Clinical influence score: 7/10 — randomized evaluation of a diagnostic stewardship pathway
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: PubMed structured abstract and indexed eligibility details from original manuscript | References: https://doi.org/10.1016/j.euros.2026.11.010 and https://pubmed.ncbi.nlm.nih.gov/43214574/ | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+Hospital Medicine Update
+
+A Prospective Analysis of Ward-Based AKI in 5 Australian Hospitals
+NEPHROLOGY | First published 2026-12-08
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Nephrology | Subspecialty: Acute kidney injury
+
+BLUF: A record of AKI resolution may conceal persistent renal impairment. Compare discharge creatinine with baseline and assign follow-up when recovery is incomplete.
+PICO-T: Population: adults with ward-based AKI under nephrology care in five Sydney hospitals | Intervention: observational characterization of AKI and clinician-assigned contributors | Control: none | Outcomes: creatinine recovery, ICU transfer, kidney replacement therapy, and in-hospital mortality | Trial type: prospective multicenter cohort. Follow-up: day 14 or discharge, whichever came first, for the clinical reassessment.
+EQD: N=617, mean age 74.9 years. KDIGO stages 1, 2 and 3 were 51.4%, 25.3% and 23.3%. Hypovolemia was considered a contributor in 57.5%, sepsis in 44.9%, and medication-induced hypotension in 42.0%; clinicians could record multiple causes. AKI resolved in 62.1%, but 34.2% reached creatinine within 20% of baseline, the study's definition of full recovery. Reported nonrecovery was 37.6%. Mortality was 5.7%, ICU transfer 7.9%, and kidney replacement 2.8%. There was no randomized management comparison.
+AQD: About 620 referred ward patients, around six in ten with AKI resolution and one in three with full recovery.
+QCR: In about 620 ward AKI patients evaluated by nephrology, only about a third returned within 20% of baseline creatinine by reassessment.
+Practice implications and limits: In the discharge handoff, specify baseline and most recent creatinine, which medications changed, who orders the next lab and who reviews it. The sample was referred to nephrology, and the prospective cohort cannot establish which management approach improves recovery.
+
+Clinical influence score: 7/10 — prospective ward data distinguish resolution from full recovery
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: PubMed structured abstract and publisher first-online metadata | References: https://doi.org/10.1111/nep.70336 and https://pubmed.ncbi.nlm.nih.gov/43152588/ | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+2. Daily Emergency Medicine Case Review
+
+Torsion and strangulation of an appendiceal mucocele presenting as acute appendicitis
+JOURNAL OF SURGICAL CASE REPORTS | First published 2026-12-04
+CROSS-SETTING | EDUCATIONAL CASE
+General specialty: Emergency Medicine | Subspecialty: Abdominal emergencies
+
+BLUF: An appendiceal mucocele twisted and became gangrenous despite a less concerning initial examination and transient improvement.
+PICO-T: Not applicable — case report.
+EQD and presentation: One 81-year-old man presented after three days of constipation and discomfort. He was afebrile and stable. WBC was 11.73 × 10⁹/L. CT showed an approximately 7-cm cystic lesion contiguous with the appendix without important surrounding inflammation. His symptoms improved, and after discussing urgent evaluation and admission he elected discharge with surgical follow-up and return precautions.
+Turning point and disposition: He returned two days later with focal right lower quadrant pain, guarding and rebound. WBC was 9.82 × 10⁹/L and lactate 0.6 mmol/L. Repeat imaging showed new inflammation. He received IV piperacillin–tazobactam and went to surgery, which found proximal torsion, strangulation and gangrene. The lesion was removed intact. Pathology identified no definite dysplasia or malignancy. He recovered and went home.
+AQD: One patient, a lesion about 7 cm, and deterioration over two days despite a lactate below 1 mmol/L.
+QCR: A roughly 7-cm appendiceal lesion became a surgical emergency over two days despite a normal-range lactate at reassessment.
+Educational implication and limits: With worsening localization or peritoneal signs, reassess the original imaging finding and involve surgery. The operative approach, antibiotic choice and disposition reflect a single case and cannot establish a management standard.
+
+Clinical influence score: 5/10 — educational example of symptom and examination changes on reassessment
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: publisher full case report, laboratory values, CT sequence and operative findings | References: https://doi.org/10.1093/jscr/rjag1089 | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+3. Cardiology Research
+
+Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT)
+THE LANCET | First published 2026-11-09
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Cardiology | Subspecialty: Preventive cardiology and lipid disorders
+
+BLUF: Survodutide met its cardiovascular safety noninferiority endpoint. The result does not establish superiority for event prevention, and gastrointestinal intolerance frequently stopped treatment.
+PICO-T: Population: adults with BMI ≥27 and cardiovascular disease or multiple obesity-related risks, or eligible CKD with BMI ≥30 | Intervention: weekly survodutide 3.6 mg or 6.0 mg, pooled for the primary comparison | Control: placebo | Outcomes: cardiovascular death, nonfatal MI or stroke, ischemia-related coronary revascularization, or heart failure event, plus safety | Trial type: phase 3 double-blind event-driven noninferiority RCT. Follow-up: median 22.0 months.
+EQD: 5,530 randomized and 5,507 treated. Primary events were 136/3,671 (3.7%) versus 76/1,836 (4.1%), HR 0.89 (95% CI 0.67–1.18), P<.0001 for noninferiority against upper HR margin 1.65. GI adverse events stopped treatment in 354/1,836 (19.3%) at 3.6 mg, 381/1,835 (20.8%) at 6 mg and 34/1,836 (1.9%) with placebo. Serious adverse events were 22.5%, 20.8%, and 23.9%. Fatal adverse events were 16, 16, and 11, respectively. The observed primary absolute difference was −0.4 percentage points; a cardiovascular benefit NNT is unsupported.
+AQD: About 5,500 patients, about four composite events per 100 in either group, and about 18 extra GI-related discontinuations per 100 on active treatment.
+QCR: Over roughly 22 months, cardiovascular safety noninferiority was met in about 5,500 participants, while about one in five on survodutide stopped for GI adverse events.
+Practice implications and limits: When comparing therapies for cardiovascular risk reduction, distinguish safety noninferiority from demonstrated event reduction. High discontinuation and a placebo comparator limit conclusions about persistence and comparisons with other agents. The indexed record links a December erratum; this summary uses the currently indexed abstract.
+
+Clinical influence score: 8/10 — large event-driven cardiovascular safety trial with substantial discontinuation
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: PubMed indexed primary trial abstract, trial registration and linked erratum metadata | References: https://doi.org/10.1016/S0140-6736(26)02140-9 and https://pubmed.ncbi.nlm.nih.gov/43003106/ | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+4. Intensive Care Research
+
+Comparing oral versus intravenous systemic corticosteroids for preventing non-invasive ventilation failure in moderate-to-severe acute exacerbations of chronic obstructive pulmonary disease requiring respiratory intensive care
+MONALDI ARCHIVES FOR CHEST DISEASE | First published 2026-12-03
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Critical Care | Subspecialty: Mechanical ventilation
+
+BLUF: A respiratory ICU pilot found fewer composite NIV failures with IV hydrocortisone than with oral prednisolone. The finding was driven mainly by NIV reinstitution and does not establish fewer intubations.
+PICO-T: Population: 66 adults in one respiratory ICU with moderate-to-severe COPD exacerbation requiring noninvasive ventilation | Intervention: IV hydrocortisone for 10 days | Control: oral prednisolone for 10 days | Outcomes: NIV reinstatement, intubation or death as a composite, plus length of stay, adverse events and 28-day readmission | Trial type: open-label pilot randomized trial. Follow-up: 28 days for readmission.
+EQD: NIV failure occurred in 5.9% versus 28.1% (P=.02). NIV reinstitution within 48 hours was 5.9% versus 25.0% (P=.04). Intubation, ventilation duration, adverse events, lengths of stay and readmissions did not differ significantly. Additional steroid use was higher in the oral group (P=.04). The accessible abstract did not give CIs or detailed adverse-event counts.
+AQD: About 65 participants. The observed absolute difference was about 22 fewer composite failures per 100, mostly reflecting fewer NIV restarts. A generalizable benefit NNT is not supported by this pilot.
+QCR: In 66 ventilated COPD admissions, IV treatment had roughly six versus 28 composite failures per 100 without a statistically demonstrated intubation benefit.
+Practice implications and limits: For severe NIV-dependent COPD, consider enteral reliability and revisit route when the patient stabilizes. An open-label decision to restart NIV can be influenced by the assigned treatment, and the two arms used different steroid molecules. Avoid extrapolating to COPD exacerbations managed on the ward or at home.
+
+Clinical influence score: 7/10 — direct randomized evidence in a respiratory ICU with limited precision
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: publisher abstract with first-online date, outcomes and safety summary | References: https://doi.org/10.4081/monaldi.2026.4334 | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+5. Diabetes Research
+
+The Impact of Real-Time Continuous Glucose Monitoring and Its Alarm Settings on Glycaemic Management and Person-Reported Outcomes in Adults With Type 1 Diabetes: A 30-Month Follow-Up From the ALERTT1 Trial
+DIABETES, OBESITY AND METABOLISM | First published 2026-12-01
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Endocrinology | Subspecialty: Diabetes management
+
+BLUF: Adults with type 1 diabetes who moved from first-generation scan-dependent CGM without alerts to real-time CGM with alerts spent more time in range 30 months later. Consider this durability evidence when choosing a device for a patient still using a monitor without alerts.
+PICO-T: Population: 249 adults with type 1 diabetes from the ALERTT1 study who previously used first-generation scan-dependent CGM without alerts | Intervention: switch to real-time CGM with alerts | Control: no concurrent control, within-person comparison at the switch | Outcomes: change in time at 3.9–10.0 mmol/L, time in tighter range, A1C, time <3.0 mmol/L, and fear of hypoglycemia | Trial type: observational 30-month extension of a randomized trial.
+EQD: Time in range rose from 52.1% to 61.6%, adjusted change +9.41 percentage points (95% CI 7.69–11.13, P<.0001). Time at 3.9–7.8 mmol/L rose from 30.2% to 38.8%, change +8.58 points (95% CI 6.95–10.22, P<.0001). A1C fell from 7.4% to 7.0%, change −0.45 points (95% CI −0.53 to −0.37, P<.0001). Time <3.0 mmol/L did not change significantly. Hypoglycemia worry fell by 3.34 points (reported interval −4.95 to −2.09, P<.0001). Severe event counts were unavailable in the checked abstract. Post hoc, a low alert at 3.3 mmol/L was associated with more time in low ranges than alerts at 3.9 or 4.4 mmol/L. An NNT does not apply.
+AQD: About 250 adults spent about 2 hours and 15 minutes more per day in range, calculated from the reported change, with an A1C decrease of about 0.45 points.
+QCR: After switching to real-time CGM with alerts, about 250 adults spent a little over two hours more per day in range at 30 months, without a statistically clear change in time below 3.0 mmol/L.
+Practice implications and limits: Review whether adults using a device without alerts can use and respond to real-time alerts. Customize settings based on hypoglycemia risk, alarm burden and the patient’s response. Alarm-setting findings are exploratory and cannot establish an optimal threshold. This report extends the same cohort’s earlier randomized and 24-month reports. The reported 30-month comparison was observational.
+
+Clinical influence score: 7/10 — longitudinal data on sustained benefit and alarm settings
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: publisher online-first record, PubMed extended abstract and prior cohort-reference metadata | References: https://doi.org/10.1111/dom.71635 and https://pubmed.ncbi.nlm.nih.gov/43121081/ | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+6. Pulmonary Research
+
+Evidence gap: No pivotal, nonduplicative pulmonary study cleared the date, source and archive checks. Recent fibrotic lung disease and COPD treatment findings were already reviewed in prior editions. The ventilation-dependent COPD trial is reviewed once in Intensive Care.
+
+7. Stroke, Cerebrovascular and Neurovascular Research
+
+Adjuvant Systemic Hypothermia During Mechanical Thrombectomy (ReCCLAIM II)
+STROKE · AHA | First published 2026-10-09
+INPATIENT | PRELIMINARY/INTERESTING — FEASIBILITY
+General specialty: Neurology | Subspecialty: Stroke and cerebrovascular disease
+
+BLUF: Systemic cooling achieved target temperature during thrombectomy without a detectable delay to reperfusion. A higher numerical serious-adverse-event rate and the absence of proven clinical benefit support keeping the procedure investigational.
+PICO-T: Population: proximal MCA or ICA occlusion, ASPECTS 6–10, onset within 24 hours | Intervention: intravascular systemic cooling during thrombectomy | Control: standard thrombectomy care | Outcomes: reaching <34 °C within one hour of puncture, door-to-reperfusion, and core-lab hemorrhagic conversion within 36 hours | Trial type: multicenter phase 2 randomized feasibility trial. Follow-up: 36 hours for primary hemorrhage assessment; later clinical follow-up not detailed in the checked abstract.
+EQD: 95 enrolled including a 29-person roll-in; 66 randomized. Among 33 treated, 30 (91%) reached target in one hour and 23 (70%) before reperfusion. Door-to-reperfusion median 95 versus 94 minutes, P=.70. Final infarct volume was 11 versus 30 cm³, P=.13. Serious adverse events were 45.5% versus 24.2%, P=.12. There was no significant difference in hemorrhagic conversion or pneumonia.
+AQD: About 65 randomized, roughly nine in ten achieving the temperature target and roughly 21 more serious adverse events per 100 in the cooling group as an imprecise observed difference.
+QCR: Cooling met its target in about 9 in 10 but serious adverse events were numerically about 46% versus 24% in this small trial.
+Practice implications and limits: Do not add systemic cooling to routine thrombectomy on the basis of feasibility alone. This trial was not powered for clinical benefit or serious harms and tested systemic cooling, an intervention distinct from the selective intra-arterial cooling covered December 16.
+
+Clinical influence score: 7/10 — randomized feasibility evidence with a safety signal that matters to adoption decisions
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: original indexed trial abstract including feasibility and harm outcomes | References: https://doi.org/10.1161/STROKEAHA.126.056651 and https://pubmed.ncbi.nlm.nih.gov/42852505/ | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+8. General Surgery Research
+
+Prophylactic mesh augmentation in midline laparotomy in elective or emergency settings
+JOURNAL OF ABDOMINAL WALL SURGERY | First published 2026-11-06
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: General Surgery | Subspecialty: Abdominal wall surgery
+
+BLUF: Prophylactic mesh reduced incisional hernia after midline laparotomy. Onlay mesh ranked highest for hernia prevention but had more surgical site occurrences; retromuscular or preperitoneal placement also lowered hernia risk.
+PICO-T: Population: adults undergoing elective or emergency midline laparotomy in randomized trials | Intervention: prophylactic mesh by anatomical plane | Control: suture-only closure | Outcomes: incisional hernia, infection, surgical site occurrences, seroma and hematoma | Trial type: systematic review and network meta-analysis of randomized trials. Follow-up: varying by trial.
+EQD: 27 trials, N=4,327 including 1,891 suture-only. Overall hernia RR 0.41 (95% CI 0.27–0.62). Versus suture, onlay RR 0.27 (95% CI 0.17–0.45), and retromuscular or preperitoneal RR 0.42 (95% CI 0.27–0.67). Onlay surgical site occurrences increased, RR 1.46 (95% CI 1.03–2.06). No mesh position significantly increased surgical site infection in the analysis. There was no single common absolute event rate or follow-up for calculating NNT.
+AQD: About 4,300 patients across 27 trials, with roughly 60% lower relative hernia risk for prophylactic mesh overall and about 45% more relative wound occurrences with onlay mesh.
+QCR: Across 27 trials, mesh lowered hernia risk by roughly three-fifths in relative terms, with a wound trade-off for onlay placement.
+Practice implications and limits: Discuss prophylactic mesh and choice of plane in patients at higher hernia risk. Consider contamination, wound risk, closure technique, and surgeon experience. Indirect rankings and heterogeneous populations do not establish a universally preferred plane.
+
+Clinical influence score: 8/10 — randomized evidence synthesis on a common closure decision
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: original full-text systematic review, pooled results and PubMed abstract | References: https://doi.org/10.3389/jaws.2026.17385 and https://pubmed.ncbi.nlm.nih.gov/43065540/ | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+9. Urology Research
+
+Patient Experience and Outcomes With Silicone vs Nonsilicone Ureteral Stents After Ureteroscopy
+JAMA NETWORK OPEN | First published 2026-12-30
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Urology | Subspecialty: Stone disease
+
+BLUF: Silicone ureteral stents did not meaningfully reduce pain at one week. Secondary results suggest a small early benefit.
+PICO-T: Population: adults undergoing unilateral ureteroscopy for stones ≤2 cm without an indwelling stent | Intervention: silicone ureteral stent | Control: nonsilicone stent | Outcomes: one-week PROMIS pain intensity and interference, early pain, work, satisfaction, and 30-day unplanned use | Trial type: patient-blinded multicenter randomized trial. Follow-up: 30 days.
+EQD: 215 randomized and stented; 194 completed the week-one assessment, 98 silicone and 96 comparators. Pain intensity T scores 56.4 versus 57.6, adjusted difference −1.26 (97.5% CI −3.78 to 1.27), P=.26. Interference 59.4 versus 60.1, difference −0.71 (97.5% CI −3.55 to 2.13), P=.57. The intervals excluded a four-point advantage. Early daily pain differences ranged from −0.70 to −0.54 on a 0–10 scale on days 1–3. Unplanned utilization showed no significant difference, win ratio 1.18 (95% CI 0.82–1.70), P=.25. Possibly procedure-related adverse events affected 9/106 (8.5%) versus 10/109 (9.2%), with no significant difference. Median stent duration was 8 days. No reliable treatment NNT applies to these continuous outcomes.
+AQD: About 215 patients and about a one-point week-one PROMIS difference; under one point on a 0–10 scale early after placement.
+QCR: About 215 randomized patients had no clinically important one-week pain advantage from silicone, with a possible modest benefit during the first three days.
+Practice implications and limits: Set expectations about stent symptoms and give a removal and contact plan. Availability or patient preference may inform material choice. The secondary comparisons are exploratory and the trial allowed variation in placement technique and dwell time.
+
+Clinical influence score: 8/10 — patient-blinded randomized trial quantifying the limits of material choice
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: publisher full article, outcomes, exploratory measures and registration | References: https://doi.org/10.1001/jamanetworkopen.2026.50823 | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+10. Endocrinology Research
+
+2026 ETA consensus statement on the interpretation and management of calcitonin levels in patients with thyroid nodules
+EUROPEAN THYROID JOURNAL · EUROPEAN THYROID ASSOCIATION | First published 2026-11-13
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING CONSENSUS
+General specialty: Endocrinology | Subspecialty: Thyroid nodules and cancer
+
+BLUF: Interpret a modest calcitonin elevation in a thyroid nodule using assay, units, sex, family history and repeat trajectory. Markedly elevated results warrant prompt specialty assessment.
+PICO-T: Not applicable — European Thyroid Association consensus statement.
+EQD: Convert pmol/L to pg/mL by multiplying by 3.42. In the panel's approximate risk bands, above the assay upper reference limit to about 20 pg/mL supports checking confounders and following the trend; about 20 to 50–70 pg/mL warrants further diagnostic workup; about 50–70 to 100 pg/mL calls for additional workup and possible surgery; >100 pg/mL is high risk and warrants workup and surgical assessment. A cited observational synthesis of 15 studies and 29,533 individuals reported 1.7% with values between the upper reference limit and 100 pg/mL, with medullary thyroid cancer in 9.6% of that subgroup. These are consensus strata, not validated uniform thresholds or trial event rates. No intervention NNT applies.
+AQD: In the cited synthesis of roughly 30,000 people, about two in 100 fell in the intermediate laboratory range, and about one in ten of that subgroup had medullary cancer.
+QCR: A calcitonin result over 100 pg/mL is in the consensus high-risk band, while persistent values below it need context and graded assessment.
+Practice implications and limits: Confirm units, assay reference range and potential confounders before labeling a borderline value. Review family history and the ultrasound and refer abnormal persistent or rising results. The panel used a narrative synthesis and consensus; risk bands vary by assay and patient context.
+
+Clinical influence score: 8/10 — clarifies workup of indeterminate results and referral thresholds
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: official full consensus PDF, first-online date, risk table and recommendations | References: https://doi.org/10.1530/ETJ-26-0319 | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+11. Oncology Research
+
+Adjuvant Sintilimab-Capecitabine vs Capecitabine Alone in Locoregionally Advanced Nasopharyngeal Carcinoma
+JAMA ONCOLOGY | First published 2026-12-23
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Oncology | Subspecialty: Head and neck oncology
+
+BLUF: Adding sintilimab to adjuvant capecitabine after a suboptimal induction response did not improve progression-free survival significantly. Do not assume that escalation benefits this specific population.
+PICO-T: Population: stage II–IVA nonkeratinizing nasopharyngeal carcinoma excluding T2N0, with detectable EBV DNA or stable/progressive disease after induction and subsequent chemoradiation | Intervention: adjuvant sintilimab plus capecitabine | Control: capecitabine alone | Outcomes: two-year progression-free survival and treatment safety | Trial type: open-label randomized phase 2 trial. Follow-up: median 41.0 months (IQR 35.3–44.0).
+EQD: N=150, 76 combination and 74 control. Two-year PFS was 88.2% versus 87.8%, stratified HR 0.87 (90% CI 0.44–1.72), P=.77. Safety denominators were 74 and 71. Grade ≥3 neutropenia was 9 (12%) versus 4 (6%); hand-foot syndrome 6 (8%) versus 7 (10%); anemia 6 (8%) versus 6 (8%). Two patients in the combination arm had grade 3 immune-mediated myocarditis. No treatment-related deaths. A reliable NNT or NNH is unsupported.
+AQD: About 150 patients, with approximately 88 in 100 progression-free at two years in either arm and two myocarditis cases among about 75 combination recipients.
+QCR: Two-year PFS was about 88% in both arms of a 150-person trial, with two serious myocarditis events on combination treatment.
+Practice implications and limits: Discuss adjuvant escalation in a head-and-neck tumor board with attention to the exact induction-response definition. The phase 2 sample, few progression events and wide interval cannot exclude a clinically important benefit or harm.
+
+Clinical influence score: 8/10 — randomized comparison with a management consequence and myocarditis signal
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: publisher original structured abstract, randomization, safety and registration | References: https://doi.org/10.1001/jamaoncol.2026.5486 | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+12. Orthopedic Trauma Surgery Research
+
+Complications in Acute Versus Delayed Definitive Fixation of Bicondylar Tibial Plateau Fractures
+ORTHOPEDICS | First published 2026-10-22
+INPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Orthopedic Surgery | Subspecialty: Orthopedic trauma
+
+BLUF: Early definitive fixation was associated with fewer complications in selected adults with bicondylar tibial plateau fractures. Soft-tissue readiness and injury severity remain central to timing.
+PICO-T: Population: 170 adults with bicondylar tibial plateau fractures at three level I centers | Intervention: definitive fixation within 72 hours | Control: staged external fixation before definitive fixation | Outcomes: postoperative complications, wound outcomes and length of stay | Trial type: retrospective cohort.
+EQD: 74 early and 96 staged patients. Complication rates were 14% versus 31% (P=.013). Hospital stay was longer with staging (P=.011), and the staged group had more wound drainage or dehiscence and compartment syndrome. The adjusted analysis reported a 65% lower odds of complications with early fixation (P=.022). Follow-up length and an adjusted confidence interval were unavailable in the abstract.
+AQD: About one in seven early patients and one in three staged patients had complications, a crude difference of about 17 percentage points. An NNT is inappropriate for this nonrandomized comparison.
+QCR: Among 170 fracture patients, complications affected roughly one in seven after early fixation versus one in three after staging, with injury selection likely contributing to the difference.
+Practice and limitations: Ask the treating trauma team to document soft-tissue status and reasons for timing. More complex injuries may preferentially have been staged, limiting causal interpretation.
+
+Clinical influence score: 7/10 — directly informs timing, with important confounding by indication
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: PubMed indexed abstract and publisher record | References: https://doi.org/10.3928/01477447-20260904-01 and https://pubmed.ncbi.nlm.nih.gov/42911065/ | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+13. Psychology, Counseling and Neuropsychology Research
+
+Online stepped care for the treatment of posttraumatic stress disorder: A randomized controlled noninferiority trial
+BEHAVIOUR RESEARCH AND THERAPY | First published 2026-10-01
+OUTPATIENT | POTENTIALLY PRACTICE-CHANGING
+General specialty: Psychology | Subspecialty: Trauma-focused psychotherapy
+
+BLUF: Self-guided treatment with escalation met the clinician-rated noninferiority criterion immediately after treatment. The six-month results and self-reported PTSD outcomes leave uncertainty about substituting it for therapist-led therapy.
+PICO-T: Population: 84 adults with PTSD or subthreshold PTSD | Intervention: self-guided online treatment, with escalation to cognitive processing therapy for insufficient progress or engagement | Control: therapist-led cognitive processing therapy by telehealth from the outset | Outcomes: clinician-rated and self-reported PTSD symptoms, depression, quality of life and therapist time through six months | Trial type: randomized noninferiority trial.
+EQD: 42 per arm. Clinician-rated CAPS-5 difference (stepped minus direct) was +4.33 points after treatment (90% CI −1.04 to 9.70, noninferiority margin 10, P=.041) and +6.78 at six months (90% CI 1.01–12.55, P=.178 for noninferiority). Self-reported PCL-5 never met its 9.38-point noninferiority margin. Depression met noninferiority, while quality of life did not. Treatment attrition was 43% versus 26%. Therapist time savings were 8%–10%. Assessment dropout reached 52%.
+AQD: In about 80 adults, clinician-rated symptoms were roughly four points higher after treatment and seven points higher at six months with stepped care. About four in ten versus one in four left treatment.
+QCR: A trial of about 80 adults found short-term clinician-rated noninferiority but could not establish it at six months, with roughly 17 percentage points more treatment attrition in stepped care.
+Practice and limitations: Where stepped care is offered, agree on a symptom and engagement check with a clear route to therapist-led treatment. High imminent risk was excluded, and attrition weakens estimates.
+
+Clinical influence score: 7/10 — tests a practical access strategy and identifies a follow-up limitation
+Cited by: unavailable (OpenAlex and Crossref, checked 2027-01-02). Citation score and overall rank score: unavailable.
+Verification: V1 | Source access: Publisher article and PubMed abstract, including the prespecified margins and follow-up | References: https://doi.org/10.1016/j.brat.2026.105166 and https://pubmed.ncbi.nlm.nih.gov/42832930/ | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+14. Public Health Surveillance — CDC and National
+
+Emergency Department Visits Related to Anxiety and Depression — United States, 2022–2025
+CDC MMWR | First published 2026-12-31
+CROSS-SETTING | OFFICIAL SURVEILLANCE
+General specialty: Public Health | Subspecialty: Mental health surveillance
+
+BLUF: National syndromic surveillance found increasing proportions of ED visits related to anxiety and depression among people aged 75 and older from 2022 to 2025.
+PICO-T: Population: ED encounters reported to the National Syndromic Surveillance Program in the United States during 2022–2025 | Intervention: visits in 2025 | Control: visits in 2022 | Outcomes: anxiety- and depression-related ED visits per 100,000 total reported ED visits | Trial type: descriptive surveillance.
+EQD: About 460 million reported encounters, including 11,704,176 related to anxiety (2,545 per 100,000 visits) and 7,536,528 related to depression (1,641 per 100,000 visits). The 2025-to-2022 visit proportion ratios were 1.02 for anxiety and 0.95 for depression overall, compared with 1.19 and 1.22, respectively, for age 75 and older.
+AQD: Among the oldest adults, the shares were about one-fifth higher than in 2022 for both conditions.
+QCR: Across about 460 million U.S. ED encounters, anxiety- and depression-related visit shares rose by roughly a fifth among people 75 and older between 2022 and 2025.
+Clinician and community implications: At discharge after a mental health-related ED visit, check whether an older adult has a feasible follow-up plan. These are proportions of reported encounters. They do not measure population incidence, individual recurrence, or access to treatment.
+
+Verification: V1 | Source access: Official CDC MMWR report, methods, and age-stratified estimates | References: https://www.cdc.gov/mmwr/volumes/75/wr/mm7550a2.htm | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+15. Medical Humanities
+
+The Third Chapter—What Comes After the Battle
+JAMA ONCOLOGY | First published 2026-12-30
+CROSS-SETTING | REFLECTIVE ESSAY
+General specialty: Medical Humanities | Subspecialty: Serious illness communication
+
+BLUF: Anthony L. Back reflects on the language of serious illness and the experience of demoralization. The excerpt invites practitioners to ask how the patient describes the next phase of their illness.
+PICO-T: Not applicable — reflective essay.
+EQD, AQD and QCR: Not applicable to this qualitative essay.
+Practitioner decision: Ask what matters to the patient in the time ahead, then use their words when discussing goals. The essay supplies a professional principle. Source access was limited to the excerpt.
+
+Verification: V1 | Source access: Publisher excerpt only | References: https://doi.org/10.1001/jamaoncol.2026.5510 | Review date: 2027-01-02 (Eastern time) | Reviewer type: AI source reviewer
+
+Key Takeaways Review
+
+1. For adults with type 1 diabetes using a scan-dependent device without alarms, discuss real-time CGM and agree on how to respond to alerts. In the 30-month ALERTT1 extension, time in range increased by a little over two hours per day after switching. The extension had no concurrent control.
+2. After ward AKI, compare the latest creatinine with the known baseline. Only about a third of the referred cohort met the study's full-recovery definition by day 14 or discharge. Give the patient and the receiving clinician an explicit follow-up plan.
+3. In cardiology, survodutide met the prespecified cardiovascular safety test over a median 22 months. About one in five recipients discontinued it for gastrointestinal effects. A cardiovascular prevention claim requires evidence of benefit.
+4. For large-vessel stroke, systemic cooling was feasible. Serious adverse events were numerically higher and a clinical benefit remains unestablished. Keep use within research protocols.
+5. If using stepped PTSD care to expand access, set reassessment and escalation criteria up front. Clinician-rated short-term noninferiority did not persist as an established result at six months, and more participants dropped out.
+
+Closing action: At the next discharge after acute kidney injury, transmit the baseline and latest creatinine and name the clinician responsible for reviewing the follow-up test.
+
+BEGIN AUDIO NARRATION
+This is the All Medicine Daily Brief for Saturday, January second, twenty twenty-seven. The research was reviewed using AI against the original publications. The written brief identifies where we could read the full source and where we worked from an abstract or an excerpt. Today we start with two decisions in primary care and one at discharge. We’ll then look at which findings in specialty care warrant a change in practice, and which ones warrant a more careful conversation.
+
+Family medicine and general internal medicine. Our first study asks how to bring blood pressure care into routine HIV visits. In thirty clinics in Nigeria, about nine hundred and fifty people with HIV and uncontrolled hypertension received care through a nurse-led pathway adapted from the World Health Organization’s HEARTS approach. Clinics received the same pathway under standard implementation or with additional coaching and performance feedback. After about a year of feedback, nurses used the protocol in virtually every eligible encounter under both approaches. The small difference in adoption was not statistically significant. Average systolic pressure was about three millimeters of mercury lower with coaching, a statistically significant difference. The improvement in the share of patients reaching blood pressure control was not statistically established.
+
+If your clinic already sees people regularly for HIV care, decide who measures blood pressure, who can adjust treatment and when a referral is required. Coaching can help reinforce those steps where the clinic needs it. Both groups had a team-based pathway, so the randomized comparison tells us what coaching added. Local staffing and the authority to adjust medication determine whether another clinic could run the same program.
+
+Next is a prescribing decision for suspected urinary tract infection. A hospital in Hong Kong randomized about two hundred patients to a rapid urine flow cytometry pathway or usual empirical treatment. Patients with signs of systemic infection or a need for immediate treatment were excluded. About half the patients in the guided arm delayed antibiotics, compared with about one in five receiving usual care. That difference was statistically significant. Among those treated immediately, the guided group also had a lower proportion without a microbiological indication. That comparison was limited to patients who ended up receiving immediate treatment, which matters because the intervention changed who was treated.
+
+Persistent symptoms and urinary sterility did not differ significantly. The researchers reported no severe antibiotic-related event attributable to delaying antibiotics in the trial, but the study was small and follow-up was short. A practice considering this pathway would need to validate the testing thresholds locally and make sure culture results reach someone who can act on them. The trial helps inform the decision for stable patients whose antibiotics can safely wait.
+
+Hospital Medicine Update. In five Australian hospitals, about six hundred and twenty patients with ward-based acute kidney injury were seen by nephrology. By day fourteen or discharge, whichever came first, kidney injury had resolved by the study definition in roughly six in ten patients. About a third reached the stricter definition of full recovery, a creatinine within twenty percent of baseline. About six in a hundred died during the admission, eight in a hundred transferred to intensive care, and three in a hundred received kidney replacement therapy. These patients were referred to a kidney service, so the numbers describe a selected population.
+
+The discharge decision concerns what the receiving team can do with the information. Include the baseline creatinine and the most recent creatinine, document which medications were changed, and give the patient a clear plan for the next laboratory test. Name the clinician responsible for seeing the result and acting on it. The cohort shows why the distinction between resolution and recovery matters. It did not test a discharge intervention.
+
+Emergency medicine case review. An eighty-one-year-old man came to the emergency department after three days of constipation and discomfort. He was stable and afebrile. A scan showed a cystic lesion about seven centimeters across, connected to the appendix, with little inflammation around it. His symptoms improved and he elected to go home after discussing evaluation and admission. He had surgical follow-up and instructions for returning.
+
+Two days later, he returned with focal right lower quadrant pain, guarding and rebound. His lactate was below one millimole per liter. The new examination and new inflammation on imaging changed the picture. He received intravenous antibiotics and underwent an operation. The appendix had twisted and the lesion was gangrenous. It was removed intact and he later went home. This case gives us a specific use for reassessment. When the pain localizes or the examination suggests peritoneal irritation, revisit an earlier structural finding and involve the surgical team. A single report cannot establish the best operative approach, antibiotic regimen, or initial disposition.
+
+Cardiology. In a cardiovascular safety trial, about fifty-five hundred adults at increased risk were assigned to weekly survodutide or placebo. Over a median of about twenty-two months, roughly four in a hundred in either group had a composite event. That composite included cardiovascular death, heart attack or stroke, coronary revascularization for ischemia, and heart failure events. The study met its prespecified, statistically significant noninferiority test for cardiovascular safety. Cardiovascular superiority was not established. About one in five people stopped either active dose because of gastrointestinal adverse effects, compared with about two in a hundred with placebo. Serious adverse events occurred in roughly one in five to one in four people across the arms.
+
+When counseling a patient about reducing cardiovascular risk, ask whether the evidence establishes fewer cardiovascular events or meets a prespecified safety criterion against placebo. Those are different questions. The trial also gives a concrete estimate to discuss when treatment tolerability or persistence matters. The indexed results reflect the record available after an erratum was linked.
+
+Intensive care. A pilot trial in a respiratory intensive care unit compared intravenous hydrocortisone with oral prednisolone in sixty-six adults with a COPD exacerbation requiring noninvasive ventilation. Both regimens were planned for ten days. About six per hundred with intravenous treatment and twenty-eight per hundred with oral treatment met the failure composite. The difference was statistically significant and mainly reflected how often the team needed to restart mask ventilation. The trial did not establish a statistically significant difference in intubation, adverse events, length of stay or twenty-eight-day readmission.
+
+This was an open-label study. The decision to restart ventilation could have been affected by knowing the treatment, and the groups received different steroid drugs as well as different routes. Consider enteral reliability and how sick the patient is when selecting the route. Revisit the route after stabilization. This trial pertains to intensive care patients on a ventilatory support pathway.
+
+Diabetes research. The ALERT T One trial has a thirty-month follow-up on what happens after adults with type one diabetes switch from a scan-dependent glucose monitor without alarms to a real-time device with alerts. About two hundred and fifty adults made that switch. The study defined time in range as readings from three point nine through ten millimoles per liter. People went from about half the day in range to just over three-fifths of the day. That statistically significant change amounts to a little over two additional hours per day. Average A one C fell from about seven point four to seven percent. Time below three millimoles per liter did not change significantly, and worry about hypoglycemia decreased.
+
+At a device review, ask whether the patient misses lows because their device must be scanned, and what would make alerts actionable for them. Consider the balance between a warning early enough for a patient to respond and a frequency they can manage. The exploratory data found that lower alarm settings were associated with more time in low glucose ranges. The investigators did not assign different thresholds, so they could not determine an optimal setting. Everyone in this extension switched devices. The comparison with their own glucose readings at the start documents what happened during follow-up without telling us how much was caused by the new device.
+
+Pulmonary research. There is a coverage gap today. Recent fibrotic lung disease and COPD findings on the shortlist had already appeared in the archive. Today’s COPD trial concerns ICU patients on ventilatory support and appears in intensive care.
+
+Stroke and cerebrovascular research. In a phase two feasibility study, about sixty-five patients with large-vessel ischemic stroke were randomized to standard thrombectomy care or thrombectomy with systemic intravascular cooling. About nine in ten cooled patients reached below thirty-four degrees Celsius within an hour of puncture, and about seven in ten reached target before reperfusion. The median time from arrival to reperfusion was about ninety-five minutes in both arms. The difference in times was not statistically significant.
+
+Infarct volume was numerically smaller with cooling, but the difference was not statistically significant. Serious adverse events occurred in about forty-six in a hundred with cooling and twenty-four in a hundred with standard care. That difference also was not statistically significant and the sample was too small to resolve it. This study examined cooling throughout the body. It is distinct from the selective intra-arterial cooling covered in December. Use the result to judge whether further study is feasible and keep routine thrombectomy care guided by established protocols.
+
+General surgery. A synthesis of twenty-seven randomized trials, with around forty-three hundred patients, looked at reinforcing midline laparotomy closure with mesh. Compared with sutures alone, mesh was associated with a statistically significant reduction of about three-fifths in relative incisional hernia risk. Mesh laid over the fascia ranked highest for hernia prevention, and it increased surgical site occurrences by about forty-five percent in relative terms. Mesh behind the muscle or in front of the peritoneum also reduced hernias. The analysis did not establish an increase in surgical site infection for any position. Surgical site occurrences are a broader endpoint than infection.
+
+The absolute benefit will depend on the patient’s underlying hernia risk. In higher-risk patients, discuss both the prevention opportunity and the risk of wound complications. The network compared approaches indirectly as well as directly, and follow-up varied. The evidence informs the choice of plane along with operative conditions and patient factors.
+
+Urology. About two hundred and fifteen patients receiving stents after ureteroscopy for stones were randomized to silicone or another material. At one week, pain intensity and how much pain interfered with daily activity showed no statistically significant differences. The estimates excluded the trial’s prespecified four-point meaningful advantage on the patient-reported score. Exploratory pain scores during the first three days favored silicone by less than one point on a ten-point scale. About nine in a hundred people in either group had an event that could have been related to the procedure. That difference was not statistically significant.
+
+The result can help set expectations. Patients who ask about stent material can hear that there may be a small difference in comfort in the first few days and a clinically meaningful difference at one week was not found. Give the patient a date or plan for removal and clear instructions for whom to contact with problems.
+
+Endocrinology. The European Thyroid Association offers a structured way to interpret calcitonin in a patient with a thyroid nodule. Check the assay’s upper reference limit, the units on the report and the clinical context before interpreting a borderline result. The panel grouped values using approximate bands. From above the laboratory limit to around twenty picograms per milliliter, it suggests checking for confounders and watching the trend. Around twenty through fifty to seventy, it suggests further diagnostic workup. Values from that higher range through one hundred warrant additional workup and possible surgery. Above one hundred picograms per milliliter, the panel describes high risk and calls for prompt workup and surgical assessment.
+
+In a body of evidence covering almost thirty thousand people, about two in a hundred had results above the reference limit and no higher than one hundred. About one in ten in that subgroup had medullary thyroid cancer. The bands come from consensus and a synthesis of the available literature. Persistent or rising results warrant assessment in context, especially when family history raises the prior likelihood.
+
+Oncology. In a phase two trial of about one hundred and fifty people with locoregionally advanced nasopharyngeal cancer and an inadequate response to induction treatment, patients received capecitabine after chemoradiation, with or without sintilimab. About eighty-eight in a hundred were alive without progression at two years in both groups. The difference was not statistically significant. Two people who received the combination had grade three immune-mediated myocarditis. There were no treatment-related deaths. Few patients progressed, so the estimate remains too imprecise to rule out important benefit or harm.
+
+The treatment decision depends on how the tumor board defines the initial response and whether the patient resembles the population in this study. An incomplete response can raise a legitimate question about escalation. This trial does not supply evidence to assume that adding this immunotherapy helps those patients.
+
+Orthopedic trauma. Investigators compared staged treatment with fixation within seventy-two hours for about one hundred and seventy adults with bicondylar tibial plateau fractures. About one in seven early patients and one in three staged patients had complications. The association was statistically significant. Wound drainage or separation was more common in the staged group, which also included more patients with compartment syndrome. The choice of staging reflects the injury. Because this was a retrospective comparison, differences in fracture complexity or condition of the soft tissues can explain part of the result. Document the condition of the soft tissues and the reasons for timing in a handoff to orthopedic trauma.
+
+Psychology and counseling. About eighty adults with PTSD or subthreshold symptoms started either an online self-guided program with defined criteria for stepping up to cognitive processing therapy, or therapist-led cognitive processing therapy by video from the outset. The stepped approach met the prespecified noninferiority criterion on the clinician-rated measure just after treatment. It did not meet it at six months, and it did not meet the criterion for self-reported symptoms. About four in ten people left stepped treatment compared with about one in four in direct treatment. Therapist time was about a tenth lower with stepped care. Participants at high imminent risk were excluded.
+
+If a practice offers a stepped option to make treatment easier to access, ask how patients can reach a therapist if symptoms persist or they stop engaging. Agree on when the team will check progress and make the change. The study found short-term potential for one measure, and the attrition and six-month results matter for how the pathway is offered.
+
+Public health surveillance. A CDC report released December thirty-first examined about four hundred and sixty million emergency department visits reported in the United States from twenty twenty-two through twenty twenty-five. In people aged seventy-five and older, the proportion of visits related to anxiety was about a fifth higher in the final year than at the start. The proportion related to depression also rose by about a fifth in this age group. In the overall sample, the share related to anxiety rose slightly and the share related to depression fell. These figures describe the proportion of encounters in a surveillance network. The unit of observation is the visit, and the report does not measure how many people in the population developed either condition. An actionable question at discharge is whether the patient has a reachable clinician and a practical way to attend the follow-up visit.
+
+Medical humanities. In a reflective essay in JAMA Oncology, Anthony Back considers how the language we use around cancer can shape a conversation about what comes next. In a serious-illness visit, try asking the patient what matters to them in the time ahead. Use the words they choose when discussing goals. The written brief identifies that this reading was based on the available excerpt.
+
+Key Takeaways Review
+
+Let’s revisit five decisions from today. Each starts with a question you could ask while taking care of a patient.
+
+First, is a patient with type one diabetes still using a device that can only show a glucose result after a scan? In the diabetes follow-up, people spent a little more than two additional hours per day in their target range after switching to real-time monitoring with alerts. The change persisted at thirty months. The study helps frame what a patient could gain, while the lack of a concurrent comparison limits causal claims. Talk through which alerts they can respond to and how you’ll review their glucose readings after the switch.
+
+Second, has the patient’s kidney function recovered enough for a safe handoff? In the Australian ward cohort, compare the two reported proportions. About six in ten met the study’s definition of resolving acute kidney injury, and only about a third came within twenty percent of baseline. If a patient is being discharged before full recovery, the next clinician needs the two actual creatinine values, the medication decisions and an assignment to review the follow-up test. The study documents the frequency of incomplete recovery in a referred population. A specific handoff is the practical response.
+
+Third, what can you tell a patient about the effects of a weight-management therapy on cardiovascular events? The survodutide trial met a safety threshold against placebo. The event rate was around four in a hundred over just under two years in both groups. The safety result and the frequency of gastrointestinal discontinuation, about one in five on treatment, answer different parts of the counseling question. A patient choosing between options should hear which outcome was demonstrated in which trial population.
+
+Fourth, which results are ready for a procedure update? Cooling during thrombectomy reached its temperature goal in about nine in ten treated participants. That is a finding about whether the team could deliver the intervention. The estimate for serious adverse events was higher with cooling, and the study could not establish a difference with statistical confidence. It did not show a clear clinical benefit. Keep this intervention in research, where a trial can measure outcomes that matter to patients and assess the harm signal.
+
+Finally, how will an online treatment pathway handle someone who doesn’t improve or stops responding? In the PTSD trial the clinician-rated result after treatment met the study’s short-term noninferiority threshold. Self-reported results and the follow-up comparison were less reassuring. If offering this pathway, plan to check engagement and symptom change, and tell the patient how and when they can move to therapist-led care.
+
+At the next discharge after acute kidney injury, transmit the baseline and latest creatinine and name the clinician responsible for reviewing the follow-up test.
+END AUDIO NARRATION
+
+Verification coverage
+V0: 0 | V1: 16 | V2: 0 | V3: 0 | V4: 0.
+The published review codes reflect AI source checks. Some original research was accessible through abstracts, and the humanities review through a publisher excerpt. Unavailable data and citation counts are identified in each summary. No full corpus beyond the archive scope below was verified.
+
+Editorial deduplication audit — January 2, 2027, Eastern
+Scope: main dd2aaab2ca8208a53878a515c57e677c5bcf11ee, covering 295 readable archive and index paths and 5 accessible recent internal Library records. Older or unpublished Library drafts outside the accessible set could not be verified. Each article was checked against available archives and the active draft by DOI, PMID, trial identifier, original URL, normalized title, author/year and cohort or version where available. Where a publication year or registry identifier is absent from an item, no identifier was inferred.
+1a | Ojji 2026 | 10.1001/jamanetworkopen.2026.48310 | PMID 43171095 | NCT05031819 | https://doi.org/10.1001/jamanetworkopen.2026.48310 | V1 | PASS | No prior matching result located.
+1a | Shi 2026 | 10.1016/j.euros.2026.11.010 | PMID 43214574 | NCT06918769 | https://doi.org/10.1016/j.euros.2026.11.010 | V1 | PASS | No prior matching result located.
+1b | Ngo 2026 | 10.1111/nep.70336 | PMID 43152588 | https://doi.org/10.1111/nep.70336 | V1 | PASS | No prior matching result located.
+2 | Coffey 2026 | 10.1093/jscr/rjag1089 | https://doi.org/10.1093/jscr/rjag1089 | V1 | PASS | No prior matching result located.
+3 | Bozkurt 2026 | 10.1016/S0140-6736(26)02140-9 | PMID 43003106 | NCT06077864 | https://doi.org/10.1016/S0140-6736(26)02140-9 | V1 | PASS | No prior matching result located.
+4 | Mariyappan 2026 | 10.4081/monaldi.2026.4334 | CTRI/2024/07/069844 | https://doi.org/10.4081/monaldi.2026.4334 | V1 | PASS | No prior matching result located.
+5 | Visser 2026 | 10.1111/dom.71635 | PMID 43121081 | NCT03772600 | https://doi.org/10.1111/dom.71635 | V1 | PASS | Distinct 30-month follow-up, earlier papers checked and identified in text.
+7 | Kass-Hout 2026 | 10.1161/STROKEAHA.126.056651 | PMID 42852505 | NCT03804060 | https://doi.org/10.1161/STROKEAHA.126.056651 | V1 | PASS | Distinct from selective intra-arterial FOCUS protocol of December 16.
+8 | Girardin 2026 | 10.3389/jaws.2026.17385 | PMID 43065540 | https://doi.org/10.3389/jaws.2026.17385 | V1 | PASS | No prior matching result located.
+9 | DiBianco 2026 | 10.1001/jamanetworkopen.2026.50823 | NCT05026710 | https://doi.org/10.1001/jamanetworkopen.2026.50823 | V1 | PASS | No prior matching result located.
+10 | Trimboli 2026 | 10.1530/ETJ-26-0319 | https://doi.org/10.1530/ETJ-26-0319 | V1 | PASS | No prior matching result located.
+11 | Liu 2026 | 10.1001/jamaoncol.2026.5486 | NCT05201859 | https://doi.org/10.1001/jamaoncol.2026.5486 | V1 | PASS | No prior matching result located.
+12 | Lutnick 2026 | 10.3928/01477447-20260904-01 | PMID 42911065 | https://doi.org/10.3928/01477447-20260904-01 | V1 | PASS | No prior matching result located.
+13 | Roberts 2026 | 10.1016/j.brat.2026.105166 | PMID 42832930 | https://doi.org/10.1016/j.brat.2026.105166 | V1 | PASS | No prior matching result located.
+14 | Pawlowski 2026 | 10.15585/mmwr.mm7550a2 | https://www.cdc.gov/mmwr/volumes/75/wr/mm7550a2.htm | V1 | PASS | No prior matching result located.
+15 | Back 2026 | 10.1001/jamaoncol.2026.5510 | https://doi.org/10.1001/jamaoncol.2026.5510 | V1 | PASS | No prior matching result located.
+
+Replaced or excluded: the 2027 ADA sections 6 and 9 were covered December 17, including the Section 9 source URL, so the candidate was replaced with the distinct ALERTT1 30-month analysis. The insulin-treated type 2 CGM trial was already covered in the December 6 Departmental, Daily briefs and December Monthly. December 31 influenza coverage was excluded as a prior bulletin. The pulmonary chapter records its remaining evidence gap.
+Whole written text and narration: PASS. No unintended title, study identity or verbatim passage match was found in the checked material. The takeaways intentionally recall findings in this edition. Clinical thresholds, outcomes, statistical interpretation and safety statements in the narration were checked against the written reviews. Both dated paths and the current index were checked again on main before release.
+Narration planning: 2,622 main words and 456 recap words, a shorter edition than the nominal timing target.
+Correction history: Initial release.
+Publication approval: AUTO-APPROVED

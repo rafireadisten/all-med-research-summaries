@@ -1077,5 +1077,31 @@ window.BRIEFS = [
   ],
   "file": "briefs/2027-01-01.txt",
   "audio": null
+},
+{
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "type": "Daily brief",
+  "title": "Daily brief — January 2, 2027",
+  "summary": "Primary care stewardship, discharge follow-up after acute kidney injury, longer-term real-time glucose monitoring, and CDC emergency-department mental health surveillance.",
+  "topics": [
+    "Primary care",
+    "Hospital medicine",
+    "Emergency medicine",
+    "Cardiology",
+    "Critical care",
+    "Diabetes",
+    "Stroke",
+    "General surgery",
+    "Urology",
+    "Endocrinology",
+    "Oncology",
+    "Orthopedics",
+    "Psychology",
+    "Public health",
+    "Medical humanities"
+  ],
+  "file": "briefs/2027-01-02.txt",
+  "audio": null
 }
 ];
