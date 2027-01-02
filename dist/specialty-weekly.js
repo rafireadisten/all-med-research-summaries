@@ -135,7 +135,8 @@ function slotsFor(date,rows){
   return [...slots,...actual.filter(r=>!seen.has(r.id)).map(r=>({key:date+"-indexed-"+r.id,date,dept:r.dept,items:[r]}))];
  }
  return [...schedule(date).map(dept=>({key:date+"-"+dept,date,dept,items:actual.filter(r=>r.dept===dept)})),
- ...actual.filter(r=>!schedule(date).includes(r.dept)).map(r=>({key:date+"-indexed-"+r.id,date,dept:r.dept,items:[r]}))];
+ ...actual.filter(r=>!schedule(date).includes(r.dept)).map(r=>({key:date+"-indexed-"+r.id,date,dept:r.dept,
+     label:window.ALLMED_DEPARTMENT_PLAYLIST?.historicalOrthopedicRoute(r.id)?r.title.split(" • ")[0]:undefined,items:[r]}))];
 }
 
 const $=id=>document.getElementById(id), root=new URL("./",location.href);

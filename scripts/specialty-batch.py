@@ -21,6 +21,46 @@ STATE = Path("departmentals/kokoro-queue.json")
 INDEX = Path("dist/audio/specialty-kokoro-index.json")
 LIMIT = 3
 MAX_TRIES = 3
+# Physical source archive only. Existing verified flat MP3 URLs remain canonical
+# for public playback. Distinct related disciplines keep their own folders.
+ORTHOPEDIC_FOLDERS = {
+    "orthopedic-trauma": "orthopedic-trauma",
+    "orthopedic-foot-ankle": "foot-and-ankle-surgery",
+    "hand-upper-extremity": "hand-and-upper-extremity-surgery",
+    "hand-surgery": "hand-and-upper-extremity-surgery",
+    "orthopedics-sports-medicine": "general-orthopedic-and-sports-medicine",
+    "rehabilitation-medicine": "related/rehabilitation-medicine",
+    "pmr-rehabilitation-pt-ot": "related/rehabilitation-medicine",
+    "spine-surgery": "related/spine-surgery",
+    "spine-neurosurgery-orthopedics": "related/spine-surgery",
+    "podiatry": "related/podiatric-medicine-and-surgery",
+}
+
+
+def orthopedic_archive_path(ident, target):
+    match = cpu.PATTERN.fullmatch(ident)
+    folder = ORTHOPEDIC_FOLDERS.get(match.group(2)) if match else None
+    if not folder:
+        return None
+    target = Path(target)
+    if target.parent != Path("dist/audio") or not target.name.startswith(ident + "-kokoro-"):
+        raise ValueError("Unexpected orthopedic Kokoro source path")
+    return Path("dist/audio/orthopedics") / folder / target.name
+
+
+def archive_orthopedic_recording(ident, target, audio):
+    alias = orthopedic_archive_path(ident, target)
+    if alias is None:
+        return None
+    alias.parent.mkdir(parents=True, exist_ok=True)
+    # An existing same-byte alias is safe; never overwrite a conflicting file.
+    if alias.exists():
+        if alias.read_bytes() != audio:
+            raise RuntimeError("Orthopedic archive alias conflicts with verified MP3")
+    else:
+        with alias.open("xb") as output:
+            output.write(audio)
+    return alias
 
 
 def eastern_date():
@@ -243,13 +283,14 @@ def process(ident):
             raise RuntimeError("Existing unindexed MP3 requires reconciliation")
         with target.open("xb") as output:
             output.write(audio)
+        alias = archive_orthopedic_recording(ident, target, audio)
         index_path = BITE_INDEX if bites.is_bite(ident) else INDEX
         index = cpu.read_json(index_path)
         index[ident] = record
         save(index_path, index)
         completed(state, ident, day)
         state["refresh"] = True
-        checkpoint(state, "Publish approved Kokoro " + ident, target, index_path)
+        checkpoint(state, "Publish approved Kokoro " + ident, target, index_path, *([alias] if alias else []))
         return True
 
 

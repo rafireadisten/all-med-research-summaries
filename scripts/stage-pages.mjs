@@ -27,7 +27,10 @@ for (const brief of briefs) {
 cpSync(sourceDir, releaseDir, {
   recursive: true,
   filter: file => file !== path.join(sourceDir, "briefs") &&
-    file !== path.join(sourceDir, "audio", ".narration-progress"),
+    file !== path.join(sourceDir, "audio", ".narration-progress") &&
+    // Physical orthopedic source archive aliases are identical Git blobs; keep the
+    // existing validated flat public files, avoiding doubled Pages payload.
+    file !== path.join(sourceDir, "audio", "orthopedics"),
 });
 mkdirSync(path.join(releaseDir, "briefs"));
 for (const brief of published) {

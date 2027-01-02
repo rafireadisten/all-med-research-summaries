@@ -154,6 +154,7 @@
   const a=primary[id],b=backup[id];if(!ids.test(id)&&![a,b].some(x=>types.test(x?.type||"")))return [];
   const p=usable(a)?a:null,q=usable(b)?b:null;if(!p&&!q)return [];
   const x=p||q,date=[p?.date,q?.date,id.match(/\d{4}-\d{2}-\d{2}/)?.[0]].find(d=>typeof d==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(d));
-  if(!date)return [];return [{id,date,title:x.department||x.specialty||x.title||id,primary:p,backup:q?.file===p?.file?null:q}];
+  if(!date)return [];const historicalOrthopedic=window.ALLMED_DEPARTMENT_PLAYLIST?.historicalOrthopedicRoute(id);
+  return [{id,date,title:historicalOrthopedic?(x.title||x.department||id):(x.department||x.specialty||x.title||id),primary:p,backup:q?.file===p?.file?null:q}];
  }).sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title)||a.id.localeCompare(b.id));
 },document,fetch);</script></body></html>

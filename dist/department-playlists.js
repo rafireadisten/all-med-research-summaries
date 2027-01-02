@@ -2,6 +2,17 @@
 "use strict";
 const idPattern=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const datePattern=/^\d{4}-\d{2}-\d{2}$/;
+// Retained historical editions only; these are archive routes, not scheduled tracks.
+const historicalOrthopedicRoutes=Object.freeze({
+ "departmental-2026-12-18-hand-upper-extremity":"hand-surgery",
+ "departmental-2026-12-18-rehabilitation-medicine":"pmr-rehabilitation-pt-ot",
+ "departmental-2026-12-24-spine-surgery":"spine-neurosurgery-orthopedics",
+ "departmental-2026-12-25-orthopedic-foot-ankle":"legacy-orthopedic-foot-ankle",
+ "departmental-2026-12-25-orthopedic-trauma":"orthopedic-trauma",
+ "departmental-2026-12-25-rehabilitation-medicine":"pmr-rehabilitation-pt-ot",
+ "departmental-2026-12-31-spine-surgery":"spine-neurosurgery-orthopedics"
+});
+const historicalOrthopedicRoute=id=>Object.hasOwn(historicalOrthopedicRoutes,id)?historicalOrthopedicRoutes[id]:null;
 const normalize=s=>String(s||"").trim().toLowerCase().replace(/\s+/g," ");
 function policyTracks(policy,today){
  const d=policy?.departmentals||{},r=d.revision;
@@ -21,6 +32,11 @@ function policyTracks(policy,today){
    historical.set(t.id,key);
   }
  }
+ // Foot & ankle orthopedic surgery is a retained historical scope, not Podiatry.
+ if(active&&byId.has("orthopedics-sports-medicine")&&byId.has("orthopedic-trauma")){
+  const key="legacy-orthopedic-foot-ankle";
+  if(!byId.has(key))byId.set(key,{id:"orthopedic-foot-ankle",key,label:"Foot & Ankle Surgery (historical editions)",historical:true});
+ }
  return {active,effective,byId,historical};
 }
 function routeFor(p,t,b){
@@ -28,7 +44,7 @@ function routeFor(p,t,b){
  const explicit=[t.primary?.track_id,t.backup?.track_id,b?.track_id].filter(Boolean);
  if(explicit.some(x=>x!==explicit[0])||(explicit.length&&suffix&&explicit[0]!==suffix))return null;
  const id=explicit[0]||suffix;
- const key=p.active&&t.date<p.effective?(p.historical.get(id)||null):id;
+ const key=p.active&&t.date<p.effective?(p.historical.get(id)||(t.id.match(/^departmental-(\d{4}-\d{2}-\d{2})-/)?.[1]===t.date?historicalOrthopedicRoute(t.id):null)||null):id;
  return p.byId.has(key)?key:null;
 }
 function catalogQueue(queue,policy,today,written=[]){
@@ -49,7 +65,7 @@ function departmentQueue(catalog,key){
  if(key===null)return {key:null,label:"ALL Specialties Playlist",tracks:catalog.all};
  return catalog.departments.find(x=>x.key===key)||null;
 }
-const api={policyTracks,routeFor,catalogQueue,departmentQueue};
+const api={policyTracks,routeFor,catalogQueue,departmentQueue,historicalOrthopedicRoute};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 else root.ALLMED_DEPARTMENT_PLAYLIST=api;
 })(typeof window==="undefined"?globalThis:window);
