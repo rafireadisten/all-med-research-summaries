@@ -1,3 +1,10 @@
 {
-  "queue": {}
+  "queue": {
+    "departmental-2027-01-02-nephrology": {
+      "source": "410f9a7aa5648f61ff5031bdefac32fe662ef237fba3f89b8147e222c51aca08",
+      "script": "e9e1fe4fe3913aafdd25bf39581f6d8295f72a983644d4ec9af5c91fb3009e24",
+      "admitted": "2027-01-02",
+      "tries": 0
+    }
+  }
 }
