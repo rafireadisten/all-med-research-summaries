@@ -1,0 +1,174 @@
+{
+  "edition": "departmental-2027-01-02-nephrology",
+  "chair_role": "DESIGNATED-nephrology",
+  "role_path": "departmentals/agents/january-designated/nephrology/AGENTS.md",
+  "canonical_track": "nephrology",
+  "department_group": "renal",
+  "pinned_main": "c1de4325f496e0eb606b5f9055d27f924530967e",
+  "review_date": "2027-01-02",
+  "window": "2026-10-04—2027-01-02",
+  "sources_verified": "V1, no clinician review; qualified coverage",
+  "articles": [
+    {
+      "first_author": "Kusirisin",
+      "doi": "10.1159/ajn/ablag035",
+      "pmid": "43007857",
+      "registry": "TCTR20181002002",
+      "registry_access": "author reported; direct registry page returned generic site, no verified study record",
+      "first_online": "2026-11-10",
+      "access": "primary complete article tables 3,5 and methods/discussion; publisher 2020 same trial conference abstract",
+      "duplicate_disposition": "no archive identity hits. 2020 P1257 abstract same trial; qualify attrition discrepancy; no separate evidence count",
+      "limitations": [
+        "primary abstract 4.2 placebo vs Table3 4.1; treat final table authoritative",
+        "final report all 37 completed vs 2020 abstract 4 placebo-phase withdrawals due to AE; unreconciled; neither claim definitive safety nor suppress discrepancy",
+        "symptom RR CI includes 1 although treatment model P=.036",
+        "session-level not patient-level NNT",
+        "exploratory subgroup; no evidence interaction",
+        "short term not clinical event outcome"
+      ],
+      "decision": "qualified research coverage using final paper estimates; no routine sertraline use"
+    },
+    {
+      "first_author": "Barratt",
+      "doi": "10.1016/j.ekir.2026.107128",
+      "pmid": "43032296",
+      "pmc": "PMC13761348",
+      "registry": "NCT05174221; jRCT2011220009",
+      "registry_access": "ClinicalTrials.gov official API protocol read, actual enrollment 17, single group phase1, dates; Japanese registry excerpt",
+      "first_online": "2026-10-07",
+      "issue": "2027-01",
+      "access": "primary PubMed abstract plus CMO independently checked full primary results (flow/safety/extension selection); PMC direct chair retrieval blocked, registry API and 2025 meeting abstract",
+      "duplicate_disposition": "Barratt surname hits distinct ravulizumab and atacicept; private search distinct ITP study; same cohort earlier conference not independent",
+      "limitations": [
+        "17 enrolled 13 response-selected observation 1 retreatment 3 no extension",
+        "threshold 10% UPCR response used for extension, selection bias",
+        "no placebo difference or causal kidney function protection",
+        "16/17 any AE, 11/17 related, 3/17 grade>=3, drug-related leukopenia dosing hold, 14/17 infection AEs, 3 mild cytokine release events; no SAE, grade>=3 or opportunistic infection; cannot claim safety"
+      ],
+      "decision": "qualified early-phase research, no therapeutic recommendation"
+    }
+  ],
+  "original_exclusions": [
+    {
+      "doi": "10.1080/0886022X.2026.2741989",
+      "pmid": "43094053",
+      "prior": "2026-12-24 Daily",
+      "disposition": "exact duplicate not counted"
+    },
+    {
+      "doi": "10.1016/j.diabres.2026.113605",
+      "pmid": "42874781",
+      "prior": "2026-12-25 Daily",
+      "disposition": "exact duplicate not counted; earlier post-transplant cohort shares ChiCTR2300075680"
+    }
+  ],
+  "archive_scan": {
+    "time": "2027-01-02 17:33:24.387019+00:00",
+    "head": "c1de4325f496e0eb606b5f9055d27f924530967e",
+    "paths": 552,
+    "blobs": 460,
+    "errors": [],
+    "matches": {
+      "SLATAN": [],
+      "Desidustat": [
+        {
+          "sha": "9a0c00ced56a8c11f50b34d0cbabfb3065b0832c",
+          "paths": [
+            "dist/briefs/departmental-2026-12-26-nephrology-narration.txt"
+          ],
+          "hits": [
+            "desidustat"
+          ]
+        },
+        {
+          "sha": "e12aa1e43931904a0341771b3d8ea8d0d2bebb16",
+          "paths": [
+            "dist/briefs/departmental-2026-12-26-nephrology.txt"
+          ],
+          "hits": [
+            "10.4103/aam.aam_850_26",
+            "43142600",
+            "desidustat",
+            "Desidustat versus Darbepoetin Alfa"
+          ]
+        }
+      ],
+      "FSGS": [
+        {
+          "sha": "42d6ef6138340c24df9d23d2a7f6f4fdbde371ab",
+          "paths": [
+            "dist/briefs/2026-12-13.txt"
+          ],
+          "hits": [
+            "FIND-CKD"
+          ]
+        },
+        {
+          "sha": "8ab1389b6a43c463174b5e10e5b301bee0bcdc34",
+          "paths": [
+            "dist/briefs/2026-12-28.txt"
+          ],
+          "hits": [
+            "10.1681/ASN.0000001333",
+            "43034991",
+            "NCT05047263",
+            "FIND-CKD"
+          ]
+        },
+        {
+          "sha": "eea7d1ad652ee0110fd9696ac062c95544d1451d",
+          "paths": [
+            "dist/nejm-retrospective/index.html"
+          ],
+          "hits": [
+            "FIND-CKD"
+          ]
+        }
+      ],
+      "Mezagitamab": [
+        {
+          "sha": "2198ca23b8175f300241616ffbfc99109df957fd",
+          "paths": [
+            "dist/briefs/2026-12-23.txt"
+          ],
+          "hits": [
+            "Barratt"
+          ]
+        },
+        {
+          "sha": "db0a39f59c3569b114a0d48f7301cb11fc6e15d5",
+          "paths": [
+            "dist/briefs/departmental-2026-12-12-nephrology.md"
+          ],
+          "hits": [
+            "Barratt"
+          ]
+        }
+      ]
+    }
+  },
+  "final_artifacts": [
+    {
+      "file": "dist/briefs/departmental-2027-01-02-nephrology.txt",
+      "sha256": "410f9a7aa5648f61ff5031bdefac32fe662ef237fba3f89b8147e222c51aca08",
+      "bytes": 35641
+    },
+    {
+      "file": "dist/briefs/departmental-2027-01-02-nephrology-narration.txt",
+      "sha256": "e9e1fe4fe3913aafdd25bf39581f6d8295f72a983644d4ec9af5c91fb3009e24",
+      "bytes": 14741
+    }
+  ],
+  "spoken_words": 2105,
+  "written_total_words": 4819,
+  "marker_exact_match": true,
+  "editorial_disposition": "CMO cleared qualified V1 written research coverage and exact narration after independent source, clinical fidelity, role/calendar, archive identity, approval and engine checks. No routine off-label or investigational use recommended, no clinician-review credit. Kokoro pending.",
+  "audit_time": "2027-01-02T17:33:24.473500+00:00",
+  "decision_record": {
+    "date": "2027-01-02",
+    "gate": "Study-level duplicate replacement and independent editorial clearance",
+    "reasons": "Initial CRRT and transplant candidates had exact archive hits. Two independently eligible replacements found. Final SLATAN report and same-cohort conference attrition/AE discrepancy are explicitly qualified; final Table 3 estimates preserved. Barratt full primary article patient flow, response selection, safety and primary registry data independently checked; effect remains uncontrolled and cannot establish efficacy or safety. No unrelated review held.",
+    "scope": "Current-day Nephrology written edition and exact narration only; existing Kokoro CPU rendering after approved source. No retrospective resource override or paid fallback.",
+    "outcome": "Editorial gates passed; publication and audio not yet verified."
+  }
+}

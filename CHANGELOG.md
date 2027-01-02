@@ -1,3 +1,7 @@
+## 2027-01-02 — Nephrology Departmental
+
+Qualified V1 review of SLATAN intradialytic hypotension and experimental mezagitamab in IgA nephropathy, preserving preliminary/final reporting discrepancies, selection bias and harms; neither establishes routine treatment. The original duplicate study candidates remain excluded as new research. V1 AI source verification only. Matching written and narration texts released; existing Kokoro CPU workflow handles audio separately.
+
 ## 2027-01-02 — Hematology and Complex VTE Departmental
 
 Published a V1 AI-reviewed written edition and matching narration script independently of a separate Nephrology deduplication hold. Review covers RESOLVE and START-VTE, including FDA withdrawal of voxelotor approval and observational limitations of extended anticoagulation. CMO operational clearance does not waive evidence or release gates. Existing Kokoro queue will handle approved narration, with audio verification pending.
