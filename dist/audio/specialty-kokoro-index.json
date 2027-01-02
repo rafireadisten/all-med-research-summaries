@@ -805,5 +805,26 @@
       "reviewer": "AI source review; see written edition for actual verification and sources"
     },
     "narrated_et": "2027-01-01"
+  },
+  "departmental-2027-01-02-hematology": {
+    "file": "audio/departmental-2027-01-02-hematology-kokoro-0e4442e91e0d8ecb.mp3",
+    "date": "2027-01-02",
+    "type": "Departmental weekly",
+    "title": "Hematology and Complex VTE • 2027-01-02",
+    "department": "Hematology and Complex VTE",
+    "department_id": "oncology",
+    "source_sha256": "9e5729d55706b6e610681c8ce166dadbee9d7b433f3d647333054d87134b497b",
+    "script_sha256": "b4fad4a1469de2a7cdde1c03ebf0ef871b033895ee24c7debb2672e30d1f8fb0",
+    "audio_sha256": "0e4442e91e0d8ecb54166b809a3ef53bac8df7dc3d516561a837ab18ad3fb423",
+    "provider": "Kokoro",
+    "voice": "af_heart",
+    "publication_status": "approved",
+    "duration_seconds": 1021.81,
+    "verification": {
+      "level": "V1",
+      "review_date": "2027-01-02",
+      "reviewer": "AI source review; see written edition for actual verification and sources"
+    },
+    "narrated_et": "2027-01-02"
   }
 }
